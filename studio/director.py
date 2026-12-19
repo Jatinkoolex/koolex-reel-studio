@@ -27,6 +27,33 @@ RULES = [  # (part, keywords, min position 0..1, max position)
 ]
 KEYWORDS = ['store', 'sale', 'sales', 'orders', 'order', 'earning', 'followers', 'brand', 'business', 'views', 'free',
             'zero', 'content', 'creativity', 'discount', 'pehchaan', 'reel', 'audience', 'customers', 'imagine', 'invite']
+ICONS = [  # (keywords, emoji, label)  first match per keyword group, in spoken order
+    (['views', 'व्यूज'], '👀', 'Views'), (['likes', 'लाइक'], '❤️', 'Likes'), (['followers', 'फॉलोअर'], '👥', 'Followers'),
+    (['content', 'कंटेंट'], '🎬', 'Content'), (['reel', 'रील'], '🎬', 'Reel'), (['brand', 'ब्रांड'], '🏢', 'Brand'),
+    (['earning', 'kamai', 'kamaai', 'kamaaya', 'कमाई', 'कमा'], '💰', 'Earning'), (['orders', 'order'], '🛍️', 'Orders'),
+    (['sale', 'sales', 'सेल'], '🛍️', 'Sales'), (['shopping', 'khareed', 'खरीद'], '🛒', 'Shopping'),
+    (['store', 'स्टोर'], '🏪', 'Your store'), (['free', 'zero', '₹0', 'फ्री'], '🆓', '₹0'), (['business', 'बिज़नेस'], '💼', 'Business'),
+    (['creativity', 'क्रिएटिविटी'], '🎨', 'Creativity'), (['discount', 'डिस्काउंट'], '🎁', 'Discount'),
+    (['audience', 'ऑडियंस'], '👥', 'Audience'), (['customers', 'customer'], '🤝', 'Customers'), (['trust'], '🤝', 'Trust'),
+    (['pehchaan', 'पहचान'], '✨', 'Pehchaan'), (['paise', 'paisa', 'rupaya', 'investment'], '💸', 'Paisa'),
+    (['instagram', 'इंस्टाग्राम'], '📸', 'Instagram'), (['viral'], '🚀', 'Viral'), (['imagine', 'sochiye', 'सोचिए'], '💭', 'Imagine'),
+]
+
+
+def chips(raw, maxn=3):
+    found = []
+    for j, l in enumerate(raw):
+        low = l.lower()
+        hits = []
+        for kws, e, lab in ICONS:
+            pos = min([low.find(k) for k in kws if low.find(k) >= 0] or [-1])
+            if pos >= 0 and lab not in [f[1] for f in found]:
+                hits.append((pos, e, lab))
+        for pos, e, lab in sorted(hits):
+            if len(found) < maxn and lab not in [f[1] for f in found]:
+                found.append((e, lab, j))
+    return found
+
 FILLER = r'^(aur|toh|to|lekin|matlab|yaani|kyunki|bas|ab|haan|darasal|so)\b[\s,…]*'
 
 
@@ -500,11 +527,9 @@ def build(tab, theme='keynote', seed=1, title='Reel'):
             continue
         if T.name == 'phone' and base in ('hook', 'outro'):
             items.append(lock(rng, ctx, first, base))
-            best = max(raw, key=lambda l: (sum(k in l.lower() for k in KEYWORDS), len(l)))
-            tl = [(wrap2(short(best, 44)), -1 if first else 0, 50, False)]
-            if first:
-                tl.insert(0, ('Creators 👀', -1, 44, True))
-            items.append({'type': 'sticker', 'y': 1160 if first else 1080, 'text': '\n'.join(t.replace('==', '') for t, *_ in tl), 'bg': '#0e1b4d', 'fg': '#fff', 'size': 42, 'at': -1 if first else 0, 'rot': 0, 'wobble': False})
+            tl = [('Creators 👀', -1, 50, False)] if first else []
+            if tl:
+                items.append({'type': 'sticker', 'y': 1160 if first else 1080, 'text': '\n'.join(t.replace('==', '') for t, *_ in tl), 'bg': '#0e1b4d', 'fg': '#fff', 'size': 46, 'at': -1, 'rot': 0, 'wobble': False})
             if base == 'outro':
                 items.append({'type': 'pill', 'y': 1240, 'style': 'yellow', 'size': 48, 'text': '💬 Comment STORE', 'at': P(n - 1) + '+0.8', 'pulse': True})
                 sc['hold'] = 3.0 if last else 0
@@ -515,23 +540,37 @@ def build(tab, theme='keynote', seed=1, title='Reel'):
             a, b = rng.choice(BANK[base])
             if hl == '[]':
                 a, b = a.replace('==', ''), b.replace('==', '')
-            tl = [(a, 0, fit(a, 84), False)]
-            if n > 1 or base in ('free', 'invite', 'content'):
-                tl.append((b, P(n - 1) if n > 1 else 1.0, fit(b, 76), base in ('invite',)))
+            tl = [(a, 0, fit(a, 88), False)]
         else:
-            tl = []
-            if first:
-                tl.append(('Creators 👀', -1, 48, True))
-            order = list(range(len(raw)))
-            if first:   # biggest text on the cover = the most telling hook line
-                b = max(order, key=lambda j: (sum(k in raw[j].lower() for k in KEYWORDS), len(raw[j])))
-                order = [b] + [j for j in order if j != b]
-            for c, j in enumerate(order[:3]):
-                t = mark(short(raw[j], 56), '==' if hl == '==' else '[]')
-                size = fit(t, 96 if (first and c == 0) else 74, 2, 900)
-                if first and c > 0:
-                    size = min(size, int(tl[1][2] * .8))
-                tl.append((t, (-1 if first and c == 0 else P(j)), size, c > 0 and first))
+            ch = chips(raw)
+            tag = 'Creators 👀' if first else None
+            if tag:
+                blk, h = T.text(y, [(tag, -1, 60, False)], dark)
+                items.append(blk)
+                y += h + 50
+            else:
+                y += 40
+            style = 'chalk' if T.name == 'chalk' else ('glass' if dark else 'card')
+            col = '#f4f1e8' if T.name == 'chalk' else ('#ffffff' if dark else '#0e1b4d')
+            pos = {1: [(540, 0)], 2: [(300, 0), (780, 0)], 3: [(300, 0), (780, 0), (540, 330)]}
+            for c, (e, lab, j) in enumerate(ch):
+                x, dy = pos[len(ch)][c]
+                at = -1 if (first and c == 0) else (P(j) + '+0.2' if j or c else 0)
+                items.append({'type': 'chip', 'x': x, 'y': int(y + dy), 'e': e, 'label': lab, 'at': at, 'style': style, 'color': col})
+            if len(ch) >= 2:
+                items.append({'type': 'arrowr', 'x': 540, 'y': int(y + 90), 't': '→', 'at': ch[1][2] and P(ch[1][2]) or 0.6, 'color': '#a35cff' if not dark else '#cfe1ff'})
+            y += (300 if len(ch) <= 2 else 630) if ch else 0
+            room = 1330 - y
+            if room > 260 and base not in ('discount',):
+                w = int(min(460, room / 1.15))
+                if w >= 220:
+                    pi, ph = T.prod(int(y), w, -1 if first else 0.4, dark, spin=False)
+                    items.append(pi)
+            if last:
+                items.append({'type': 'pill', 'y': 1250, 'style': 'yellow', 'size': 48, 'text': '💬 Comment STORE', 'at': P(n - 1) + '+0.8', 'pulse': True})
+                sc['hold'] = 3.0
+            scenes.append(sc)
+            continue
         blk, h = T.text(y, tl, dark)
         items.append(blk)
         y += h + 40
