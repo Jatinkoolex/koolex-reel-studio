@@ -28,9 +28,64 @@ def options(text):
     return o
 
 
+# ---------------------------------------------------------------- fixes for real-world scripts
+HINDI = re.compile(r'[\u0900-\u097F]')
+THEME_WORDS = r'(keynote|infographic|phone|chalk)'
+
+
+def _clean_script(text):
+    lines = []
+    for raw in text.replace('\r', '').split('\n'):
+        l = raw.strip().strip('-•*').strip()
+        l = re.sub(r'^(script|स्क्रिप्ट)\s*[:：-]\s*', '', l, flags=re.I)
+        if not l or re.match(r'^(theme|music|name|title|seed)\s*[:：]', l, re.I):
+            continue
+        if re.fullmatch(r'(theme\s*[:：]?\s*)?' + THEME_WORDS + r'(\s*theme)?\.?', l, re.I):
+            continue
+        l = re.sub(r'^\(?\d+[\).:]\s*', '', l)
+        l = re.sub(r'^\[[^\]]*\]\s*', '', l)
+        lines.append(l)
+    return lines
+
+
+align.clean_script = _clean_script
+
+for part, extra in [('imagine', ['सोचिए', 'सोचो', 'इमेजिन']), ('free', ['फ्री', 'मुफ्त', 'ज़ीरो', 'जीरो', 'एक भी रुपया']),
+                    ('handle', ['संभाल', 'सँभाल']), ('earn', ['कमाई', 'अर्निंग', 'हर सेल']),
+                    ('followers', ['फॉलोअर्स कम', 'कोई बात नहीं', 'फर्क नहीं', 'कोई प्रॉब्लम']),
+                    ('cta', ['लिखिए', 'कमेंट', 'डीएम']), ('discount', ['डिस्काउंट', 'डिसाइड']),
+                    ('invite', ['इनवाइट', 'चुनिंदा']), ('store', ['स्टोर']), ('content', ['कंटेंट'])]:
+    for r in director.RULES:
+        if r[0] == part:
+            r[1].extend(extra)
+
+
+def _hindi_font():
+    """GitHub's computer has no Hindi font: install it once if the script has Hindi letters."""
+    try:
+        if 'Devanagari' in subprocess.run(['fc-list'], capture_output=True, text=True).stdout:
+            return
+        subprocess.run('sudo apt-get install -y -qq fonts-noto-core >/dev/null 2>&1 || apt-get install -y -qq fonts-noto-core >/dev/null 2>&1', shell=True)
+    except Exception as e:
+        print('font install skipped', e)
+
+
+_options = options
+
+
+def options(text):
+    o = _options(text)
+    m = re.search(r'(?:theme\s*[:：]?\s*)?\b' + THEME_WORDS + r'\b\s*theme|theme\s*[:：]?\s*' + THEME_WORDS, text, re.I)
+    if m and 'theme' not in o:
+        o['theme'] = (m.group(1) or m.group(2)).lower()
+    return o
+
+
 def make(audio, script_text, theme=None, name=None, out=None, preview=False, seed=None, work=None):
     ff = ffmpeg()
     opt = options(script_text)
+    if HINDI.search(script_text):
+        _hindi_font()
     name = name or opt.get('name') or opt.get('title') or os.path.splitext(os.path.basename(audio))[0]
     name = re.sub(r'[^A-Za-z0-9 ._-]', '', name).strip() or 'Reel'
     theme = (theme or opt.get('theme') or 'keynote').lower()
