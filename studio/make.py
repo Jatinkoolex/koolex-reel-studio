@@ -81,8 +81,28 @@ def options(text):
     return o
 
 
-def make(audio, script_text, theme=None, name=None, out=None, preview=False, seed=None, work=None):
+CRAZY = re.compile(r'cra+z+y|hype|wild|pagal|energetic|mast|bindaas|insane|fast', re.I)
+
+
+def crazy(spec, tab):
+    """Crazy style: hype music, hard flash-cuts, a shake + pop on every line, confetti on the big moments."""
+    spec['music'], spec['bpm'] = 'chip', 140
+    for i, sc in enumerate(spec['scenes']):
+        a, b = sc['segs'][0] - 1, sc['segs'][1] - 1
+        v0 = tab[a]['start']
+        hits = [round(tab[k]['start'] - v0, 3) for k in range(a, b + 1)]
+        sc.update(flash=True, cut=i % 2 == 1, shake=22)
+        words = ' '.join(tab[k]['text'] for k in range(a, b + 1)).lower()
+        big = i == len(spec['scenes']) - 1 or re.search(r'earn|kamai|कमाई|earning', words)
+        sc['items'].append({'type': 'fx', 'shakes': hits, 'flashes': hits[1:],
+                            'confetti': [hits[0] + 0.3] if big else [],
+                            'sfx': [['pop', h, .8] for h in hits[1:]]})
+    return spec
+
+
+def make(audio, script_text, theme=None, name=None, out=None, preview=False, seed=None, work=None, style=''):
     ff = ffmpeg()
+    script_text = script_text or ''
     opt = options(script_text)
     if HINDI.search(script_text):
         _hindi_font()
@@ -98,11 +118,20 @@ def make(audio, script_text, theme=None, name=None, out=None, preview=False, see
     os.makedirs(out, exist_ok=True)
     subprocess.run([ff, '-v', 'error', '-y', '-i', audio, '-ar', '48000', '-ac', '1', os.path.join(work, 'voice.wav')], check=True)
     lines = align.clean_script(script_text)
-    if not lines:
-        raise SystemExit('No script lines found.')
-    tab = align.align(ff, os.path.join(work, 'voice.wav'), lines)
+    if len(lines) >= 2:
+        tab = align.align(ff, os.path.join(work, 'voice.wav'), lines)
+    else:                                   # no script: write down the words from the voice itself
+        import transcribe
+        wav = os.path.join(work, 'voice.wav')
+        import soundfile
+        info = soundfile.info(wav)
+        tab = transcribe.transcribe(wav, info.frames / info.samplerate)
+        if any(HINDI.search(t['text']) for t in tab):
+            _hindi_font()
     json.dump(tab, open(os.path.join(work, 'timing_table.json'), 'w'), indent=0, ensure_ascii=False)
     spec = director.build(tab, theme, seed, name)
+    if CRAZY.search(style or ''):
+        spec = crazy(spec, tab)
     json.dump(spec, open(os.path.join(work, 'reel.json'), 'w'), indent=1, ensure_ascii=False)
     env = dict(os.environ, RDIR=work, BPM=str(spec.get('bpm', 100)))
     cmd = [sys.executable, os.path.join(HERE, 'render.py'), os.path.join(work, 'reel.json'), '--out', os.path.join(work, 'out')]
@@ -128,11 +157,12 @@ def make(audio, script_text, theme=None, name=None, out=None, preview=False, see
 if __name__ == '__main__':
     a = argparse.ArgumentParser()
     a.add_argument('--audio', required=True)
-    a.add_argument('--script', required=True)
+    a.add_argument('--script')
+    a.add_argument('--style', default='')
     a.add_argument('--theme')
     a.add_argument('--name')
     a.add_argument('--seed')
     a.add_argument('--preview', action='store_true')
     x = a.parse_args()
-    path, log = make(x.audio, open(x.script, encoding='utf-8').read(), x.theme, x.name, preview=x.preview, seed=x.seed)
+    path, log = make(x.audio, open(x.script, encoding='utf-8').read() if x.script else '', x.theme, x.name, preview=x.preview, seed=x.seed, style=x.style)
     print(path)

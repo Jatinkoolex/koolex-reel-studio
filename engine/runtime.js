@@ -37,6 +37,9 @@ function enter(e,v,at,kind,dur,extra){dur=dur||.4;var p=r(v,at,at+dur),q=sp(p),o
 var C={};
 
 /* ---- chip: big animated icon + one-word label (auto-director) ---- */
+/* fx: extra hits for "crazy" style — shakes, flashes, confetti and sounds at times (seconds from the scene's first word) */
+C.fx=function(it,sc){(it.shakes||[]).forEach(function(a){sc._shakes.push(a);});(it.flashes||[]).forEach(function(a){sc._flashes.push(a);});
+  (it.confetti||[]).forEach(function(a){sc._confetti.push({t:a,n:90,x:540,y:820});});(it.sfx||[]).forEach(function(q){ev(q[0],q[1],q[2]);});return function(){};};
 C.chip=function(it,sc){var st=it.style||'card',w=N(it.w,300),c=it.color||'#0e1b4d';
  var box=st=='card'?'background:#fff;border-radius:44px;box-shadow:0 24px 60px rgba(14,27,77,.14);':st=='glass'?'background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);border-radius:44px;':'';
  var e=el(sc,'<div style="width:'+w+'px;padding:30px 0 26px;text-align:center;'+box+'"><div class="chi" style="font-size:'+N(it.size,150)+'px;line-height:1.1">'+esc(it.e)+'</div><div style="font-weight:900;font-size:'+N(it.lsize,46)+'px;color:'+c+';margin-top:10px;letter-spacing:-.02em'+(st=='chalk'?';font-family:C;filter:url(#chalkF)':'')+'">'+esc(it.label||'')+'</div></div>','left:'+(N(it.x,540)-w/2)+'px;top:'+it.y+'px');

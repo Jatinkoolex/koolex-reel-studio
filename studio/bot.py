@@ -3,7 +3,10 @@
   python studio/bot.py check   -> prints "work=1" if there are new messages (no heavy installs needed)
   python studio/bot.py run     -> makes the reels and sends them back
 
-You send the bot:  the audio file (name it B12.mp3) + the script (as the caption, or as the next message).
+  python studio/bot.py listen  -> stays on for hours, answers within seconds (used by GitHub Actions)
+
+You send the bot:  the audio file (name it B12.mp3). The script is optional (caption or next message);
+without it the words are taken from the voice. A short caption like "crazy style" sets the style.
 Optional lines in the script:  theme: keynote | infographic | phone | chalk
 """
 import json, os, re, sys, time, traceback, urllib.parse, urllib.request, uuid
@@ -16,10 +19,10 @@ API = 'https://api.telegram.org/bot%s/' % TOKEN
 THEMES = ['keynote', 'infographic', 'phone', 'chalk']
 
 HELP = ("👋 Koolex Reel Studio\n\n"
-        "1) Send the voice file (e.g. B12.mp3)\n"
-        "2) Send the script (paste it as the caption or as the next message)\n\n"
-        "The reel comes back here in about 10–20 minutes.\n"
-        "Optional: add a line  theme: keynote / infographic / phone / chalk")
+        "Send the voice file (e.g. B12.mp3). That's all.\n\n"
+        "Optional: paste the script as the caption for exact spelling,\n"
+        "or a short note like  crazy style  /  phone theme.\n\n"
+        "The reel comes back here in about 10–15 minutes.")
 
 
 def load_state():
@@ -47,8 +50,8 @@ def send(chat, text):
         print('send failed', e)
 
 
-def updates(offset):
-    return call('getUpdates', offset=offset, timeout=0, allowed_updates=['message']).get('result', [])
+def updates(offset, wait=0):
+    return call('getUpdates', offset=offset, timeout=wait, allowed_updates=['message']).get('result', [])
 
 
 def audio_of(m):
@@ -66,9 +69,12 @@ def is_script(t):
     return t and (len(t.strip().splitlines()) >= 3 or len(t) > 120)
 
 
-def plan(state):
-    """Read new messages, return list of jobs (audio + script) and messages to answer."""
-    ups = updates(state['offset'])
+WAIT = 75   # seconds to wait for a script after an audio sent without one
+
+
+def plan(state, wait=0):
+    """Read new messages, return list of jobs (audio + optional script/style)."""
+    ups = updates(state['offset'], wait)
     jobs = []
     for u in ups:
         state['offset'] = u['update_id'] + 1
@@ -85,28 +91,38 @@ def plan(state):
         text = (m.get('text') or m.get('caption') or '').strip()
         a = audio_of(m)
         if a:
-            if is_script(m.get('caption', '')):
-                jobs.append({'chat': chat, 'audio': a, 'script': m['caption']})
+            if state.get('pending'):            # an older audio still waiting: make it now
+                jobs.append(dict(state['pending'], script=''))
+            if is_script(text):
+                jobs.append({'chat': chat, 'audio': a, 'script': text, 'style': ''})
+                state['pending'] = None
+            elif state.get('script_wait'):
+                jobs.append({'chat': chat, 'audio': a, 'script': state.pop('script_wait'), 'style': text})
+                state['pending'] = None
             else:
-                state['pending'] = {'audio': a, 'chat': chat}
-                if not text:
-                    send(chat, '✅ Audio mil gaya. Ab script bhejiye (paste karke).')
+                state['pending'] = {'audio': a, 'chat': chat, 'style': text, 'since': time.time()}
+                send(chat, '✅ %s mil gaya. Reel ban raha hai — script bhejna optional hai.' % a['name'])
             continue
         if text.startswith('/start') or text.lower() in ('help', '/help'):
             send(chat, HELP)
             continue
         if is_script(text):
             if state.get('pending'):
-                jobs.append({'chat': chat, 'audio': state['pending']['audio'], 'script': text})
-                state['pending'] = None
+                p = state.pop('pending'); state['pending'] = None
+                jobs.append(dict(p, script=text))
             else:
                 state['script_wait'] = text
                 send(chat, '✅ Script mil gayi. Ab audio file bhejiye.')
             continue
+        if state.get('pending') and text:       # a short note after the audio = style
+            state['pending']['style'] = (state['pending'].get('style', '') + ' ' + text).strip()
+            send(chat, '👍 Style noted: ' + text)
+            continue
         send(chat, HELP)
-    # audio that arrived after its script
-    if state.get('pending') and state.get('script_wait'):
-        jobs.append({'chat': state['pending']['chat'], 'audio': state['pending']['audio'], 'script': state.pop('script_wait')})
+    # audio sent without a script: after a short wait, make it from the voice alone
+    p = state.get('pending')
+    if p and time.time() - p.get('since', 0) > WAIT:
+        jobs.append(dict(p, script=''))
         state['pending'] = None
     return jobs
 
@@ -143,35 +159,65 @@ def main():
         wk = time.strftime('%G-%V')
         if state.get('week') != wk:          # weekly heartbeat keeps the schedule alive
             state['week'] = wk; save_state(state)
-        has = n > 0 or bool(state.get('pending') and state.get('script_wait'))
+        has = n > 0 or bool(state.get('pending'))
         print('work=%d' % (1 if has else 0))
         if os.environ.get('GITHUB_OUTPUT'):
             open(os.environ['GITHUB_OUTPUT'], 'a').write('work=%d\n' % (1 if has else 0))
         return
+    if mode == 'listen':
+        listen(state)
+        return
     jobs = plan(state)
     save_state(state)
+    work(state, jobs)
+
+
+def work(state, jobs):
     sys.path.insert(0, HERE)
     import make
     for j in jobs:
         chat = j['chat']
         name = re.sub(r'\.[A-Za-z0-9]+$', '', j['audio']['name'])
         try:
-            opt = make.options(j['script'])
+            style = j.get('style', '') or ''
+            opt = make.options((j.get('script') or '') + '\n' + style)
             theme = opt.get('theme')
             if not theme:
                 theme = THEMES[state.get('n', 0) % len(THEMES)]
-            send(chat, '⏳ %s ban raha hai (%s)… 10–20 min' % (name, theme))
+            crazy = bool(make.CRAZY.search(style))
+            send(chat, '⏳ %s ban raha hai (%s%s)… ~10–15 min' % (name, theme, ', crazy' if crazy else ''))
             os.makedirs(os.path.join(ROOT, 'inbox'), exist_ok=True)
             ext = os.path.splitext(j['audio']['name'])[1] or '.mp3'
             src = os.path.join(ROOT, 'inbox', name + ext)
             download(j['audio']['file_id'], src)
-            out, log = make.make(src, j['script'], theme=theme, name=name)
+            out, log = make.make(src, j.get('script') or '', theme=theme, name=name, style=style)
             send_video(chat, out)
             state['n'] = state.get('n', 0) + 1
             save_state(state)
         except Exception as e:
             traceback.print_exc()
             send(chat, '❌ %s nahi ban paya: %s' % (name, str(e)[-600:]))
+        push_state()
+
+
+def push_state():
+    os.system('cd "%s" && git add state/bot.json && (git diff --cached --quiet || (git commit -qm "bot state" && git pull -q --rebase && git push -q))' % ROOT)
+
+
+def listen(state, hours=float(os.environ.get('LISTEN_HOURS', '5.6'))):
+    """Stay on and answer within seconds. GitHub starts the next listener when this one ends."""
+    end = time.time() + hours * 3600
+    while time.time() < end:
+        try:
+            jobs = plan(state, wait=0 if state.get('pending') else 40)
+        except Exception as e:
+            print('poll failed', e); time.sleep(10); continue
+        save_state(state)
+        if jobs:
+            work(state, jobs)
+        elif state.get('pending'):
+            time.sleep(5)
+    push_state()
 
 
 if __name__ == '__main__':
