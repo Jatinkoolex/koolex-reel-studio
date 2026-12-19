@@ -196,6 +196,8 @@ def work(state, jobs):
             save_state(state)
         except Exception as e:
             traceback.print_exc()
+            if not j.get('retried'):                 # try once more on the next start (after a fix)
+                state.setdefault('failed', []).append(dict(j, retried=True)); save_state(state)
             send(chat, '❌ %s nahi ban paya: %s' % (name, str(e)[-600:]))
         push_state()
 
@@ -207,6 +209,10 @@ def push_state():
 def listen(state, hours=float(os.environ.get('LISTEN_HOURS', '5.6'))):
     """Stay on and answer within seconds. GitHub starts the next listener when this one ends."""
     end = time.time() + hours * 3600
+    old = state.pop('failed', [])
+    if old:
+        save_state(state)
+        work(state, old)
     while time.time() < end:
         try:
             jobs = plan(state, wait=0 if state.get('pending') else 40)

@@ -23,7 +23,11 @@ def _clean(t):
 def transcribe(wav, dur):
     from faster_whisper import WhisperModel
     m = WhisperModel(MODEL, device='cpu', compute_type='int8', cpu_threads=os.cpu_count() or 2)
-    segs, _ = m.transcribe(wav, language='hi', initial_prompt=PROMPT, word_timestamps=True, beam_size=5,
+    import shutil, subprocess, numpy as np        # decode with ffmpeg (the library's own decoder breaks on some versions)
+    ff = shutil.which('ffmpeg')
+    raw = subprocess.run([ff, '-v', 'error', '-i', wav, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    pcm = np.frombuffer(raw, np.float32).copy()
+    segs, _ = m.transcribe(pcm, language='hi', initial_prompt=PROMPT, word_timestamps=True, beam_size=5,
                            vad_filter=True, condition_on_previous_text=False)
     words = []
     for s in segs:

@@ -1,0 +1,20 @@
+name: Self-test (speech-to-text)
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji fonts-noto-core > /dev/null
+          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg faster-whisper
+          python -m playwright install --with-deps chromium > /dev/null
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-medium-v1
+      - run: |
+          espeak-ng -v hi -s 150 -w t.wav "सोचिए अगर आपका अपना online store हो. आपके followers आपके store से shopping करेंगे. हर sale पर आपकी earning होगी. payment shipping और support हम संभालेंगे. कमेंट कीजिए STORE."
+          python3 -c "import sys;sys.path.insert(0,'studio');import transcribe,soundfile as s;i=s.info('t.wav');print(transcribe.transcribe('t.wav',i.frames/i.samplerate))"
+          python3 studio/make.py --audio t.wav --style crazy --name SelfTest
+          ls -la out
