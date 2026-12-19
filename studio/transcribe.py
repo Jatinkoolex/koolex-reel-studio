@@ -49,7 +49,7 @@ def transcribe(wav, dur):
         lines.append(cur)
     tab = []
     for ln in lines:
-        txt = _clean(' '.join(w[2] for w in ln)).rstrip('।.')
+        txt = _clean(' '.join(w[2] for w in ln)).rstrip('।.。,')
         if not txt:
             continue
         if tab and (ln[-1][1] - ln[0][0] < 0.5 or len(txt) < 4):      # too short: join previous line
