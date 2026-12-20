@@ -19,6 +19,9 @@ jobs:
             pip install -q omegaconf einops trimesh rembg onnxruntime huggingface_hub imageio xatlas moderngl scikit-build-core cmake ninja pybind11
             pip install -q --no-build-isolation "git+https://github.com/tatsy/torchmcubes.git"
           fi
+          if [ "${{ inputs.step }}" = "3d" ]; then
+            pip install -q "transformers==4.35.0"   # TripoSR needs this version
+          fi
       - name: Run
         run: python3 tools/product_lab.py ${{ inputs.step }}
       - name: Save results
