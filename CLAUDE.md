@@ -1,0 +1,18 @@
+# Koolex Reel Studio — notes for Claude
+
+Jatin wants reels that look like a top paid editor made them. Plain icon-chip scenes now look boring to him.
+
+## Editing toolkit (all free)
+- `skills/hyperframes/` — HyperFrames skills (HeyGen, Apache 2.0). HTML + GSAP rendered to MP4. Read
+  `skills/hyperframes/hyperframes/SKILL.md` first, then `hyperframes-registry` for ready-made effects.
+  CLI: `npm i hyperframes` then `npx hyperframes render`.
+- Ready-made effects: run `tools/get-blocks.sh` (≈450 blocks/components: transitions, kinetic type,
+  captions, camera moves, glitch, light leaks, 3D, notifications, counters, confetti…). Copy, then restyle.
+- `skills/remotion/` — Remotion skills (reference). Remotion is free only for companies of up to 3 people.
+- GSAP (all plugins incl. SplitText, MorphSVG) is free for commercial use.
+
+## Brand rules for any reel
+- Never show real third-party brands: skip/rebrand blocks like chatgpt-, claude-, spotify-, tiktok-, yt-,
+  reddit-, x-post, apple-, slack-, instagram-follow (restyle as a generic UI first).
+- No ₹ amounts, refunds, fake people or testimonials. Real Koolhug photos only. Subtitles for every line.
+- Text solid and readable (no glow/neon); music soft under the voice; every reel looks different.
