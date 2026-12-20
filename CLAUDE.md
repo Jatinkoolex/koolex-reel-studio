@@ -2,7 +2,12 @@
 
 Jatin wants reels that look like a top paid editor made them. Plain icon-chip scenes now look boring to him.
 
+## Start here
+Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story beat, motion, pacing, sound).
+
 ## Editing toolkit (all free)
+- `skills/gsap/` — official GSAP skills (timelines, easing, SplitText, MorphSVG…).
+- `tools/get-assets.sh` — 3,391 Fluent 3D emoji (MIT), Poppins/Baloo 2/Bricolage fonts, gsap, three.js, lottie-web.
 - `skills/hyperframes/` — HyperFrames skills (HeyGen, Apache 2.0). HTML + GSAP rendered to MP4. Read
   `skills/hyperframes/hyperframes/SKILL.md` first, then `hyperframes-registry` for ready-made effects.
   CLI: `npm i hyperframes` then `npx hyperframes render`.
