@@ -1,8 +1,8 @@
 name: Private transcribe
 # Private speech-to-text for a voice file, even though this repo is public:
 # 1) this job makes a fresh key pair and prints its PUBLIC key
-# 2) Claude encrypts the audio to it and pushes inbox/enc/<run>.bin  (unreadable to anyone else)
-# 3) the job decrypts, transcribes, encrypts the words to Claude's public key, pushes inbox/enc/<run>.out
+# 2) Claude encrypts the audio to it and pushes enc/<run>.bin  (unreadable to anyone else)
+# 3) the job decrypts, transcribes, encrypts the words to Claude's public key, pushes enc/<run>.out
 on:
   workflow_dispatch:
     inputs:
@@ -24,7 +24,7 @@ jobs:
         run: sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q faster-whisper
       - name: Wait for encrypted audio
         run: |
-          F=inbox/enc/${{ github.run_id }}.bin
+          F=enc/${{ github.run_id }}.bin
           for i in $(seq 1 120); do git pull -q --rebase 2>/dev/null; [ -f $F ] && break; sleep 10; done
           [ -f $F ] || { echo "no audio"; exit 1; }
           openssl pkeyutl -decrypt -inkey /tmp/k.pem -in $F.key -out /tmp/aes
@@ -46,7 +46,7 @@ jobs:
           PY
       - name: Send back encrypted
         run: |
-          F=inbox/enc/${{ github.run_id }}
+          F=enc/${{ github.run_id }}
           echo "${{ inputs.pub }}" | base64 -d > /tmp/req.pem
           openssl rand -hex 32 > /tmp/aes2
           openssl pkeyutl -encrypt -pubin -inkey /tmp/req.pem -in /tmp/aes2 -out $F.out.key
