@@ -16,7 +16,8 @@ jobs:
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q spandrel transformers pillow numpy
           if [ "${{ inputs.step }}" = "all" ] || [ "${{ inputs.step }}" = "3d" ]; then
-            pip install -q omegaconf einops trimesh rembg onnxruntime huggingface_hub imageio xatlas moderngl "git+https://github.com/tatsy/torchmcubes.git"
+            pip install -q omegaconf einops trimesh rembg onnxruntime huggingface_hub imageio xatlas moderngl scikit-build-core cmake ninja pybind11
+            pip install -q --no-build-isolation "git+https://github.com/tatsy/torchmcubes.git"
           fi
       - name: Run
         run: python3 tools/product_lab.py ${{ inputs.step }}
