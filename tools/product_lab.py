@@ -51,7 +51,7 @@ if step in ('all', '3d'):
         name = os.path.splitext(os.path.basename(p))[0]
         out = f'/tmp/tsr_{name}'
         r = subprocess.run([sys.executable, 'run.py', p, '--output-dir', out, '--device', 'cpu', '--model-save-format', 'glb',
-                            '--mc-resolution', '256', '--bake-texture', '--texture-resolution', '1024'], cwd=tsr)
+                            '--mc-resolution', '320'], cwd=tsr)
         g = glob.glob(out + '/**/*.glb', recursive=True)
         if g:
             os.replace(g[0], os.path.join(ROOT, 'assets/3d', name + '.glb'))
