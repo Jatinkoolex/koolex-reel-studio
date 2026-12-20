@@ -16,6 +16,12 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - `skills/remotion/` — Remotion skills (reference). Remotion is free only for companies of up to 3 people.
 - GSAP (all plugins incl. SplitText, MorphSVG) is free for commercial use.
 
+## Product assets (made by the product-lab workflow)
+- `assets/hd/` — Koolhug photos at 4x (≈2.7k px, cut-out). Use these for every close-up.
+- `assets/depth/` — depth maps: use for 2.5D "real camera" moves (parallax push-in/orbit). Best premium look.
+- `assets/3d/*.glb` — 3D models (vertex colours). Shape is right but surface is lumpy: use only for quick
+  turns/spins with motion blur at small size, never a slow close-up 360. Front view = HD photo.
+
 ## Brand rules for any reel
 - Never show real third-party brands: skip/rebrand blocks like chatgpt-, claude-, spotify-, tiktok-, yt-,
   reddit-, x-post, apple-, slack-, instagram-follow (restyle as a generic UI first).
