@@ -19,7 +19,9 @@ jobs:
       - name: Key pair
         run: |
           openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out /tmp/k.pem 2>/dev/null
-          echo "RUNNER_PUB=$(openssl pkey -in /tmp/k.pem -pubout | base64 -w0)"
+          mkdir -p enc && openssl pkey -in /tmp/k.pem -pubout > enc/${{ github.run_id }}.pub
+          git config user.name "stt"; git config user.email "stt@users.noreply.github.com"
+          git add enc && git commit -qm "transcribe: public key" && git pull -q --rebase && git push -q
       - name: Install
         run: sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q faster-whisper
       - name: Wait for encrypted audio
@@ -51,6 +53,6 @@ jobs:
           openssl rand -hex 32 > /tmp/aes2
           openssl pkeyutl -encrypt -pubin -inkey /tmp/req.pem -in /tmp/aes2 -out $F.out.key
           openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/aes2 -in /tmp/words.json -out $F.out
-          git rm -q $F.bin $F.bin.key
+          git rm -q $F.bin $F.bin.key $F.pub
           git config user.name "stt"; git config user.email "stt@users.noreply.github.com"
           git add $F.out $F.out.key && git commit -qm "transcript (encrypted)" && git pull -q --rebase && git push -q
