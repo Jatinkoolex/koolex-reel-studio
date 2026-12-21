@@ -1,6 +1,6 @@
 import cv2, numpy as np, subprocess, sys, os
 name, secs, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]
-R='/home/claude/koolex-reel-studio/assets'
+R=os.environ.get('KOOLEX_ASSETS', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'assets'))
 im=cv2.imread(f'{R}/hd/{name}.png',cv2.IMREAD_UNCHANGED); dp=cv2.imread(f'{R}/depth/{name}.png',cv2.IMREAD_GRAYSCALE)
 W=900; h,w=im.shape[:2]; s=W/w; im=cv2.resize(im,(W,int(h*s)),interpolation=cv2.INTER_AREA); dp=cv2.resize(dp,(W,int(h*s)),interpolation=cv2.INTER_AREA)
 H=im.shape[0]; pad=60; im=cv2.copyMakeBorder(im,pad,pad,pad,pad,cv2.BORDER_CONSTANT,value=(0,0,0,0)); dp=cv2.copyMakeBorder(dp,pad,pad,pad,pad,cv2.BORDER_CONSTANT,value=0)

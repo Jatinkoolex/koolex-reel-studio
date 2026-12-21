@@ -129,6 +129,21 @@ def make(audio, script_text, theme=None, name=None, out=None, preview=False, see
         if any(HINDI.search(t['text']) for t in tab):
             _hindi_font()
     json.dump(tab, open(os.path.join(work, 'timing_table.json'), 'w'), indent=0, ensure_ascii=False)
+    if not preview and os.environ.get('PREMIUM', '1') == '1':      # premium engine first, classic engine as backup
+        try:
+            import premium
+            src, reel = premium.make(tab, os.path.join(work, 'voice.wav'), work, name, seed, style)
+            dst = os.path.join(out, name + '.mp4')
+            if os.path.getsize(src) > 45e6:
+                subprocess.run([ff, '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '25', '-pix_fmt', 'yuv420p',
+                                '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
+            else:
+                shutil.copy(src, dst)
+            return dst, 'premium engine, music %s' % (reel.music,)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            print('premium engine failed, using classic engine:', e)
     spec = director.build(tab, theme, seed, name)
     if CRAZY.search(style or ''):
         spec = crazy(spec, tab)

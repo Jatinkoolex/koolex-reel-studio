@@ -29,8 +29,10 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core > /dev/null
-          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg faster-whisper
+          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg faster-whisper opencv-python-headless
           python -m playwright install --with-deps chromium > /dev/null
+          bash tools/get-assets.sh > /dev/null
+          npx --yes hyperframes@0.10.55 --version
 
       - name: Speech-to-text model (cached)
         uses: actions/cache@v4

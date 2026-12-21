@@ -36,7 +36,10 @@ ICONS = [  # (keywords, emoji, label)  first match per keyword group, in spoken 
     (['creativity', 'क्रिएटिविटी'], '🎨', 'Creativity'), (['discount', 'डिस्काउंट'], '🎁', 'Discount'),
     (['audience', 'ऑडियंस'], '👥', 'Audience'), (['customers', 'customer'], '🤝', 'Customers'), (['trust'], '🤝', 'Trust'),
     (['pehchaan', 'पहचान'], '✨', 'Pehchaan'), (['paise', 'paisa', 'rupaya', 'investment'], '💸', 'Paisa'),
-    (['instagram', 'इंस्टाग्राम'], '📸', 'Instagram'), (['viral'], '🚀', 'Viral'), (['imagine', 'sochiye', 'सोचिए'], '💭', 'Imagine'),
+    (['instagram', 'इंस्टाग्राम'], '📸', 'Instagram'), (['warehouse', 'godown', 'वेयरहाउस'], '🏭', 'Warehouse'),
+    (['website', 'वेबसाइट'], '🌐', 'Website'), (['mehnat', 'मेहनत'], '😓', 'Mehnat'), (['lakh', 'rupaye', 'रुपये', 'लाख'], '💰', 'Paisa'),
+    (['idea', 'आइडिया'], '💡', 'Idea'), (['gift', 'tohfa'], '🎁', 'Gift'), (['team', 'टीम'], '🤝', 'Team'), (['phone', 'mobile'], '📱', 'Phone'),
+    (['sapna', 'dream', 'सपना'], '🌟', 'Dream'), (['link', 'लिंक'], '🔗', 'Link'), (['koolhug', 'कूलहग'], '🧸', 'Koolhug'), (['viral'], '🚀', 'Viral'), (['imagine', 'sochiye', 'सोचिए'], '💭', 'Imagine'),
 ]
 
 

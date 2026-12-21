@@ -7,8 +7,9 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji fonts-noto-core > /dev/null
-          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg faster-whisper
+          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg faster-whisper opencv-python-headless
           python -m playwright install --with-deps chromium > /dev/null
+          bash tools/get-assets.sh > /dev/null
       - uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
@@ -16,5 +17,8 @@ jobs:
       - run: |
           espeak-ng -v hi -s 150 -w t.wav "सोचिए अगर आपका अपना online store हो. आपके followers आपके store से shopping करेंगे. हर sale पर आपकी earning होगी. payment shipping और support हम संभालेंगे. कमेंट कीजिए STORE."
           python3 -c "import sys;sys.path.insert(0,'studio');import transcribe,soundfile as s;i=s.info('t.wav');print(transcribe.transcribe('t.wav',i.frames/i.samplerate))"
-          python3 studio/make.py --audio t.wav --style crazy --name SelfTest
+          printf 'Business shuru karne ke liye kya chahiye?\nAgar aapki audience hai aur aap content banate ho\nKoolex Creators ke saath apna online store banaiye, bilkul free\nFollowers aapke store se shopping karenge, har sale par earning\nPayment shipping support Koolex sambhalega\nIs reel par STORE comment kijiye\n' > s.txt
+          python3 studio/make.py --audio t.wav --script s.txt --name SelfTest
           ls -la out
+      - uses: actions/upload-artifact@v4
+        with: {name: selftest, path: out/SelfTest.mp4}
