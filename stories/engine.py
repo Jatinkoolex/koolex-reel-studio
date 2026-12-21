@@ -317,7 +317,9 @@ def hook_sprite(text):
     for k, l in enumerate(lines):
         x = (W - d.textlength(l, font=f)) / 2
         ds.text((x, 40 + k * lh + 6), l, font=f, fill=(0, 0, 0, 200))
-    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(10)))
+    scrim = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(scrim).rounded_rectangle((70, 24, W - 70, im.size[1] - 16), 44, fill=(14, 27, 77, 165))
+    im = Image.alpha_composite(scrim, sh.filter(ImageFilter.GaussianBlur(10)))
     d = ImageDraw.Draw(im)
     for k, l in enumerate(lines):
         x = (W - d.textlength(l, font=f)) / 2
@@ -538,7 +540,7 @@ def render(story, wd, scenes, vt, total, silent):
                 parts[s['i']] = Particles(kind, 140 if kind == 'snow' else 70, 7 + s['i'])
     hook = hook_sprite(story['scenes'][0].get('hook') or story['title'])
     rev = next((s for s in scenes if s.get('reveal')), None)
-    prod = product_sprite(rev['reveal'], 600) if rev else None
+    prod = product_sprite(rev['reveal'], 540) if rev else None
     note = note_sprite(rev['note'], rev.get('sign', '— Maa')) if rev and rev.get('note') else None
     ebg, l1, l2, l3 = end_card(story)
     eprod = product_sprite(story['end'].get('product', 'pink'), 640)
@@ -579,20 +581,23 @@ def render(story, wd, scenes, vt, total, silent):
                 a = min(1, max(0, (rev['end'] + XF / 2 - t) / (XF * .8)))
                 if pt > -.1:
                     sp = spring(pt / .9)
-                    cy = 1260 - 520 * sp + 10 * math.sin(t * 2.2)
+                    cy = 1500 - 470 * sp + 10 * math.sin(t * 2.2)
+                    cx = W / 2
                     glow = np.zeros((H // 4, W // 4, 3), np.uint8)
-                    cv2.circle(glow, (W // 8, int(cy / 4)), 95, (120, 200, 255), -1, cv2.LINE_AA)
+                    cv2.circle(glow, (W // 8, int(cy / 4)), 80, (120, 200, 255), -1, cv2.LINE_AA)
                     glow = cv2.resize(cv2.GaussianBlur(glow, (0, 0), 28), (W, H))
                     cv2.addWeighted(frame, 1, glow, .55 * min(1, pt / .6) * a, 0, dst=frame)
                     nt = rev['vstart'] + (rev['vend'] - rev['vstart']) * rev.get('note_at', .5)
                     sc_ = .62 + .38 * min(1, sp)
                     if note is not None and t > nt:
-                        sc_ *= 1 - .22 * ease((t - nt) / .6)
-                        cy -= 90 * ease((t - nt) / .6)
-                    blend(frame, prod, W / 2, cy, min(1, pt / .35) * a, sc_)
+                        m_ = ease((t - nt) / .6)
+                        sc_ *= 1 - .38 * m_
+                        cy += 230 * m_
+                        cx -= 290 * m_
+                    blend(frame, prod, cx, cy, min(1, pt / .35) * a, sc_)
                     if note is not None and t > nt:
                         q = ease_out((t - nt) / .55)
-                        blend(frame, note, W / 2 + 40, 1030 + 140 * (1 - q), q * a, .92 + .08 * q)
+                        blend(frame, note, W / 2 + 60, 960 + 140 * (1 - q), q * a, .9 + .08 * q)
         else:
             frame = None
         # ---- end card

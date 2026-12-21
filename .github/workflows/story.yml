@@ -18,7 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: echo "m=$(python3 -c 'import json,sys;print(json.dumps([{"story":f,"scene":i} for f in sys.argv[1:] for i in range(len(json.load(open(f))["scenes"]))]))' ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
+        run: |
+          git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ github.event.inputs.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
+          echo "m=$(python3 -c 'import json,sys,os;print(json.dumps([{"story":f,"scene":i} for f in sys.argv[1:] for i in range(len(json.load(open(f))["scenes"])) if not os.path.exists("work/%s/img/%02d.png"%(json.load(open(f))["id"],i))] or [{"story":"none","scene":-1}]))' ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
 
   # 1. one runner per (story, scene): every still is painted in parallel
   stills:
@@ -39,10 +41,12 @@ jobs:
           path: ~/.cache/huggingface
           key: sdxl-dreamshaper-lightning-v1
       - name: Install
+        if: matrix.job.scene >= 0
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q numpy pillow opencv-python-headless soundfile diffusers transformers accelerate safetensors
       - name: Paint
+        if: matrix.job.scene >= 0
         env:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
         run: |
@@ -51,6 +55,7 @@ jobs:
           python stories/engine.py still ${{ matrix.job.scene }} "$s" "work/$id"
           echo "ID=$id" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
+        if: matrix.job.scene >= 0
         with:
           name: still-${{ env.ID }}-${{ matrix.job.scene }}
           path: work/
@@ -69,10 +74,14 @@ jobs:
           path: ~/.cache/huggingface
           key: depth-anything-v1
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           pattern: still-*
           path: work
           merge-multiple: true
+      - name: Reuse stills already painted
+        run: |
+          git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ github.event.inputs.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
