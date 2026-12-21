@@ -3,6 +3,8 @@
 Jatin wants reels that look like a top paid editor made them. Plain icon-chip scenes now look boring to him.
 
 ## Start here
+The Telegram bot now renders with `studio/premium.py` (HyperFrames scene library: hook, chips, store reveal, order flood with 3D orbit, discount slider, FREE slam, backend checklist, followers myth, invite ticket, comment-box CTA, outro). Classic engine (`engine/`) is the automatic backup. Improve reels by adding/upgrading scenes there and testing with `python studio/premium.py timing.json voice.wav workdir name seed`.
+
 Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story beat, motion, pacing, sound).
 
 ## Editing toolkit (all free)
