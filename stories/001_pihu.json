@@ -8,14 +8,14 @@
   "sarvam_pace": 1.0,
   "sarvam_pitch": 0.0,
   "edge": "hi-IN-SwaraNeural",
-  "edge_rate": "-6%"
+  "edge_rate": "+2%"
  },
  "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
  "character": "a 19 year old Indian girl named Pihu, big expressive brown eyes, long black hair in a single braid, wearing an oversized mustard yellow sweater",
- "negative": "text, letters, watermark, logo, signature, deformed hands, extra fingers, blurry, low quality, ugly, duplicate, frame, border",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
  "scenes": [
   {
-   "prompt": "{c} hugging her mother goodbye at a railway station platform at dusk, suitcase beside her, emotional, warm orange lamps, steam",
+   "prompt": "{c} tightly hugging her mother goodbye on a railway station platform at dusk, suitcase beside them, teary eyes, warm orange lamps",
    "say": "घर छोड़ना... आसान नहीं होता।",
    "cap": "Ghar chhodna… aasaan nahi hota.",
    "hook": "Us raat maa ka ek parcel aaya…",
@@ -23,7 +23,7 @@
    "mood": "cold"
   },
   {
-   "prompt": "{c} sitting alone on a hostel bed wrapped in a thin blanket, cold blue night, frosted window, small dim room, lonely mood",
+   "prompt": "{c} sitting alone on a small hostel bed wrapped in a thin blanket at night, frosted window, cold blue moonlight, lonely",
    "say": "पिहू की हॉस्टल में पहली सर्दी थी। कमरा ठंडा था... और दिल, उससे भी ज़्यादा।",
    "cap": "Pihu ki hostel mein pehli sardi thi. Kamra thanda tha… aur dil, usse bhi zyada.",
    "move": "orbit",
@@ -31,21 +31,21 @@
    "fx": "snow"
   },
   {
-   "prompt": "{c} talking on her phone at night in a hostel room, forcing a smile with teary eyes, warm phone glow on her face, close up",
+   "prompt": "{c} on a phone call at night in a dark hostel room, forced smile with teary eyes, phone screen glow on her face, close-up",
    "say": "हर रात माँ का फ़ोन आता... खाना खाया? रज़ाई ओढ़ी? और पिहू हर बार कहती... हाँ माँ, सब ठीक है।",
    "cap": "Har raat maa ka phone aata… “Khaana khaaya? Razaai odhi?” Aur Pihu har baar kehti… “Haan maa, sab theek hai.”",
    "move": "push",
    "mood": "cold"
   },
   {
-   "prompt": "{c} curled up in bed in pain holding her stomach, 2 AM, dark room lit by a small bedside lamp, tears on her cheek, emotional cinematic",
+   "prompt": "{c} lying curled up in bed in pain holding her stomach at 2 AM, tears on cheek, dark room, small bedside lamp",
    "say": "पर उस रात, दो बजे, पेट में ऐसा दर्द उठा... कि आँसू रुक ही नहीं रहे थे। माँ की गोद बहुत याद आई।",
    "cap": "Par us raat, do baje, pet mein aisa dard utha… ki aansu ruk hi nahi rahe the. Maa ki god bahut yaad aayi.",
    "move": "pull",
    "mood": "cold"
   },
   {
-   "prompt": "a cardboard parcel box with a handwritten label lying outside a hostel room door, bright morning sunlight, dust particles, warm hopeful mood, nobody",
+   "prompt": "a cardboard parcel box with a handwritten label on the floor outside a hostel room door, bright morning sunlight, dust in the air, nobody",
    "say": "अगली सुबह, दरवाज़े पर एक पार्सल था। भेजने वाली... माँ।",
    "cap": "Agli subah, darwaaze par ek parcel tha. Bhejne waali… Maa.",
    "move": "push",
@@ -53,7 +53,7 @@
    "fx": "dust"
   },
   {
-   "prompt": "{c} sitting on the floor opening an empty cardboard box with wonder and happy tears, golden light glowing from inside the box onto her face, magical warm particles",
+   "prompt": "{c} sitting on the floor opening a cardboard box, happy tears, golden light shining from inside the box onto her face, morning",
    "say": "अंदर था एक नरम सा दोस्त, गरम पानी की बोतल के साथ... और एक चिट्ठी। जब मैं पास न होऊँ, ये तुझे गरमाहट देगा।",
    "cap": "Andar tha ek naram sa dost, garam paani ki bottle ke saath… aur ek chitthi: “Jab main paas na houn, ye tujhe garmaahat dega.”",
    "move": "push",
@@ -66,7 +66,7 @@
    "hold": 0.8
   },
   {
-   "prompt": "{c} sleeping peacefully in a cozy bed under a warm quilt, soft golden lamp light, gentle smile, snow falling outside the window, calm",
+   "prompt": "{c} sleeping peacefully smiling in a cozy bed under a thick quilt, warm golden lamp light, snow falling outside window",
    "say": "उस रात, पिहू बहुत दिनों बाद... चैन से सोई।",
    "cap": "Us raat, Pihu bahut dinon baad… chain se soyi.",
    "move": "orbit",
@@ -74,7 +74,7 @@
    "fx": "snow"
   },
   {
-   "prompt": "a small hostel window at night with warm light glowing inside, snowfall, cozy building exterior, starry sky, cinematic wide shot",
+   "prompt": "exterior of a hostel building at night, one window glowing warm, snowfall, starry sky, cinematic wide shot",
    "say": "कुछ हग्स... दूर से भी पहुँच जाते हैं।",
    "cap": "Kuch hugs… door se bhi pahunch jaate hain.",
    "move": "pull",
@@ -89,5 +89,7 @@
   "product": "pink"
  },
  "caption": "Kuch hugs door se bhi pahunch jaate hain 🤍\nTag that friend who's away from home this winter.\n\n#hostellife #winter #maa #emotional #koolex",
- "seed": 7311
+ "seed": 7311,
+ "character_short": "Pihu, a 19 year old Indian woman, long black braid, mustard oversized sweater",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed"
 }

@@ -9,13 +9,13 @@
   "sarvam_pace": 1.0,
   "sarvam_pitch": 0.0,
   "edge": "hi-IN-SwaraNeural",
-  "edge_rate": "-6%"
+  "edge_rate": "+2%"
  },
  "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
  "character": "two Indian college girls who are roommates: Riya with a high ponytail in a red checked shirt, and Ananya with curly short hair in a grey hoodie",
  "scenes": [
   {
-   "prompt": "{c}, standing in a small shared hostel room on move-in day with suitcases, awkward polite smiles, daylight",
+   "prompt": "two Indian college girls, Riya with high ponytail and red checked shirt, Ananya with short curly hair and grey hoodie, standing awkwardly with suitcases in a small hostel room, move-in day",
    "say": "पहले दिन हम दोनों अजनबी थे। एक कमरा, दो बिस्तर... और बहुत सारी ख़ामोशी।",
    "cap": "Pehle din hum dono ajnabi the. Ek kamra, do bistar… aur bahut saari khaamoshi.",
    "hook": "Woh roommate jo bina bole samajh gayi…",
@@ -23,21 +23,21 @@
    "mood": "neutral"
   },
   {
-   "prompt": "{c}, Ananya curled up on her bed in pain holding her stomach, pretending to be fine, Riya studying at a desk in the background, evening lamp light",
+   "prompt": "Ananya, Indian college girl with short curly hair and grey hoodie, curled up on a hostel bed in pain holding her stomach, pretending to be fine, evening lamp light",
    "say": "फिर एक शाम, अनन्या चुपचाप बिस्तर पर पड़ी थी। चेहरे पर दर्द, पर ज़ुबान पर, मैं ठीक हूँ।",
    "cap": "Phir ek shaam, Ananya chupchaap bistar par padi thi. Chehre par dard, par zubaan par: “Main theek hoon.”",
    "move": "pull",
    "mood": "cold"
   },
   {
-   "prompt": "{c}, Riya looking over her shoulder at Ananya with a knowing caring expression, close up, warm lamp light",
+   "prompt": "Riya, Indian college girl with high ponytail and red checked shirt, looking over her shoulder with a caring knowing expression, close-up, warm lamp light",
    "say": "रिया ने कुछ नहीं पूछा। बस समझ गई।",
    "cap": "Riya ne kuch nahi poocha. Bas samajh gayi.",
    "move": "push",
    "mood": "warm"
   },
   {
-   "prompt": "{c}, Riya boiling water in an electric kettle in the hostel room at night, steam rising, focused and kind, cozy light",
+   "prompt": "Riya, Indian college girl with high ponytail and red checked shirt, pouring hot water from an electric kettle in a hostel room at night, steam, cozy light",
    "say": "केतली में पानी गरम किया, अपनी अलमारी खोली...",
    "cap": "Kettle mein paani garam kiya, apni almaari kholi…",
    "move": "orbit",
@@ -45,7 +45,7 @@
    "fx": "dust"
   },
   {
-   "prompt": "{c}, Riya gently handing something to Ananya who is lying in bed, Ananya surprised and touched, warm golden light, cozy hostel room, hands not visible",
+   "prompt": "Ananya, Indian college girl with short curly hair and grey hoodie, sitting in bed looking up surprised and touched, warm golden light, cozy hostel room",
    "say": "और अपना सबसे प्यारा दोस्त, उसकी गोद में रख दिया। गरम, नरम... बिल्कुल एक हग जैसा।",
    "cap": "Aur apna sabse pyaara dost, uski god mein rakh diya. Garam, naram… bilkul ek hug jaisa.",
    "move": "push",
@@ -55,7 +55,7 @@
    "hold": 0.6
   },
   {
-   "prompt": "{c}, both girls sitting together on one bed wrapped in a blanket, laughing and sharing tea, fairy lights on the wall, night, cozy",
+   "prompt": "two Indian college girls sharing one blanket on a bed, laughing and drinking tea, fairy lights on the wall, cozy night",
    "say": "उस रात से हम रूममेट्स नहीं रहे। बहनें बन गए।",
    "cap": "Us raat se hum roommates nahi rahe. Behnein ban gaye.",
    "move": "orbit",
@@ -63,7 +63,7 @@
    "fx": "dust"
   },
   {
-   "prompt": "a hostel room door at night with two name tags and warm light spilling from under the door, cozy, cinematic",
+   "prompt": "a hostel room door at night with two name tags, warm light spilling from under the door, cinematic",
    "say": "दोस्ती वही है... जो बिना बोले, गरमाहट दे जाए।",
    "cap": "Dosti wahi hai… jo bina bole, garmaahat de jaaye.",
    "move": "pull",
@@ -77,5 +77,7 @@
   "product": "purple"
  },
  "caption": "Woh roommate jo bina bole sab samajh jaaye 🤍\nTag yours.\n\n#roommates #hostellife #bestfriend #periodcare #koolex",
- "negative": "text, letters, watermark, logo, signature, deformed hands, extra fingers, blurry, low quality, ugly, duplicate, frame, border"
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "character_short": "",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed"
 }

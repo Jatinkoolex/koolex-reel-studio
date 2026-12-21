@@ -50,8 +50,10 @@ def spring(x):
 
 # ---------------------------------------------------------------- 1. images
 def prompt_of(story, sc):
-    p = sc['prompt'].replace('{c}', story.get('character', ''))
-    return f"{story['style']}, {p}, no text, no watermark"
+    """action first (SDXL reads ~77 tokens), then the character, then the look"""
+    c = story.get('character_short') or story.get('character', '')
+    p = sc['prompt'].replace('{c}', c)
+    return f"{p}, {story.get('style_short', story['style'])}"
 
 
 def gen_pollinations(prompt, seed, out):
@@ -80,31 +82,39 @@ _SD = None
 
 
 def gen_sdxl(prompt, seed, out, negative=''):
+    """DreamShaper XL Lightning on CPU: 3D-animated-film look, 6 steps, 768x1344"""
     global _SD
     import torch
-    from diffusers import AutoPipelineForText2Image
+    from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
     if _SD is None:
-        _SD = AutoPipelineForText2Image.from_pretrained('stabilityai/sdxl-turbo', torch_dtype=torch.float32)
         torch.set_num_threads(os.cpu_count() or 4)
+        _SD = StableDiffusionXLPipeline.from_pretrained(os.environ.get('SDXL_MODEL', 'Lykon/dreamshaper-xl-lightning'),
+                                                        torch_dtype=torch.float32, variant='fp16', use_safetensors=True)
+        _SD.scheduler = DPMSolverMultistepScheduler.from_config(_SD.scheduler.config, use_karras_sigmas=True, algorithm_type='sde-dpmsolver++')
+        _SD.enable_attention_slicing()
     g = torch.Generator().manual_seed(seed)
-    im = _SD(prompt=prompt[:300], num_inference_steps=4, guidance_scale=0.0, width=576, height=1024, generator=g).images[0]
+    t0 = time.time()
+    im = _SD(prompt=prompt, negative_prompt=negative or None, num_inference_steps=int(os.environ.get('SDXL_STEPS', '6')),
+             guidance_scale=2.0, width=768, height=1344, generator=g).images[0]
     im.save(out)
+    log('sdxl image', round(time.time() - t0), 's')
     return True
 
 
-def stage_images(story, wd):
+def stage_images(story, wd, only=None):
     os.makedirs(os.path.join(wd, 'img'), exist_ok=True)
     seed = int(story.get('seed', 4242))
     for i, sc in enumerate(story['scenes']):
+        if only is not None and i != only:
+            continue
         out = os.path.join(wd, 'img', f'{i:02d}.png')
         if os.path.exists(out):
             continue
         p = prompt_of(story, sc)
-        log('image', i, p[:110])
-        ok = os.environ.get('IMG_BACKEND', 'pollinations') == 'pollinations' and gen_pollinations(p, seed + i * 0, out)
+        log('image', i, p)
+        ok = bool(os.environ.get('POLLINATIONS_TOKEN')) and gen_pollinations(p, seed, out)
         if not ok:
-            log('-> fallback SDXL-Turbo')
-            gen_sdxl(p, seed + i, out, story.get('negative', ''))
+            gen_sdxl(p, seed + i * 7, out, story.get('negative', ''))
 
 
 # ---------------------------------------------------------------- 2. depth
@@ -528,7 +538,7 @@ def render(story, wd, scenes, vt, total, silent):
     grain = [cv2.cvtColor(cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST), cv2.COLOR_GRAY2BGR) for g in grain]
 
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS),
-                           '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', silent],
+                           '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p', silent],
                           stdin=subprocess.PIPE)
     N = int(round(total * FPS))
     for n in range(N):
@@ -711,4 +721,9 @@ def make(story_path, wd=None, out=None):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    make(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
+    if a[0] == 'still':                 # python engine.py still <scene index> <story.json> <workdir>
+        st = json.load(open(a[2]))
+        if int(a[1]) < len(st['scenes']):
+            stage_images(st, a[3], int(a[1]))
+    else:
+        make(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
