@@ -1,0 +1,76 @@
+{
+ "id": "S004",
+ "title": "Raat 9 baje, office, aur woh dard",
+ "format": "3d_story",
+ "seed": 4404,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "Kavya, a 25 year old Indian woman, hair in a messy bun, white kurti, office ID card",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "{c} working alone at a laptop in an empty office at night, city lights through big windows, tired",
+   "say": "रात के नौ बज रहे थे। पूरा ऑफ़िस खाली... और कल सुबह डेडलाइन।",
+   "cap": "Raat ke nau baj rahe the. Poora office khaali… aur kal subah deadline.",
+   "hook": "Raat 9 baje, office mein akeli… aur woh dard.",
+   "move": "push",
+   "mood": "cold"
+  },
+  {
+   "prompt": "{c} at her office desk at night holding her stomach in pain, eyes closed, laptop glow on her face",
+   "say": "ऊपर से, पीरियड्स का पहला दिन। दर्द ऐसा, कि स्क्रीन धुंधली दिखने लगी।",
+   "cap": "Upar se, periods ka pehla din. Dard aisa, ki screen dhundhli dikhne lagi.",
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "{c} resting her head on her arms on the office desk at night, exhausted, empty office behind her",
+   "say": "उसने सिर टेबल पर रखा, बस दो मिनट के लिए।",
+   "cap": "Usne sir table par rakha, bas do minute ke liye.",
+   "move": "drift",
+   "mood": "cold"
+  },
+  {
+   "prompt": "{c} lifting her head surprised at her office desk at night, a warm cup of tea and a sticky note beside her laptop, soft warm light",
+   "say": "आँख खुली तो टेबल पर गरम चाय थी, और एक छोटा सा पैकेट।",
+   "cap": "Aankh khuli toh table par garam chai thi, aur ek chhota sa packet.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "{c} smiling emotionally at her office desk at night, holding a note, warm golden lamp light",
+   "say": "अंदर था एक नरम सा हग, गरम पानी की बोतल के साथ। और एक नोट। डेडलाइन कल भी आएगी, पहले खुद का ख़याल रख। तुम्हारी टीम।",
+   "cap": "Andar tha ek naram sa hug, garam paani ki bottle ke saath. Aur ek note: “Deadline kal bhi aayegi, pehle khud ka khayaal rakh.” — Tumhari team",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "reveal": "grey",
+   "note": "Deadline kal bhi aayegi, pehle khud ka khayaal rakh.",
+   "sign": "— Your team",
+   "note_at": 0.5,
+   "hold": 0.8
+  },
+  {
+   "prompt": "{c} working calmly at her laptop at night with a peaceful smile, cozy warm desk lamp, city lights outside",
+   "say": "कभी कभी, एक छोटी सी केयर... पूरा दिन बचा लेती है।",
+   "cap": "Kabhi kabhi, ek chhoti si care… poora din bacha leti hai.",
+   "move": "orbit",
+   "mood": "warm",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "grey"
+ },
+ "caption": "Ek chhoti si care, poora din bacha leti hai 🤍\nTag the colleague who always has your back.\n\n#officelife #periodpain #workingwomen #care #koolex"
+}

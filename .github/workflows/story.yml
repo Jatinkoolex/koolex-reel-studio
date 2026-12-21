@@ -11,14 +11,25 @@ on:
 permissions:
   contents: write
 jobs:
-  # 1. one runner per scene paints that scene's still for every story (10 in parallel)
-  stills:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "m=$(python3 stories/engine.py plan ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
+
+  # 1. one runner per (story, scene): every still is painted in parallel
+  stills:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
     strategy:
       fail-fast: false
+      max-parallel: 20
       matrix:
-        scene: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        job: ${{ fromJSON(needs.plan.outputs.m) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,20 +42,18 @@ jobs:
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q numpy pillow opencv-python-headless soundfile diffusers transformers accelerate safetensors
-      - name: Paint scene ${{ matrix.scene }}
+      - name: Paint
         env:
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
         run: |
-          for s in ${{ github.event.inputs.story }}; do
-            id=$(python -c "import json;print(json.load(open('$s'))['id'])")
-            python stories/engine.py still ${{ matrix.scene }} "$s" "work/$id"
-          done
-          mkdir -p work && find work -name '*.png' | head
+          s=${{ matrix.job.story }}
+          id=$(python -c "import json;print(json.load(open('$s'))['id'])")
+          python stories/engine.py still ${{ matrix.job.scene }} "$s" "work/$id"
+          echo "ID=$id" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
         with:
-          name: still-${{ matrix.scene }}
+          name: still-${{ env.ID }}-${{ matrix.job.scene }}
           path: work/
-          if-no-files-found: ignore
 
   # 2. depth, voice, camera moves, text, sound, end card -> reel
   reel:

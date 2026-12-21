@@ -1,0 +1,82 @@
+{
+ "id": "S006",
+ "title": "Maa bhi thakti hai",
+ "format": "3d_story",
+ "seed": 6606,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "an Indian mother in her forties in a green saree cooking in a busy kitchen early morning, steam, warm light, tired but smiling",
+   "say": "सुबह सबसे पहले उठना, रात को सबसे आख़िर में सोना। यही थी मेरी माँ।",
+   "cap": "Subah sabse pehle uthna, raat ko sabse aakhir mein sona. Yahi thi meri maa.",
+   "hook": "Maa kabhi nahi kehti ki woh thak gayi…",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "an Indian mother in a green saree serving food to her family at a dinner table, everyone eating, she is still standing, evening",
+   "say": "सबकी पसंद याद, सबकी दवाई याद... बस अपनी थकान भूल जाती।",
+   "cap": "Sabki pasand yaad, sabki dawaai yaad… bas apni thakaan bhool jaati.",
+   "move": "orbit",
+   "mood": "warm"
+  },
+  {
+   "prompt": "an Indian mother in a green saree sitting alone on the edge of a bed at night rubbing her tired back, cold blue room, quiet",
+   "say": "उस रात मैंने देखा, माँ अकेले बैठी, चुपचाप अपनी कमर दबा रही थी।",
+   "cap": "Us raat maine dekha, maa akele baithi, chupchaap apni kamar daba rahi thi.",
+   "move": "push",
+   "mood": "cold"
+  },
+  {
+   "prompt": "an Indian young woman in a pink hoodie standing at a bedroom doorway at night watching her mother, emotional, warm hallway light",
+   "say": "पहली बार लगा... माँ भी थकती है।",
+   "cap": "Pehli baar laga… maa bhi thakti hai.",
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "an Indian young woman in a pink hoodie sitting next to her surprised mother in a green saree on a bed at night, giving her a gift, warm golden lamp light",
+   "say": "अगली रात, मैंने माँ की गोद में रखा... एक नरम सा हग, गरम पानी की बोतल के साथ।",
+   "cap": "Agli raat, maine maa ki god mein rakha… ek naram sa hug, garam paani ki bottle ke saath.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "reveal": "purple",
+   "hold": 0.6
+  },
+  {
+   "prompt": "an Indian mother in a green saree laughing with happy tears and hugging her daughter in a pink hoodie, cozy bedroom, warm light",
+   "say": "माँ हँस पड़ी, और बोली... इतने साल सबको गरमाहट दी, आज किसी ने मुझे दी।",
+   "cap": "Maa hans padi, aur boli… “Itne saal sabko garmaahat di, aaj kisi ne mujhe di.”",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "an Indian mother in a green saree sleeping peacefully under a warm quilt, soft lamp light, calm",
+   "say": "कभी कभी, माँ को भी एक हग चाहिए।",
+   "cap": "Kabhi kabhi, maa ko bhi ek hug chahiye.",
+   "move": "pull",
+   "mood": "warm",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "purple"
+ },
+ "caption": "Maa sabka khayaal rakhti hai… uska kaun? 🤍\nTag your maa.\n\n#maa #mother #momlove #giftformom #koolex"
+}

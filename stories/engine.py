@@ -82,22 +82,30 @@ _SD = None
 
 
 def gen_sdxl(prompt, seed, out, negative=''):
-    """DreamShaper XL Lightning on CPU: 3D-animated-film look, 6 steps, 768x1344"""
-    global _SD
-    import torch
+    """DreamShaper XL Lightning on CPU (fp32): 3D-animated-film look, 6 steps, 768x1344.
+    Text encoders are freed after encoding so the UNet fits a 16 GB runner without swapping."""
+    import gc, torch
     from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
-    if _SD is None:
-        torch.set_num_threads(os.cpu_count() or 4)
-        _SD = StableDiffusionXLPipeline.from_pretrained(os.environ.get('SDXL_MODEL', 'Lykon/dreamshaper-xl-lightning'),
-                                                        torch_dtype=torch.float32, variant='fp16', use_safetensors=True)
-        _SD.scheduler = DPMSolverMultistepScheduler.from_config(_SD.scheduler.config, use_karras_sigmas=True, algorithm_type='sde-dpmsolver++')
-        _SD.enable_attention_slicing()
-    g = torch.Generator().manual_seed(seed)
+    torch.set_num_threads(os.cpu_count() or 4)
     t0 = time.time()
-    im = _SD(prompt=prompt, negative_prompt=negative or None, num_inference_steps=int(os.environ.get('SDXL_STEPS', '6')),
-             guidance_scale=2.0, width=768, height=1344, generator=g).images[0]
+    pipe = StableDiffusionXLPipeline.from_pretrained(os.environ.get('SDXL_MODEL', 'Lykon/dreamshaper-xl-lightning'),
+                                                     torch_dtype=torch.float32, variant='fp16', use_safetensors=True)
+    pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True, algorithm_type='sde-dpmsolver++')
+    with torch.no_grad():
+        pe, npe, ppe, nppe = pipe.encode_prompt(prompt, do_classifier_free_guidance=True, negative_prompt=negative or None)
+    pipe.text_encoder = pipe.text_encoder_2 = None
+    gc.collect()
+    pipe.enable_attention_slicing()
+    log('sdxl loaded', round(time.time() - t0), 's')
+    g = torch.Generator().manual_seed(seed)
+    steps = int(os.environ.get('SDXL_STEPS', '6'))
+    cb = lambda p_, i, t_, kw: (log('step', i + 1, '/', steps, round(time.time() - t0), 's'), kw)[1]
+    im = pipe(prompt_embeds=pe, negative_prompt_embeds=npe, pooled_prompt_embeds=ppe, negative_pooled_prompt_embeds=nppe,
+              num_inference_steps=steps, guidance_scale=2.0, width=768, height=1344, generator=g,
+              callback_on_step_end=cb).images[0]
     im.save(out)
     log('sdxl image', round(time.time() - t0), 's')
+    del pipe; gc.collect()
     return True
 
 
@@ -721,7 +729,9 @@ def make(story_path, wd=None, out=None):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a[0] == 'still':                 # python engine.py still <scene index> <story.json> <workdir>
+    if a[0] == 'plan':                  # python engine.py plan <story.json>... -> matrix of (story, scene)
+        print(json.dumps([{'story': f, 'scene': i} for f in a[1:] for i in range(len(json.load(open(f))['scenes']))]))
+    elif a[0] == 'still':               # python engine.py still <scene index> <story.json> <workdir>
         st = json.load(open(a[2]))
         if int(a[1]) < len(st['scenes']):
             stage_images(st, a[3], int(a[1]))
