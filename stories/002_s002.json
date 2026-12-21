@@ -1,0 +1,85 @@
+{
+ "id": "S002",
+ "title": "Papa jo kabhi bolte nahi",
+ "format": "3d_story",
+ "seed": 5120,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "-6%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "character": "a 17 year old Indian girl named Meher with short wavy hair and round glasses, wearing a lavender hoodie, and her father, a quiet Indian man in his fifties with a grey moustache and a brown sweater",
+ "scenes": [
+  {
+   "prompt": "{c}, the father reading a newspaper at the dining table while the girl walks past, morning, soft window light, quiet distance between them",
+   "say": "मेरे पापा ने कभी नहीं कहा... आई लव यू।",
+   "cap": "Mere papa ne kabhi nahi kaha… “I love you.”",
+   "hook": "Papa ne kabhi “I love you” nahi bola…",
+   "move": "push",
+   "mood": "neutral"
+  },
+  {
+   "prompt": "{c}, the father silently fixing the girl's bicycle in the courtyard, evening golden light, she watches from the doorway",
+   "say": "वो बस चुपचाप काम करते रहते। साइकिल ठीक कर देते, फ़ीस भर देते... कुछ बोलते नहीं।",
+   "cap": "Woh bas chupchaap kaam karte rehte. Cycle theek kar dete, fees bhar dete… kuch bolte nahi.",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "{c}, only the girl studying late at night at her desk with piles of books, shivering in a cold room, desk lamp, exam stress, blue night",
+   "say": "बोर्ड एग्ज़ाम से पहले की रात थी। ठंड इतनी थी कि हाथ काँप रहे थे, और दिमाग़... उससे भी ज़्यादा।",
+   "cap": "Board exam se pehle ki raat thi. Thand itni thi ki haath kaanp rahe the… aur dimaag, usse bhi zyada.",
+   "move": "push",
+   "mood": "cold",
+   "fx": "snow"
+  },
+  {
+   "prompt": "{c}, only the girl asleep with her head on her books at the desk, cold blue room, desk lamp still on",
+   "say": "पढ़ते पढ़ते, कब आँख लग गई, पता ही नहीं चला।",
+   "cap": "Padhte padhte, kab aankh lag gayi, pata hi nahi chala.",
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "{c}, the father standing quietly at the door of her dark room at night, looking at his sleeping daughter with love, warm light from the hallway behind him",
+   "say": "सुबह उठी, तो कंधे पर शॉल थी... और बग़ल में कुछ गरम सा।",
+   "cap": "Subah uthi, toh kandhe par shawl thi… aur bagal mein kuch garam sa.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "{c}, only the girl waking up at her desk in soft morning sunlight with a shawl on her shoulders, surprised and emotional, warm golden glow",
+   "say": "एक नरम सा हग, अंदर गरम पानी की बोतल... और एक पर्ची। पेपर बाद में, पहले गरम रह। पापा।",
+   "cap": "Ek naram sa hug, andar garam paani ki bottle… aur ek parchi: “Paper baad mein, pehle garam reh.” — Papa",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "reveal": "blue",
+   "note": "Paper baad mein, pehle garam reh.",
+   "sign": "— Papa",
+   "note_at": 0.55,
+   "hold": 0.8
+  },
+  {
+   "prompt": "{c}, the girl hugging her father tightly in the living room, morning light, father surprised and smiling with teary eyes",
+   "say": "उस दिन समझ आया... कुछ पापा, आई लव यू बोलते नहीं। बस गरमाहट बनकर पास रहते हैं।",
+   "cap": "Us din samajh aaya… kuch papa “I love you” bolte nahi. Bas garmaahat bankar paas rehte hain.",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "blue"
+ },
+ "caption": "Kuch papa “I love you” bolte nahi… bas kar dete hain 🤍\nTag your papa.\n\n#papa #fatherdaughter #emotional #exams #koolex",
+ "negative": "text, letters, watermark, logo, signature, deformed hands, extra fingers, blurry, low quality, ugly, duplicate, frame, border"
+}

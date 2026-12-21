@@ -49,6 +49,7 @@ jobs:
           SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
           SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
           SARVAM_API_KEY_6: ${{ secrets.SARVAM_API_KEY_6 }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "reel-bot"
           git config user.email "reel-bot@users.noreply.github.com"

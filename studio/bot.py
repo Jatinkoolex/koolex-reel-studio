@@ -21,6 +21,7 @@ THEMES = ['keynote', 'infographic', 'phone', 'chalk']
 HELP = ("👋 Koolex Reel Studio\n\n"
         "Send the voice file (e.g. B12.mp3). That's all.\n"
         "No voice? Send only the script (first line can be the name, e.g. B14) and I'll make the voiceover too.\n\n"
+        "Story reels: send  stories  to see the scripts,  story  to make the next one.\n\n"
         "Optional: paste the script as the caption for exact spelling,\n"
         "or a short note like  crazy style  /  phone theme.\n\n"
         "The reel comes back here in about 10–15 minutes.")
@@ -108,6 +109,9 @@ def plan(state, wait=0):
         if text.startswith('/start') or text.lower() in ('help', '/help'):
             send(chat, HELP)
             continue
+        if re.match(r'^/?(story|stories|kahani)\b', text, re.I):
+            story_cmd(state, chat, text)
+            continue
         if is_script(text):
             if state.get('pending'):
                 p = state.pop('pending'); state['pending'] = None
@@ -132,6 +136,51 @@ def plan(state, wait=0):
         jobs.append(dict(p, script=''))
         state['pending'] = None
     return jobs
+
+
+def story_list():
+    import glob
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '[0-9]*.json'))):
+        try:
+            d = json.load(open(f))
+            out.append((d['id'], d['title'], os.path.relpath(f, ROOT)))
+        except Exception:
+            pass
+    return out
+
+
+def story_cmd(state, chat, text):
+    """story = next new story reel, story 2 / story S002 = that one, story all = every new one, stories = list"""
+    made = state.setdefault('stories_made', [])
+    lst = story_list()
+    arg = (text.split(None, 1) + [''])[1].strip().lower()
+    if text.lower().lstrip('/').startswith('stories') and not arg:
+        send(chat, '📚 Story scripts:\n' + '\n'.join('%s %s — %s' % ('✅' if i in made else '🆕', i, t) for i, t, _ in lst) +
+             '\n\nSend  story  for the next one,  story S002  for a specific one,  story all  for every new one.')
+        return
+    if arg == 'all':
+        pick = [x for x in lst if x[0] not in made]
+    elif arg:
+        num = re.sub(r'\D', '', arg)
+        pick = [x for x in lst if x[0].lower() == arg or (num and int(x[0][1:]) == int(num))]
+    else:
+        pick = [x for x in lst if x[0] not in made][:1]
+    if not pick:
+        send(chat, 'Koi nayi story script nahi mili. Send  stories  to see the list.')
+        return
+    import urllib.request as ur
+    body = json.dumps({'ref': 'main', 'inputs': {'story': ' '.join(p for _, _, p in pick), 'send': 'yes'}}).encode()
+    req = ur.Request('https://api.github.com/repos/%s/actions/workflows/story.yml/dispatches' % os.environ.get('GITHUB_REPOSITORY', 'Jatinkoolex/koolex-reel-studio'),
+                     data=body, method='POST', headers={'Authorization': 'Bearer ' + os.environ.get('GH_TOKEN', ''),
+                                                        'Accept': 'application/vnd.github+json'})
+    try:
+        ur.urlopen(req, timeout=30)
+        made += [i for i, _, _ in pick if i not in made]
+        send(chat, '🎬 Story reel ban rahi hai: ' + ', '.join('%s (%s)' % (i, t) for i, t, _ in pick) +
+             '\nAbout 20–30 min. Video yahin aayega.')
+    except Exception as e:
+        send(chat, 'Story start nahi hui: %s' % e)
 
 
 def download(file_id, dst):
