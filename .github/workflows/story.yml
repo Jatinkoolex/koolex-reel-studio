@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: echo "m=$(python3 stories/engine.py plan ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
+        run: echo "m=$(python3 -c 'import json,sys;print(json.dumps([{"story":f,"scene":i} for f in sys.argv[1:] for i in range(len(json.load(open(f))["scenes"]))]))' ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
 
   # 1. one runner per (story, scene): every still is painted in parallel
   stills:
