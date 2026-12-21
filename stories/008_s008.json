@@ -1,0 +1,67 @@
+{
+ "id": "S008",
+ "title": "Exam hall ke bahar",
+ "format": "3d_story",
+ "seed": 8808,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "an Indian mother in a woollen shawl standing outside a school exam centre gate in cold fog early morning, holding a water bottle, worried",
+   "say": "परीक्षा अंदर बेटी दे रही थी... पर इम्तिहान बाहर माँ का चल रहा था।",
+   "cap": "Pariksha andar beti de rahi thi… par imtihaan bahar maa ka chal raha tha.",
+   "hook": "Exam andar beti de rahi thi… imtihaan bahar maa ka tha.",
+   "move": "push",
+   "mood": "cold",
+   "fx": "snow"
+  },
+  {
+   "prompt": "an Indian mother in a woollen shawl sitting alone on a cold bench outside a school gate in winter fog, rubbing her hands, waiting",
+   "say": "तीन घंटे, ठंडी बेंच, और हर पाँच मिनट में घड़ी।",
+   "cap": "Teen ghante, thandi bench, aur har paanch minute mein ghadi.",
+   "move": "orbit",
+   "mood": "cold",
+   "fx": "snow"
+  },
+  {
+   "prompt": "an Indian mother in a woollen shawl praying with eyes closed outside a school gate in fog, emotional",
+   "say": "मन में बस एक ही दुआ... मेरी बच्ची का पेपर अच्छा जाए।",
+   "cap": "Mann mein bas ek hi dua… meri bachchi ka paper achha jaaye.",
+   "move": "push",
+   "mood": "cold"
+  },
+  {
+   "prompt": "an Indian teen girl in school uniform running out of a school gate towards her mother in a shawl, happy, morning sun breaking through fog",
+   "say": "घंटी बजी, बेटी दौड़ती हुई आई... माँ, पेपर बहुत अच्छा गया!",
+   "cap": "Ghanti baji, beti daudti hui aayi… “Maa, paper bahut achha gaya!”",
+   "move": "pull",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "an Indian teen girl in school uniform hugging her mother in a shawl tightly outside a school gate, sunlight, emotional happy tears",
+   "say": "और माँ की सारी ठंड, एक हग में पिघल गई।",
+   "cap": "Aur maa ki saari thand, ek hug mein pighal gayi.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "pink"
+ },
+ "caption": "Exam bachche ka, imtihaan maa ka 🤍\nTag your maa.\n\n#boardexams #maa #exam #mother #koolex"
+}

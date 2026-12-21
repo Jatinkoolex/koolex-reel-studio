@@ -1,0 +1,66 @@
+{
+ "id": "S010",
+ "title": "Nani ki rajai",
+ "format": "3d_story",
+ "seed": 1010,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "an old Indian grandmother with silver hair and glasses sitting under a big patterned quilt on a bed with two small grandchildren beside her, winter night, warm lamp",
+   "say": "बचपन की सर्दियाँ मतलब... नानी की रज़ाई।",
+   "cap": "Bachpan ki sardiyaan matlab… Nani ki razaai.",
+   "hook": "Bachpan ki sardiyaan matlab… Nani ki razaai.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "an old Indian grandmother with silver hair telling a story with expressive hands, two children listening wide-eyed under a quilt, warm lamp light, cozy",
+   "say": "हर रात एक नई कहानी। राजा, रानी, और एक बहुत ही शरारती बंदर।",
+   "cap": "Har raat ek nayi kahaani. Raja, rani, aur ek bahut hi shaitaan bandar.",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "two small Indian children laughing under a big quilt with a flashlight, cozy winter night",
+   "say": "हम हँसते हँसते, कब सो जाते, पता ही नहीं चलता।",
+   "cap": "Hum hanste hanste, kab so jaate, pata hi nahi chalta.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "a young Indian woman alone in a modern city apartment at night looking out a rainy window, lonely, cold blue light",
+   "say": "आज शहर बड़ा है, कमरा बड़ा है... पर वो गरमाहट, कहीं नहीं।",
+   "cap": "Aaj shehar bada hai, kamra bada hai… par woh garmaahat, kahin nahi.",
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "a young Indian woman on a video call smiling at her old grandmother with silver hair on a phone screen, cozy warm room at night",
+   "say": "इसलिए इस बार, नानी को फ़ोन किया... और कहा, आज एक कहानी सुना दो।",
+   "cap": "Isliye is baar, Nani ko phone kiya… aur kaha, “Aaj ek kahaani suna do.”",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "purple"
+ },
+ "caption": "Nani ki razaai, Nani ki kahaaniyaan 🤍\nAaj Nani ko call karo.\n\n#nani #childhood #nostalgia #winter #koolex"
+}

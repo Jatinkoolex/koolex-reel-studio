@@ -1,0 +1,75 @@
+{
+ "id": "S007",
+ "title": "Thand, ek delivery boy, aur ek pilla",
+ "format": "3d_story",
+ "seed": 7707,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "a young Indian delivery boy in a red jacket and helmet riding a scooter through a foggy Delhi street at night in winter, streetlights, cold mist",
+   "say": "दिल्ली की सबसे ठंडी रात थी। राजू की आख़िरी डिलीवरी बाक़ी थी।",
+   "cap": "Dilli ki sabse thandi raat thi. Raju ki aakhri delivery baaki thi.",
+   "hook": "Raat 11 baje, 4 degree… aur ek chhota sa pilla.",
+   "move": "push",
+   "mood": "cold",
+   "fx": "snow"
+  },
+  {
+   "prompt": "a tiny brown puppy shivering alone on a footpath under a streetlight at night, fog, cold, sad eyes",
+   "say": "तभी फ़ुटपाथ पर उसे एक छोटा सा पिल्ला दिखा... ठंड से काँपता हुआ।",
+   "cap": "Tabhi footpath par use ek chhota sa pilla dikha… thand se kaanpta hua.",
+   "move": "pull",
+   "mood": "cold",
+   "fx": "snow"
+  },
+  {
+   "prompt": "a young Indian delivery boy in a red jacket and helmet kneeling on a foggy footpath at night wrapping a tiny brown puppy inside his jacket, kind face, streetlight",
+   "say": "राजू रुका। अपनी जैकेट खोली, और उसे अंदर छुपा लिया।",
+   "cap": "Raju ruka. Apni jacket kholi, aur use andar chhupa liya.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "an elderly Indian woman in a shawl opening her front door at night, smiling warmly at a young Indian delivery boy in a red jacket and helmet holding a puppy, warm light from inside the house",
+   "say": "डिलीवरी लेने वाली आंटी ने दोनों को देखा, और मुस्कुरा कर बोलीं... अंदर आ जाओ, चाय पी के जाना।",
+   "cap": "Delivery lene waali aunty ne dono ko dekha, aur muskura kar boli… “Andar aa jao, chai pee ke jaana.”",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "a young Indian delivery boy in a red jacket and helmet sitting by a warm heater holding a cup of tea with a sleeping puppy in his lap, cozy Indian living room, golden light",
+   "say": "उस रात, तीनों को गरमाहट मिली। एक छोटी सी नेकी से।",
+   "cap": "Us raat, teeno ko garmaahat mili. Ek chhoti si neki se.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "a foggy Delhi street at night with warm glowing windows, cinematic wide shot, winter",
+   "say": "इस सर्दी, किसी को थोड़ी गरमाहट दीजिए।",
+   "cap": "Is sardi, kisi ko thodi garmaahat dijiye.",
+   "move": "pull",
+   "mood": "warm",
+   "fx": "snow",
+   "hold": 0.3
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "blue"
+ },
+ "caption": "Ek chhoti si neki, teen logon ki sardi garam 🤍\nShare karo, kisi ka din ban jaaye.\n\n#kindness #winter #delhi #streetdogs #koolex"
+}

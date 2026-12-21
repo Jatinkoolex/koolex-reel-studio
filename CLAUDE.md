@@ -29,3 +29,10 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
   reddit-, x-post, apple-, slack-, instagram-follow (restyle as a generic UI first).
 - No ₹ amounts, refunds, fake people or testimonials. Real Koolhug photos only. Subtitles for every line.
 - Text solid and readable (no glow/neon); music soft under the voice; every reel looks different.
+
+## Story machine (entertainment reels, brand only at the end)
+- Idea bank: `content/IDEA_BANK.md`. Scripts: `stories/NNN_*.json` (scenes: prompt, say (Devanagari for TTS), cap (Roman subtitle), move, mood, fx, optional reveal/note).
+- Engine: `stories/engine.py` (AI stills -> depth camera moves -> voice -> subtitles -> real Koolhug reveal -> end card "Choose comfort. Choose Koolex." -> piano score).
+- Render: workflow `story.yml` (one runner per still, DreamShaper XL Lightning on CPU, ~10 min/still in parallel). Output -> Telegram + `media` branch `stories/`.
+- Telegram: `stories` lists scripts, `story` makes the next, `story S004`, `story all`.
+- Voice: Sarvam if SARVAM_API_KEY secret exists, else Microsoft neural Hindi (hi-IN-SwaraNeural via edge-tts).

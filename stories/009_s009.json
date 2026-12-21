@@ -1,0 +1,67 @@
+{
+ "id": "S009",
+ "title": "Pehli salary",
+ "format": "3d_story",
+ "seed": 9909,
+ "voice": {
+  "lang": "hi-IN",
+  "sarvam_speaker": "anushka",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+2%"
+ },
+ "style": "3D animated movie still, Pixar Disney style, soft cinematic lighting, shallow depth of field, rich warm colors, highly detailed, vertical composition",
+ "style_short": "3D animated movie still, Pixar style, cinematic lighting, soft depth of field, highly detailed",
+ "character_short": "",
+ "negative": "child, kid, toddler, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, teddy bear, plush toy, stuffed animal, doll",
+ "scenes": [
+  {
+   "prompt": "a happy young Indian woman in a formal blazer looking at her phone with an excited smile in an office corridor, bright daylight",
+   "say": "आज पहली सैलरी आई थी। और दिमाग़ में बस एक लिस्ट।",
+   "cap": "Aaj pehli salary aayi thi. Aur dimaag mein bas ek list.",
+   "hook": "Pehli salary se maine sabke liye gift liya… aur ek apne liye.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "a young Indian woman in a blazer shopping in a busy Indian market at evening, carrying many shopping bags, festive lights",
+   "say": "पापा के लिए घड़ी, माँ के लिए साड़ी, भाई के लिए जूते।",
+   "cap": "Papa ke liye ghadi, maa ke liye saree, bhai ke liye joote.",
+   "move": "orbit",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "an Indian family in a living room opening gifts with joy, a father with a watch box, a mother holding a saree, the young woman watching happily",
+   "say": "सबके चेहरे की ख़ुशी... सैलरी से ज़्यादा क़ीमती थी।",
+   "cap": "Sabke chehre ki khushi… salary se zyada keemti thi.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "a young Indian woman alone in her bedroom at night looking tired after a long day, sitting on her bed, cold blue light",
+   "say": "फिर रात को ख़याल आया, सबके लिए लिया... अपने लिए क्या?",
+   "cap": "Phir raat ko khayaal aaya: sabke liye liya… apne liye kya?",
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "a young Indian woman sitting on her bed at night smiling softly, warm golden lamp light, cozy blanket",
+   "say": "तो मैंने अपने लिए भी एक गिफ़्ट लिया। एक नरम सा हग, गरम पानी की बोतल के साथ। क्योंकि ख़ुद को प्यार करना भी ज़रूरी है।",
+   "cap": "Toh maine apne liye bhi ek gift liya. Ek naram sa hug, garam paani ki bottle ke saath. Kyunki khud ko pyaar karna bhi zaroori hai.",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust",
+   "reveal": "grey",
+   "hold": 0.5
+  }
+ ],
+ "end": {
+  "slogan": "Choose comfort. Choose Koolex.",
+  "handle": "@koolex.shop",
+  "product": "grey"
+ },
+ "caption": "Sabke liye gift… aur ek apne liye bhi 🤍\nPehli salary se kya liya tha? Comment karo.\n\n#firstsalary #selflove #corporatelife #gifts #koolex"
+}
