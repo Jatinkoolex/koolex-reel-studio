@@ -43,6 +43,12 @@ jobs:
       - name: Listen to Telegram and make reels
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
+          SARVAM_API_KEY_6: ${{ secrets.SARVAM_API_KEY_6 }}
         run: |
           git config user.name "reel-bot"
           git config user.email "reel-bot@users.noreply.github.com"

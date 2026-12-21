@@ -9,7 +9,7 @@ You send the bot:  the audio file (name it B12.mp3). The script is optional (cap
 without it the words are taken from the voice. A short caption like "crazy style" sets the style.
 Optional lines in the script:  theme: keynote | infographic | phone | chalk
 """
-import json, os, re, sys, time, traceback, urllib.parse, urllib.request, uuid
+import subprocess, json, os, re, sys, time, traceback, urllib.parse, urllib.request, uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -19,7 +19,8 @@ API = 'https://api.telegram.org/bot%s/' % TOKEN
 THEMES = ['keynote', 'infographic', 'phone', 'chalk']
 
 HELP = ("👋 Koolex Reel Studio\n\n"
-        "Send the voice file (e.g. B12.mp3). That's all.\n\n"
+        "Send the voice file (e.g. B12.mp3). That's all.\n"
+        "No voice? Send only the script (first line can be the name, e.g. B14) and I'll make the voiceover too.\n\n"
         "Optional: paste the script as the caption for exact spelling,\n"
         "or a short note like  crazy style  /  phone theme.\n\n"
         "The reel comes back here in about 10–15 minutes.")
@@ -97,7 +98,8 @@ def plan(state, wait=0):
                 jobs.append({'chat': chat, 'audio': a, 'script': text, 'style': ''})
                 state['pending'] = None
             elif state.get('script_wait'):
-                jobs.append({'chat': chat, 'audio': a, 'script': state.pop('script_wait'), 'style': text})
+                sw = state.pop('script_wait')
+                jobs.append({'chat': chat, 'audio': a, 'script': sw['text'] if isinstance(sw, dict) else sw, 'style': text})
                 state['pending'] = None
             else:
                 state['pending'] = {'audio': a, 'chat': chat, 'style': text, 'since': time.time()}
@@ -111,14 +113,19 @@ def plan(state, wait=0):
                 p = state.pop('pending'); state['pending'] = None
                 jobs.append(dict(p, script=text))
             else:
-                state['script_wait'] = text
-                send(chat, '✅ Script mil gayi. Ab audio file bhejiye.')
+                state['script_wait'] = {'text': text, 'chat': chat, 'since': time.time()}
+                send(chat, '✅ Script mil gayi. Audio bhejna optional hai — 1 min mein audio nahi aaya to main khud Sarvam (Aditya, 1.3x) se voiceover bana dunga.')
             continue
         if state.get('pending') and text:       # a short note after the audio = style
             state['pending']['style'] = (state['pending'].get('style', '') + ' ' + text).strip()
             send(chat, '👍 Style noted: ' + text)
             continue
         send(chat, HELP)
+    # script sent without audio: after a short wait, make the voiceover with Sarvam
+    sw = state.get('script_wait')
+    if isinstance(sw, dict) and time.time() - sw.get('since', 0) > WAIT:
+        state.pop('script_wait')
+        jobs.append({'chat': sw['chat'], 'audio': None, 'script': sw['text'], 'style': ''})
     # audio sent without a script: after a short wait, make it from the voice alone
     p = state.get('pending')
     if p and time.time() - p.get('since', 0) > WAIT:
@@ -144,6 +151,20 @@ def send_video(chat, path):
     req = urllib.request.Request(API + 'sendVideo', data=body, headers={'Content-Type': 'multipart/form-data; boundary=' + b})
     with urllib.request.urlopen(req, timeout=300) as r:
         return json.loads(r.read())
+
+
+def send_audio(chat, path, name):
+    try:
+        mp3 = path[:-4] + '.mp3'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-b:a', '160k', mp3], check=True)
+        b = '----kx%d' % int(time.time())
+        data = open(mp3, 'rb').read()
+        parts = [('--%s\r\nContent-Disposition: form-data; name="chat_id"\r\n\r\n%s\r\n' % (b, chat)).encode(),
+                 ('--%s\r\nContent-Disposition: form-data; name="audio"; filename="%s.mp3"\r\nContent-Type: audio/mpeg\r\n\r\n' % (b, name)).encode() + data + b'\r\n']
+        req = urllib.request.Request(API + 'sendAudio', data=b''.join(parts) + ('--%s--\r\n' % b).encode(), headers={'Content-Type': 'multipart/form-data; boundary=' + b})
+        urllib.request.urlopen(req, timeout=120).read()
+    except Exception as e:
+        print('send_audio failed', e)
 
 
 def main():
@@ -177,20 +198,34 @@ def work(state, jobs):
     import make
     for j in jobs:
         chat = j['chat']
-        name = re.sub(r'\.[A-Za-z0-9]+$', '', j['audio']['name'])
+        script = j.get('script') or ''
+        if j.get('audio'):
+            name = re.sub(r'\.[A-Za-z0-9]+$', '', j['audio']['name'])
+        else:
+            m1 = re.match(r'\s*([A-Za-z]{0,3}\d{1,4})\s*\n', script)      # first line like "B14" = the reel's name
+            name = m1.group(1) if m1 else 'Voice%d' % (state.get('n', 0) + 1)
+            if m1:
+                script = script[m1.end():]
         try:
             style = j.get('style', '') or ''
-            opt = make.options((j.get('script') or '') + '\n' + style)
+            opt = make.options(script + '\n' + style)
             theme = opt.get('theme')
             if not theme:
                 theme = THEMES[state.get('n', 0) % len(THEMES)]
             crazy = bool(make.CRAZY.search(style))
             send(chat, '⏳ %s ban raha hai (%s%s)… ~10–15 min' % (name, theme, ', crazy' if crazy else ''))
             os.makedirs(os.path.join(ROOT, 'inbox'), exist_ok=True)
-            ext = os.path.splitext(j['audio']['name'])[1] or '.mp3'
-            src = os.path.join(ROOT, 'inbox', name + ext)
-            download(j['audio']['file_id'], src)
-            out, log = make.make(src, j.get('script') or '', theme=theme, name=name, style=style)
+            if j.get('audio'):
+                ext = os.path.splitext(j['audio']['name'])[1] or '.mp3'
+                src = os.path.join(ROOT, 'inbox', name + ext)
+                download(j['audio']['file_id'], src)
+            else:                                    # no audio: Sarvam voiceover from the script
+                import tts
+                src = os.path.join(ROOT, 'inbox', name + '.wav')
+                say = ' '.join(make.align.clean_script(script))
+                tts.speak(say, src)
+                send_audio(chat, src, name)
+            out, log = make.make(src, script, theme=theme, name=name, style=style)
             send_video(chat, out)
             state['n'] = state.get('n', 0) + 1
             save_state(state)
@@ -203,7 +238,7 @@ def work(state, jobs):
 
 
 def push_state():
-    os.system('cd "%s" && git add state/bot.json && (git diff --cached --quiet || (git commit -qm "bot state" && git pull -q --rebase && git push -q))' % ROOT)
+    os.system('cd "%s" && git add state && (git diff --cached --quiet || (git commit -qm "bot state" && git pull -q --rebase && git push -q))' % ROOT)
 
 
 def listen(state, hours=float(os.environ.get('LISTEN_HOURS', '5.6'))):
