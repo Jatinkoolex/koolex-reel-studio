@@ -122,7 +122,18 @@ def stage_images(story, wd, only=None):
         log('image', i, p)
         ok = bool(os.environ.get('POLLINATIONS_TOKEN')) and gen_pollinations(p, seed, out)
         if not ok:
-            gen_sdxl(p, seed + i * 7, out, story.get('negative', ''))
+            try:
+                gen_sdxl(p, seed + i * 7, out, story.get('negative', ''))
+            except ImportError:
+                # render runner without the painter: borrow the nearest painted still so the film still finishes
+                have = sorted(f for f in os.listdir(os.path.join(wd, 'img')) if f.endswith('.png'))
+                if not have:
+                    raise
+                near = min(have, key=lambda f: abs(int(f[:2]) - i))
+                import shutil
+                shutil.copy(os.path.join(wd, 'img', near), out)
+                story['scenes'][i]['move'] = {'push': 'pull', 'pull': 'push'}.get(sc.get('move'), 'orbit')
+                log('missing still', i, '-> reusing', near)
 
 
 # ---------------------------------------------------------------- 2. depth
