@@ -15,11 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       m: ${{ steps.p.outputs.m }}
+      stories: ${{ steps.p.outputs.stories }}
     steps:
       - uses: actions/checkout@v4
       - id: p
         run: |
           git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ github.event.inputs.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
+          echo "stories=$(python3 -c 'import json,sys;print(json.dumps(sys.argv[1:]))' ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
           echo "m=$(python3 -c 'import json,sys,os;print(json.dumps([{"story":f,"scene":i} for f in sys.argv[1:] for i in range(len(json.load(open(f))["scenes"])) if not os.path.exists("work/%s/img/%02d.png"%(json.load(open(f))["id"],i))] or [{"story":"none","scene":-1}]))' ${{ github.event.inputs.story }})" >> $GITHUB_OUTPUT
 
   # 1. one runner per (story, scene): every still is painted in parallel
@@ -62,9 +64,14 @@ jobs:
 
   # 2. depth, voice, camera moves, text, sound, end card -> reel
   reel:
-    needs: stills
+    needs: [plan, stills]
+    if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        story: ${{ fromJSON(needs.plan.outputs.stories) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -81,7 +88,7 @@ jobs:
           merge-multiple: true
       - name: Reuse stills already painted
         run: |
-          git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ github.event.inputs.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
+          git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ matrix.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
@@ -92,7 +99,7 @@ jobs:
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
         run: |
           mkdir -p out
-          for s in ${{ github.event.inputs.story }}; do
+          for s in ${{ matrix.story }}; do
             id=$(python -c "import json;print(json.load(open('$s'))['id'])")
             python stories/engine.py "$s" "work/$id" "out/$id.mp4"
             mkdir -p out/$id-stills && cp work/$id/img/*.png out/$id-stills/
@@ -104,7 +111,7 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
         run: |
           chat=$(python -c "import json;print(json.load(open('state/bot.json'))['owner'])")
-          for s in ${{ github.event.inputs.story }}; do
+          for s in ${{ matrix.story }}; do
             id=$(python -c "import json;print(json.load(open('$s'))['id'])")
             cap=$(python -c "import json;d=json.load(open('$s'));print((d['id']+' · '+d['title']+chr(10)+chr(10)+d.get('caption',''))[:1000])")
             f=out/$id.mp4
@@ -121,4 +128,4 @@ jobs:
           git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           if git fetch -q --depth 1 o media; then git checkout -q -b media FETCH_HEAD; else git checkout -q --orphan media; fi
           mkdir -p stories && rm -f $GITHUB_WORKSPACE/out/*-tg.mp4 && cp -r $GITHUB_WORKSPACE/out/* stories/
-          git add -A && git commit -qm "story reels: ${{ github.event.inputs.story }}" && git push -q o HEAD:media
+          git add -A && git commit -qm "story reel: ${{ matrix.story }}" && for k in 1 2 3 4 5; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
