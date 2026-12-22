@@ -119,6 +119,7 @@ jobs:
       - name: Make reels
         env:
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
         run: |
           mkdir -p out
           for s in ${{ matrix.story }}; do
