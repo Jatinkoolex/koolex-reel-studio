@@ -8,8 +8,12 @@ on:
       send:
         description: send to Telegram (yes/no)
         default: 'yes'
+      from_run:
+        description: reuse stills painted by this earlier run id (optional)
+        default: ''
 permissions:
   contents: write
+  actions: read
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -18,6 +22,15 @@ jobs:
       stories: ${{ steps.p.outputs.stories }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: github.event.inputs.from_run != ''
+        continue-on-error: true
+        with:
+          pattern: still-*
+          path: work
+          merge-multiple: true
+          run-id: ${{ github.event.inputs.from_run }}
+          github-token: ${{ github.token }}
       - id: p
         run: |
           git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ github.event.inputs.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
@@ -86,6 +99,15 @@ jobs:
           pattern: still-*
           path: work
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        if: github.event.inputs.from_run != ''
+        continue-on-error: true
+        with:
+          pattern: still-*
+          path: work
+          merge-multiple: true
+          run-id: ${{ github.event.inputs.from_run }}
+          github-token: ${{ github.token }}
       - name: Reuse stills already painted
         run: |
           git fetch -q --depth 1 origin media 2>/dev/null && git archive FETCH_HEAD stories | tar -x -C /tmp && for s in ${{ matrix.story }}; do id=$(python3 -c "import json;print(json.load(open('$s'))['id'])"); if [ -d /tmp/stories/$id-stills ]; then mkdir -p work/$id/img && cp /tmp/stories/$id-stills/*.png work/$id/img/; fi; done || true
