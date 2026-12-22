@@ -64,12 +64,6 @@
    "negative": "cleavage, midriff"
   },
   {
-   "prompt": "young Indian man with messy hair in a cream kurta standing at the back of a wedding crowd at night, joking and forcing a big smile while everyone around him cries",
-   "dur": 3.6,
-   "move": "orbit",
-   "mood": "warm"
-  },
-  {
    "prompt": "Indian bride in a red lehenga with a dupatta over her head and shoulders, looking back over her shoulder with worried teary eyes, wedding night, fairy lights",
    "say": "रोहन कहाँ है?",
    "cap": "Isha: “Rohan kahaan hai?”",
@@ -100,14 +94,6 @@
    "negative": "two women, girl"
   },
   {
-   "prompt": "empty girl's bedroom at night, nobody, posters on the wall, a red dupatta hanging on a chair, moonlight through the window, quiet",
-   "dur": 4.0,
-   "card": "Us raat…",
-   "move": "drift",
-   "mood": "cold",
-   "negative": "person, people, woman, man, girl"
-  },
-  {
    "prompt": "one young Indian man with messy hair in a cream kurta alone, lying in bed hugging a white pillow tightly, eyes closed, a tear on his cheek, moonlight, bedroom at night, single person",
    "say": "कमरा तेरा हो गया, पगले। बस मेरा तकिया वापस कर देना।",
    "msg": "Kamra tera ho gaya, pagle. Bas mera takiya waapas kar dena.",
@@ -122,14 +108,15 @@
    "move": "push",
    "mood": "cold",
    "hold": 1.4,
-   "negative": "two people, two men, duplicate, woman"
+   "negative": "two people, two men, duplicate, woman",
+   "card": "Us raat…"
   }
  ],
  "xf": 0.9,
  "bpm": 60,
  "sfx": false,
  "hook_box": false,
- "swell_at": 27.2,
+ "swell_at": 22.0,
  "end": {
   "style": "film",
   "lines": [
