@@ -391,11 +391,11 @@ def film_end(story, wd, last):
     d = ImageDraw.Draw(l1)
     for k, l in enumerate(lines):
         d.text(((W - d.textlength(l, font=f1)) / 2, 20 + k * 110), l, font=f1, fill=(255, 246, 236, 255))
-    f2 = font('Poppins-SemiBold.ttf', 40)
+    f2 = font('Poppins-SemiBold.ttf', 46)
     b = e.get('brand', 'Choose comfort. Choose Koolex.')
     l2 = Image.new('RGBA', (W, 90), (0, 0, 0, 0))
     d = ImageDraw.Draw(l2)
-    d.text(((W - d.textlength(b, font=f2)) / 2, 20), b, font=f2, fill=(255, 220, 230, 230))
+    d.text(((W - d.textlength(b, font=f2)) / 2, 20), b, font=f2, fill=(255, 238, 244, 255))
     return bg, np.array(l1), np.array(l2), None
 
 
@@ -750,7 +750,7 @@ def render(story, wd, scenes, vt, total, silent):
         for a0, a1, spr in msgs:
             if a0 <= t < a1:
                 q = ease_out((t - a0) / .5)
-                blend(frame, spr, W / 2, 820 + 60 * (1 - q), min(q, (a1 - t) / .4))
+                blend(frame, spr, W / 2, 1250 + 60 * (1 - q), min(q, (a1 - t) / .4))
         # ---- subtitles
         if t < vt:
             for a0, a1, spr in caps:
