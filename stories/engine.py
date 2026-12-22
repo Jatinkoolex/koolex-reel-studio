@@ -123,7 +123,7 @@ def stage_images(story, wd, only=None):
         ok = bool(os.environ.get('POLLINATIONS_TOKEN')) and gen_pollinations(p, seed, out)
         if not ok:
             try:
-                gen_sdxl(p, seed + i * 7, out, story.get('negative', ''))
+                gen_sdxl(p, seed + i * 7, out, ', '.join(x for x in (story.get('negative', ''), sc.get('negative', '')) if x))
             except ImportError:
                 # render runner without the painter: borrow the nearest painted still so the film still finishes
                 have = sorted(f for f in os.listdir(os.path.join(wd, 'img')) if f.endswith('.png'))

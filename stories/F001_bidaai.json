@@ -23,14 +23,15 @@
    "mood": "warm"
   },
   {
-   "prompt": "6 year old Indian boy with messy hair in a yellow t-shirt pulling the braid of 8 year old Indian girl with two long braids in a red frock at a family dinner table, she is shouting, mother laughing, warm evening light",
+   "prompt": "two Indian children at a dinner table, a 6 year old boy in a yellow t-shirt mischievously pulling the long braid of his 8 year old sister in a red frock, she shouts, warm evening light",
    "dur": 3.6,
    "cap": "Isha: “Mummyyy! Isne phir se baal kheeche!”",
    "move": "orbit",
-   "mood": "warm"
+   "mood": "warm",
+   "negative": "adult, woman, mother"
   },
   {
-   "prompt": "teenage Indian boy with messy hair in a yellow hoodie hiding his sister's phone behind his back and smirking, angry teenage Indian girl with a long braid, bedroom",
+   "prompt": "teenage Indian boy, male, short messy hair, yellow hoodie, smirking and hiding a smartphone behind his back, bedroom",
    "say": "जल्दी शादी कर के जा दीदी... ये कमरा मेरा होगा!",
    "cap": "Rohan: “Jaldi shaadi karke ja Didi… ye kamra mera hoga!”",
    "voice": {
@@ -42,7 +43,8 @@
    },
    "move": "push",
    "mood": "warm",
-   "hold": 0.3
+   "hold": 0.3,
+   "negative": "girl, woman, long hair, braid"
   },
   {
    "prompt": "young Indian man with messy hair in a cream kurta on a ladder hanging fairy lights in an Indian wedding courtyard at night, marigold garlands, laughing",
@@ -53,12 +55,13 @@
    "fx": "dust"
   },
   {
-   "prompt": "Indian bride in a red lehenga with gold jewellery hugging her crying mother at the wedding farewell, relatives in tears, night, fairy lights, emotional",
+   "prompt": "Indian bride in a red lehenga with a dupatta covering her shoulders, hugging her crying mother at the wedding farewell, relatives in tears, night, fairy lights",
    "dur": 4.2,
    "card": "Bidaai",
    "move": "push",
    "mood": "warm",
-   "fx": "dust"
+   "fx": "dust",
+   "negative": "cleavage, midriff"
   },
   {
    "prompt": "young Indian man with messy hair in a cream kurta standing at the back of a wedding crowd at night, joking and forcing a big smile while everyone around him cries",
@@ -67,7 +70,7 @@
    "mood": "warm"
   },
   {
-   "prompt": "Indian bride in a red lehenga with gold jewellery looking back over her shoulder searching the crowd with worried teary eyes, night, fairy lights",
+   "prompt": "Indian bride in a red lehenga with a dupatta over her head and shoulders, looking back over her shoulder with worried teary eyes, wedding night, fairy lights",
    "say": "रोहन कहाँ है?",
    "cap": "Isha: “Rohan kahaan hai?”",
    "voice": {
@@ -79,29 +82,33 @@
    },
    "move": "push",
    "mood": "warm",
-   "hold": 0.8
+   "hold": 0.8,
+   "negative": "cleavage, midriff"
   },
   {
-   "prompt": "young Indian man with messy hair in a cream kurta sitting alone on the ground behind a wedding tent at night, crying into his knees, blurred fairy lights behind",
+   "prompt": "young Indian man with messy hair in a cream kurta sitting alone on the ground behind a wedding tent at night, face buried in his hands, crying, fairy lights blurred behind",
    "dur": 5.2,
    "move": "push",
-   "mood": "cold"
+   "mood": "cold",
+   "negative": "woman, two people, smiling"
   },
   {
-   "prompt": "Indian mother in her fifties in a maroon saree gently placing her hand on the head of her crying son, behind a wedding tent at night, soft light",
+   "prompt": "close-up of a mother's hand with red bangles gently resting on the head of a crying young Indian man in a cream kurta, night, soft warm light",
    "dur": 4.2,
    "move": "pull",
-   "mood": "cold"
+   "mood": "cold",
+   "negative": "two women, girl"
   },
   {
-   "prompt": "empty girl's bedroom at night, posters on the wall, a red dupatta on a chair, moonlight through the window, quiet and lonely",
+   "prompt": "empty girl's bedroom at night, nobody, posters on the wall, a red dupatta hanging on a chair, moonlight through the window, quiet",
    "dur": 4.0,
    "card": "Us raat…",
    "move": "drift",
-   "mood": "cold"
+   "mood": "cold",
+   "negative": "person, people, woman, man, girl"
   },
   {
-   "prompt": "young Indian man with messy hair in a cream kurta lying on a bed hugging a pillow tightly, tears on his cheek, moonlight, bedroom at night",
+   "prompt": "one young Indian man with messy hair in a cream kurta alone, lying in bed hugging a white pillow tightly, eyes closed, a tear on his cheek, moonlight, bedroom at night, single person",
    "say": "कमरा तेरा हो गया, पगले। बस मेरा तकिया वापस कर देना।",
    "msg": "Kamra tera ho gaya, pagle. Bas mera takiya waapas kar dena.",
    "msg_from": "Didi",
@@ -114,7 +121,8 @@
    },
    "move": "push",
    "mood": "cold",
-   "hold": 1.4
+   "hold": 1.4,
+   "negative": "two people, two men, duplicate, woman"
   }
  ],
  "xf": 0.9,
