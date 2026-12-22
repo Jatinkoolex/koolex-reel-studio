@@ -164,6 +164,7 @@ def to_wav(src, dst, tempo=1.0):
 
 
 def speak_sarvam(text, out, v):
+    os.environ['SARVAM_MODELS'] = v.get('sarvam_model', 'bulbul:v3')
     os.environ['SARVAM_SPEAKER'] = v.get('sarvam_speaker', 'aditya')
     os.environ['SARVAM_PACE'] = str(v.get('sarvam_pace', 1.0))
     os.environ['SARVAM_PITCH'] = str(v.get('sarvam_pitch', 0.0))
@@ -187,10 +188,11 @@ def stage_voice(story, wd):
     engine = None
     for i, sc in enumerate(story['scenes']):
         out = os.path.join(wd, 'vo', f'{i:02d}.wav')
-        if os.path.exists(out):
+        if os.path.exists(out) or not sc.get('say'):
             continue
         raw = out + '.raw.wav'
         txt = sc['say']
+        v = {**story.get('voice', {}), **sc.get('voice', {})}
         order = ([engine] if engine else []) + [e for e in ('sarvam', 'edge') if e != engine]
         for e in order:
             try:
@@ -213,13 +215,18 @@ LEAD, TAIL, XF, END = 0.25, 0.55, 0.5, 4.2
 def timeline(story, wd):
     t, scenes = 0.0, []
     for i, sc in enumerate(story['scenes']):
+        if not sc.get('say'):
+            d = float(sc.get('dur', 4))
+            scenes.append({'i': i, 'start': t, 'end': t + d, 'vstart': t + .5, 'vend': t + d - .4, 'silent': True, **sc})
+            t += d
+            continue
         vd = wav_dur(os.path.join(wd, 'vo', f'{i:02d}.wav'))
         lead = 0.15 if i == 0 else LEAD
         tail = TAIL + float(sc.get('hold', 0))
         d = lead + vd + tail
         scenes.append({'i': i, 'start': t, 'end': t + d, 'vstart': t + lead, 'vend': t + lead + vd, **sc})
         t += d
-    return scenes, t, t + END
+    return scenes, t, t + float(story.get('end', {}).get('dur', END))
 
 
 def cap_chunks(text, maxw=7):
@@ -305,7 +312,7 @@ def grad_text(d_img, xy, text, f):
     d_img.alpha_composite(Image.fromarray(g))
 
 
-def hook_sprite(text):
+def hook_sprite(text, box=True):
     f = font('Poppins-ExtraBold.ttf', 74)
     tmp = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
     lines = wrap(text, f, 880, tmp)
@@ -318,13 +325,67 @@ def hook_sprite(text):
         x = (W - d.textlength(l, font=f)) / 2
         ds.text((x, 40 + k * lh + 6), l, font=f, fill=(0, 0, 0, 200))
     scrim = Image.new('RGBA', im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(scrim).rounded_rectangle((70, 24, W - 70, im.size[1] - 16), 44, fill=(14, 27, 77, 165))
+    if box:
+        ImageDraw.Draw(scrim).rounded_rectangle((70, 24, W - 70, im.size[1] - 16), 44, fill=(14, 27, 77, 165))
     im = Image.alpha_composite(scrim, sh.filter(ImageFilter.GaussianBlur(10)))
     d = ImageDraw.Draw(im)
     for k, l in enumerate(lines):
         x = (W - d.textlength(l, font=f)) / 2
         d.text((x, 40 + k * lh), l, font=f, fill=(255, 255, 255, 255))
     return np.array(im)
+
+
+def card_sprite(text):
+    f = font('Poppins-SemiBold.ttf', 56)
+    im = Image.new('RGBA', (W, 140), (0, 0, 0, 0))
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(sh)
+    x = (W - d.textlength(text, font=f)) / 2
+    d.text((x, 40), text, font=f, fill=(0, 0, 0, 220))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(9)))
+    ImageDraw.Draw(im).text((x, 36), text, font=f, fill=(255, 246, 232, 255))
+    return np.array(im)
+
+
+def msg_sprite(text, who):
+    f = font('Poppins-SemiBold.ttf', 42)
+    fs = font('Poppins-Bold.ttf', 30)
+    tmp = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+    lines = wrap(text, f, 700, tmp)
+    w = int(max(tmp.textlength(l, font=f) for l in lines) + 80)
+    h = 58 * len(lines) + 110
+    im = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0))
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((30, 40, 30 + w, 40 + h), 40, fill=(0, 0, 0, 120))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(16)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((30, 30, 30 + w, 30 + h), 40, fill=(255, 255, 255, 245))
+    d.text((70, 52), who, font=fs, fill=(214, 60, 110, 255))
+    for k, l in enumerate(lines):
+        d.text((70, 100 + k * 58), l, font=f, fill=NAVY + (255,))
+    return np.array(im)
+
+
+def film_end(story, wd, last):
+    """end card for films: the last frame, darkened and soft, with one quiet line and a small brand mark"""
+    src = cv2.imread(os.path.join(wd, 'img', '%02d.png' % last))
+    src = cv2.resize(src, (W, H), interpolation=cv2.INTER_AREA)
+    bg = cv2.GaussianBlur(src, (0, 0), 18)
+    bg = cv2.addWeighted(bg, .38, np.full_like(bg, (20, 12, 10)), .62, 0)
+    e = story['end']
+    f1 = font('Poppins-Bold.ttf', 78)
+    tmp = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+    lines = e.get('lines', ['Some hugs', 'say everything.'])
+    l1 = Image.new('RGBA', (W, 110 * len(lines) + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(l1)
+    for k, l in enumerate(lines):
+        d.text(((W - d.textlength(l, font=f1)) / 2, 20 + k * 110), l, font=f1, fill=(255, 246, 236, 255))
+    f2 = font('Poppins-SemiBold.ttf', 40)
+    b = e.get('brand', 'Choose comfort. Choose Koolex.')
+    l2 = Image.new('RGBA', (W, 90), (0, 0, 0, 0))
+    d = ImageDraw.Draw(l2)
+    d.text(((W - d.textlength(b, font=f2)) / 2, 20), b, font=f2, fill=(255, 220, 230, 230))
+    return bg, np.array(l1), np.array(l2), None
 
 
 def note_sprite(text, sign):
@@ -555,7 +616,17 @@ def render(story, wd, scenes, vt, total, silent):
 
     parts = {}
     caps = []
+    cards, msgs = [], []
     for s in scenes:
+        if s.get('card'):
+            cards.append((s['start'] + .15, s['start'] + 2.8, card_sprite(s['card'])))
+        if s.get('msg'):
+            msgs.append((s['vstart'] - .2, s['end'] + XF / 2, msg_sprite(s['msg'], s.get('msg_from', ''))))
+        if not s.get('cap'):
+            for kind in ('snow', 'dust'):
+                if s.get('fx') == kind:
+                    parts[s['i']] = Particles(kind, 140 if kind == 'snow' else 70, 7 + s['i'])
+            continue
         chunks = cap_chunks(s['cap'])
         L = sum(len(c) for c in chunks)
         t = s['vstart'] - .08
@@ -567,13 +638,18 @@ def render(story, wd, scenes, vt, total, silent):
         for kind in ('snow', 'dust'):
             if s.get('fx') == kind:
                 parts[s['i']] = Particles(kind, 140 if kind == 'snow' else 70, 7 + s['i'])
-    hook = hook_sprite(story['scenes'][0].get('hook') or story['title'])
+    hook = hook_sprite(story['scenes'][0].get('hook') or story['title'], story.get('hook_box', True))
     rev = next((s for s in scenes if s.get('reveal')), None)
     prod = product_sprite(rev['reveal'], 540) if rev else None
     spot = free_spot(os.path.join(wd, 'img', '%02d.png' % rev['i'])) if rev else (W / 2, 1000)
     note = note_sprite(rev['note'], rev.get('sign', '— Maa')) if rev and rev.get('note') else None
-    ebg, l1, l2, l3 = end_card(story)
-    eprod = product_sprite(story['end'].get('product', 'pink'), 640)
+    film = story['end'].get('style') == 'film'
+    if film:
+        ebg, l1, l2, l3 = film_end(story, wd, len(scenes) - 1)
+        eprod = None
+    else:
+        ebg, l1, l2, l3 = end_card(story)
+        eprod = product_sprite(story['end'].get('product', 'pink'), 640)
     grain = [cv2.randn(np.zeros((H // 2, W // 2), np.uint8), 128, 22) for _ in range(6)]
     grain = [cv2.cvtColor(cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST), cv2.COLOR_GRAY2BGR) for g in grain]
 
@@ -634,13 +710,19 @@ def render(story, wd, scenes, vt, total, silent):
         if t >= vt - XF / 2:
             et = t - (vt - XF / 2)
             ef = ebg.copy()
-            sp = spring((et - .15) / 1.0)
-            blend(ef, eprod, W / 2, 760 + 120 * (1 - min(1, sp)) + 12 * math.sin(et * 2), min(1, et / .4), .8 + .2 * min(1.05, sp))
-            for k_, (lay, y) in enumerate(((l1, 1290), (l2, 1405))):
-                q = ease_out((et - .45 - k_ * .28) / .5)
-                blend(ef, lay, W / 2, y + 40 * (1 - q), q)
-            q = ease_out((et - 1.2) / .5)
-            blend(ef, l3, W / 2, 1540, q)
+            if film:
+                q = ease((et - .5) / 1.4)
+                blend(ef, l1, W / 2, 880 + 20 * (1 - q), q)
+                q = ease((et - 2.4) / 1.2)
+                blend(ef, l2, W / 2, 1180, q)
+            else:
+                sp = spring((et - .15) / 1.0)
+                blend(ef, eprod, W / 2, 760 + 120 * (1 - min(1, sp)) + 12 * math.sin(et * 2), min(1, et / .4), .8 + .2 * min(1.05, sp))
+                for k_, (lay, y) in enumerate(((l1, 1290), (l2, 1405))):
+                    q = ease_out((et - .45 - k_ * .28) / .5)
+                    blend(ef, lay, W / 2, y + 40 * (1 - q), q)
+                q = ease_out((et - 1.2) / .5)
+                blend(ef, l3, W / 2, 1540, q)
             if frame is None:
                 frame = ef
             else:
@@ -650,6 +732,14 @@ def render(story, wd, scenes, vt, total, silent):
         if t < 3.6:
             a = 1 if t < 3.0 else 1 - (t - 3.0) / .6
             blend(frame, hook, W / 2, 360 - 6 * t, a)
+        # ---- chapter cards and phone message
+        for a0, a1, spr in cards:
+            if a0 <= t < a1:
+                blend(frame, spr, W / 2, 400, min(1, (t - a0) / .5, (a1 - t) / .5))
+        for a0, a1, spr in msgs:
+            if a0 <= t < a1:
+                q = ease_out((t - a0) / .5)
+                blend(frame, spr, W / 2, 820 + 60 * (1 - q), min(q, (a1 - t) / .4))
         # ---- subtitles
         if t < vt:
             for a0, a1, spr in caps:
@@ -666,9 +756,8 @@ def render(story, wd, scenes, vt, total, silent):
 
 
 # ---------------------------------------------------------------- 5. sound
-def score(m, total, vt, rev_t, A):
+def score(m, total, vt, rev_t, A, bpm=66):
     SR = A.SR
-    bpm = 66
     beat = 60 / bpm; bar = 4 * beat
     prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]      # Am F C G
     tb = np.arange(int(bar * SR)) / SR
@@ -708,18 +797,21 @@ def stage_sound(story, wd, scenes, vt, total, out):
     import audio as A
     m = A.Mix(total)
     rev = next((s for s in scenes if s.get('reveal')), None)
-    score(m, total, vt, rev['vstart'] if rev else None, A)
+    score(m, total, vt, rev['vstart'] if rev else story.get('swell_at'), A, story.get('bpm', 66))
+    sfx = story.get('sfx', True)
     for s in scenes:
-        m.voice(os.path.join(wd, 'vo', f"{s['i']:02d}.wav"), s['vstart'])
-        if s['i'] > 0:
+        if s.get('say'):
+            m.voice(os.path.join(wd, 'vo', f"{s['i']:02d}.wav"), s['vstart'])
+        if s['i'] > 0 and sfx:
             m.sfx('swish', s['start'], .55)
     if rev:
         m.sfx('rise', rev['vstart'] - .25, .7)
         m.sfx('chime', rev['vstart'] + .15, .8)
         if rev.get('note'):
             m.sfx('swish', rev['vstart'] + (rev['vend'] - rev['vstart']) * rev.get('note_at', .5), .5)
-    m.sfx('whoosh', vt - .1, .6)
-    m.sfx('ding', vt + .5, .55)
+    if sfx:
+        m.sfx('whoosh', vt - .1, .6)
+        m.sfx('ding', vt + .5, .55)
     m.render(out)
 
 
@@ -741,7 +833,9 @@ def contact_sheet(mp4, scenes, vt, out):
 
 
 def make(story_path, wd=None, out=None):
+    global XF
     story = json.load(open(story_path))
+    XF = float(story.get('xf', XF))
     sid = story['id']
     wd = wd or os.path.join(ROOT, 'work', 'story-' + sid)
     os.makedirs(wd, exist_ok=True)

@@ -1,0 +1,135 @@
+{
+ "id": "F001",
+ "title": "Bidaai",
+ "format": "film",
+ "seed": 2701,
+ "style": "hand-painted storybook illustration, warm cinematic light, soft gouache texture, expressive faces, highly detailed",
+ "style_short": "hand-painted storybook illustration, warm cinematic light, soft gouache texture, expressive faces, highly detailed",
+ "character_short": "",
+ "negative": "photo, photorealistic, 3d render, text, letters, watermark, logo, deformed face, extra fingers, bad hands, blurry, lowres, ugly",
+ "voice": {
+  "sarvam_speaker": "priya",
+  "sarvam_pace": 1.0,
+  "sarvam_pitch": 0.0,
+  "edge": "hi-IN-SwaraNeural",
+  "edge_rate": "+0%"
+ },
+ "scenes": [
+  {
+   "prompt": "8 year old Indian girl with two long braids in a red frock and 6 year old Indian boy with messy hair in a yellow t-shirt fighting over a TV remote on a sofa, pillows flying, messy living room, afternoon",
+   "dur": 3.8,
+   "hook": "Bachpan se meri sabse badi dushman… meri Didi.",
+   "move": "push",
+   "mood": "warm"
+  },
+  {
+   "prompt": "6 year old Indian boy with messy hair in a yellow t-shirt pulling the braid of 8 year old Indian girl with two long braids in a red frock at a family dinner table, she is shouting, mother laughing, warm evening light",
+   "dur": 3.6,
+   "cap": "Isha: “Mummyyy! Isne phir se baal kheeche!”",
+   "move": "orbit",
+   "mood": "warm"
+  },
+  {
+   "prompt": "teenage Indian boy with messy hair in a yellow hoodie hiding his sister's phone behind his back and smirking, angry teenage Indian girl with a long braid, bedroom",
+   "say": "जल्दी शादी कर के जा दीदी... ये कमरा मेरा होगा!",
+   "cap": "Rohan: “Jaldi shaadi karke ja Didi… ye kamra mera hoga!”",
+   "voice": {
+    "sarvam_speaker": "rohan",
+    "sarvam_pace": 1.05,
+    "sarvam_pitch": 0.0,
+    "edge": "hi-IN-MadhurNeural",
+    "edge_rate": "+4%"
+   },
+   "move": "push",
+   "mood": "warm",
+   "hold": 0.3
+  },
+  {
+   "prompt": "young Indian man with messy hair in a cream kurta on a ladder hanging fairy lights in an Indian wedding courtyard at night, marigold garlands, laughing",
+   "dur": 4.0,
+   "card": "Saalon baad…",
+   "move": "rise",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "Indian bride in a red lehenga with gold jewellery hugging her crying mother at the wedding farewell, relatives in tears, night, fairy lights, emotional",
+   "dur": 4.2,
+   "card": "Bidaai",
+   "move": "push",
+   "mood": "warm",
+   "fx": "dust"
+  },
+  {
+   "prompt": "young Indian man with messy hair in a cream kurta standing at the back of a wedding crowd at night, joking and forcing a big smile while everyone around him cries",
+   "dur": 3.6,
+   "move": "orbit",
+   "mood": "warm"
+  },
+  {
+   "prompt": "Indian bride in a red lehenga with gold jewellery looking back over her shoulder searching the crowd with worried teary eyes, night, fairy lights",
+   "say": "रोहन कहाँ है?",
+   "cap": "Isha: “Rohan kahaan hai?”",
+   "voice": {
+    "sarvam_speaker": "priya",
+    "sarvam_pace": 1.0,
+    "sarvam_pitch": 0.0,
+    "edge": "hi-IN-SwaraNeural",
+    "edge_rate": "+0%"
+   },
+   "move": "push",
+   "mood": "warm",
+   "hold": 0.8
+  },
+  {
+   "prompt": "young Indian man with messy hair in a cream kurta sitting alone on the ground behind a wedding tent at night, crying into his knees, blurred fairy lights behind",
+   "dur": 5.2,
+   "move": "push",
+   "mood": "cold"
+  },
+  {
+   "prompt": "Indian mother in her fifties in a maroon saree gently placing her hand on the head of her crying son, behind a wedding tent at night, soft light",
+   "dur": 4.2,
+   "move": "pull",
+   "mood": "cold"
+  },
+  {
+   "prompt": "empty girl's bedroom at night, posters on the wall, a red dupatta on a chair, moonlight through the window, quiet and lonely",
+   "dur": 4.0,
+   "card": "Us raat…",
+   "move": "drift",
+   "mood": "cold"
+  },
+  {
+   "prompt": "young Indian man with messy hair in a cream kurta lying on a bed hugging a pillow tightly, tears on his cheek, moonlight, bedroom at night",
+   "say": "कमरा तेरा हो गया, पगले। बस मेरा तकिया वापस कर देना।",
+   "msg": "Kamra tera ho gaya, pagle. Bas mera takiya waapas kar dena.",
+   "msg_from": "Didi",
+   "voice": {
+    "sarvam_speaker": "priya",
+    "sarvam_pace": 1.0,
+    "sarvam_pitch": 0.0,
+    "edge": "hi-IN-SwaraNeural",
+    "edge_rate": "+0%"
+   },
+   "move": "push",
+   "mood": "cold",
+   "hold": 1.4
+  }
+ ],
+ "xf": 0.9,
+ "bpm": 60,
+ "sfx": false,
+ "hook_box": false,
+ "swell_at": 27.2,
+ "end": {
+  "style": "film",
+  "lines": [
+   "Some hugs",
+   "say everything."
+  ],
+  "brand": "Choose comfort. Choose Koolex.",
+  "dur": 6.0
+ },
+ "caption": "Har bhai jo kehta tha “jaldi shaadi karke ja”… 🤍\nTag your sibling.\n\n#bidaai #siblings #bhaibehen #wedding #koolex"
+}
