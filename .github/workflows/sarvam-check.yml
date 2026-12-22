@@ -1,0 +1,19 @@
+name: Sarvam check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test Sarvam voice
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q soundfile numpy
+          [ -n "$SARVAM_API_KEY" ] && echo "KEY_PRESENT" || echo "KEY_MISSING"
+          cd studio && python -c "
+          import tts
+          tts.speak('नमस्ते, मैं कूलेक्स की आवाज़ हूँ।', '/tmp/t.wav')
+          import soundfile as sf; i=sf.info('/tmp/t.wav'); print('SARVAM_OK', round(i.frames/i.samplerate,2), 's')
+          " && cat ../state/tts.json 2>/dev/null
