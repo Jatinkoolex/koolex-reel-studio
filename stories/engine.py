@@ -431,6 +431,35 @@ def grade(img, mood):
     return np.clip(f * 255, 0, 255).astype(np.uint8)
 
 
+def free_spot(img):
+    """where the product can pop without covering a face: below faces, else above, else beside"""
+    im = cv2.imread(img)
+    if im is None:
+        return W / 2, 1000
+    h, w = im.shape[:2]
+    sc = H / h
+    fw = int(w * sc)
+    g = cv2.cvtColor(cv2.resize(im, (fw, H)), cv2.COLOR_BGR2GRAY)
+    det = cv2.CascadeClassifier(os.path.join(HERE, 'face.xml'))
+    faces = list(det.detectMultiScale(g, 1.1, 5, minSize=(120, 120)))
+    prof = cv2.CascadeClassifier(os.path.join(HERE, 'profile.xml'))
+    faces += list(prof.detectMultiScale(g, 1.1, 4, minSize=(110, 110)))
+    flip = cv2.flip(g, 1)
+    faces += [(fw - x - w_, y, w_, h_) for x, y, w_, h_ in prof.detectMultiScale(flip, 1.1, 4, minSize=(110, 110))]
+    off = (fw - W) / 2
+    faces = [(x - off, y, fw_, fh) for x, y, fw_, fh in faces]
+    if len(faces) == 0:
+        return W / 2, 1000
+    bot = max(y + fh for x, y, fw_, fh in faces)
+    top = min(y for x, y, fw_, fh in faces)
+    if bot + 290 <= 1180:
+        return W / 2, max(900, bot + 290)
+    if top - 290 >= 430:
+        return W / 2, top - 290
+    fx = np.mean([x + fw_ / 2 for x, y, fw_, fh in faces])
+    return (300 if fx > W / 2 else 780), 1150
+
+
 class Shot:
     """one scene still with a depth-driven camera move"""
 
@@ -541,6 +570,7 @@ def render(story, wd, scenes, vt, total, silent):
     hook = hook_sprite(story['scenes'][0].get('hook') or story['title'])
     rev = next((s for s in scenes if s.get('reveal')), None)
     prod = product_sprite(rev['reveal'], 540) if rev else None
+    spot = free_spot(os.path.join(wd, 'img', '%02d.png' % rev['i'])) if rev else (W / 2, 1000)
     note = note_sprite(rev['note'], rev.get('sign', '— Maa')) if rev and rev.get('note') else None
     ebg, l1, l2, l3 = end_card(story)
     eprod = product_sprite(story['end'].get('product', 'pink'), 640)
@@ -581,10 +611,10 @@ def render(story, wd, scenes, vt, total, silent):
                 a = min(1, max(0, (rev['end'] + XF / 2 - t) / (XF * .8)))
                 if pt > -.1:
                     sp = spring(pt / .9)
-                    cy = 1500 - 470 * sp + 10 * math.sin(t * 2.2)
-                    cx = W / 2
+                    cx, cy0 = spot
+                    cy = cy0 + 500 - 500 * sp + 10 * math.sin(t * 2.2)
                     glow = np.zeros((H // 4, W // 4, 3), np.uint8)
-                    cv2.circle(glow, (W // 8, int(cy / 4)), 80, (120, 200, 255), -1, cv2.LINE_AA)
+                    cv2.circle(glow, (int(cx / 4), int(cy / 4)), 80, (120, 200, 255), -1, cv2.LINE_AA)
                     glow = cv2.resize(cv2.GaussianBlur(glow, (0, 0), 28), (W, H))
                     cv2.addWeighted(frame, 1, glow, .55 * min(1, pt / .6) * a, 0, dst=frame)
                     nt = rev['vstart'] + (rev['vend'] - rev['vstart']) * rev.get('note_at', .5)
@@ -592,12 +622,12 @@ def render(story, wd, scenes, vt, total, silent):
                     if note is not None and t > nt:
                         m_ = ease((t - nt) / .6)
                         sc_ *= 1 - .38 * m_
-                        cy += 230 * m_
-                        cx -= 290 * m_
+                        cy += (1230 - cy0) * m_
+                        cx += ((280 if spot[0] >= W / 2 else 800) - cx) * m_
                     blend(frame, prod, cx, cy, min(1, pt / .35) * a, sc_)
                     if note is not None and t > nt:
                         q = ease_out((t - nt) / .55)
-                        blend(frame, note, W / 2 + 60, 960 + 140 * (1 - q), q * a, .9 + .08 * q)
+                        blend(frame, note, W / 2 + 40, min(1060, max(560, cy0)) + 140 * (1 - q), q * a, .9 + .08 * q)
         else:
             frame = None
         # ---- end card
