@@ -12,6 +12,10 @@ def main(path):
     name = s['name']
     work = os.path.join(ROOT, 'work', name)
     os.makedirs(work, exist_ok=True)
+    v = s.get('voice', {})
+    for k_, e_ in (('speaker', 'SARVAM_SPEAKER'), ('pace', 'SARVAM_PACE'), ('pitch', 'SARVAM_PITCH'), ('models', 'SARVAM_MODELS')):
+        if k_ in v:
+            os.environ[e_] = str(v[k_])
     import tts
     SR = 48000
     gap = float(s.get('gap', 0.28))
@@ -39,8 +43,13 @@ def main(path):
     sf.write(wav, voice, SR)
     json.dump(tab, open(os.path.join(work, 'timing_table.json'), 'w'), ensure_ascii=False, indent=0)
     print('timing', json.dumps(tab, ensure_ascii=False))
-    import premium
-    src, reel = premium.make(tab, wav, work, name, int(s.get('seed', abs(hash(name)) % 10000)), s.get('style', ''))
+    seed = int(s.get('seed', abs(hash(name)) % 10000))
+    if s.get('engine') == 'pop':
+        import pop
+        src, reel = pop.make(tab, wav, work, name, seed, s)
+    else:
+        import premium
+        src, reel = premium.make(tab, wav, work, name, seed, s.get('style', ''))
     os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
     dst = os.path.join(ROOT, 'out', name + '.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M',

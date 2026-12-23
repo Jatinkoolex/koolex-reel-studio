@@ -1,0 +1,525 @@
+{
+ "id": "C03",
+ "name": "C03-ViewsDukaan",
+ "engine": "pop",
+ "seed": 3303,
+ "music": [
+  "funk",
+  108
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "concept": "Views are just numbers until there's a shop behind them. Turn views into a dukaan.",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, एक सवाल।",
+   "cap": "Creators, ek sawaal."
+  },
+  {
+   "say": "रील पर लाखों व्यूज़ आए... पर अकाउंट में क्या आया?",
+   "cap": "Reel par lakhon views aaye… par account mein kya aaya?"
+  },
+  {
+   "say": "लाइक्स आए, कमेंट्स आए... पर कमाई? ज़ीरो।",
+   "cap": "Likes aaye, comments aaye… par kamaai? Zero."
+  },
+  {
+   "say": "क्योंकि व्यूज़ तब तक सिर्फ नंबर हैं, जब तक उनके पीछे एक दुकान न हो।",
+   "cap": "Kyunki views tab tak sirf numbers hain, jab tak unke peeche ek dukaan na ho."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स आपको देता है अपनी ऑनलाइन दुकान, आपके नाम से।",
+   "cap": "Koolex Creators aapko deta hai apni online dukaan, aapke naam se."
+  },
+  {
+   "say": "अब हर व्यू एक मौका है। हर सेल पर आपकी अर्निंग।",
+   "cap": "Ab har view ek mauka hai. Har sale par aapki earning."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और आपकी अर्निंग, दोनों का कंट्रोल आपके हाथ में।",
+   "cap": "Followers ka discount aur aapki earning, dono ka control aapke haath mein."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स संभालेगा।",
+   "cap": "Payment, shipping, support, sab Koolex sambhalega."
+  },
+  {
+   "say": "बस एक पब्लिक इंस्टाग्राम अकाउंट चाहिए, और ये इनवाइट ओनली है।",
+   "cap": "Bas ek public Instagram account chahiye, aur ye invite-only hai."
+  },
+  {
+   "say": "अपनी दुकान खोलनी है? कमेंट में स्टोर लिखो, हम आपको DM करेंगे।",
+   "cap": "Apni dukaan kholni hai? Comment mein STORE likho, hum aapko DM karenge."
+  },
+  {
+   "say": "व्यूज़ को कमाई में बदलो।",
+   "cap": "Views ko kamaai mein badlo."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "yellow",
+   "items": [
+    {
+     "k": "tag",
+     "text": "CREATORS, EK SAWAAL 👀",
+     "y": 290,
+     "size": 40,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "LAKHON VIEWS…",
+     "y": 390,
+     "size": 104,
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "par kamaai? 🤔",
+     "y": 520,
+     "size": 74,
+     "bg": "#ff5c93",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 700,
+     "h": 560,
+     "handle": "@your.page",
+     "at": -1
+    },
+    {
+     "k": "counter",
+     "y": 830,
+     "from": 0,
+     "to": 248000,
+     "suffix": " views",
+     "size": 92,
+     "at": "p2",
+     "dur": 1.6
+    },
+    {
+     "k": "stk",
+     "text": "▶ Reel #47",
+     "x": 230,
+     "y": 1080,
+     "size": 40,
+     "bg": "#ffd43b",
+     "rot": -5,
+     "at": "p2+0.4"
+    },
+    {
+     "k": "stk",
+     "text": "🔥 Trending",
+     "x": 600,
+     "y": 1110,
+     "size": 40,
+     "bg": "#9ff5d4",
+     "rot": 6,
+     "at": "p2+0.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "pink",
+   "items": [
+    {
+     "k": "notif",
+     "y": 330,
+     "e": "❤️",
+     "text": "2,140 likes",
+     "sub": "aapki reel par",
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 490,
+     "e": "💬",
+     "text": "318 comments",
+     "sub": "\"Kya baat hai!\"",
+     "at": 0.5
+    },
+    {
+     "k": "notif",
+     "y": 650,
+     "e": "📤",
+     "text": "1,02,000 shares",
+     "sub": "just now",
+     "at": 1.0
+    },
+    {
+     "k": "stamp",
+     "text": "KAMAAI?\\nZERO 😶",
+     "x": 540,
+     "y": 880,
+     "bg": "#111",
+     "rot": -8,
+     "at": "p1+1.9"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "purple",
+   "enter": "spin",
+   "items": [
+    {
+     "k": "title",
+     "text": "VIEWS = SIRF NUMBERS",
+     "y": 310,
+     "size": 86,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "jab tak dukaan na ho 🏪",
+     "y": 520,
+     "size": 58,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "emoji",
+     "e": "🏪",
+     "y": 760,
+     "size": 380,
+     "at": "p1+1.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "lime",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNI ONLINE DUKAAN",
+     "y": 290,
+     "size": 84,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 480,
+     "h": 760,
+     "handle": "koolex.in/riya",
+     "at": 0.1,
+     "html": "<div style='margin:30px auto 0;width:560px;text-align:center;font-weight:900;font-size:64px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;box-shadow:7px 7px 0 #111;padding:10px'>Riya's Store 🛍️</div>"
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 370,
+     "y": 760,
+     "w": 300,
+     "at": "p1+1.0"
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "x": 710,
+     "y": 760,
+     "w": 300,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "stk",
+     "text": "aapke naam se ✍️",
+     "x": 330,
+     "y": 1190,
+     "size": 44,
+     "bg": "#ffd43b",
+     "rot": -4,
+     "at": "p1+2.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "blue",
+   "enter": "drop",
+   "items": [
+    {
+     "k": "title",
+     "text": "HAR VIEW = EK MAUKA",
+     "y": 290,
+     "size": 80,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 480,
+     "e": "🛍️",
+     "text": "Riya's Store: new order!",
+     "sub": "now",
+     "at": 0.3
+    },
+    {
+     "k": "notif",
+     "y": 640,
+     "e": "🛍️",
+     "text": "Riya's Store: new order!",
+     "sub": "now",
+     "at": 0.8
+    },
+    {
+     "k": "notif",
+     "y": 800,
+     "e": "🛍️",
+     "text": "Riya's Store: new order!",
+     "sub": "now",
+     "at": 1.3
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning* 💸",
+     "y": 1010,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+2.0"
+    },
+    {
+     "k": "confetti",
+     "y": 1000,
+     "at": "p1+2.1"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "cream",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "CONTROL AAPKE HAATH 🎛️",
+     "y": 300,
+     "size": 78,
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 560,
+     "left": "🎁 Followers ka discount",
+     "right": "💰 Aapki earning",
+     "note": "Balance = _aapka call_ ✓",
+     "at": 0.1,
+     "move_at": 0.9
+    },
+    {
+     "k": "stamp",
+     "text": "YOU\\nDECIDE!",
+     "x": 800,
+     "y": 900,
+     "rot": 10,
+     "at": "p1+2.9"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "orange",
+   "items": [
+    {
+     "k": "title",
+     "text": "BORING KAAM? 😴",
+     "y": 300,
+     "size": 88,
+     "at": -1
+    },
+    {
+     "k": "checks",
+     "y": 480,
+     "title": "Koolex sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": "p1+0.1"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+0.7"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+1.3"
+      }
+     ],
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "Aap bas reels banao 🎬",
+     "y": 1110,
+     "size": 56,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 3,
+     "at": "p1+2.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "tag",
+     "text": "BAS ITNA CHAHIYE ✅",
+     "y": 300,
+     "size": 48,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram account",
+     "x": 170,
+     "y": 450,
+     "size": 46,
+     "bg": "#fff",
+     "rot": -3,
+     "at": 0.2
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY 💌",
+     "y": 640,
+     "size": 110,
+     "color": "#111",
+     "at": "p1+2.3"
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "x": 540,
+     "y": 840,
+     "w": 380,
+     "at": "p1+2.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "DUKAAN KHOLNI HAI? 🏪",
+     "y": 290,
+     "size": 80,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 480,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 720,
+     "gap": 140,
+     "list": [
+      "Comment mein *STORE* likho",
+      "Hum aapko *DM* karenge",
+      "Apni dukaan, apna naam ✨"
+     ],
+     "ats": [
+      "p1+1.2",
+      "p1+2.2",
+      "p1+3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "yellow",
+   "enter": "spin",
+   "items": [
+    {
+     "k": "title",
+     "text": "VIEWS ❌",
+     "y": 300,
+     "size": 120,
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "KAMAAI ✅",
+     "y": 450,
+     "size": 110,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "rot": -3,
+     "at": 0.4
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 540,
+     "y": 680,
+     "w": 460,
+     "at": 0.6
+    },
+    {
+     "k": "stk",
+     "text": "Comment STORE 👇",
+     "x": 300,
+     "y": 1200,
+     "size": 50,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -4,
+     "at": 1.2
+    }
+   ]
+  }
+ ],
+ "caption": "Lakhon views… par kamaai? 🤔\nAapki sabse viral reel pe kitne views the? Comment karo 👇\n\n#creators #contentcreator #instagramreels #creatorsofindia #koolex\nApni dukaan kholni hai? Comment mein STORE likho."
+}
