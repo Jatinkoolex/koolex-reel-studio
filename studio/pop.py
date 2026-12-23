@@ -46,7 +46,7 @@ class PopReel(premium.Reel):
     # ------------------------------------------------ scene shell
     def pscene(self, sid, a, b, inner, bg, enter):
         self.n += 1
-        self.h.append(f'<div id="{sid}" class="clip scene" data-start="{a:.3f}" data-duration="{b - a:.3f}" data-track-index="1" style="z-index:{10 * self.n}">'
+        self.h.append(f'<div id="{sid}" class="clip scene" data-start="{a:.3f}" data-duration="{min(self.total, b + .6) - a:.3f}" data-track-index="1" style="z-index:{10 * self.n}">'
                       f'<div class="pbg {bg}"></div><div class="cam" id="{sid}c">{inner}</div><div class="flash" id="{sid}f"></div></div>')
         if a > 0:
             if enter == 'slide':
@@ -180,7 +180,7 @@ class PopReel(premium.Reel):
                 c = R.choice(cols)
                 out += f'<div id="{iid}c{j}" style="position:absolute;left:530px;top:{it.get("y", 800)}px;width:22px;height:{R.choice([12, 22, 30])}px;background:{c};border:3px solid #111;opacity:0"></div>'
                 js.append(f'tl.fromTo("#{iid}c{j}",{{opacity:1,x:0,y:0,rotation:0}},{{x:{R.uniform(-520, 520):.0f},y:{R.uniform(-650, 450):.0f},rotation:{R.uniform(-540, 540):.0f},'
-                          f'opacity:0,duration:{R.uniform(1.1, 1.8):.2f},ease:"power3.out"}},{t(at)})')
+                          f'opacity:0,duration:{R.uniform(1.1, 1.8):.2f},ease:"power3.out",immediateRender:false}},{t(at)})')
             return out, js, [('chime', at, .6)]
         raise ValueError('unknown pop item: ' + k)
 
