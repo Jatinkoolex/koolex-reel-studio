@@ -1,0 +1,56 @@
+{
+ "id": "C10", "name": "C10-BusinessRecipe", "engine": "pop", "seed": 1010, "music": ["funk", 108], "end_hold": 2.6,
+ "voice": {"speaker": "kabir", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Cooking show: the recipe for a creator business. Ingredients, steps, and the dish is your own store.",
+ "lines": [
+  {"say": "आज की रेसिपी, क्रिएटर बिज़नेस।", "cap": "Aaj ki recipe: creator business."},
+  {"say": "सामग्री। एक पब्लिक इंस्टाग्राम अकाउंट।", "cap": "Saamagri: ek public Instagram account."},
+  {"say": "थोड़ा सा आपका कंटेंट, और ढेर सारा आपका अंदाज़।", "cap": "Thoda sa aapka content, aur dher saara aapka andaaz."},
+  {"say": "अब इसमें डालो, कूलेक्स क्रिएटर्स।", "cap": "Ab isme daalo Koolex Creators."},
+  {"say": "बनकर तैयार, आपका अपना ऑनलाइन स्टोर, आपके नाम से।", "cap": "Bankar taiyaar: aapka apna online store, aapke naam se."},
+  {"say": "स्वाद? हर सेल पर आपकी अर्निंग।", "cap": "Swaad? Har sale par aapki earning."},
+  {"say": "मसाला कितना? डिस्काउंट और अर्निंग, आप तय करो।", "cap": "Masala kitna? Discount aur earning, aap tay karo."},
+  {"say": "बर्तन धोने का झंझट नहीं। पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स।", "cap": "Bartan dhone ka jhanjhat nahi: payment, shipping, support, sab Koolex."},
+  {"say": "ये डिश इनवाइट ओनली है। चखनी है? स्टोर कमेंट करो।", "cap": "Ye dish invite-only hai. Chakhni hai? STORE comment karo."},
+  {"say": "हमारे शेफ, मतलब टीम, आपको DM करेंगे।", "cap": "Hamare chef, matlab team, aapko DM karenge."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "orange", "items": [
+   {"k": "tag", "text": "👨‍🍳 AAJ KI RECIPE", "y": 290, "size": 60, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "CREATOR BUSINESS", "y": 440, "size": 110, "at": -1},
+   {"k": "emoji", "e": "🍳", "y": 780, "size": 360, "at": -1}
+  ]},
+  {"lines": [1, 2], "bg": "cream", "enter": "slide", "items": [
+   {"k": "title", "text": "SAAMAGRI 📝", "y": 280, "size": 96, "at": -1},
+   {"k": "checks", "y": 450, "rows": [{"text": "📸 1 public Instagram", "at": "p1+0.6"}, {"text": "🎬 Thoda content", "at": "p2"}, {"text": "✨ Dher saara andaaz", "at": "p2+1.4"}], "at": 0.1},
+   {"k": "emoji", "e": "🧂", "x": 840, "y": 1040, "size": 200, "at": "p2+1.6"}
+  ]},
+  {"lines": [3], "bg": "yellow", "enter": "pop", "items": [
+   {"k": "title", "text": "+ KOOLEX CREATORS", "y": 300, "size": 96, "at": -1},
+   {"k": "emoji", "e": "🥣", "y": 620, "size": 420, "at": 0.2},
+   {"k": "stk", "text": "MIX! 🥄", "x": 680, "y": 620, "size": 64, "bg": "#ff5c93", "fg": "#fff", "rot": 10, "at": 0.8}
+  ]},
+  {"lines": [4], "bg": "lime", "enter": "zoom", "items": [
+   {"k": "title", "text": "BANKAR TAIYAAR! 🎉", "y": 280, "size": 90, "at": -1},
+   {"k": "board", "y": 440, "h": 700, "handle": "koolex.in/your-name", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff8a3d;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>", "at": 0.2},
+   {"k": "prod", "c": "grey", "x": 380, "y": 650, "w": 290, "at": 0.8},
+   {"k": "prod", "c": "blue", "x": 700, "y": 650, "w": 290, "at": 1.2},
+   {"k": "confetti", "y": 700, "at": 1.4}
+  ]},
+  {"lines": [5, 6], "bg": "pink", "enter": "slide", "items": [
+   {"k": "tag", "text": "SWAAD: Har sale = *Earning* 😋", "y": 290, "size": 56, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "slider", "y": 480, "left": "🎁 Discount", "right": "💰 Earning", "note": "Masala = _aapka call_ 🌶️", "at": "p2-0.2", "move_at": "p2+0.3"},
+   {"k": "emoji", "e": "🌶️", "x": 540, "y": 920, "size": 260, "at": "p2+1.4"}
+  ]},
+  {"lines": [7], "bg": "blue", "enter": "up", "items": [
+   {"k": "title", "text": "BARTAN? NAHI DHONE 😌", "y": 290, "size": 80, "color": "#fff", "at": -1},
+   {"k": "checks", "y": 500, "title": "Koolex karega:", "rows": [{"text": "💳 Payment", "at": "p1+1.6"}, {"text": "📦 Shipping", "at": "p1+2.1"}, {"text": "🎧 Support", "at": "p1+2.6"}], "at": 0.3}
+  ]},
+  {"lines": [8, 9], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "CHAKHNI HAI? 😋", "y": 290, "size": 90, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 480, "word": "STORE", "at": 0.8},
+   {"k": "steps", "y": 720, "gap": 140, "list": ["Dish = *invite-only* 💌", "Comment *STORE*", "Chef team ka *DM* 👨‍🍳"], "ats": [0.2, "p1+2.2", "p2"]}
+  ]}
+ ],
+ "caption": "Creator business ki recipe 👨‍🍳 Saamagri: 1 public Instagram + aapka andaaz.\nAapka secret ingredient kya hai? Comment karo 👇\n\n#creators #recipe #contentcreator #creatorsofindia #koolex\nChakhni hai? STORE comment karo."
+}

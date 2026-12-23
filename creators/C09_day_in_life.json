@@ -1,0 +1,65 @@
+{
+ "id": "C09", "name": "C09-DayInLife", "engine": "pop", "seed": 9909, "music": ["lofi", 84], "end_hold": 2.6,
+ "voice": {"speaker": "ishita", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "A day in the life of a creator with her own store, told by clock times from morning to night.",
+ "lines": [
+  {"say": "एक दिन, अपने स्टोर वाली क्रिएटर की ज़िंदगी में।", "cap": "Ek din, apne store wali creator ki zindagi mein."},
+  {"say": "सुबह दस बजे। एक नई रील पोस्ट की।", "cap": "Subah 10 baje: ek nayi reel post ki."},
+  {"say": "बारह बजे। उसके स्टोर पर पहले ऑर्डर्स आने लगे।", "cap": "12 baje: uske store par pehle orders aane lage."},
+  {"say": "दो बजे। पैकिंग और शिपिंग? कूलेक्स कर रहा है।", "cap": "2 baje: packing aur shipping? Koolex kar raha hai."},
+  {"say": "शाम पाँच बजे। एक कस्टमर का सवाल? कूलेक्स सपोर्ट ने जवाब दे दिया।", "cap": "Shaam 5 baje: ek customer ka sawaal? Koolex support ne jawaab de diya."},
+  {"say": "रात नौ बजे। दिन भर की सेल्स, और हर सेल पर उसकी अर्निंग।", "cap": "Raat 9 baje: din bhar ki sales, aur har sale par uski earning."},
+  {"say": "डिस्काउंट कितना देना है, ये भी उसी ने तय किया था।", "cap": "Discount kitna dena hai, ye bhi usi ne tay kiya tha."},
+  {"say": "ये है कूलेक्स क्रिएटर्स। आपका अपना ऑनलाइन स्टोर, आपके नाम से।", "cap": "Ye hai Koolex Creators: aapka apna online store, aapke naam se."},
+  {"say": "बस पब्लिक इंस्टाग्राम चाहिए, और ये इनवाइट ओनली है।", "cap": "Bas public Instagram chahiye, aur ye invite-only hai."},
+  {"say": "आपका ऐसा दिन कब शुरू होगा? कमेंट में स्टोर लिखो।", "cap": "Aapka aisa din kab shuru hoga? Comment mein STORE likho."},
+  {"say": "हम आपको DM करेंगे।", "cap": "Hum aapko DM karenge."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "cream", "items": [
+   {"k": "tag", "text": "☀️ A DAY IN THE LIFE", "y": 290, "size": 54, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "STORE WALI CREATOR", "y": 430, "size": 100, "at": -1},
+   {"k": "emoji", "e": "👩‍💻", "y": 760, "size": 360, "at": -1}
+  ]},
+  {"lines": [1], "bg": "yellow", "enter": "slide", "items": [
+   {"k": "title", "text": "10:00 AM", "y": 280, "size": 150, "at": -1},
+   {"k": "tag", "text": "Nayi reel post ✨", "y": 480, "size": 64, "bg": "#fff", "fg": "#111", "rot": -3, "at": 0.2},
+   {"k": "emoji", "e": "🎬", "y": 700, "size": 340, "at": 0.4}
+  ]},
+  {"lines": [2], "bg": "pink", "enter": "slide", "items": [
+   {"k": "title", "text": "12:00 PM", "y": 280, "size": 150, "at": -1},
+   {"k": "notif", "y": 500, "e": "🛍️", "text": "Isha's Store: new order!", "sub": "now", "at": 0.4},
+   {"k": "notif", "y": 660, "e": "🛍️", "text": "Isha's Store: new order!", "sub": "now", "at": 1.0},
+   {"k": "notif", "y": 820, "e": "🛍️", "text": "Isha's Store: new order!", "sub": "now", "at": 1.6}
+  ]},
+  {"lines": [3], "bg": "mint", "enter": "slide", "items": [
+   {"k": "title", "text": "2:00 PM", "y": 280, "size": 150, "at": -1},
+   {"k": "tag", "text": "Packing + shipping?", "y": 480, "size": 60, "bg": "#fff", "fg": "#111", "rot": 2, "at": 0.2},
+   {"k": "emoji", "e": "📦", "y": 660, "size": 300, "at": 0.4},
+   {"k": "stamp", "text": "KOOLEX\\nKA KAAM", "x": 790, "y": 900, "w": 300, "bg": "#111", "rot": 10, "at": "p1+1.8"}
+  ]},
+  {"lines": [4], "bg": "blue", "enter": "slide", "items": [
+   {"k": "title", "text": "5:00 PM", "y": 280, "size": 150, "color": "#fff", "at": -1},
+   {"k": "chat", "y": 480, "name": "Koolex Support", "sub": "Active now", "avatar": "🎧", "at": 0.2,
+    "msgs": [{"t": "Mera order kab aayega?", "at": 0.5}, {"t": "Kal tak pahunch jaayega! 😊", "me": true, "at": "p1+2.4"}]}
+  ]},
+  {"lines": [5, 6], "bg": "purple", "enter": "slide", "items": [
+   {"k": "title", "text": "9:00 PM", "y": 280, "size": 150, "color": "#fff", "at": -1},
+   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 480, "size": 62, "bg": "#fff", "fg": "#111", "rot": -3, "at": "p1+1.4"},
+   {"k": "slider", "y": 640, "left": "🎁 Discount", "right": "💰 Earning", "note": "Usne _khud_ tay kiya ✓", "at": "p2", "move_at": "p2+0.4"},
+   {"k": "emoji", "e": "🌙", "x": 860, "y": 1040, "size": 200, "at": "p2+1.4"}
+  ]},
+  {"lines": [7, 8], "bg": "lime", "enter": "zoom", "items": [
+   {"k": "title", "text": "KOOLEX CREATORS", "y": 280, "size": 92, "at": -1},
+   {"k": "board", "y": 430, "h": 620, "handle": "koolex.in/isha", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Isha's Store 🛍️</div>", "at": 0.2},
+   {"k": "prod", "c": "pink", "x": 540, "y": 630, "w": 330, "at": 0.8},
+   {"k": "stk", "text": "📸 Public Instagram · 💌 Invite-only", "x": 110, "y": 1120, "size": 40, "bg": "#fff", "rot": -2, "at": "p2"}
+  ]},
+  {"lines": [9, 10], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "AAPKA AISA DIN? ☀️", "y": 290, "size": 86, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 480, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 720, "gap": 140, "list": ["Comment mein *STORE*", "Hum *DM* karenge", "Kal se aapka din ☀️"], "ats": ["p1+1.4", "p2", "p2+0.9"]}
+  ]}
+ ],
+ "caption": "Ek din, store wali creator ki zindagi mein ☀️\nAapka din kaisa hota hai? Comment karo 👇\n\n#dayinmylife #creators #contentcreator #creatorsofindia #koolex\nAapka aisa din? Comment mein STORE likho."
+}

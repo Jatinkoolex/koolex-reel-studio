@@ -1,0 +1,71 @@
+{
+ "id": "C08", "name": "C08-FiveSigns", "engine": "pop", "seed": 8808, "music": ["chip", 140], "end_hold": 2.6,
+ "voice": {"speaker": "rohan", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Countdown: 5 signs you're ready for your own store. Fast, hype, numbers slamming in.",
+ "lines": [
+  {"say": "पाँच साइन्स, कि आप अपने स्टोर के लिए तैयार हो।", "cap": "5 signs ki aap apne store ke liye taiyaar ho."},
+  {"say": "नंबर पाँच। लोग आपकी रील्स सेव करते हैं।", "cap": "Number 5: log aapki reels save karte hain."},
+  {"say": "नंबर चार। कमेंट्स में पूछते हैं, ये कहाँ से लिया?", "cap": "Number 4: comments mein poochte hain, \"ye kahan se liya?\""},
+  {"say": "नंबर तीन। आपको अपनी ऑडियंस पर भरोसा है।", "cap": "Number 3: aapko apni audience par bharosa hai."},
+  {"say": "नंबर दो। आप ब्रांड्स का इंतज़ार करके थक गए हो।", "cap": "Number 2: aap brands ka intezaar karke thak gaye ho."},
+  {"say": "और नंबर एक। आपका पब्लिक इंस्टाग्राम अकाउंट है।", "cap": "Aur number 1: aapka public Instagram account hai."},
+  {"say": "तो कूलेक्स क्रिएटर्स आपके लिए है। आपका अपना ऑनलाइन स्टोर, आपके नाम से।", "cap": "Toh Koolex Creators aapke liye hai: aapka apna online store, aapke naam se."},
+  {"say": "हर सेल पर आपकी अर्निंग, और डिस्काउंट आप तय करो।", "cap": "Har sale par aapki earning, aur discount aap tay karo."},
+  {"say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स संभालेगा।", "cap": "Payment, shipping, support, sab Koolex sambhalega."},
+  {"say": "पाँचों साइन्स मैच हुए? इस रील पर स्टोर कमेंट करो।", "cap": "Paanchon signs match hue? Is reel par STORE comment karo."},
+  {"say": "ये इनवाइट ओनली है, हमारी टीम आपको DM करेगी।", "cap": "Ye invite-only hai, hamari team aapko DM karegi."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "dark", "items": [
+   {"k": "title", "text": "5 SIGNS", "y": 300, "size": 170, "color": "#ffd43b", "at": -1},
+   {"k": "tag", "text": "aap apne STORE ke liye ready ho 🚀", "y": 520, "size": 48, "bg": "#ff5c93", "rot": -3, "at": -1},
+   {"k": "emoji", "e": "🔥", "y": 760, "size": 340, "at": -1}
+  ]},
+  {"lines": [1], "bg": "yellow", "enter": "pop", "items": [
+   {"k": "title", "text": "#5", "y": 280, "size": 230, "at": -1},
+   {"k": "tag", "text": "Log reels SAVE karte hain", "y": 560, "size": 56, "bg": "#111", "fg": "#fff", "rot": -2, "at": 0.2},
+   {"k": "emoji", "e": "🔖", "y": 760, "size": 320, "at": 0.4}
+  ]},
+  {"lines": [2], "bg": "pink", "enter": "slide", "items": [
+   {"k": "title", "text": "#4", "y": 280, "size": 230, "at": -1},
+   {"k": "notif", "y": 580, "e": "💬", "text": "\"Ye kahan se liya?? 😍\"", "sub": "comment on your reel", "at": 0.2},
+   {"k": "notif", "y": 740, "e": "💬", "text": "\"Link do please 🙏\"", "sub": "comment on your reel", "at": 0.8},
+   {"k": "notif", "y": 900, "e": "💬", "text": "\"Mujhe bhi chahiye!\"", "sub": "comment on your reel", "at": 1.4}
+  ]},
+  {"lines": [3], "bg": "mint", "enter": "pop", "items": [
+   {"k": "title", "text": "#3", "y": 280, "size": 230, "at": -1},
+   {"k": "tag", "text": "Audience par bharosa 🤝", "y": 560, "size": 60, "bg": "#fff", "fg": "#111", "rot": 3, "at": 0.2},
+   {"k": "emoji", "e": "🫶", "y": 760, "size": 320, "at": 0.4}
+  ]},
+  {"lines": [4], "bg": "orange", "enter": "slide", "items": [
+   {"k": "title", "text": "#2", "y": 280, "size": 230, "at": -1},
+   {"k": "tag", "text": "Brands ka intezaar? Thak gaye 😮‍💨", "y": 560, "size": 50, "bg": "#111", "fg": "#fff", "rot": -3, "at": 0.2},
+   {"k": "emoji", "e": "⏳", "y": 760, "size": 320, "at": 0.4}
+  ]},
+  {"lines": [5], "bg": "blue", "enter": "pop", "items": [
+   {"k": "title", "text": "#1", "y": 280, "size": 230, "color": "#fff", "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account ✓", "x": 140, "y": 590, "size": 52, "bg": "#fff", "rot": -3, "at": 0.3},
+   {"k": "confetti", "y": 800, "at": 0.4},
+   {"k": "emoji", "e": "🏆", "y": 780, "size": 320, "at": 0.4}
+  ]},
+  {"lines": [6], "bg": "lime", "enter": "zoom", "items": [
+   {"k": "title", "text": "KOOLEX CREATORS", "y": 280, "size": 92, "at": -1},
+   {"k": "board", "y": 440, "h": 720, "handle": "koolex.in/your-name", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:56px;background:#111;color:#b6ec3a;border:6px solid #111;border-radius:22px;padding:10px'>Your Name's Store 🛍️</div>", "at": 0.2},
+   {"k": "prod", "c": "grey", "x": 380, "y": 650, "w": 290, "at": "p1+1.6"},
+   {"k": "prod", "c": "purple", "x": 700, "y": 650, "w": 290, "at": "p1+2.0"}
+  ]},
+  {"lines": [7, 8], "bg": "purple", "enter": "up", "items": [
+   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 290, "size": 64, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "slider", "y": 460, "left": "🎁 Discount", "right": "💰 Earning", "note": "Aap _tay_ karo ✓", "at": 0.3, "move_at": "p1+1.0"},
+   {"k": "stk", "text": "💳 Payment", "x": 140, "y": 900, "size": 52, "bg": "#fff", "rot": -5, "at": "p2"},
+   {"k": "stk", "text": "📦 Shipping", "x": 540, "y": 900, "size": 52, "bg": "#ffd43b", "rot": 4, "at": "p2+0.5"},
+   {"k": "stk", "text": "🎧 Support", "x": 330, "y": 1060, "size": 52, "bg": "#9ff5d4", "rot": -3, "at": "p2+1.0"}
+  ]},
+  {"lines": [9, 10], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "5/5 MATCH? ✅", "y": 290, "size": 96, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 480, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 720, "gap": 140, "list": ["Reel par *STORE* comment", "Invite-only 💌", "Team ka *DM* aayega"], "ats": ["p1+1.4", "p2", "p2+1.4"]}
+  ]}
+ ],
+ "caption": "5 signs aap apne store ke liye ready ho 🔥\nAapke kitne signs match hue? Comment karo 👇\n\n#creators #contentcreator #creatorsofindia #reelitfeelit #koolex\n5/5? Is reel par STORE comment karo."
+}
