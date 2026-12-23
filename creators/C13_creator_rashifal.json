@@ -1,0 +1,60 @@
+{
+ "id": "C13", "name": "C13-CreatorRashifal", "engine": "pop", "seed": 1313, "music": ["uke", 110], "end_hold": 2.6,
+ "voice": {"speaker": "simran", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Fun horoscope for creators: 'aapke sitare kehte hain...' each prediction reveals a part of the store offer.",
+ "lines": [
+  {"say": "आज का क्रिएटर राशिफल!", "cap": "Aaj ka creator rashifal!"},
+  {"say": "अगर आप ये रील देख रहे हो, तो आपके सितारे कुछ कह रहे हैं।", "cap": "Agar aap ye reel dekh rahe ho, toh aapke sitaare kuch keh rahe hain."},
+  {"say": "पहला योग। आपके नाम का एक ऑनलाइन स्टोर खुलने वाला है।", "cap": "Pehla yog: aapke naam ka ek online store khulne wala hai."},
+  {"say": "दूसरा योग। आपके फॉलोअर्स वहीं से शॉपिंग करेंगे, और हर सेल पर आपकी अर्निंग।", "cap": "Doosra yog: aapke followers wahin se shopping karenge, aur har sale par aapki earning."},
+  {"say": "तीसरा योग। डिस्काउंट और अर्निंग का फैसला, आपके हाथ में।", "cap": "Teesra yog: discount aur earning ka faisla, aapke haath mein."},
+  {"say": "शुभ समाचार। पेमेंट, शिपिंग और सपोर्ट की चिंता नहीं, कूलेक्स संभालेगा।", "cap": "Shubh samachaar: payment, shipping aur support ki chinta nahi, Koolex sambhalega."},
+  {"say": "उपाय। बस एक पब्लिक इंस्टाग्राम अकाउंट रखें।", "cap": "Upaay: bas ek public Instagram account rakhein."},
+  {"say": "ये योग सबके लिए नहीं, ये इनवाइट ओनली है।", "cap": "Ye yog sabke liye nahi: ye invite-only hai."},
+  {"say": "शुभ अक्षर? स्टोर। कमेंट में लिखिए, हमारी टीम DM करेगी।", "cap": "Shubh akshar? STORE. Comment mein likhiye, hamari team DM karegi."}
+ ],
+ "scenes": [
+  {"lines": [0, 1], "bg": "night", "items": [
+   {"k": "tag", "text": "🔮 CREATOR RASHIFAL", "y": 290, "size": 66, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "AAPKE SITAARE KUCH KEH RAHE HAIN", "y": 460, "size": 86, "color": "#fff", "at": -1},
+   {"k": "emoji", "e": "🔮", "y": 830, "size": 340, "at": -1},
+   {"k": "stk", "text": "✨", "x": 170, "y": 820, "size": 70, "bg": "#ffd43b", "rot": -10, "at": "p2"},
+   {"k": "stk", "text": "⭐", "x": 800, "y": 900, "size": 70, "bg": "#ff8cbc", "rot": 10, "at": "p2+0.4"}
+  ]},
+  {"lines": [2], "bg": "purple", "enter": "zoom", "items": [
+   {"k": "tag", "text": "🌟 PEHLA YOG", "y": 290, "size": 60, "bg": "#fff", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "board", "y": 450, "h": 700, "handle": "koolex.in/kavya", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#3b2a8a;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Kavya's Store 🛍️</div>", "at": 0.4},
+   {"k": "prod", "c": "blue", "x": 540, "y": 680, "w": 360, "at": "p1+1.6"}
+  ]},
+  {"lines": [3], "bg": "night", "enter": "slide", "items": [
+   {"k": "tag", "text": "🌙 DOOSRA YOG", "y": 290, "size": 60, "bg": "#ffd43b", "fg": "#111", "rot": 2, "at": -1},
+   {"k": "notif", "y": 460, "e": "🛍️", "text": "Kavya's Store: new order!", "sub": "shubh muhurat ✨", "at": 0.4},
+   {"k": "notif", "y": 620, "e": "🛍️", "text": "Kavya's Store: new order!", "sub": "shubh muhurat ✨", "at": 1.0},
+   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 840, "size": 62, "bg": "#fff", "fg": "#111", "rot": -3, "at": "p1+2.6"},
+   {"k": "confetti", "y": 840, "at": "p1+2.7"}
+  ]},
+  {"lines": [4], "bg": "pink", "enter": "pop", "items": [
+   {"k": "tag", "text": "⭐ TEESRA YOG", "y": 290, "size": 60, "bg": "#111", "fg": "#fff", "rot": -2, "at": -1},
+   {"k": "slider", "y": 460, "left": "🎁 Discount", "right": "💰 Earning", "note": "Faisla _aapka_ ✓", "at": 0.2, "move_at": 0.8},
+   {"k": "emoji", "e": "🖐️", "y": 880, "size": 280, "at": "p1+2.0"}
+  ]},
+  {"lines": [5], "bg": "gold", "enter": "slide", "items": [
+   {"k": "tag", "text": "🪔 SHUBH SAMACHAAR", "y": 290, "size": 58, "bg": "#fff", "fg": "#111", "rot": 2, "at": -1},
+   {"k": "checks", "y": 460, "title": "Chinta nahi:", "rows": [{"text": "💳 Payment", "at": "p1+0.8"}, {"text": "📦 Shipping", "at": "p1+1.3"}, {"text": "🎧 Support", "at": "p1+1.8"}], "at": 0.2},
+   {"k": "stamp", "text": "KOOLEX\\nSAMBHALE", "x": 800, "y": 1000, "w": 280, "bg": "#3b2a8a", "rot": 10, "at": "p1+2.8"}
+  ]},
+  {"lines": [6, 7], "bg": "mint", "enter": "up", "items": [
+   {"k": "tag", "text": "🧿 UPAAY", "y": 290, "size": 64, "bg": "#111", "fg": "#fff", "rot": -3, "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 460, "size": 50, "bg": "#fff", "rot": -2, "at": 0.3},
+   {"k": "title", "text": "INVITE ONLY 💌", "y": 680, "size": 110, "at": "p2"},
+   {"k": "emoji", "e": "🧿", "y": 880, "size": 260, "at": "p2+0.2"}
+  ]},
+  {"lines": [8], "bg": "night", "enter": "zoom", "items": [
+   {"k": "tag", "text": "🔠 SHUBH AKSHAR", "y": 290, "size": 62, "bg": "#ffd43b", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "title", "text": "S·T·O·R·E", "y": 460, "size": 150, "color": "#fff", "at": 0.3},
+   {"k": "comment", "y": 720, "word": "STORE", "at": "p1+1.4"},
+   {"k": "stk", "text": "Team ka DM aayega 💌", "x": 260, "y": 960, "size": 52, "bg": "#ff8cbc", "rot": -3, "at": "p1+2.6"}
+  ]}
+ ],
+ "caption": "Aaj ka creator rashifal 🔮 Aapke sitaare kehte hain…\nAapki raashi kya hai? Comment karo 👇\n\n#rashifal #creators #contentcreator #creatorsofindia #koolex\nShubh akshar: STORE. Comment mein likhiye."
+}

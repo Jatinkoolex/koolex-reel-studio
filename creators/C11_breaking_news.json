@@ -1,0 +1,58 @@
+{
+ "id": "C11", "name": "C11-BreakingNews", "engine": "pop", "seed": 1111, "music": ["cine", 80], "end_hold": 2.6,
+ "voice": {"speaker": "aditya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Breaking-news bulletin: creators are now store owners. News anchor energy, ticker, headlines.",
+ "lines": [
+  {"say": "ब्रेकिंग न्यूज़!", "cap": "Breaking news!"},
+  {"say": "इंस्टाग्राम क्रिएटर्स अब बन रहे हैं, अपने खुद के स्टोर के मालिक।", "cap": "Instagram creators ab ban rahe hain apne khud ke store ke maalik."},
+  {"say": "सूत्रों के मुताबिक, कूलेक्स क्रिएटर्स हर क्रिएटर को दे रहा है, उसके नाम का ऑनलाइन स्टोर।", "cap": "Sootron ke mutaabik, Koolex Creators har creator ko de raha hai uske naam ka online store."},
+  {"say": "फॉलोअर्स वहीं से खरीद रहे हैं, और हर सेल पर क्रिएटर की अर्निंग हो रही है।", "cap": "Followers wahin se khareed rahe hain, aur har sale par creator ki earning ho rahi hai."},
+  {"say": "बड़ा खुलासा। डिस्काउंट और अर्निंग का बैलेंस, क्रिएटर खुद तय कर रहे हैं।", "cap": "Bada khulaasa: discount aur earning ka balance, creators khud tay kar rahe hain."},
+  {"say": "पेमेंट, शिपिंग और सपोर्ट की ज़िम्मेदारी कूलेक्स ने ली है।", "cap": "Payment, shipping aur support ki zimmedaari Koolex ne li hai."},
+  {"say": "शर्त सिर्फ एक, पब्लिक इंस्टाग्राम अकाउंट। और ये इनवाइट ओनली है।", "cap": "Shart sirf ek: public Instagram account. Aur ye invite-only hai."},
+  {"say": "इस खबर का हिस्सा बनना है? स्टोर कमेंट कीजिए।", "cap": "Is khabar ka hissa banna hai? STORE comment kijiye."},
+  {"say": "हमारी टीम आपसे खुद संपर्क करेगी।", "cap": "Hamari team aapse khud sampark karegi."}
+ ],
+ "scenes": [
+  {"lines": [0, 1], "bg": "red", "items": [
+   {"k": "tag", "text": "🔴 BREAKING NEWS", "y": 290, "size": 76, "bg": "#fff", "fg": "#e63946", "rot": -2, "at": -1},
+   {"k": "title", "text": "CREATORS = STORE KE MAALIK", "y": 480, "size": 96, "color": "#fff", "at": -1},
+   {"k": "emoji", "e": "📺", "y": 790, "size": 340, "at": -1},
+   {"k": "ticker", "text": "CREATORS KA APNA STORE • KOOLEX CREATORS • HAR SALE PAR EARNING", "y": 1180, "rot": -2}
+  ]},
+  {"lines": [2], "bg": "cream", "enter": "slide", "items": [
+   {"k": "tag", "text": "📰 SOOTRON KE MUTAABIK", "y": 290, "size": 50, "bg": "#111", "fg": "#fff", "rot": 2, "at": -1},
+   {"k": "board", "y": 440, "h": 700, "handle": "koolex.in/priya", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#e63946;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Priya's Store 🛍️</div>", "at": 0.2},
+   {"k": "prod", "c": "pink", "x": 380, "y": 660, "w": 290, "at": "p1+2.2"},
+   {"k": "prod", "c": "grey", "x": 700, "y": 660, "w": 290, "at": "p1+2.6"}
+  ]},
+  {"lines": [3], "bg": "blue", "enter": "pop", "items": [
+   {"k": "tag", "text": "📈 LIVE UPDATE", "y": 290, "size": 56, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "notif", "y": 450, "e": "🛍️", "text": "Priya's Store: order received", "sub": "LIVE", "at": 0.2},
+   {"k": "notif", "y": 610, "e": "🛍️", "text": "Priya's Store: order received", "sub": "LIVE", "at": 0.8},
+   {"k": "notif", "y": 770, "e": "💸", "text": "Earning credited ✓", "sub": "LIVE", "at": "p1+2.4"},
+   {"k": "ticker", "text": "HAR SALE PAR EARNING • HAR SALE PAR EARNING", "y": 1120, "bg": "#fff", "rot": 2}
+  ]},
+  {"lines": [4], "bg": "purple", "enter": "zoom", "items": [
+   {"k": "stamp", "text": "BADA\\nKHULAASA", "x": 540, "y": 270, "w": 340, "bg": "#e63946", "rot": -6, "at": -1},
+   {"k": "slider", "y": 700, "left": "🎁 Discount", "right": "💰 Earning", "note": "Creator _khud_ tay kare ✓", "at": "p1+1.0", "move_at": "p1+1.5"}
+  ]},
+  {"lines": [5], "bg": "orange", "enter": "slide", "items": [
+   {"k": "tag", "text": "🎙️ OFFICIAL STATEMENT", "y": 290, "size": 54, "bg": "#fff", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "checks", "y": 460, "title": "Koolex ki zimmedaari:", "rows": [{"text": "💳 Payment", "at": 0.2}, {"text": "📦 Shipping", "at": 0.8}, {"text": "🎧 Support", "at": 1.4}], "at": -1}
+  ]},
+  {"lines": [6], "bg": "mint", "enter": "up", "items": [
+   {"k": "tag", "text": "⚠️ SHART SIRF EK", "y": 290, "size": 60, "bg": "#111", "fg": "#ffd43b", "rot": 2, "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 470, "size": 50, "bg": "#fff", "rot": -2, "at": 0.3},
+   {"k": "title", "text": "INVITE ONLY 💌", "y": 680, "size": 110, "at": "p1+2.0"},
+   {"k": "emoji", "e": "🎟️", "y": 880, "size": 280, "at": "p1+2.2"}
+  ]},
+  {"lines": [7, 8], "bg": "yellow", "enter": "pop", "items": [
+   {"k": "tag", "text": "📢 KHABAR KA HISSA BANO", "y": 290, "size": 54, "bg": "#e63946", "fg": "#fff", "rot": -3, "at": -1},
+   {"k": "comment", "y": 470, "word": "STORE", "at": 0.3},
+   {"k": "stamp", "text": "COMMENT\\nSTORE", "x": 540, "y": 720, "w": 380, "bg": "#111", "rot": 6, "at": "p1+1.6"},
+   {"k": "ticker", "text": "TEAM AAPSE KHUD SAMPARK KAREGI • INVITE-ONLY", "y": 1170, "bg": "#fff", "rot": -2}
+  ]}
+ ],
+ "caption": "🔴 BREAKING: Creators ab apne store ke maalik!\nIs khabar pe aapka reaction? Comment karo 👇\n\n#breakingnews #creators #contentcreator #creatorsofindia #koolex\nKhabar ka hissa bano: STORE comment kijiye."
+}

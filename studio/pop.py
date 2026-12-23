@@ -255,6 +255,10 @@ class PopReel(premium.Reel):
             if it.get('fall_at') is not None:
                 js.append(f'tl.to("#{iid}",{{y:900,rotation:25,opacity:0,duration:.6,ease:"power2.in"}},{t(self.when(it["fall_at"], lines, a))})')
             return html, js, [('pop', at, .5), ('scratch', sa, .45)]
+        if k == 'ticker':
+            txt = (' ' + esc(it['text']) + ' •') * 6
+            html = f'<div class="tick" style="top:{y}px;background:{it.get("bg", "#ffd43b")};transform:rotate({rot}deg)"><div id="{iid}">{txt}</div></div>'
+            return html, [f'tl.fromTo("#{iid}",{{x:0}},{{x:-1400,duration:{max(1, b - a):.2f},ease:"none"}},{t(a)})'], []
         raise ValueError('unknown pop item: ' + k)
 
     # ------------------------------------------------ build
