@@ -32,8 +32,8 @@
    "cap": "Followers ko kitna discount dena hai, aur aapki earning kitni, ye aap tay karoge."
   },
   {
-   "say": "पेमेंट, शिपिंग और सपोर्ट, सब कूलेक्स संभालेगा। आप बस कंटेंट बनाओ।",
-   "cap": "Payment, shipping aur support, sab Koolex sambhalega. Aap bas content banao."
+   "say": "पेमेंट, शिपिंग और सपोर्ट, सब कूलेक्स संभालेगा। आप बस रील्स बनाओ।",
+   "cap": "Payment, shipping aur support, sab Koolex sambhalega. Aap bas reels banao."
   },
   {
    "say": "बस एक पब्लिक इंस्टाग्राम अकाउंट चाहिए।",
@@ -48,5 +48,6 @@
    "cap": "Is reel par STORE comment kijiye, hamari team aapko DM karegi."
   }
  ],
- "caption": "Brand ke DM ka intezaar band karo 👀\nAapka content kis cheez ke baare mein hai? Comment mein batao.\n\n#creators #instagramcreator #contentcreator #influencerindia #koolex\nIs reel par STORE comment karo, hamari team aapko DM karegi."
+ "caption": "Brand ke DM ka intezaar band karo 👀\nAapka content kis cheez ke baare mein hai? Comment mein batao.\n\n#creators #instagramcreator #contentcreator #influencerindia #koolex\nIs reel par STORE comment karo, hamari team aapko DM karegi.",
+ "end_hold": 3.0
 }

@@ -32,7 +32,7 @@ def main(path):
         g = gap + (0.15 if l['cap'].rstrip().endswith(('?', '.')) else 0)
         out.append(np.zeros(int(SR * g), np.float32))
         t += g
-    out.append(np.zeros(int(SR * .4), np.float32))
+    out.append(np.zeros(int(SR * float(s.get('end_hold', .4))), np.float32))
     voice = np.concatenate(out)
     voice = voice / max(1e-6, np.abs(voice).max()) * 0.89
     wav = os.path.join(work, 'voice.wav')
