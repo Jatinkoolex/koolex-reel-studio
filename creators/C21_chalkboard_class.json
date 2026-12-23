@@ -71,7 +71,8 @@
      "text": "CREATOR ECONOMY 101",
      "y": 450,
      "size": 104,
-     "at": -1
+     "at": -1,
+     "color": "#fdfdf5"
     },
     {
      "k": "emoji",
@@ -94,7 +95,8 @@
      "text": "CHAPTER 1",
      "y": 290,
      "size": 110,
-     "at": -1
+     "at": -1,
+     "color": "#fdfdf5"
     },
     {
      "k": "strike",
@@ -125,7 +127,8 @@
      "text": "CHAPTER 2",
      "y": 290,
      "size": 110,
-     "at": -1
+     "at": -1,
+     "color": "#fdfdf5"
     },
     {
      "k": "tag",
@@ -202,7 +205,8 @@
      "text": "HOMEWORK? 😴",
      "y": 290,
      "size": 110,
-     "at": -1
+     "at": -1,
+     "color": "#fdfdf5"
     },
     {
      "k": "checks",
@@ -238,7 +242,8 @@
      "text": "ADMISSION",
      "y": 290,
      "size": 120,
-     "at": -1
+     "at": -1,
+     "color": "#fdfdf5"
     },
     {
      "k": "stk",
