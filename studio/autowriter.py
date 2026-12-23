@@ -1,0 +1,255 @@
+"""Automatic script writer for Koolex Creators (Version B) reels.
+Uses Google Gemini (free key, secret GEMINI_API_KEY) to write a brand-new Pop-engine script each time,
+then checks it against every brand rule and lays it out automatically.
+
+python studio/autowriter.py            -> writes creators/Cnn_<slug>.json, prints its path
+State (numbering + past concepts so nothing repeats): state/auto_reels.json
+"""
+import glob, json, os, random, re, sys, time, urllib.request, urllib.error
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import autolayout
+
+STATE = os.path.join(ROOT, 'state', 'auto_reels.json')
+MODELS = os.environ.get('GEMINI_MODELS', 'gemini-2.5-pro,gemini-2.5-flash,gemini-2.0-flash').split(',')
+VOICES = ['aditya', 'ishita', 'kabir', 'simran', 'priya', 'rohan']
+MUSIC = [['funk', 108], ['lofi', 84], ['synth', 100], ['uke', 110], ['cine', 80], ['chip', 140]]
+BGS = ['yellow', 'pink', 'purple', 'lime', 'blue', 'cream', 'orange', 'mint', 'dark', 'red', 'stage', 'gold', 'night', 'chalk', 'white']
+KINDS = {'title', 'tag', 'stk', 'emoji', 'board', 'prod', 'checks', 'slider', 'stamp', 'comment', 'steps', 'profile', 'notif',
+         'counter', 'confetti', 'quiz', 'chat', 'compare', 'strike', 'ticker', 'poll', 'letterbox', 'scratch'}
+PRODUCTS = ['pink', 'grey', 'purple', 'blue']
+
+RULES = """You write ONE Instagram Reel script (9:16, 25-40 seconds) for the Koolex Creators program (Version B), in the exact JSON format shown.
+
+THE OFFER (say all of it, in your own fresh words):
+- An Instagram creator gets their OWN online store with their name on it, selling Koolhug (a soft plush hug companion) to their followers.
+- The creator chooses the balance between their followers' discount and their own earnings.
+- They earn on every sale from their store.
+- Koolex handles payments, shipping and customer support. The creator only makes content.
+- Requirement: a public Instagram account. It is invite-only: the Koolex team reaches out personally.
+- CTA (last scene): comment the word STORE on the reel, then the team DMs them. Word the CTA differently every time, but the word STORE must appear in CAPITALS in the last line's cap, and the last scene must have a "comment" item with word "STORE".
+
+HARD RULES:
+- Never mention refunds or money back. Never show any rupee amount, ₹ sign, commission %, or guaranteed earnings.
+- Never say anything about follower counts being small/low (no "kam followers", "chhote creators", "follower count doesn't matter"). Never show real brands, apps or people.
+- No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
+- Hinglish. Each line: "say" = the spoken line in Devanagari Hindi (English words may be written in Devanagari) for the voice engine; "cap" = the same line in Roman Hinglish for subtitles (*word* = pink highlight in on-screen text only, never in cap).
+- 7 to 11 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.
+- The FIRST line is a scroll-stopping hook (a question, a bold claim, a relatable pain, a format setup).
+- Every reel must use a NEW creative concept/format that is NOT in the list of past concepts. Think like the No.1 viral reel editor: formats like games, parodies, POVs, mock news, quizzes, chats, countdowns, challenges, mock ads, rituals, comparisons, etc. Be fun and clever.
+
+SCENES (Pop visual style: bold solid colour backgrounds, black-outlined stickers):
+- 6 to 9 scenes. Each scene lists the line indexes it covers ("lines": [i, ...]); all lines must be covered exactly once, in order.
+- Each scene: "bg" one of %(bgs)s, optional "enter" one of pop|slide|zoom|up, and 2-5 "items".
+- Item kinds and their fields (do not invent others; y/x positions are set automatically, so leave them out):
+  title {text, size 80-150, color?}   tag {text, size 44-80, bg, fg, rot}   stk {text, size 40-70, bg, fg?, rot}
+  emoji {e (one emoji), size 200-340}  board {handle e.g. "koolex.in/riya", html: store label div, h 560-700}  prod {c: pink|grey|purple|blue}
+  notif {e, text, sub}  checks {title?, rows: [{text, at}]}  slider {left, right, note, move_at}  stamp {text with \\n, bg, rot, w 280-380}
+  comment {word: "STORE"}  steps {list: [3 short strings], ats: [3 times]}  chat {name, sub, avatar, msgs: [{t, me?, at}], seen_at?}
+  compare {left: {title, rows}, right: {title, rows}, right_at}  strike {text, strike_at}  quiz {q, opts: [2], opt_ats, answer, reveal_at}
+  poll {q, opts: [2], pcts: [a, b], vote_at}  counter {from, to, suffix, size}  confetti {}  ticker {text}  letterbox {}  scratch {prize, cover, scratch_at, h}
+- Times ("at", "move_at", "strike_at", ...): -1 = visible when the scene starts; a number = seconds after the scene's first line starts;
+  "p2" = when the scene's 2nd line starts; "p1+1.5" = 1.5 s after the 1st line starts. Make visuals land on the words they show.
+- The first scene's items should use "at": -1 so the cover frame already shows the hook.
+- Show the real product (a "prod" item) in at least one scene, usually inside a "board" store scene (board then prod items right after it).
+- Keep on-screen text short (2-6 words). On dark/stage/night/chalk/red/purple/blue backgrounds give titles "color": "#fff".
+Return ONLY the JSON object with keys: concept, hook, lines, scenes, caption.
+caption = Instagram caption in Roman Hinglish: hook line, one comment-bait question, 5 hashtags (always include #koolex), last line ends with the STORE CTA.
+"""
+
+
+def load_state():
+    try:
+        return json.load(open(STATE))
+    except Exception:
+        nums = [int(re.match(r'C(\d+)', os.path.basename(f)).group(1)) for f in glob.glob(os.path.join(ROOT, 'creators', 'C*.json'))]
+        return {'next': max(nums or [22]) + 1, 'concepts': [], 'done': []}
+
+
+def past_concepts(state):
+    out = list(state.get('concepts', []))
+    for f in sorted(glob.glob(os.path.join(ROOT, 'creators', 'C*.json'))):
+        try:
+            out.append(json.load(open(f)).get('concept', ''))
+        except Exception:
+            pass
+    return [c for c in out if c][-80:]
+
+
+def examples():
+    picks = ['C04_creator_quiz.json', 'C14_mummy_sawaal.json', 'C17_story_poll.json']
+    out = []
+    for p in picks:
+        try:
+            d = json.load(open(os.path.join(ROOT, 'creators', p)))
+            for sc in d['scenes']:
+                for it in sc['items']:
+                    for k in ('x', 'y'):
+                        it.pop(k, None)
+            out.append(json.dumps({k: d[k] for k in ('concept', 'lines', 'scenes', 'caption')}, ensure_ascii=False))
+        except Exception:
+            pass
+    return out
+
+
+def gemini(prompt, key):
+    last = None
+    for model in MODELS:
+        url = f'https://generativelanguage.googleapis.com/v1beta/models/{model.strip()}:generateContent?key={key}'
+        body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
+                'generationConfig': {'temperature': 1.0, 'responseMimeType': 'application/json', 'maxOutputTokens': 16000}}
+        for attempt in range(2):
+            try:
+                r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(body).encode(),
+                                                                  headers={'Content-Type': 'application/json'}), timeout=240)
+                d = json.loads(r.read())
+                txt = ''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'])
+                print('model', model, flush=True)
+                return txt
+            except urllib.error.HTTPError as e:
+                last = f'{model}: {e.code} {e.read()[:300]}'
+                print('gemini', last, flush=True)
+                if e.code in (429, 503):
+                    time.sleep(20)
+                    continue
+                break
+            except Exception as e:
+                last = f'{model}: {e}'
+                print('gemini', last, flush=True)
+                time.sleep(5)
+    raise RuntimeError('Gemini failed: ' + str(last))
+
+
+def check(d):
+    """return a list of problems (empty = ok)"""
+    bad = []
+    L = d.get('lines') or []
+    if not 6 <= len(L) <= 12:
+        bad.append('need 7-11 lines')
+    alltxt = ' '.join(l.get('say', '') + ' ' + l.get('cap', '') for l in L) + ' ' + json.dumps(d.get('scenes', []), ensure_ascii=False)
+    caps = ' '.join(l.get('cap', '') for l in L).lower()
+    if re.search(r'₹|rupe|rs\.? ?\d|\d+ ?%(?! *$)|refund|money back|paise wapas|पैसे वापस|रिफंड', alltxt, re.I) and not re.search(r'pcts', alltxt):
+        bad.append('no money amounts, %, refunds')
+    if re.search(r'kam followers|low follow|chhote creator|small creator|follower count|followers? (zaroori|matter)|कम फॉलोअर्स', alltxt, re.I):
+        bad.append('do not mention follower counts')
+    for need, pat in (('store', r'store|dukaan'), ('earning', r'earning|kamaai|kamai'), ('discount', r'discount'),
+                      ('payment/shipping/support', r'shipping'), ('public instagram', r'public'), ('invite-only', r'invite')):
+        if not re.search(pat, caps):
+            bad.append('must mention ' + need)
+    if not L or 'STORE' not in L[-1].get('cap', '') and 'STORE' not in (L[-2].get('cap', '') if len(L) > 1 else ''):
+        bad.append('last line must contain STORE in capitals')
+    for l in L:
+        if not l.get('say') or not l.get('cap'):
+            bad.append('every line needs say and cap')
+            break
+        if not re.search(r'[\u0900-\u097f]', l['say']):
+            bad.append('say must be Devanagari')
+            break
+    S = d.get('scenes') or []
+    cov = [i for sc in S for i in sc.get('lines', [])]
+    if cov != list(range(len(L))):
+        bad.append('scenes must cover lines 0..n-1 once, in order')
+    if not any(it.get('k') == 'comment' for it in (S[-1].get('items', []) if S else [])):
+        bad.append('last scene needs a comment item with word STORE')
+    if not any(it.get('k') == 'prod' for sc in S for it in sc.get('items', [])):
+        bad.append('show the real product (prod item) at least once')
+    return bad
+
+
+def clean(d):
+    """drop anything the engine can't draw, fill defaults"""
+    for sc in d['scenes']:
+        if sc.get('bg') not in BGS:
+            sc['bg'] = random.choice(BGS[:9])
+        if sc.get('enter') not in (None, 'pop', 'slide', 'zoom', 'up'):
+            sc.pop('enter')
+        items = []
+        for it in sc.get('items', []):
+            k = it.get('k')
+            if k not in KINDS:
+                continue
+            need = {'title': 'text', 'tag': 'text', 'stk': 'text', 'emoji': 'e', 'stamp': 'text', 'strike': 'text', 'notif': 'text',
+                    'quiz': 'q', 'poll': 'q', 'chat': 'msgs', 'compare': 'left', 'checks': 'rows', 'steps': 'list', 'counter': 'to',
+                    'scratch': 'prize', 'ticker': 'text'}.get(k)
+            if need and not it.get(need):
+                continue
+            if k == 'prod' and it.get('c') not in PRODUCTS:
+                it['c'] = random.choice(PRODUCTS)
+            if k == 'comment':
+                it['word'] = 'STORE'
+            if k == 'board' and not it.get('html'):
+                it['html'] = ("<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff5c93;"
+                              "color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>")
+            if k == 'poll' and len(it.get('pcts', [])) != len(it.get('opts', [])):
+                it['pcts'] = [88, 12][:len(it['opts'])]
+            if k == 'steps' and it.get('ats') and len(it['ats']) != len(it['list']):
+                it.pop('ats')
+            if k == 'quiz' and it.get('opt_ats') and len(it['opt_ats']) != len(it['opts']):
+                it.pop('opt_ats')
+            if k == 'counter':
+                try:
+                    it['to'] = int(it['to']); it['from'] = int(it.get('from', 0))
+                except Exception:
+                    continue
+            items.append(it)
+        sc['items'] = items
+    # first scene: everything visible on the cover frame
+    for it in d['scenes'][0]['items']:
+        if it['k'] in ('title', 'tag', 'emoji', 'stk'):
+            it['at'] = -1
+    return d
+
+
+def slug(s):
+    w = re.findall(r'[A-Za-z]+', s.title())
+    return ''.join(w[:3]) or 'Reel'
+
+
+def write(n=None):
+    key = os.environ.get('GEMINI_API_KEY')
+    if not key:
+        raise SystemExit('Add GEMINI_API_KEY in the repo secrets.')
+    st = load_state()
+    num = int(n or st['next'])
+    past = past_concepts(st)
+    ex = examples()
+    R = random.Random(num * 7919)
+    prompt = (RULES % {'bgs': '|'.join(BGS)} +
+              '\n\nPAST CONCEPTS (do something clearly different):\n- ' + '\n- '.join(past) +
+              '\n\nEXAMPLES of the exact JSON format (copy the format, NOT the ideas):\n' + '\n\n'.join(ex) +
+              f'\n\nNow write reel number C{num}. Make it at least as good as the examples, ideally better.')
+    fb = ''
+    for attempt in range(4):
+        txt = gemini(prompt + fb, key)
+        try:
+            d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
+        except Exception as e:
+            fb = f'\n\nYour last answer was not valid JSON ({e}). Return only the JSON object.'
+            continue
+        if isinstance(d, list):
+            d = d[0]
+        probs = check(d)
+        if probs:
+            print('rejected:', probs, flush=True)
+            fb = '\n\nYour last script broke these rules, fix them: ' + '; '.join(probs) + '\nPrevious script:\n' + json.dumps(d, ensure_ascii=False)[:6000]
+            continue
+        d = autolayout.layout(clean(d))
+        name = f'C{num}-' + slug(d.get('concept', 'reel'))
+        d.update({'id': f'C{num}', 'name': name, 'engine': 'pop', 'seed': num * 101, 'end_hold': 2.6,
+                  'music': MUSIC[num % len(MUSIC)],
+                  'voice': {'speaker': VOICES[num % len(VOICES)], 'pace': 1.2, 'pitch': 0, 'models': 'bulbul:v4-flash,bulbul:v4,bulbul:v3'}})
+        path = os.path.join(ROOT, 'creators', f'C{num}_{name.split("-", 1)[1].lower()}.json')
+        json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
+        st['next'] = num + 1
+        st.setdefault('concepts', []).append(d.get('concept', ''))
+        os.makedirs(os.path.dirname(STATE), exist_ok=True)
+        json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
+        print(path)
+        return path
+    raise SystemExit('could not get a valid script')
+
+
+if __name__ == '__main__':
+    write(sys.argv[1] if len(sys.argv) > 1 else None)

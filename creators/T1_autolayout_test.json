@@ -1,0 +1,304 @@
+{
+ "id": "T1",
+ "name": "T-AutoLayout",
+ "engine": "pop",
+ "seed": 1717,
+ "music": [
+  "lofi",
+  84
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "concept": "Instagram story polls: we asked creators. The poll results tell the story, then the answer is your own store.",
+ "lines": [
+  {
+   "say": "हमने क्रिएटर्स से एक पोल पूछा।",
+   "cap": "Humne creators se ek poll poocha."
+  },
+  {
+   "say": "क्या आपको हर महीने ब्रांड डील्स मिलती हैं?",
+   "cap": "Kya aapko har mahine brand deals milti hain?"
+  },
+  {
+   "say": "ज़्यादातर का जवाब था, नहीं।",
+   "cap": "Zyaadatar ka jawaab tha: nahi."
+  },
+  {
+   "say": "दूसरा सवाल। अगर आपके नाम का अपना स्टोर हो, तो?",
+   "cap": "Doosra sawaal: agar aapke naam ka apna store ho, toh?"
+  },
+  {
+   "say": "सबने कहा, हाँ, चाहिए!",
+   "cap": "Sabne kaha: haan, chahiye!"
+  },
+  {
+   "say": "तो लो। कूलेक्स क्रिएटर्स में आपका अपना ऑनलाइन स्टोर, और हर सेल पर आपकी अर्निंग।",
+   "cap": "Toh lo: Koolex Creators mein aapka apna online store, aur har sale par aapki earning."
+  },
+  {
+   "say": "डिस्काउंट आप तय करो, और पेमेंट, शिपिंग, सपोर्ट कूलेक्स संभालेगा।",
+   "cap": "Discount aap tay karo, aur payment, shipping, support Koolex sambhalega."
+  },
+  {
+   "say": "बस पब्लिक इंस्टाग्राम चाहिए, और ये इनवाइट ओनली है।",
+   "cap": "Bas public Instagram chahiye, aur ye invite-only hai."
+  },
+  {
+   "say": "आपका वोट? कमेंट में स्टोर लिखो, हम DM करेंगे।",
+   "cap": "Aapka vote? Comment mein STORE likho, hum DM karenge."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "bg": "pink",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📊 CREATOR POLL",
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 344
+    },
+    {
+     "k": "poll",
+     "q": "Har mahine brand deals milti hain?",
+     "opts": [
+      "Haan 🙋",
+      "Nahi 😶"
+     ],
+     "pcts": [
+      14,
+      86
+     ],
+     "at": -1,
+     "vote_at": "p2+0.6",
+     "y": 497
+    },
+    {
+     "k": "emoji",
+     "e": "😬",
+     "size": 260,
+     "at": "p3",
+     "y": 921,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📊 SAWAAL 2",
+     "size": 66,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 344
+    },
+    {
+     "k": "poll",
+     "q": "Apne naam ka store chahiye?",
+     "opts": [
+      "Haan, chahiye! 😍",
+      "Nahi"
+     ],
+     "pcts": [
+      97,
+      3
+     ],
+     "at": -1,
+     "vote_at": "p2-0.2",
+     "y": 497
+    },
+    {
+     "k": "confetti",
+     "at": "p2+0.8",
+     "y": 800
+    },
+    {
+     "k": "emoji",
+     "e": "🙌",
+     "size": 260,
+     "at": "p2+0.6",
+     "y": 921,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "TOH LO! 🎁",
+     "size": 120,
+     "at": -1,
+     "y": 322
+    },
+    {
+     "k": "board",
+     "h": 600,
+     "handle": "koolex.in/ishita",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#a35cff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Ishita's Store 🛍️</div>",
+     "at": 0.3,
+     "y": 482
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "w": 300,
+     "at": 1.0,
+     "x": 540,
+     "y": 632
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning* 💸",
+     "size": 58,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+3.4",
+     "y": 1116
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap _tay_ karo ✓",
+     "at": -1,
+     "move_at": 0.2,
+     "y": 362
+    },
+    {
+     "k": "checks",
+     "title": "Koolex sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": "p1+2.0"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+2.5"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+3.0"
+      }
+     ],
+     "at": "p1+1.8",
+     "y": 696
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram account",
+     "size": 50,
+     "bg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "x": 138,
+     "y": 430
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY 💌",
+     "size": 110,
+     "at": "p1+1.0",
+     "y": 561
+    },
+    {
+     "k": "emoji",
+     "e": "🎟️",
+     "size": 300,
+     "at": "p1+1.2",
+     "y": 710,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "orange",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "poll",
+     "q": "Aapka vote? 🗳️",
+     "opts": [
+      "STORE chahiye ✋",
+      "Baad mein"
+     ],
+     "pcts": [
+      99,
+      1
+     ],
+     "at": -1,
+     "vote_at": 0.6,
+     "y": 382
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": "p1+1.0",
+     "y": 806
+    },
+    {
+     "k": "stk",
+     "text": "Hum DM karenge 💌",
+     "size": 52,
+     "bg": "#fff",
+     "rot": -3,
+     "at": "p1+2.4",
+     "x": 273,
+     "y": 1005
+    }
+   ]
+  }
+ ],
+ "caption": "Humne creators se poll poocha 📊 Results dekho…\nAap kya vote karte? Comment karo 👇\n\n#poll #creators #contentcreator #creatorsofindia #koolex\nAapka vote? Comment mein STORE likho."
+}

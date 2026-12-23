@@ -1,0 +1,75 @@
+name: Auto reels to Drive
+# Writes a brand-new Version B reel with Gemini, renders it, and uploads it to the Drive buffer folder.
+on:
+  schedule:
+    - cron: '17 */3 * * *'        # every 3 hours = 8 reels a day
+  workflow_dispatch:
+    inputs:
+      count:
+        description: how many reels in this run
+        default: '1'
+permissions:
+  contents: write
+concurrency:
+  group: auto-reels
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stop after 100 reels or if keys are missing
+        id: gate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
+        run: |
+          n=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('next',23))" 2>/dev/null || echo 23)
+          until=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('until',122))" 2>/dev/null || echo 122)
+          if [ -z "$GEMINI_API_KEY" ] || [ -z "$DRIVE_UPLOAD_URL" ]; then echo "keys missing"; echo go=no >> $GITHUB_OUTPUT
+          elif [ "$n" -gt "$until" ]; then echo "target reached"; echo go=no >> $GITHUB_OUTPUT
+          else echo go=yes >> $GITHUB_OUTPUT; fi
+      - name: Install
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core > /dev/null
+          pip install -q numpy scipy soundfile pillow playwright imageio-ffmpeg opencv-python-headless
+          python -m playwright install --with-deps chromium > /dev/null
+          bash tools/get-assets.sh > /dev/null
+          npx --yes hyperframes@0.10.55 --version
+          git config --global user.name "koolex-bot"; git config --global user.email "bot@koolex.in"
+      - name: Make, upload, save
+        if: steps.gate.outputs.go == 'yes'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
+        run: |
+          count="${{ github.event.inputs.count }}"; count=${count:-1}
+          for i in $(seq 1 $count); do
+            rm -f /tmp/last_mp4
+            python studio/auto_run.py || { echo "skipped one"; continue; }
+            mp4=$(cat /tmp/last_mp4)
+            [ -f "$mp4" ] || continue
+            file=$(basename "$mp4")
+            # 1) ask the Drive uploader for an upload link, 2) send the video there
+            resp=$(curl -sL -H 'Content-Type: application/json' -d "{\"name\":\"$file\"}" "$DRIVE_UPLOAD_URL")
+            sess=$(echo "$resp" | python -c "import sys,json;print(json.load(sys.stdin).get('session',''))")
+            if [ -n "$sess" ]; then
+              curl -s -X PUT -H 'Content-Type: video/mp4' --data-binary "@$mp4" "$sess" | head -c 200; echo
+            else echo "drive said: $resp" | head -c 300; fi
+            # keep the script + numbering in the repo
+            git add creators state/auto_reels.json
+            git commit -qm "auto reel $file"
+            for k in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+            # backup copy on the media branch
+            rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && git init -q
+            git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+            git fetch -q --depth 1 o media && git checkout -q -b media FETCH_HEAD
+            mkdir -p creators && cp "$mp4" creators/
+            git add -A && git commit -qm "auto $file" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
+            cd $GITHUB_WORKSPACE
+          done
