@@ -1,64 +1,401 @@
 {
- "id": "C16", "name": "C16-ExpectationReality", "engine": "pop", "seed": 1616, "music": ["chip", 140], "end_hold": 2.6,
- "voice": {"speaker": "rohan", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "id": "C16",
+ "name": "C16-ExpectationReality",
+ "engine": "pop",
+ "seed": 1616,
+ "music": [
+  "chip",
+  140
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
  "concept": "Expectation vs Reality meme: creator life expectations crash, then the Koolex reality flips it.",
  "lines": [
-  {"say": "क्रिएटर लाइफ। एक्सपेक्टेशन वर्सेस रियलिटी।", "cap": "Creator life: expectation vs reality."},
-  {"say": "एक्सपेक्टेशन। रील वायरल, ब्रांड्स की लाइन।", "cap": "Expectation: reel viral, brands ki line."},
-  {"say": "रियलिटी। लाखों व्यूज़, और इनबॉक्स खाली।", "cap": "Reality: lakhon views, aur inbox khaali."},
-  {"say": "एक्सपेक्टेशन। अपना बिज़नेस, बहुत टेंशन।", "cap": "Expectation: apna business, bahut tension."},
-  {"say": "कूलेक्स रियलिटी। आपका ऑनलाइन स्टोर हम बनाते हैं, और पेमेंट, शिपिंग, सपोर्ट भी हम संभालते हैं।", "cap": "Koolex reality: aapka online store hum banate hain, aur payment, shipping, support bhi hum sambhalte hain."},
-  {"say": "आपके फॉलोअर्स खरीदते हैं, हर सेल पर आपकी अर्निंग, और डिस्काउंट आप तय करते हो।", "cap": "Aapke followers khareedte hain, har sale par aapki earning, aur discount aap tay karte ho."},
-  {"say": "ज़रूरत? बस पब्लिक इंस्टाग्राम। इनवाइट ओनली।", "cap": "Zaroorat? Bas public Instagram. Invite-only."},
-  {"say": "रियलिटी बदलनी है? स्टोर कमेंट करो, DM हम करेंगे।", "cap": "Reality badalni hai? STORE comment karo, DM hum karenge."}
+  {
+   "say": "क्रिएटर लाइफ। एक्सपेक्टेशन वर्सेस रियलिटी।",
+   "cap": "Creator life: expectation vs reality."
+  },
+  {
+   "say": "एक्सपेक्टेशन। रील वायरल, ब्रांड्स की लाइन।",
+   "cap": "Expectation: reel viral, brands ki line."
+  },
+  {
+   "say": "रियलिटी। लाखों व्यूज़, और इनबॉक्स खाली।",
+   "cap": "Reality: lakhon views, aur inbox khaali."
+  },
+  {
+   "say": "एक्सपेक्टेशन। अपना बिज़नेस, बहुत टेंशन।",
+   "cap": "Expectation: apna business, bahut tension."
+  },
+  {
+   "say": "कूलेक्स रियलिटी। आपका ऑनलाइन स्टोर हम बनाते हैं, और पेमेंट, शिपिंग, सपोर्ट भी हम संभालते हैं।",
+   "cap": "Koolex reality: aapka online store hum banate hain, aur payment, shipping, support bhi hum sambhalte hain."
+  },
+  {
+   "say": "आपके फॉलोअर्स खरीदते हैं, हर सेल पर आपकी अर्निंग, और डिस्काउंट आप तय करते हो।",
+   "cap": "Aapke followers khareedte hain, har sale par aapki earning, aur discount aap tay karte ho."
+  },
+  {
+   "say": "ज़रूरत? बस पब्लिक इंस्टाग्राम। इनवाइट ओनली।",
+   "cap": "Zaroorat? Bas public Instagram. Invite-only."
+  },
+  {
+   "say": "रियलिटी बदलनी है? स्टोर कमेंट करो, DM हम करेंगे।",
+   "cap": "Reality badalni hai? STORE comment karo, DM hum karenge."
+  }
  ],
  "scenes": [
-  {"lines": [0], "bg": "dark", "items": [
-   {"k": "tag", "text": "CREATOR LIFE 🎥", "y": 290, "size": 60, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
-   {"k": "title", "text": "EXPECTATION", "y": 460, "size": 120, "color": "#2ecc71", "at": -1},
-   {"k": "title", "text": "VS", "y": 620, "size": 90, "color": "#fff", "at": -1},
-   {"k": "title", "text": "REALITY", "y": 740, "size": 120, "color": "#ff5c93", "at": -1},
-   {"k": "emoji", "e": "🫠", "y": 950, "size": 260, "at": -1}
-  ]},
-  {"lines": [1], "bg": "lime", "enter": "pop", "items": [
-   {"k": "tag", "text": "EXPECTATION ✨", "y": 280, "size": 66, "bg": "#111", "fg": "#2ecc71", "rot": -3, "at": -1},
-   {"k": "notif", "y": 460, "e": "🏢", "text": "Brand A: collab? 😍", "sub": "now", "at": 0.3},
-   {"k": "notif", "y": 620, "e": "🏢", "text": "Brand B: collab? 😍", "sub": "now", "at": 0.6},
-   {"k": "notif", "y": 780, "e": "🏢", "text": "Brand C: collab? 😍", "sub": "now", "at": 0.9},
-   {"k": "emoji", "e": "🤩", "y": 960, "size": 260, "at": 1.2}
-  ]},
-  {"lines": [2], "bg": "red", "enter": "zoom", "items": [
-   {"k": "tag", "text": "REALITY 🫠", "y": 280, "size": 66, "bg": "#111", "fg": "#ff5c93", "rot": 3, "at": -1},
-   {"k": "counter", "y": 450, "from": 0, "to": 480000, "suffix": " views", "size": 96, "color": "#fff", "at": 0.2, "dur": 1.2},
-   {"k": "board", "y": 650, "h": 420, "handle": "Inbox (0)", "html": "<div style='text-align:center;font-size:150px;margin-top:40px'>🦗</div>", "at": "p1+1.4"}
-  ]},
-  {"lines": [3], "bg": "lime", "enter": "pop", "items": [
-   {"k": "tag", "text": "EXPECTATION ✨", "y": 280, "size": 66, "bg": "#111", "fg": "#2ecc71", "rot": -3, "at": -1},
-   {"k": "title", "text": "APNA BUSINESS = TENSION 😰", "y": 470, "size": 90, "at": 0.3},
-   {"k": "emoji", "e": "🤯", "y": 800, "size": 320, "at": 0.6}
-  ]},
-  {"lines": [4], "bg": "blue", "enter": "zoom", "items": [
-   {"k": "tag", "text": "KOOLEX REALITY 😎", "y": 280, "size": 62, "bg": "#ffd43b", "fg": "#111", "rot": 3, "at": -1},
-   {"k": "board", "y": 420, "h": 420, "handle": "koolex.in/rohan", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#2ecc71;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div><div style='text-align:center;font-size:120px;margin-top:20px'>🧸</div>", "at": 0.3},
-   {"k": "stk", "text": "💳 Payment", "x": 120, "y": 920, "size": 52, "bg": "#fff", "rot": -5, "at": "p1+2.6"},
-   {"k": "stk", "text": "📦 Shipping", "x": 520, "y": 920, "size": 52, "bg": "#ffd43b", "rot": 4, "at": "p1+3.1"},
-   {"k": "stk", "text": "🎧 Support", "x": 320, "y": 1080, "size": 52, "bg": "#9ff5d4", "rot": -3, "at": "p1+3.6"}
-  ]},
-  {"lines": [5], "bg": "purple", "enter": "slide", "items": [
-   {"k": "notif", "y": 290, "e": "🛍️", "text": "New order on your store!", "sub": "now", "at": -1},
-   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 470, "size": 64, "bg": "#fff", "fg": "#111", "rot": -3, "at": "p1+1.4"},
-   {"k": "slider", "y": 640, "left": "🎁 Discount", "right": "💰 Earning", "note": "Aap _tay_ karo ✓", "at": "p1+2.4", "move_at": "p1+2.8"}
-  ]},
-  {"lines": [6], "bg": "mint", "enter": "up", "items": [
-   {"k": "title", "text": "ZAROORAT?", "y": 300, "size": 120, "at": -1},
-   {"k": "stk", "text": "📸 Public Instagram", "x": 240, "y": 520, "size": 60, "bg": "#fff", "rot": -3, "at": 0.4},
-   {"k": "stk", "text": "💌 Invite-only", "x": 300, "y": 700, "size": 64, "bg": "#ff5c93", "fg": "#fff", "rot": 3, "at": "p1+1.4"}
-  ]},
-  {"lines": [7], "bg": "dark", "enter": "pop", "items": [
-   {"k": "title", "text": "REALITY BADLO 🔁", "y": 290, "size": 96, "color": "#fff", "at": -1},
-   {"k": "comment", "y": 490, "word": "STORE", "at": 0.3},
-   {"k": "steps", "y": 730, "gap": 140, "list": ["*STORE* comment karo", "*DM* hum karenge", "Nayi reality 😎"], "ats": ["p1+1.2", "p1+2.0", "p1+2.8"]}
-  ]}
+  {
+   "lines": [
+    0
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "tag",
+     "text": "CREATOR LIFE 🎥",
+     "y": 290,
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "EXPECTATION",
+     "y": 460,
+     "size": 120,
+     "color": "#2ecc71",
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "VS",
+     "y": 620,
+     "size": 90,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "REALITY",
+     "y": 740,
+     "size": 120,
+     "color": "#ff5c93",
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🫠",
+     "y": 950,
+     "size": 260,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "EXPECTATION ✨",
+     "y": 280,
+     "size": 66,
+     "bg": "#111",
+     "fg": "#2ecc71",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 460,
+     "e": "🏢",
+     "text": "Brand A: collab? 😍",
+     "sub": "now",
+     "at": 0.3
+    },
+    {
+     "k": "notif",
+     "y": 620,
+     "e": "🏢",
+     "text": "Brand B: collab? 😍",
+     "sub": "now",
+     "at": 0.6
+    },
+    {
+     "k": "notif",
+     "y": 780,
+     "e": "🏢",
+     "text": "Brand C: collab? 😍",
+     "sub": "now",
+     "at": 0.9
+    },
+    {
+     "k": "emoji",
+     "e": "🤩",
+     "y": 960,
+     "size": 260,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "red",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "REALITY 🫠",
+     "y": 280,
+     "size": 66,
+     "bg": "#111",
+     "fg": "#ff5c93",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "counter",
+     "y": 450,
+     "from": 0,
+     "to": 480000,
+     "suffix": " views",
+     "size": 96,
+     "color": "#fff",
+     "at": 0.2,
+     "dur": 1.2
+    },
+    {
+     "k": "board",
+     "y": 650,
+     "h": 420,
+     "handle": "Inbox (0)",
+     "html": "<div style='text-align:center;font-size:150px;margin-top:40px'>🦗</div>",
+     "at": "p1+1.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "EXPECTATION ✨",
+     "y": 280,
+     "size": 66,
+     "bg": "#111",
+     "fg": "#2ecc71",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "APNA BUSINESS = TENSION 😰",
+     "y": 470,
+     "size": 90,
+     "at": 0.3
+    },
+    {
+     "k": "emoji",
+     "e": "🤯",
+     "y": 800,
+     "size": 320,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "blue",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX REALITY 😎",
+     "y": 280,
+     "size": 62,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 420,
+     "h": 420,
+     "handle": "koolex.in/rohan",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#2ecc71;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>",
+     "at": 0.3
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "x": 540,
+     "y": 560,
+     "w": 250,
+     "at": 0.8
+    },
+    {
+     "k": "stk",
+     "text": "💳 Payment",
+     "x": 120,
+     "y": 920,
+     "size": 52,
+     "bg": "#fff",
+     "rot": -5,
+     "at": "p1+2.6"
+    },
+    {
+     "k": "stk",
+     "text": "📦 Shipping",
+     "x": 520,
+     "y": 920,
+     "size": 52,
+     "bg": "#ffd43b",
+     "rot": 4,
+     "at": "p1+3.1"
+    },
+    {
+     "k": "stk",
+     "text": "🎧 Support",
+     "x": 320,
+     "y": 1080,
+     "size": 52,
+     "bg": "#9ff5d4",
+     "rot": -3,
+     "at": "p1+3.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "purple",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "notif",
+     "y": 290,
+     "e": "🛍️",
+     "text": "New order on your store!",
+     "sub": "now",
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning* 💸",
+     "y": 470,
+     "size": 64,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "slider",
+     "y": 640,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap _tay_ karo ✓",
+     "at": "p1+2.4",
+     "move_at": "p1+2.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "ZAROORAT?",
+     "y": 300,
+     "size": 120,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram",
+     "x": 240,
+     "y": 520,
+     "size": 60,
+     "bg": "#fff",
+     "rot": -3,
+     "at": 0.4
+    },
+    {
+     "k": "stk",
+     "text": "💌 Invite-only",
+     "x": 300,
+     "y": 700,
+     "size": 64,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": 3,
+     "at": "p1+1.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "REALITY BADLO 🔁",
+     "y": 290,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 490,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "steps",
+     "y": 730,
+     "gap": 140,
+     "list": [
+      "*STORE* comment karo",
+      "*DM* hum karenge",
+      "Nayi reality 😎"
+     ],
+     "ats": [
+      "p1+1.2",
+      "p1+2.0",
+      "p1+2.8"
+     ]
+    }
+   ]
+  }
  ],
  "caption": "Creator life: expectation vs reality 🫠\nAapki reality kya hai? Comment karo 👇\n\n#expectationvsreality #creators #contentcreator #relatable #koolex\nReality badalni hai? STORE comment karo."
 }
