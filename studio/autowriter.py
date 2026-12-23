@@ -222,7 +222,7 @@ def write(n=None):
     past = past_concepts(st)
     ex = examples()
     R = random.Random(num * 7919)
-    prompt = (RULES % {'bgs': '|'.join(BGS)} +
+    prompt = (RULES.replace('%(bgs)s', '|'.join(BGS)) +
               '\n\nPAST CONCEPTS (do something clearly different):\n- ' + '\n- '.join(past) +
               '\n\nEXAMPLES of the exact JSON format (copy the format, NOT the ideas):\n' + '\n\n'.join(ex) +
               f'\n\nNow write reel number C{num}. Make it at least as good as the examples, ideally better.')
