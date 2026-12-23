@@ -14,7 +14,7 @@ class _NextKey(Exception):
 
 SPEAKER = os.environ.get('SARVAM_SPEAKER', 'aditya')
 PACE = float(os.environ.get('SARVAM_PACE', '1.3'))
-PITCH = float(os.environ.get('SARVAM_PITCH', '0.5'))          # "High" in the playground
+PITCH = float(os.environ.get('SARVAM_PITCH', '0'))            # Medium (Jatin's choice)
 RATE = int(os.environ.get('SARVAM_RATE', '48000'))
 MODELS = [m for m in os.environ.get('SARVAM_MODELS', 'bulbul:v4-flash,bulbul:v4,bulbul:v3,bulbul:v2').split(',') if m]
 STATE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'state', 'tts.json')
