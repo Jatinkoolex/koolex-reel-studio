@@ -1,0 +1,240 @@
+{
+ "id": "C22",
+ "name": "C22-QuietOne",
+ "engine": "pop",
+ "seed": 2222,
+ "music": [
+  "lofi",
+  76
+ ],
+ "end_hold": 3.0,
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.05,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "concept": "Calm and minimal: white space, few words, soft voice. A quiet, confident pitch that stands out in a loud feed.",
+ "lines": [
+  {
+   "say": "शश्श... एक मिनट, बस सुनो।",
+   "cap": "Shhh… ek minute, bas suno."
+  },
+  {
+   "say": "आप हर दिन कुछ नया बनाते हो।",
+   "cap": "Aap har din kuch naya banate ho."
+  },
+  {
+   "say": "लोग देखते हैं, पसंद करते हैं, सेव करते हैं।",
+   "cap": "Log dekhte hain, pasand karte hain, save karte hain."
+  },
+  {
+   "say": "क्या हो अगर वो वहीं से कुछ खरीद भी सकें? आपके अपने स्टोर से।",
+   "cap": "Kya ho agar wo wahin se kuch khareed bhi sakein? Aapke apne store se."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स। आपके नाम का ऑनलाइन स्टोर। हर सेल पर आपकी अर्निंग।",
+   "cap": "Koolex Creators. Aapke naam ka online store. Har sale par aapki earning."
+  },
+  {
+   "say": "बाकी सब, हम संभाल लेंगे।",
+   "cap": "Baaki sab, hum sambhaal lenge."
+  },
+  {
+   "say": "इनवाइट ओनली। बस पब्लिक इंस्टाग्राम।",
+   "cap": "Invite-only. Bas public Instagram."
+  },
+  {
+   "say": "अगर ये आपके लिए है, तो बस स्टोर लिखो।",
+   "cap": "Agar ye aapke liye hai, toh bas STORE likho."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "white",
+   "items": [
+    {
+     "k": "title",
+     "text": "SHHH… 🤫",
+     "y": 620,
+     "size": 150,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "emoji",
+     "e": "🎬",
+     "y": 420,
+     "size": 260,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "❤️ liked",
+     "x": 160,
+     "y": 820,
+     "size": 52,
+     "bg": "#fff",
+     "rot": -4,
+     "at": "p2"
+    },
+    {
+     "k": "stk",
+     "text": "🔖 saved",
+     "x": 430,
+     "y": 900,
+     "size": 52,
+     "bg": "#fff",
+     "rot": 3,
+     "at": "p2+0.6"
+    },
+    {
+     "k": "stk",
+     "text": "👀 watched",
+     "x": 640,
+     "y": 800,
+     "size": 52,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+1.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "…AND BOUGHT?",
+     "y": 330,
+     "size": 110,
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "x": 540,
+     "y": 560,
+     "w": 420,
+     "at": "p1+1.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "cream",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "board",
+     "y": 330,
+     "h": 700,
+     "handle": "koolex.in/you",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#fbfaf7;color:#111;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>",
+     "at": 0.3
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "x": 540,
+     "y": 540,
+     "w": 320,
+     "at": 1.0
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning*",
+     "y": 1100,
+     "size": 56,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 0,
+     "at": "p1+3.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAAKI SAB? HUM. 🤍",
+     "y": 600,
+     "size": 110,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "INVITE ONLY",
+     "y": 520,
+     "size": 120,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "📸 public Instagram",
+     "x": 280,
+     "y": 760,
+     "size": 52,
+     "bg": "#fff",
+     "rot": 0,
+     "at": "p1+1.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "comment",
+     "y": 560,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "title",
+     "text": "🤍",
+     "y": 860,
+     "size": 120,
+     "at": "p1+1.6"
+    }
+   ]
+  }
+ ],
+ "caption": "Shhh… ek minute, bas suno 🤫\nAapka content kis cheez ke baare mein hai? Comment karo 👇\n\n#minimal #creators #contentcreator #creatorsofindia #koolex\nAgar ye aapke liye hai, bas STORE likho."
+}

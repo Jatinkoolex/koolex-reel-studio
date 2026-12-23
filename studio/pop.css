@@ -97,3 +97,8 @@ img{display:block}
 .popt span{position:absolute;left:28px;top:0;line-height:86px;font-weight:900;font-size:40px}
 .popt b{position:absolute;right:28px;top:0;line-height:86px;font-weight:900;font-size:40px}
 .lbox{position:absolute;left:0;width:1080px;height:150px;background:#000}
+.chalk{background:radial-gradient(900px 900px at 50% 40%,#2f5d4a,#1c3a2e)}
+.chalk:after{opacity:.15}
+.chalk ~ .cam .ttl{color:#fdfdf5;text-shadow:4px 4px 0 rgba(0,0,0,.5)}
+.white{background:#fbfaf7}
+.white:after{opacity:.0}

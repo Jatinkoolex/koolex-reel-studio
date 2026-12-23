@@ -1,0 +1,342 @@
+{
+ "id": "C20",
+ "name": "C20-TruthOrDare",
+ "engine": "pop",
+ "seed": 2020,
+ "music": [
+  "funk",
+  108
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "concept": "Truth or Dare for creators: the truth hurts, the dare is to open your own store.",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ट्रुथ और डेयर?",
+   "cap": "Creators, truth or dare?"
+  },
+  {
+   "say": "ट्रुथ। आपकी कितनी रील्स ने ब्रांड्स को फायदा दिया, और आपको?",
+   "cap": "Truth: aapki kitni reels ne brands ko fayda diya, aur aapko?"
+  },
+  {
+   "say": "सच कड़वा है, है ना?",
+   "cap": "Sach kadwa hai, hai na?"
+  },
+  {
+   "say": "अब डेयर। अपना खुद का ऑनलाइन स्टोर खोलो, अपने नाम से।",
+   "cap": "Ab dare: apna khud ka online store kholo, apne naam se."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ, आपके फॉलोअर्स वहीं से खरीदेंगे, और हर सेल पर आपकी अर्निंग।",
+   "cap": "Koolex Creators ke saath, aapke followers wahin se khareedenge, aur har sale par aapki earning."
+  },
+  {
+   "say": "डिस्काउंट आपकी मर्ज़ी, और पेमेंट, शिपिंग, सपोर्ट कूलेक्स का।",
+   "cap": "Discount aapki marzi, aur payment, shipping, support Koolex ka."
+  },
+  {
+   "say": "शर्त सिर्फ पब्लिक इंस्टाग्राम। और ये इनवाइट ओनली है।",
+   "cap": "Shart sirf public Instagram. Aur ye invite-only hai."
+  },
+  {
+   "say": "डेयर एक्सेप्ट? कमेंट में स्टोर लिखो।",
+   "cap": "Dare accept? Comment mein STORE likho."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "purple",
+   "items": [
+    {
+     "k": "title",
+     "text": "TRUTH 😬",
+     "y": 300,
+     "size": 140,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "OR",
+     "y": 500,
+     "size": 80,
+     "color": "#ffd43b",
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "DARE 🔥",
+     "y": 620,
+     "size": 140,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🍾",
+     "y": 880,
+     "size": 300,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "blue",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "TRUTH 😬",
+     "y": 290,
+     "size": 80,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "compare",
+     "y": 460,
+     "left": {
+      "title": "Brand ko",
+      "rows": [
+       "Sales 📈",
+       "Followers 📈",
+       "Profit 💰"
+      ]
+     },
+     "right": {
+      "title": "Aapko",
+      "rows": [
+       "Thank you 🙏",
+       "…",
+       "…"
+      ]
+     },
+     "at": 0.6,
+     "right_at": "p1+2.4"
+    },
+    {
+     "k": "stamp",
+     "text": "SACH\\nKADWA",
+     "x": 540,
+     "y": 1000,
+     "w": 300,
+     "bg": "#111",
+     "rot": -8,
+     "at": "p2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "red",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "DARE 🔥",
+     "y": 290,
+     "size": 80,
+     "bg": "#111",
+     "fg": "#ffd43b",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 480,
+     "h": 620,
+     "handle": "koolex.in/arjun",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#e63946;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Arjun's Store 🛍️</div>",
+     "at": "p1+1.2"
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "x": 540,
+     "y": 680,
+     "w": 320,
+     "at": "p1+1.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "notif",
+     "y": 300,
+     "e": "🛍️",
+     "text": "Arjun's Store: new order!",
+     "sub": "now",
+     "at": 0.4
+    },
+    {
+     "k": "notif",
+     "y": 460,
+     "e": "🛍️",
+     "text": "Arjun's Store: new order!",
+     "sub": "now",
+     "at": 1.0
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning* 💸",
+     "y": 680,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+3.2"
+    },
+    {
+     "k": "confetti",
+     "y": 700,
+     "at": "p1+3.3"
+    },
+    {
+     "k": "emoji",
+     "e": "🤑",
+     "y": 880,
+     "size": 280,
+     "at": "p1+3.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "orange",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "slider",
+     "y": 290,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aapki _marzi_ ✓",
+     "at": -1,
+     "move_at": 0.2
+    },
+    {
+     "k": "stk",
+     "text": "💳 Payment",
+     "x": 120,
+     "y": 760,
+     "size": 54,
+     "bg": "#fff",
+     "rot": -5,
+     "at": "p1+1.8"
+    },
+    {
+     "k": "stk",
+     "text": "📦 Shipping",
+     "x": 520,
+     "y": 760,
+     "size": 54,
+     "bg": "#ffd43b",
+     "rot": 4,
+     "at": "p1+2.2"
+    },
+    {
+     "k": "stk",
+     "text": "🎧 Support",
+     "x": 320,
+     "y": 920,
+     "size": 54,
+     "bg": "#9ff5d4",
+     "rot": -3,
+     "at": "p1+2.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram",
+     "x": 240,
+     "y": 340,
+     "size": 60,
+     "bg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY 💌",
+     "y": 560,
+     "size": 110,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "emoji",
+     "e": "🎟️",
+     "y": 760,
+     "size": 300,
+     "at": "p1+1.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "DARE ACCEPT? 🔥",
+     "y": 290,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 500,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "stamp",
+     "text": "DARE\\nACCEPTED",
+     "x": 540,
+     "y": 760,
+     "w": 380,
+     "bg": "#e63946",
+     "rot": -6,
+     "at": "p1+1.6"
+    }
+   ]
+  }
+ ],
+ "caption": "Creators: truth or dare? 😬🔥\nAap kya choose karoge? Comment karo 👇\n\n#truthordare #creators #contentcreator #creatorsofindia #koolex\nDare accept? Comment mein STORE likho."
+}

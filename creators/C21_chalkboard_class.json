@@ -1,0 +1,317 @@
+{
+ "id": "C21",
+ "name": "C21-ChalkboardClass",
+ "engine": "pop",
+ "seed": 2121,
+ "music": [
+  "lofi",
+  84
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "concept": "Classroom chalkboard lesson: 'Creator economy 101' with the store model as the lesson.",
+ "lines": [
+  {
+   "say": "क्लास शुरू करते हैं। आज का टॉपिक, क्रिएटर इकॉनमी।",
+   "cap": "Class shuru karte hain. Aaj ka topic: creator economy."
+  },
+  {
+   "say": "चैप्टर एक। ज़्यादातर क्रिएटर्स ब्रांड्स पर निर्भर हैं।",
+   "cap": "Chapter 1: zyaadatar creators brands par nirbhar hain."
+  },
+  {
+   "say": "चैप्टर दो। समझदार क्रिएटर्स का अपना स्टोर होता है।",
+   "cap": "Chapter 2: samajhdaar creators ka apna store hota hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स आपको देता है, आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex Creators aapko deta hai aapke naam ka online store."
+  },
+  {
+   "say": "फॉलोअर्स खरीदते हैं, और हर सेल पर आपकी अर्निंग। डिस्काउंट आप तय करते हो।",
+   "cap": "Followers khareedte hain, aur har sale par aapki earning. Discount aap tay karte ho."
+  },
+  {
+   "say": "होमवर्क? पेमेंट, शिपिंग, सपोर्ट, वो कूलेक्स करेगा।",
+   "cap": "Homework? Payment, shipping, support: wo Koolex karega."
+  },
+  {
+   "say": "एडमिशन की शर्त, पब्लिक इंस्टाग्राम। सीट्स इनवाइट ओनली।",
+   "cap": "Admission ki shart: public Instagram. Seats invite-only."
+  },
+  {
+   "say": "अटेंडेंस लगाओ। कमेंट में स्टोर लिखो, हम DM करेंगे।",
+   "cap": "Attendance lagao: comment mein STORE likho, hum DM karenge."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "chalk",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📚 CLASS TIME",
+     "y": 290,
+     "size": 64,
+     "bg": "#fdfdf5",
+     "fg": "#1c3a2e",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "CREATOR ECONOMY 101",
+     "y": 450,
+     "size": 104,
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "👨‍🏫",
+     "y": 800,
+     "size": 340,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "bg": "chalk",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "CHAPTER 1",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "Brands par nirbhar 🙏",
+     "y": 520,
+     "at": 0.3,
+     "strike_at": "p1+2.4"
+    },
+    {
+     "k": "emoji",
+     "e": "📉",
+     "y": 760,
+     "size": 300,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "chalk",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "CHAPTER 2",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "Apna store = smart 🧠",
+     "y": 470,
+     "size": 60,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": 0.4
+    },
+    {
+     "k": "board",
+     "y": 620,
+     "h": 560,
+     "handle": "koolex.in/aarav",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#2f5d4a;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Aarav's Store 🛍️</div>",
+     "at": "p2"
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "x": 540,
+     "y": 800,
+     "w": 280,
+     "at": "p2+0.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "cream",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "FORMULA 📝",
+     "y": 290,
+     "size": 100,
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning*",
+     "y": 460,
+     "size": 64,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": 0.6
+    },
+    {
+     "k": "slider",
+     "y": 640,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap _tay_ karo ✓",
+     "at": "p1+2.2",
+     "move_at": "p1+2.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "chalk",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "HOMEWORK? 😴",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "checks",
+     "y": 500,
+     "title": "Koolex karega:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": "p1+0.8"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+1.3"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+1.8"
+      }
+     ],
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "chalk",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "ADMISSION",
+     "y": 290,
+     "size": 120,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram",
+     "x": 240,
+     "y": 500,
+     "size": 60,
+     "bg": "#fdfdf5",
+     "rot": -3,
+     "at": 0.4
+    },
+    {
+     "k": "stk",
+     "text": "💌 Seats invite-only",
+     "x": 220,
+     "y": 670,
+     "size": 60,
+     "bg": "#ffd43b",
+     "rot": 3,
+     "at": "p1+1.6"
+    },
+    {
+     "k": "emoji",
+     "e": "🎓",
+     "y": 880,
+     "size": 280,
+     "at": "p1+1.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "yellow",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "ATTENDANCE LAGAO ✋",
+     "y": 290,
+     "size": 88,
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 490,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "stk",
+     "text": "Present, sir! 🙋",
+     "x": 330,
+     "y": 740,
+     "size": 64,
+     "bg": "#fff",
+     "rot": -3,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "stk",
+     "text": "Hum DM karenge 💌",
+     "x": 300,
+     "y": 920,
+     "size": 56,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "rot": 3,
+     "at": "p1+2.2"
+    }
+   ]
+  }
+ ],
+ "caption": "Creator Economy 101 📚 Aaj ki class!\nAapka favourite subject kya tha? Comment karo 👇\n\n#creatoreconomy #creators #contentcreator #creatorsofindia #koolex\nAttendance lagao: comment mein STORE likho."
+}
