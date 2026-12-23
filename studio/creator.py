@@ -1,3 +1,4 @@
+import sys
 """Script (JSON) -> Sarvam voice line by line -> exact timing table -> premium reel.
 Usage: python studio/creator.py creators/C01_x.json"""
 import json, os, subprocess, sys
@@ -25,7 +26,19 @@ def main(path):
         raw = os.path.join(work, 'l%02d.wav' % i)
         if not os.path.exists(raw):
             tts.SPEAKER = l.get('speaker', os.environ.get('SARVAM_SPEAKER', tts.SPEAKER))
-            tts.speak(l['say'], raw)
+            try:
+                if os.environ.get('VOICE_ENGINE') == 'edge':
+                    raise RuntimeError('using free voice')
+                tts.speak(l['say'], raw)
+            except Exception as e:
+                # Sarvam out of credit: free Microsoft neural Hindi voice, same gender as the chosen Sarvam voice
+                print('voice fallback:', str(e)[:160], flush=True)
+                os.environ['VOICE_ENGINE'] = 'edge'
+                male = tts.SPEAKER in ('aditya', 'kabir', 'rohan', 'abhilash', 'karun', 'hitesh', 'anand', 'rahul', 'amit')
+                mp3 = raw[:-4] + '.mp3'
+                subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', 'hi-IN-MadhurNeural' if male else 'hi-IN-SwaraNeural',
+                                '--rate=+18%', '--text', l['say'], '--write-media', mp3], check=True)
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-ar', '48000', '-ac', '1', raw], check=True)
         clip = os.path.join(work, 'c%02d.wav' % i)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af',
                         'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
