@@ -1,0 +1,421 @@
+{
+ "concept": "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
+ "hook": "Creators, zara apni profile ki nabz check karo 🩺",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ज़रा अपनी प्रोफ़ाइल की नब्ज़ चेक करो।",
+   "cap": "Creators, zara apni profile ki *nabz* check karo."
+  },
+  {
+   "say": "हफ़्तों मेहनत करके रील बनाओ, और फिर इनबॉक्स में सिर्फ़ सन्नाटा?",
+   "cap": "Hafton mehnat karke reel banao, aur inbox mein sirf sannaata?"
+  },
+  {
+   "say": "डायग्नोसिस साफ़ है: आप दूसरों की दुकान चमका रहे हो।",
+   "cap": "Diagnosis saaf hai: aap doosron ki dukaan chamka rahe ho."
+  },
+  {
+   "say": "इसका पक्का इलाज है, कूलेक्स क्रिएटर्स।",
+   "cap": "Iska pakka ilaaj hai: *Koolex Creators*."
+  },
+  {
+   "say": "आपको मिलता है आपका अपना ऑनलाइन स्टोर, आपके खुद के नाम से।",
+   "cap": "Aapko milta hai aapka apna *online store*, aapke naam se."
+  },
+  {
+   "say": "जहाँ आप सेल करते हो कूलहग, एक सुपर सॉफ्ट प्लश हग कम्पैनियन।",
+   "cap": "Jahan aap sell karte ho *Koolhug*, ek super soft plush hug companion."
+  },
+  {
+   "say": "फ़ॉलोअर्स का डिस्काउंट और अपनी अर्निंग, दोनों का बैलेंस आप तय करते हो।",
+   "cap": "Followers ka discount aur apni earning, dono ka balance *aap* tay karte ho."
+  },
+  {
+   "say": "और आपके स्टोर से हुई हर सेल पर... आपकी कमाई।",
+   "cap": "Aur aapke store se hui har sale par… aapki *earning*."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट का सारा सिरदर्द कूलेक्स का।",
+   "cap": "Payment, shipping aur customer support ka sirdard *Koolex* ka."
+  },
+  {
+   "say": "आपको सिर्फ़ एक चीज़ करनी है... अपना बेस्ट कंटेंट बनाना।",
+   "cap": "Aapko sirf ek cheez karni hai: apna best content banana."
+  },
+  {
+   "say": "बस आपका इंस्टाग्राम अकाउंट पब्लिक होना चाहिए।",
+   "cap": "Bas aapka Instagram account *public* hona chahiye."
+  },
+  {
+   "say": "ये इनवाइट-ओनली है, हमारी टीम खुद आपसे कनेक्ट करेगी।",
+   "cap": "Ye invite-only hai, hamari team khud aapse connect karegi."
+  },
+  {
+   "say": "प्रिस्क्रिप्शन रेडी है, कमेंट में स्टोर लिखो और हम आपको DM करेंगे।",
+   "cap": "Prescription ready hai: comment mein *STORE* likho, hum aapko DM karenge."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "mint",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🩺 CREATOR CHECKUP",
+     "size": 64,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 458
+    },
+    {
+     "k": "title",
+     "text": "PROFILE KA HEALTH CHECK? 📉",
+     "size": 86,
+     "at": -1,
+     "y": 618
+    },
+    {
+     "k": "emoji",
+     "e": "🩺",
+     "size": 300,
+     "at": -1,
+     "y": 842,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "red",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "SYMPTOM ALERT! 🚨",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 666
+    },
+    {
+     "k": "notif",
+     "e": "💬",
+     "text": "Inbox: 0 new brand deals",
+     "sub": "just now",
+     "at": "p1+0.8",
+     "y": 804
+    },
+    {
+     "k": "stamp",
+     "text": "DIAGNOSIS:\nDOOSRON KI DUKAAN",
+     "bg": "#ffd43b",
+     "rot": 6,
+     "w": 350,
+     "at": "p2+0.8",
+     "x": 780,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "PAKKA ILAAJ 💊",
+     "size": 104,
+     "at": -1,
+     "y": 500
+    },
+    {
+     "k": "tag",
+     "text": "✨ KOOLEX CREATORS ✨",
+     "size": 68,
+     "bg": "#111",
+     "fg": "#ffd43b",
+     "rot": -3,
+     "at": 0.3,
+     "y": 653
+    },
+    {
+     "k": "emoji",
+     "e": "🪄",
+     "size": 280,
+     "at": 0.6,
+     "y": 819,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "chalk",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA APNA STORE 🛍️",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 310
+    },
+    {
+     "k": "board",
+     "handle": "koolex.in/tanvi",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff5c93;color:#fff;border:6px solid #fff;border-radius:22px;padding:10px'>Tanvi's Store 🎀</div>",
+     "h": 620,
+     "at": 0.2,
+     "y": 530
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 310,
+     "at": "p2+0.4",
+     "x": 540,
+     "y": 745
+    },
+    {
+     "k": "tag",
+     "text": "🧸 Koolhug Plush Companion",
+     "size": 50,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 2,
+     "at": "p2+1.4",
+     "y": 1194
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "stage",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "BALANCE AAPKA 🎛️",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 581
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap decide karo ✓",
+     "at": 0.1,
+     "move_at": 0.8,
+     "y": 719
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "HAR SALE = EARNING 💸",
+     "size": 86,
+     "at": -1,
+     "y": 471
+    },
+    {
+     "k": "confetti",
+     "at": 0.2,
+     "y": 800
+    },
+    {
+     "k": "notif",
+     "e": "📦",
+     "text": "Tanvi's Store: New Order!",
+     "sub": "Earning credited",
+     "at": 0.4,
+     "y": 695
+    },
+    {
+     "k": "emoji",
+     "e": "🥳",
+     "size": 260,
+     "at": 1.2,
+     "y": 869,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "SIRDARD? KOOLEX KA 📦",
+     "size": 82,
+     "color": "#fff",
+     "at": -1,
+     "y": 395
+    },
+    {
+     "k": "checks",
+     "title": "Koolex sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": "p1+0.4"
+      },
+      {
+       "text": "🚚 Shipping",
+       "at": "p1+1.0"
+      },
+      {
+       "text": "🎧 Customer Support",
+       "at": "p1+1.6"
+      }
+     ],
+     "at": 0.2,
+     "y": 611
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas content banao 🎬",
+     "size": 52,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p2+0.8",
+     "x": 168,
+     "y": 1105
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "purple",
+   "enter": "up",
+   "items": [
+    {
+     "k": "tag",
+     "text": "TICKET TO JOIN 🎟️",
+     "size": 62,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 434
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram Account",
+     "size": 50,
+     "bg": "#9ff5d4",
+     "fg": "#111",
+     "rot": 3,
+     "at": 0.3,
+     "x": 138,
+     "y": 591
+    },
+    {
+     "k": "title",
+     "text": "INVITE-ONLY 💌",
+     "size": 104,
+     "color": "#fff",
+     "at": "p2",
+     "y": 732
+    },
+    {
+     "k": "emoji",
+     "e": "✨",
+     "size": 280,
+     "at": "p2+0.4",
+     "y": 885,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "PRESCRIPTION READY 📋",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 375
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 595
+    },
+    {
+     "k": "steps",
+     "gap": 140,
+     "list": [
+      "Comment mein *STORE* likho",
+      "Hamari team ka DM aayega",
+      "Store live aapke naam se 🚀"
+     ],
+     "ats": [
+      0.6,
+      1.4,
+      2.2
+     ],
+     "y": 804
+    }
+   ]
+  }
+ ],
+ "caption": "Creators, zara apni profile ka health checkup karao 🩺\nDin raat mehnat ke baad brand deals ka wait karte ho ya apna store chahte ho? Comment karo 👇\n\n#creators #creatorsofindia #contentcreator #reelsindia #koolex\nPrescription ready hai: comment mein STORE likho.",
+ "id": "C23",
+ "name": "C23-DoctorSPrescription",
+ "engine": "pop",
+ "seed": 2323,
+ "end_hold": 2.6,
+ "music": [
+  "chip",
+  140
+ ],
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ }
+}
