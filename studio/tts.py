@@ -13,7 +13,7 @@ class _NextKey(Exception):
     pass
 
 SPEAKER = os.environ.get('SARVAM_SPEAKER', 'aditya')
-PACE = float(os.environ.get('SARVAM_PACE', '1.3'))
+PACE = float(os.environ.get('SARVAM_PACE', '1.2'))
 PITCH = float(os.environ.get('SARVAM_PITCH', '0'))            # Medium (Jatin's choice)
 RATE = int(os.environ.get('SARVAM_RATE', '48000'))
 MODELS = [m for m in os.environ.get('SARVAM_MODELS', 'bulbul:v4-flash,bulbul:v4,bulbul:v3,bulbul:v2').split(',') if m]

@@ -1,0 +1,23 @@
+{
+ "id": "C02",
+ "name": "C02-TheirOrders",
+ "concept": "Your reel, their orders. Creators make brands rich, then flip it: the orders come to YOUR store.",
+ "style": "funk",
+ "seed": 2202,
+ "end_hold": 3.2,
+ "lines": [
+  {"say": "आपकी एक रील से ब्रांड के पास कितने ऑर्डर्स आते हैं?", "cap": "Aapki ek reel se brand ke paas kitne orders aate hain?", "big": "Unke orders.", "lead": "Aapki reel…", "emoji": "📦"},
+  {"say": "और आपको क्या मिलता है? बस एक थैंक यू।", "cap": "Aur aapko kya milta hai? Bas ek \"thank you\"."},
+  {"say": "चलो, आज इसे उल्टा करते हैं।", "cap": "Chalo, aaj ise ulta karte hain."},
+  {"say": "कूलेक्स क्रिएटर्स में आपको मिलेगा अपना ऑनलाइन स्टोर, आपके नाम का।", "cap": "Koolex Creators mein aapko milega apna online store, aapke naam ka."},
+  {"say": "अब ऑर्डर्स आपके स्टोर पर आएँगे, और हर सेल पर आपकी अर्निंग।", "cap": "Ab orders aapke store par aayenge, aur har sale par aapki earning."},
+  {"say": "फॉलोअर्स का डिस्काउंट और आपकी अर्निंग का बैलेंस, आप खुद सेट करोगे।", "cap": "Followers ka discount aur aapki earning ka balance, aap khud set karoge."},
+  {"say": "पेमेंट, शिपिंग, सपोर्ट? वो हमारा काम है।", "cap": "Payment, shipping, support? Wo hamara kaam hai."},
+  {"say": "हम नंबर्स नहीं, आपकी क्रिएटिविटी देखते हैं।", "cap": "Hum numbers nahi, aapki creativity dekhte hain."},
+  {"say": "बस एक पब्लिक इंस्टाग्राम अकाउंट होना चाहिए।", "cap": "Bas ek public Instagram account hona chahiye."},
+  {"say": "तैयार हो? नीचे स्टोर लिखो, हम खुद आपको DM करके सब बताएँगे।", "cap": "Taiyaar ho? Neeche STORE likho, hum khud aapko DM karke sab batayenge.",
+   "cta_head": "Ready? Likho <b class=\"grad\">STORE</b>", "cta_emoji": "✍️",
+   "cta_steps": ["Neeche <b>STORE</b> likho", "Hum aapko <b>DM</b> karenge", "Apna <b>store</b> shuru!"]}
+ ],
+ "caption": "Aapki reel… kiske orders? 🤔\nAapki last reel kis cheez pe thi? Comment karo.\n\n#creators #contentcreator #instagramcreator #creatorsofindia #koolex\nApna store chahiye? Neeche STORE likho."
+}

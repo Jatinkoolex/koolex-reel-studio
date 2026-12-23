@@ -318,9 +318,11 @@ class Reel:
         self.s('chime', a + .3, .6)
 
     def sc_cta(self, sid, a, b, idx, last=False):
-        steps = [('Comment <b>STORE</b>', 0), ('Team aapko <b>DM</b> karegi', 1), ('Saari <b>details</b> milengi', 2)]
+        t0 = next((self.tab[i] for i in idx if self.tab[i].get('cta_steps') or self.tab[i].get('cta_head')), {})
+        steps = [(x, i) for i, x in enumerate(t0.get('cta_steps') or ['Comment <b>STORE</b>', 'Team aapko <b>DM</b> karegi', 'Saari <b>details</b> milengi'])]
+        head = t0.get('cta_head') or 'Comment <b class="grad">STORE</b>'
         sts = ''.join(f'<div class="step" id="{sid}s{i}"><em>{i + 1}</em><span>{s}</span></div>' for s, i in steps)
-        self.scene(sid, a, b, f'''<div class="h9" id="{sid}h">Comment <b class="grad">STORE</b> {self.img("👇", "inl")}</div>
+        self.scene(sid, a, b, f'''<div class="h9" id="{sid}h">{head} {self.img(t0.get('cta_emoji', "👇"), "inl")}</div>
             <div class="cbox" id="{sid}b"><div class="cava"></div><div class="cin"><span id="{sid}tx"></span><em>|</em></div><div class="post" id="{sid}p">Post</div><div class="ripple" id="{sid}rp"></div></div>
             <div class="steps">{sts}</div>''', bg='white')
         self.add(f'tl.fromTo("#{sid}b",{{opacity:0,y:60,scale:.9}},{{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.5)"}},{t(a + .1)})',
