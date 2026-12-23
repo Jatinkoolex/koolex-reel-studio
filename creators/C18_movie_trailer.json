@@ -1,60 +1,327 @@
 {
- "id": "C18", "name": "C18-MovieTrailer", "engine": "pop", "seed": 1818, "music": ["cine", 76], "end_hold": 2.8,
- "voice": {"speaker": "kabir", "pace": 1.1, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "id": "C18",
+ "name": "C18-MovieTrailer",
+ "engine": "pop",
+ "seed": 1818,
+ "music": [
+  "cine",
+  76
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "kabir",
+  "pace": 1.1,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
  "concept": "Movie trailer: 'In a world...' epic voice, black bars, title cards. The creator's store is the hero.",
  "lines": [
-  {"say": "एक ऐसी दुनिया में...", "cap": "Ek aisi duniya mein…"},
-  {"say": "जहाँ हर दिन लाखों रील्स बनती हैं...", "cap": "Jahan har din laakhon reels banti hain…"},
-  {"say": "एक क्रिएटर ने इंतज़ार करना छोड़ दिया।", "cap": "Ek creator ne intezaar karna chhod diya."},
-  {"say": "न ब्रांड का इंतज़ार। न किसी DM का।", "cap": "Na brand ka intezaar. Na kisi DM ka."},
-  {"say": "उसने खोला, अपना ऑनलाइन स्टोर। अपने नाम से।", "cap": "Usne khola apna online store. Apne naam se."},
-  {"say": "हर सेल पर उसकी अर्निंग। डिस्काउंट का फैसला, उसका।", "cap": "Har sale par uski earning. Discount ka faisla, uska."},
-  {"say": "और पेमेंट, शिपिंग, सपोर्ट? पर्दे के पीछे, कूलेक्स।", "cap": "Aur payment, shipping, support? Parde ke peeche: Koolex."},
-  {"say": "कूलेक्स क्रिएटर्स। इनवाइट ओनली। बस पब्लिक इंस्टाग्राम।", "cap": "Koolex Creators. Invite-only. Bas public Instagram."},
-  {"say": "अगला हीरो आप हो? स्टोर कमेंट कीजिए।", "cap": "Agla hero aap ho? STORE comment kijiye."}
+  {
+   "say": "एक ऐसी दुनिया में...",
+   "cap": "Ek aisi duniya mein…"
+  },
+  {
+   "say": "जहाँ हर दिन लाखों रील्स बनती हैं...",
+   "cap": "Jahan har din laakhon reels banti hain…"
+  },
+  {
+   "say": "एक क्रिएटर ने इंतज़ार करना छोड़ दिया।",
+   "cap": "Ek creator ne intezaar karna chhod diya."
+  },
+  {
+   "say": "न ब्रांड का इंतज़ार। न किसी DM का।",
+   "cap": "Na brand ka intezaar. Na kisi DM ka."
+  },
+  {
+   "say": "उसने खोला, अपना ऑनलाइन स्टोर। अपने नाम से।",
+   "cap": "Usne khola apna online store. Apne naam se."
+  },
+  {
+   "say": "हर सेल पर उसकी अर्निंग। डिस्काउंट का फैसला, उसका।",
+   "cap": "Har sale par uski earning. Discount ka faisla, uska."
+  },
+  {
+   "say": "और पेमेंट, शिपिंग, सपोर्ट? पर्दे के पीछे, कूलेक्स।",
+   "cap": "Aur payment, shipping, support? Parde ke peeche: Koolex."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स। इनवाइट ओनली। बस पब्लिक इंस्टाग्राम।",
+   "cap": "Koolex Creators. Invite-only. Bas public Instagram."
+  },
+  {
+   "say": "अगला हीरो आप हो? स्टोर कमेंट कीजिए।",
+   "cap": "Agla hero aap ho? STORE comment kijiye."
+  }
  ],
  "scenes": [
-  {"lines": [0, 1], "bg": "dark", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "EK AISI DUNIYA MEIN…", "y": 520, "size": 96, "color": "#fff", "at": -1},
-   {"k": "counter", "y": 760, "from": 1000, "to": 9999999, "suffix": " reels", "size": 92, "color": "#ffd43b", "at": "p2", "dur": 2.0}
-  ]},
-  {"lines": [2, 3], "bg": "dark", "enter": "zoom", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "EK CREATOR…", "y": 360, "size": 110, "color": "#fff", "at": -1},
-   {"k": "emoji", "e": "🧍‍♀️", "y": 560, "size": 320, "at": -1},
-   {"k": "strike", "text": "Brand ka intezaar ⏳", "y": 960, "at": "p2", "strike_at": "p2+0.7"},
-   {"k": "strike", "text": "DM ka intezaar 📩", "y": 1130, "at": "p2+1.0", "strike_at": "p2+1.7"}
-  ]},
-  {"lines": [4], "bg": "night", "enter": "zoom", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "APNA STORE.", "y": 320, "size": 130, "color": "#fff", "at": -1},
-   {"k": "board", "y": 520, "h": 640, "handle": "koolex.in/meera", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Meera's Store 🛍️</div>", "at": 0.4},
-   {"k": "prod", "c": "blue", "x": 540, "y": 720, "w": 330, "at": 1.2}
-  ]},
-  {"lines": [5], "bg": "dark", "enter": "zoom", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "HAR SALE. USKI EARNING.", "y": 330, "size": 96, "color": "#fff", "at": -1},
-   {"k": "slider", "y": 640, "left": "🎁 Discount", "right": "💰 Earning", "note": "Faisla _uska_ ✓", "at": "p1+1.6", "move_at": "p1+2.0"}
-  ]},
-  {"lines": [6], "bg": "dark", "enter": "zoom", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "PARDE KE PEECHE…", "y": 330, "size": 100, "color": "#fff", "at": -1},
-   {"k": "checks", "y": 560, "rows": [{"text": "💳 Payment", "at": 0.2}, {"text": "📦 Shipping", "at": 0.6}, {"text": "🎧 Support", "at": 1.0}], "at": -1},
-   {"k": "title", "text": "KOOLEX.", "y": 1050, "size": 130, "color": "#ffd43b", "at": "p1+2.6"}
-  ]},
-  {"lines": [7], "bg": "gold", "enter": "pop", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "KOOLEX CREATORS", "y": 340, "size": 110, "at": -1},
-   {"k": "tag", "text": "INVITE ONLY 💌", "y": 600, "size": 76, "bg": "#111", "fg": "#ffd43b", "rot": -2, "at": "p1+1.4"},
-   {"k": "stk", "text": "📸 Bas public Instagram", "x": 220, "y": 800, "size": 54, "bg": "#fff", "rot": 2, "at": "p1+2.2"}
-  ]},
-  {"lines": [8], "bg": "dark", "enter": "zoom", "items": [
-   {"k": "letterbox"},
-   {"k": "title", "text": "AGLA HERO AAP? 🎬", "y": 320, "size": 100, "color": "#fff", "at": -1},
-   {"k": "comment", "y": 560, "word": "STORE", "at": 0.6},
-   {"k": "tag", "text": "COMING SOON: Aapka store", "y": 840, "size": 56, "bg": "#ffd43b", "fg": "#111", "rot": -2, "at": "p1+1.8"}
-  ]}
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "EK AISI DUNIYA MEIN…",
+     "y": 520,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "counter",
+     "y": 760,
+     "from": 1000,
+     "to": 9999999,
+     "suffix": " reels",
+     "size": 92,
+     "color": "#ffd43b",
+     "at": "p2",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "EK CREATOR…",
+     "y": 360,
+     "size": 110,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🧍‍♀️",
+     "y": 560,
+     "size": 320,
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "Brand ka intezaar ⏳",
+     "y": 960,
+     "at": "p2",
+     "strike_at": "p2+0.7"
+    },
+    {
+     "k": "strike",
+     "text": "DM ka intezaar 📩",
+     "y": 1130,
+     "at": "p2+1.0",
+     "strike_at": "p2+1.7"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "night",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "APNA STORE.",
+     "y": 320,
+     "size": 130,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 520,
+     "h": 640,
+     "handle": "koolex.in/meera",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Meera's Store 🛍️</div>",
+     "at": 0.4
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "x": 540,
+     "y": 720,
+     "w": 330,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "HAR SALE. USKI EARNING.",
+     "y": 330,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 640,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Faisla _uska_ ✓",
+     "at": "p1+1.6",
+     "move_at": "p1+2.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "PARDE KE PEECHE…",
+     "y": 330,
+     "size": 100,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "checks",
+     "y": 560,
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": 0.2
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.6
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.0
+      }
+     ],
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "KOOLEX.",
+     "y": 1050,
+     "size": 130,
+     "color": "#ffd43b",
+     "at": "p1+2.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "KOOLEX CREATORS",
+     "y": 340,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "tag",
+     "text": "INVITE ONLY 💌",
+     "y": 600,
+     "size": 76,
+     "bg": "#111",
+     "fg": "#ffd43b",
+     "rot": -2,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "stk",
+     "text": "📸 Bas public Instagram",
+     "x": 220,
+     "y": 800,
+     "size": 54,
+     "bg": "#fff",
+     "rot": 2,
+     "at": "p1+2.2"
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 540,
+     "y": 930,
+     "w": 300,
+     "at": "p1+0.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "letterbox"
+    },
+    {
+     "k": "title",
+     "text": "AGLA HERO AAP? 🎬",
+     "y": 320,
+     "size": 100,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 560,
+     "word": "STORE",
+     "at": 0.6
+    },
+    {
+     "k": "tag",
+     "text": "COMING SOON: Aapka store",
+     "y": 840,
+     "size": 56,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": "p1+1.8"
+    }
+   ]
+  }
  ],
  "caption": "🎬 Ek aisi duniya mein… ek creator ne intezaar chhod diya.\nAapki life ki movie ka naam kya hoga? Comment karo 👇\n\n#trailer #creators #contentcreator #cinematic #koolex\nAgla hero aap ho? STORE comment kijiye."
 }
