@@ -1,0 +1,55 @@
+{
+ "id": "C19", "name": "C19-ThreeSteps", "engine": "pop", "seed": 1919, "music": ["uke", 110], "end_hold": 2.6,
+ "voice": {"speaker": "priya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Super simple tutorial: 3 steps to your own creator store. Clean, numbered, calm and clear.",
+ "lines": [
+  {"say": "तीन स्टेप्स में अपना ऑनलाइन स्टोर। चलिए।", "cap": "3 steps mein apna online store. Chaliye."},
+  {"say": "स्टेप वन। इस रील पर स्टोर कमेंट करो।", "cap": "Step 1: is reel par STORE comment karo."},
+  {"say": "स्टेप टू। हमारी टीम आपको DM करेगी, और आपका कंटेंट देखेगी।", "cap": "Step 2: hamari team aapko DM karegi, aur aapka content dekhegi."},
+  {"say": "स्टेप थ्री। आपका स्टोर, आपके नाम से, तैयार।", "cap": "Step 3: aapka store, aapke naam se, taiyaar."},
+  {"say": "इसके बाद? आपके फॉलोअर्स खरीदते हैं, और हर सेल पर आपकी अर्निंग।", "cap": "Iske baad? Aapke followers khareedte hain, aur har sale par aapki earning."},
+  {"say": "डिस्काउंट आप तय करो। पेमेंट, शिपिंग, सपोर्ट, कूलेक्स।", "cap": "Discount aap tay karo. Payment, shipping, support: Koolex."},
+  {"say": "बस एक पब्लिक इंस्टाग्राम अकाउंट चाहिए। और ये इनवाइट ओनली है।", "cap": "Bas ek public Instagram account chahiye. Aur ye invite-only hai."},
+  {"say": "तो स्टेप वन अभी करो। स्टोर कमेंट करो।", "cap": "Toh step 1 abhi karo: STORE comment karo."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "mint", "items": [
+   {"k": "tag", "text": "📝 TUTORIAL", "y": 290, "size": 66, "bg": "#111", "fg": "#fff", "rot": -3, "at": -1},
+   {"k": "title", "text": "3 STEPS = APNA STORE", "y": 450, "size": 104, "at": -1},
+   {"k": "emoji", "e": "🪜", "y": 800, "size": 340, "at": -1}
+  ]},
+  {"lines": [1], "bg": "cream", "enter": "slide", "items": [
+   {"k": "title", "text": "STEP 1", "y": 290, "size": 150, "at": -1},
+   {"k": "comment", "y": 560, "word": "STORE", "at": 0.2},
+   {"k": "emoji", "e": "💬", "y": 820, "size": 280, "at": 0.6}
+  ]},
+  {"lines": [2], "bg": "blue", "enter": "slide", "items": [
+   {"k": "title", "text": "STEP 2", "y": 290, "size": 150, "color": "#fff", "at": -1},
+   {"k": "chat", "y": 530, "name": "koolex.creators", "sub": "Active now", "avatar": "🧸", "at": 0.2,
+    "msgs": [{"t": "Hi! STORE comment ke liye thanks 💜", "at": 0.6}, {"t": "Aapka content dekh rahe hain 👀", "at": "p1+2.2"}]}
+  ]},
+  {"lines": [3], "bg": "lime", "enter": "slide", "items": [
+   {"k": "title", "text": "STEP 3", "y": 290, "size": 150, "at": -1},
+   {"k": "board", "y": 520, "h": 620, "handle": "koolex.in/your-name", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#4fe0b0;color:#111;border:6px solid #111;border-radius:22px;padding:10px'>Your Store ✅</div>", "at": 0.2},
+   {"k": "prod", "c": "pink", "x": 540, "y": 720, "w": 320, "at": 0.8}
+  ]},
+  {"lines": [4, 5], "bg": "purple", "enter": "zoom", "items": [
+   {"k": "notif", "y": 290, "e": "🛍️", "text": "New order! Har sale = *Earning*", "sub": "now", "at": -1},
+   {"k": "slider", "y": 470, "left": "🎁 Discount", "right": "💰 Earning", "note": "Aap _tay_ karo ✓", "at": "p2-0.2", "move_at": "p2+0.2"},
+   {"k": "stk", "text": "💳 Payment", "x": 120, "y": 930, "size": 52, "bg": "#fff", "rot": -5, "at": "p2+1.4"},
+   {"k": "stk", "text": "📦 Shipping", "x": 520, "y": 930, "size": 52, "bg": "#ffd43b", "rot": 4, "at": "p2+1.8"},
+   {"k": "stk", "text": "🎧 Support", "x": 320, "y": 1090, "size": 52, "bg": "#9ff5d4", "rot": -3, "at": "p2+2.2"}
+  ]},
+  {"lines": [6], "bg": "orange", "enter": "up", "items": [
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 340, "size": 50, "bg": "#fff", "rot": -2, "at": -1},
+   {"k": "title", "text": "INVITE ONLY 💌", "y": 560, "size": 110, "at": "p1+2.0"},
+   {"k": "emoji", "e": "✉️", "y": 760, "size": 300, "at": "p1+2.2"}
+  ]},
+  {"lines": [7], "bg": "pink", "enter": "pop", "items": [
+   {"k": "title", "text": "STEP 1 ABHI! 👇", "y": 290, "size": 110, "at": -1},
+   {"k": "comment", "y": 520, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 760, "gap": 140, "list": ["*STORE* comment ✓", "Team ka *DM*", "Your store ✅"], "ats": ["p1+1.0", "p1+1.6", "p1+2.2"]}
+  ]}
+ ],
+ "caption": "3 steps mein apna online store 🪜 Bas itna hi!\nKaunsa step sabse easy laga? Comment karo 👇\n\n#tutorial #creators #contentcreator #creatorsofindia #koolex\nStep 1 abhi: STORE comment karo."
+}

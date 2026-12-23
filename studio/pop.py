@@ -268,6 +268,19 @@ class PopReel(premium.Reel):
             js = [f'tl.fromTo("#{iid}",{{opacity:0,scale:.5,rotation:{rot - 10}}},{{opacity:1,scale:1,rotation:{rot},duration:.45,ease:"back.out(1.8)"}},{t(at)})',
                   f'tl.fromTo("#{iid}c",{{clipPath:"inset(0% 0% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 100%)",duration:.9,ease:"power2.inOut"}},{t(sa)})']
             return html, js, [('swish', sa, .7), ('chime', sa + .8, .7)]
+        if k == 'poll':
+            va = self.when(it.get('vote_at', 'p1+1.2'), lines, a)
+            opts = ''.join(f'<div class="popt"><div class="fill" id="{iid}f{j}"></div><span>{mark(o)}</span><b id="{iid}p{j}">0%</b></div>'
+                           for j, o in enumerate(it['opts']))
+            html = f'<div class="poll" id="{iid}" style="top:{y}px;transform:rotate({rot}deg)"><h4>{mark(it["q"])}</h4>{opts}</div>'
+            js = [f'tl.fromTo("#{iid}",{{opacity:0,scale:.4,rotation:{rot - 12}}},{{opacity:1,scale:1,rotation:{rot},duration:.4,ease:"back.out(2)"}},{t(at)})']
+            for j, pc in enumerate(it['pcts']):
+                js += [f'tl.fromTo("#{iid}f{j}",{{width:"0%"}},{{width:"{pc}%",duration:1.0,ease:"power2.out"}},{t(va)})',
+                       f'tl.fromTo("#{iid}p{j}",{{innerText:0}},{{innerText:{pc},snap:"innerText",duration:1.0,ease:"power2.out"}},{t(va)})']
+                js.append(f'tl.set("#{iid}p{j}",{{textContent:"{pc}%"}},{t(va + 1.01)})')
+            return html, js, [('pop', at, .5), ('rise', va, .5), ('ding', va + 1.0, .5)]
+        if k == 'letterbox':
+            return (f'<div class="lbox" style="top:0"></div><div class="lbox" style="top:1770px"></div>', [], [])
         raise ValueError('unknown pop item: ' + k)
 
     # ------------------------------------------------ build
