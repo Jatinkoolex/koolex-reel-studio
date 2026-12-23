@@ -1,0 +1,24 @@
+name: Send to Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: path on the media branch, e.g. creators/C01-BrandDM.mp4
+        required: true
+      caption:
+        default: ''
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: media, path: media}
+      - uses: actions/checkout@v4
+        with: {path: main}
+      - env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          CAP: ${{ github.event.inputs.caption }}
+        run: |
+          chat=$(python -c "import json;print(json.load(open('main/state/bot.json'))['owner'])")
+          f="media/${{ github.event.inputs.file }}"
+          curl -s -F chat_id=$chat -F supports_streaming=true -F "video=@$f" --form-string "caption=$CAP" "https://api.telegram.org/bot$TG_TOKEN/sendVideo" | head -c 120; echo
