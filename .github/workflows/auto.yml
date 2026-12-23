@@ -55,12 +55,7 @@ jobs:
             mp4=$(cat /tmp/last_mp4)
             [ -f "$mp4" ] || continue
             file=$(basename "$mp4")
-            # 1) ask the Drive uploader for an upload link, 2) send the video there
-            resp=$(curl -sL -H 'Content-Type: application/json' -d "{\"name\":\"$file\"}" "$DRIVE_UPLOAD_URL")
-            sess=$(echo "$resp" | python -c "import sys,json;print(json.load(sys.stdin).get('session',''))")
-            if [ -n "$sess" ]; then
-              curl -s -X PUT -H 'Content-Type: video/mp4' --data-binary "@$mp4" "$sess" | head -c 200; echo
-            else echo "drive said: $resp" | head -c 300; fi
+            python studio/drive_upload.py "$mp4" || echo "DRIVE UPLOAD FAILED"
             # keep the script + numbering in the repo
             git add creators state/auto_reels.json
             git commit -qm "auto reel $file"

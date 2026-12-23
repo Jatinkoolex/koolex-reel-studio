@@ -114,13 +114,11 @@ def pick_models(key, want='text'):
             return None
         v = re.search(r'gemini-(\d+(?:\.\d+)?)', n)
         ver = float(v.group(1)) if v else 0
-        tier = 3 if '-pro' in n else 1 if 'lite' in n else 2
-        if want == 'vision':
-            tier = 2 if '-flash' in n and 'lite' not in n else tier
+        tier = 3 if '-flash' in n and 'lite' not in n else 1 if 'lite' in n else 2   # free keys get flash, not pro
         stable = 0 if re.search(r'preview|exp', n) else 1
         return (tier, ver, stable, n)
     ranked = sorted((x for x in (score(m) for m in ms) if x), reverse=True)
-    names = [x[3] for x in ranked][:6]
+    names = [x[3] for x in ranked][:8]
     print('models:', names, flush=True)
     return names or MODELS
 
@@ -142,10 +140,10 @@ def gemini(prompt, key):
             except urllib.error.HTTPError as e:
                 last = f'{model}: {e.code} {e.read()[:300]}'
                 print('gemini', last, flush=True)
-                if e.code in (429, 503):
+                if e.code == 503:
                     time.sleep(20)
                     continue
-                break
+                break                      # 404 / 429 quota: try the next model
             except Exception as e:
                 last = f'{model}: {e}'
                 print('gemini', last, flush=True)
