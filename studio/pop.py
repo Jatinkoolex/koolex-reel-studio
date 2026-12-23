@@ -194,7 +194,7 @@ class PopReel(premium.Reel):
             for j, o in enumerate(it['opts']):
                 oa = self.when(it['opt_ats'][j], lines, a) if it.get('opt_ats') else at + .6 + j * .5
                 opts += f'<div class="qopt" id="{iid}o{j}" style="top:{oy + j * gap}px"><b>{"ABCD"[j]}:</b><span>{mark(o)}</span><span class="mk" id="{iid}m{j}"></span></div>'
-                js.append(f'tl.fromTo("#{iid}o{j}",{{opacity:0,x:j%2?300:-300}},{{opacity:1,x:0,duration:.4,ease:"back.out(1.6)"}},{t(oa)})')
+                js.append(f'tl.fromTo("#{iid}o{j}",{{opacity:0,x:{300 if j % 2 else -300}}},{{opacity:1,x:0,duration:.4,ease:"back.out(1.6)"}},{t(oa)})')
                 snd.append(('pop', oa, .5))
             if it.get('answer') is not None:
                 ra = self.when(it.get('reveal_at', 'p2'), lines, a)
