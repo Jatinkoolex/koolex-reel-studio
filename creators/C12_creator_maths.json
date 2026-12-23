@@ -1,61 +1,367 @@
 {
- "id": "C12", "name": "C12-CreatorMaths", "engine": "pop", "seed": 1212, "music": ["synth", 100], "end_hold": 2.6,
- "voice": {"speaker": "priya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "id": "C12",
+ "name": "C12-CreatorMaths",
+ "engine": "pop",
+ "seed": 1212,
+ "music": [
+  "synth",
+  100
+ ],
+ "end_hold": 2.6,
+ "voice": {
+  "speaker": "priya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
  "concept": "Maths class for creators: Content + Audience + Store = Business. Equations slap in sticker by sticker.",
  "lines": [
-  {"say": "क्रिएटर्स के लिए आसान सा मैथ्स।", "cap": "Creators ke liye aasaan sa maths."},
-  {"say": "कंटेंट, प्लस ऑडियंस, बराबर?", "cap": "Content + audience = ?"},
-  {"say": "ज़्यादातर लोग कहेंगे, ब्रांड डील्स। पर वो आपके हाथ में नहीं।", "cap": "Zyaadatar log kahenge brand deals. Par wo aapke haath mein nahi."},
-  {"say": "सही इक्वेशन ये है। कंटेंट, प्लस ऑडियंस, प्लस आपका अपना स्टोर।", "cap": "Sahi equation ye hai: content + audience + aapka apna store."},
-  {"say": "बराबर, बिज़नेस।", "cap": "= Business."},
-  {"say": "कूलेक्स क्रिएटर्स आपको देता है ऑनलाइन स्टोर, आपके नाम से। हर सेल पर आपकी अर्निंग।", "cap": "Koolex Creators aapko deta hai online store, aapke naam se. Har sale par aapki earning."},
-  {"say": "डिस्काउंट और अर्निंग का अनुपात? आप तय करो।", "cap": "Discount aur earning ka anupaat? Aap tay karo."},
-  {"say": "पेमेंट, शिपिंग, सपोर्ट को माइनस कर दो, वो कूलेक्स का।", "cap": "Payment, shipping, support ko minus kar do: wo Koolex ka."},
-  {"say": "ज़रूरी शर्त, पब्लिक इंस्टाग्राम अकाउंट। ये इनवाइट ओनली है।", "cap": "Zaroori shart: public Instagram account. Ye invite-only hai."},
-  {"say": "आंसर चाहिए? कमेंट में स्टोर लिखो, हम DM में समझाएँगे।", "cap": "Answer chahiye? Comment mein STORE likho, hum DM mein samjhayenge."}
+  {
+   "say": "क्रिएटर्स के लिए आसान सा मैथ्स।",
+   "cap": "Creators ke liye aasaan sa maths."
+  },
+  {
+   "say": "कंटेंट, प्लस ऑडियंस, बराबर?",
+   "cap": "Content + audience = ?"
+  },
+  {
+   "say": "ज़्यादातर लोग कहेंगे, ब्रांड डील्स। पर वो आपके हाथ में नहीं।",
+   "cap": "Zyaadatar log kahenge brand deals. Par wo aapke haath mein nahi."
+  },
+  {
+   "say": "सही इक्वेशन ये है। कंटेंट, प्लस ऑडियंस, प्लस आपका अपना स्टोर।",
+   "cap": "Sahi equation ye hai: content + audience + aapka apna store."
+  },
+  {
+   "say": "बराबर, बिज़नेस।",
+   "cap": "= Business."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स आपको देता है ऑनलाइन स्टोर, आपके नाम से। हर सेल पर आपकी अर्निंग।",
+   "cap": "Koolex Creators aapko deta hai online store, aapke naam se. Har sale par aapki earning."
+  },
+  {
+   "say": "डिस्काउंट और अर्निंग का अनुपात? आप तय करो।",
+   "cap": "Discount aur earning ka anupaat? Aap tay karo."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, सपोर्ट को माइनस कर दो, वो कूलेक्स का।",
+   "cap": "Payment, shipping, support ko minus kar do: wo Koolex ka."
+  },
+  {
+   "say": "ज़रूरी शर्त, पब्लिक इंस्टाग्राम अकाउंट। ये इनवाइट ओनली है।",
+   "cap": "Zaroori shart: public Instagram account. Ye invite-only hai."
+  },
+  {
+   "say": "आंसर चाहिए? कमेंट में स्टोर लिखो, हम DM में समझाएँगे।",
+   "cap": "Answer chahiye? Comment mein STORE likho, hum DM mein samjhayenge."
+  }
  ],
  "scenes": [
-  {"lines": [0, 1], "bg": "cream", "items": [
-   {"k": "tag", "text": "📐 CREATOR MATHS", "y": 290, "size": 64, "bg": "#4f8bff", "fg": "#fff", "rot": -3, "at": -1},
-   {"k": "stk", "text": "🎬 Content", "x": 120, "y": 520, "size": 70, "bg": "#fff", "rot": -4, "at": -1},
-   {"k": "stk", "text": "+", "x": 500, "y": 520, "size": 90, "bg": "#ffd43b", "rot": 0, "at": -1},
-   {"k": "stk", "text": "👥 Audience", "x": 620, "y": 520, "size": 70, "bg": "#fff", "rot": 4, "at": -1},
-   {"k": "title", "text": "= ?", "y": 760, "size": 220, "at": "p2+1.4"}
-  ]},
-  {"lines": [2], "bg": "red", "enter": "slide", "items": [
-   {"k": "strike", "text": "Brand deals 🤞", "y": 400, "at": -1, "strike_at": "p1+1.8"},
-   {"k": "tag", "text": "aapke haath mein nahi 🙅", "y": 640, "size": 60, "bg": "#fff", "fg": "#111", "rot": 3, "at": "p1+2.0"},
-   {"k": "emoji", "e": "🤷", "y": 850, "size": 300, "at": "p1+2.2"}
-  ]},
-  {"lines": [3, 4], "bg": "lime", "enter": "pop", "items": [
-   {"k": "tag", "text": "✅ SAHI EQUATION", "y": 280, "size": 58, "bg": "#111", "fg": "#fff", "rot": -2, "at": -1},
-   {"k": "stk", "text": "🎬 Content", "x": 330, "y": 430, "size": 62, "bg": "#fff", "rot": -3, "at": 0.4},
-   {"k": "stk", "text": "+ 👥 Audience", "x": 290, "y": 570, "size": 62, "bg": "#fff", "rot": 2, "at": 1.0},
-   {"k": "stk", "text": "+ 🛍️ Apna Store", "x": 270, "y": 710, "size": 62, "bg": "#ff5c93", "fg": "#fff", "rot": -2, "at": "p1+2.6"},
-   {"k": "title", "text": "= BUSINESS 💼", "y": 900, "size": 120, "at": "p2"},
-   {"k": "confetti", "y": 950, "at": "p2+0.2"}
-  ]},
-  {"lines": [5], "bg": "yellow", "enter": "zoom", "items": [
-   {"k": "board", "y": 300, "h": 760, "handle": "koolex.in/simran", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#4f8bff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Simran's Store 🛍️</div>", "at": -1},
-   {"k": "prod", "c": "purple", "x": 540, "y": 520, "w": 360, "at": 0.6},
-   {"k": "tag", "text": "Har sale = *Earning* ➕", "y": 1140, "size": 58, "bg": "#fff", "fg": "#111", "rot": -3, "at": "p1+3.0"}
-  ]},
-  {"lines": [6, 7], "bg": "blue", "enter": "slide", "items": [
-   {"k": "slider", "y": 280, "left": "🎁 Discount", "right": "💰 Earning", "note": "Anupaat = _aapka call_ ✓", "at": -1, "move_at": 0.2},
-   {"k": "strike", "text": "− Payment, shipping, support", "y": 760, "at": "p2", "strike_at": "p2+1.6"},
-   {"k": "tag", "text": "Koolex ka 😎", "y": 940, "size": 66, "bg": "#ffd43b", "fg": "#111", "rot": 3, "at": "p2+2.0"}
-  ]},
-  {"lines": [8], "bg": "mint", "enter": "up", "items": [
-   {"k": "title", "text": "ZAROORI SHART", "y": 300, "size": 100, "at": -1},
-   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 520, "size": 50, "bg": "#fff", "rot": -2, "at": 0.3},
-   {"k": "stk", "text": "💌 Invite-only", "x": 330, "y": 690, "size": 64, "bg": "#ff5c93", "fg": "#fff", "rot": 3, "at": "p1+2.2"},
-   {"k": "emoji", "e": "✏️", "y": 900, "size": 260, "at": "p1+2.4"}
-  ]},
-  {"lines": [9], "bg": "pink", "enter": "pop", "items": [
-   {"k": "title", "text": "ANSWER CHAHIYE? 🧮", "y": 290, "size": 86, "at": -1},
-   {"k": "comment", "y": 480, "word": "STORE", "at": 0.3},
-   {"k": "steps", "y": 720, "gap": 140, "list": ["Comment mein *STORE*", "DM mein *samjhayenge*", "Equation solved ✅"], "ats": ["p1+1.4", "p1+2.4", "p1+3.2"]}
-  ]}
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "cream",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📐 CREATOR MATHS",
+     "y": 290,
+     "size": 64,
+     "bg": "#4f8bff",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "🎬 Content",
+     "x": 300,
+     "y": 450,
+     "size": 70,
+     "bg": "#fff",
+     "rot": -4,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "+",
+     "x": 495,
+     "y": 600,
+     "size": 90,
+     "bg": "#ffd43b",
+     "rot": 0,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "👥 Audience",
+     "x": 270,
+     "y": 750,
+     "size": 70,
+     "bg": "#fff",
+     "rot": 4,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "= ?",
+     "y": 930,
+     "size": 220,
+     "at": "p2+1.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "strike",
+     "text": "Brand deals 🤞",
+     "y": 400,
+     "at": -1,
+     "strike_at": "p1+1.8"
+    },
+    {
+     "k": "tag",
+     "text": "aapke haath mein nahi 🙅",
+     "y": 640,
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p1+2.0"
+    },
+    {
+     "k": "emoji",
+     "e": "🤷",
+     "y": 850,
+     "size": 300,
+     "at": "p1+2.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "✅ SAHI EQUATION",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "🎬 Content",
+     "x": 330,
+     "y": 430,
+     "size": 62,
+     "bg": "#fff",
+     "rot": -3,
+     "at": 0.4
+    },
+    {
+     "k": "stk",
+     "text": "+ 👥 Audience",
+     "x": 290,
+     "y": 570,
+     "size": 62,
+     "bg": "#fff",
+     "rot": 2,
+     "at": 1.0
+    },
+    {
+     "k": "stk",
+     "text": "+ 🛍️ Apna Store",
+     "x": 270,
+     "y": 710,
+     "size": 62,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p1+2.6"
+    },
+    {
+     "k": "title",
+     "text": "= BUSINESS 💼",
+     "y": 900,
+     "size": 120,
+     "at": "p2"
+    },
+    {
+     "k": "confetti",
+     "y": 950,
+     "at": "p2+0.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "yellow",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "board",
+     "y": 300,
+     "h": 760,
+     "handle": "koolex.in/simran",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#4f8bff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Simran's Store 🛍️</div>",
+     "at": -1
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 540,
+     "y": 520,
+     "w": 360,
+     "at": 0.6
+    },
+    {
+     "k": "tag",
+     "text": "Har sale = *Earning* ➕",
+     "y": 1140,
+     "size": 58,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p1+3.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "slider",
+     "y": 280,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Anupaat = _aapka call_ ✓",
+     "at": -1,
+     "move_at": 0.2
+    },
+    {
+     "k": "strike",
+     "text": "− Payment, shipping, support",
+     "y": 760,
+     "at": "p2",
+     "strike_at": "p2+1.6"
+    },
+    {
+     "k": "tag",
+     "text": "Koolex ka 😎",
+     "y": 940,
+     "size": 66,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p2+2.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "ZAROORI SHART",
+     "y": 300,
+     "size": 100,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram account",
+     "x": 160,
+     "y": 520,
+     "size": 50,
+     "bg": "#fff",
+     "rot": -2,
+     "at": 0.3
+    },
+    {
+     "k": "stk",
+     "text": "💌 Invite-only",
+     "x": 330,
+     "y": 690,
+     "size": 64,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": 3,
+     "at": "p1+2.2"
+    },
+    {
+     "k": "emoji",
+     "e": "✏️",
+     "y": 900,
+     "size": 260,
+     "at": "p1+2.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "pink",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "ANSWER CHAHIYE? 🧮",
+     "y": 290,
+     "size": 86,
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 480,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "steps",
+     "y": 720,
+     "gap": 140,
+     "list": [
+      "Comment mein *STORE*",
+      "DM mein *samjhayenge*",
+      "Equation solved ✅"
+     ],
+     "ats": [
+      "p1+1.4",
+      "p1+2.4",
+      "p1+3.2"
+     ]
+    }
+   ]
+  }
  ],
  "caption": "Content + Audience = ? 🧮 (sahi answer dekho)\nAapka equation kya hai? Comment karo 👇\n\n#creators #maths #contentcreator #creatorsofindia #koolex\nAnswer chahiye? Comment mein STORE likho."
 }
