@@ -57,14 +57,15 @@ def height(it):
 
 def shrink(it, f):
     """make an item smaller by factor f (only items that scale cleanly)"""
-    if it['k'] in ('title', 'tag', 'stk', 'counter') and it.get('size'):
-        it['size'] = max(36, int(it['size'] * f))
+    if it['k'] in ('title', 'tag', 'stk', 'counter'):
+        it.setdefault('size', {'title': 92, 'tag': 64, 'stk': 50, 'counter': 120}[it['k']])
+        it['size'] = min(160, max(36, int(it['size'] * f)))
     elif it['k'] == 'emoji':
-        it['size'] = max(140, int((it.get('size') or 240) * f))
+        it['size'] = min(380, max(140, int((it.get('size') or 240) * f)))
     elif it['k'] == 'board':
         it['h'] = max(420, int(it.get('h', 600) * f))
     elif it['k'] == 'prod':
-        it['w'] = max(220, int((it.get('w') or 320) * f))
+        it['w'] = min(520, max(220, int((it.get('w') or 320) * f)))
     elif it['k'] == 'scratch':
         it['h'] = max(360, int(it.get('h', 480) * f))
 
@@ -108,6 +109,17 @@ def layout_scene(sc):
                 flow.remove(g)
         sc['items'] = [x for x in sc['items'] if x['k'] in OVERLAY or any(x is y for g in flow for y in g)]
 
+    for _ in range(4):                  # sparse scene: make things bigger so the screen feels full
+        if total() > (BOTTOM - TOP) * .62:
+            break
+        for g in flow:
+            for x in g:
+                if x['k'] in ('title', 'emoji', 'prod', 'counter'):
+                    shrink(x, 1.12)
+    if total() > BOTTOM - TOP:
+        for g in flow:
+            for x in g:
+                shrink(x, .9)
     y = TOP + max(0, (BOTTOM - TOP - total()) // 2)
     for g in flow:
         head = g[0]

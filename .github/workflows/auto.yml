@@ -49,13 +49,15 @@ jobs:
           SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
         run: |
           count="${{ github.event.inputs.count }}"; count=${count:-1}
+          # first: retry any earlier reels that didn't reach Drive
+          python studio/drive_pending.py "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" || true
           for i in $(seq 1 $count); do
             rm -f /tmp/last_mp4
             python studio/auto_run.py || { echo "skipped one"; continue; }
             mp4=$(cat /tmp/last_mp4)
             [ -f "$mp4" ] || continue
             file=$(basename "$mp4")
-            python studio/drive_upload.py "$mp4" || echo "DRIVE UPLOAD FAILED"
+            python studio/drive_upload.py "$mp4" || python -c "import json,sys;p='state/auto_reels.json';d=json.load(open(p));d.setdefault('pending',[]).append(sys.argv[1]);json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)" "$(basename $mp4)"
             # keep the script + numbering in the repo
             git add creators state/auto_reels.json
             git commit -qm "auto reel $file"

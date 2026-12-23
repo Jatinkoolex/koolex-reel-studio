@@ -48,7 +48,7 @@ Copy that clarity and that arc, but NOT those exact lines or their concept: ever
 
 SCENES (Pop visual style: bold solid colour backgrounds, black-outlined stickers):
 - 8 to 14 scenes (a new visual every 2-4 seconds). Each scene lists the line indexes it covers ("lines": [i, ...]); all lines must be covered exactly once, in order.
-- Each scene: "bg" one of %(bgs)s, optional "enter" one of pop|slide|zoom|up, and 2-5 "items".
+- Each scene: "bg" one of %(bgs)s, optional "enter" one of pop|slide|zoom|up, and 3-5 "items" (fill the screen: a title + a UI element + an emoji or the product).
 - Item kinds and their fields (do not invent others; y/x positions are set automatically, so leave them out):
   title {text, size 80-150, color?}   tag {text, size 44-80, bg, fg, rot}   stk {text, size 40-70, bg, fg?, rot}
   emoji {e (one emoji), size 200-340}  board {handle e.g. "koolex.in/riya", html: store label div, h 560-700}  prod {c: pink|grey|purple|blue}
@@ -224,6 +224,12 @@ def clean(d):
                     continue
             items.append(it)
         sc['items'] = items
+    for l in d['lines']:
+        l['cap'] = l['cap'].replace('*', '').replace('_', ' ').strip()
+    for sc in d['scenes']:
+        for it in sc['items']:
+            if it['k'] == 'stamp' and len(it.get('text', '').replace('\\n', '')) > 16:
+                it.update(k='tag', text=it['text'].replace('\\n', ' '), size=54, bg=it.get('bg', '#ffd43b'), fg='#111')
     # first scene: everything visible on the cover frame
     for it in d['scenes'][0]['items']:
         if it['k'] in ('title', 'tag', 'emoji', 'stk'):
