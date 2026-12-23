@@ -100,9 +100,34 @@ def examples():
     return out
 
 
+def pick_models(key, want='text'):
+    """newest available models, best first: pro, then flash, then flash-lite (no image/tts/embedding ones)"""
+    try:
+        r = urllib.request.urlopen(f'https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={key}', timeout=60)
+        ms = [m for m in json.loads(r.read()).get('models', []) if 'generateContent' in m.get('supportedGenerationMethods', [])]
+    except Exception as e:
+        print('model list error', e, flush=True)
+        return MODELS
+    def score(m):
+        n = m['name'].split('/')[-1]
+        if not n.startswith('gemini') or re.search(r'image|tts|embed|audio|live|robotics|computer|thinking-exp|nano', n):
+            return None
+        v = re.search(r'gemini-(\d+(?:\.\d+)?)', n)
+        ver = float(v.group(1)) if v else 0
+        tier = 3 if '-pro' in n else 1 if 'lite' in n else 2
+        if want == 'vision':
+            tier = 2 if '-flash' in n and 'lite' not in n else tier
+        stable = 0 if re.search(r'preview|exp', n) else 1
+        return (tier, ver, stable, n)
+    ranked = sorted((x for x in (score(m) for m in ms) if x), reverse=True)
+    names = [x[3] for x in ranked][:6]
+    print('models:', names, flush=True)
+    return names or MODELS
+
+
 def gemini(prompt, key):
     last = None
-    for model in MODELS:
+    for model in pick_models(key):
         url = f'https://generativelanguage.googleapis.com/v1beta/models/{model.strip()}:generateContent?key={key}'
         body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
                 'generationConfig': {'temperature': 1.0, 'responseMimeType': 'application/json', 'maxOutputTokens': 16000}}

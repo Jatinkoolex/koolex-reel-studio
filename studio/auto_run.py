@@ -31,7 +31,7 @@ def visual_ok(mp4):
     img = base64.b64encode(open(sheet(mp4, '/tmp/qa.jpg'), 'rb').read()).decode()
     body = {'contents': [{'role': 'user', 'parts': [{'text': QA}, {'inline_data': {'mime_type': 'image/jpeg', 'data': img}}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}
-    for model in ('gemini-2.5-flash', 'gemini-2.0-flash'):
+    for model in autowriter.pick_models(key, 'vision')[:3]:
         try:
             r = urllib.request.urlopen(urllib.request.Request(
                 f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
