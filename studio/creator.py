@@ -26,7 +26,7 @@ def main(path):
                         'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
                         '-ar', str(SR), '-ac', '1', clip], check=True)
         a, _ = sf.read(clip, dtype='float32')
-        tab.append({'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'text': l['cap']})
+        tab.append({'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'text': l['cap'], **{k: l[k] for k in ('big', 'lead', 'emoji') if k in l}})
         out.append(a)
         t += len(a) / SR
         g = gap + (0.15 if l['cap'].rstrip().endswith(('?', '.')) else 0)

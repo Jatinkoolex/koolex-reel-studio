@@ -133,6 +133,9 @@ class Reel:
             words = line.split()
             big = ' '.join(words[-2:]) if len(words) > 3 else line
             lead = ' '.join(words[:-2]) if len(words) > 3 else ''
+        t0 = self.tab[idx[0]]
+        if t0.get('big'):                  # script-chosen hook words
+            big, lead, e = t0['big'], t0.get('lead', lead), t0.get('emoji', e)
         fs = max(88, min(190, int(1500 / max(4, len(big)))))
         cam = self.scene(sid, a, b, f'''<div class="hk-lead" id="{sid}l">{esc(lead)}</div><div class="hk-big grad" id="{sid}b" style="font-size:{fs}px">{esc(big)}</div>
             {self.img(e, 'e3d hk-e', '')}''', dark=True)
