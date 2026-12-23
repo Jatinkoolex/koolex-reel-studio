@@ -2,7 +2,7 @@
 inside the Instagram safe zone (y 270-1330), so nothing overlaps or hides under the subtitles."""
 import math
 
-TOP, BOTTOM, GAP = 270, 1330, 34
+TOP, BOTTOM, GAP = 270, 1330, 44
 OVERLAY = {'stamp', 'confetti', 'letterbox', 'ticker'}
 
 
@@ -45,9 +45,9 @@ def height(it):
     if k == 'strike':
         return 120
     if k == 'quiz':
-        return 300 + 160 * len(it.get('opts', []))
+        return 330 + 165 * len(it.get('opts', []))
     if k == 'poll':
-        return 150 + 120 * len(it.get('opts', []))
+        return 270 + 130 * len(it.get('opts', []))
     if k == 'counter':
         return int((s or 120) * 1.2)
     if k == 'scratch':
@@ -108,16 +108,16 @@ def layout_scene(sc):
                 flow.remove(g)
         sc['items'] = [x for x in sc['items'] if x['k'] in OVERLAY or any(x is y for g in flow for y in g)]
 
-    y = TOP + max(0, (BOTTOM - TOP - total()) // 3)
+    y = TOP + max(0, (BOTTOM - TOP - total()) // 2)
     for g in flow:
         head = g[0]
         if head['k'] == 'board':
             head['y'] = y
             n = len(g) - 1
             for j, p in enumerate(g[1:]):
-                p['w'] = min(p.get('w') or 320, int(head['h'] * .62))
+                p['w'] = int(min(p.get('w') or 330, head['h'] - 250, head['h'] * .55, 300 if n > 1 else 400))
                 p['x'] = 540 if n == 1 else (380 if j == 0 else 700)
-                p['y'] = y + 150
+                p['y'] = y + 215
             y += height(head) + GAP
             continue
         if head['k'] == 'stk':
