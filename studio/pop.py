@@ -184,6 +184,31 @@ class PopReel(premium.Reel):
                 js.append(f'tl.fromTo("#{iid}c{j}",{{opacity:1,x:0,y:0,rotation:0}},{{x:{R.uniform(-520, 520):.0f},y:{R.uniform(-650, 450):.0f},rotation:{R.uniform(-540, 540):.0f},'
                           f'opacity:0,duration:{R.uniform(1.1, 1.8):.2f},ease:"power3.out",immediateRender:false}},{t(at)})')
             return out, js, [('chime', at, .6)]
+        if k == 'quiz':
+            gap = it.get('gap', 150)
+            q = f'<div class="qbox" id="{iid}q" style="top:{y}px">{mark(it["q"])}</div>'
+            oy = y + it.get('qh', 260)
+            js = [f'tl.fromTo("#{iid}q",{{opacity:0,scaleX:.2}},{{opacity:1,scaleX:1,duration:.4,ease:"expo.out"}},{t(at)})']
+            snd = [('rise', at, .5)]
+            opts = ''
+            for j, o in enumerate(it['opts']):
+                oa = self.when(it['opt_ats'][j], lines, a) if it.get('opt_ats') else at + .6 + j * .5
+                opts += f'<div class="qopt" id="{iid}o{j}" style="top:{oy + j * gap}px"><b>{"ABCD"[j]}:</b><span>{mark(o)}</span><span class="mk" id="{iid}m{j}"></span></div>'
+                js.append(f'tl.fromTo("#{iid}o{j}",{{opacity:0,x:j%2?300:-300}},{{opacity:1,x:0,duration:.4,ease:"back.out(1.6)"}},{t(oa)})')
+                snd.append(('pop', oa, .5))
+            if it.get('answer') is not None:
+                ra = self.when(it.get('reveal_at', 'p2'), lines, a)
+                c = it['answer']
+                for j in range(len(it['opts'])):
+                    if j == c:
+                        js += [f'tl.to("#{iid}o{j}",{{backgroundColor:"#2ecc71",borderColor:"#fff",scale:1.06,duration:.25,ease:"back.out(2)"}},{t(ra)})',
+                               f'tl.set("#{iid}m{j}",{{textContent:"✅",opacity:1}},{t(ra)})']
+                    else:
+                        js += [f'tl.to("#{iid}o{j}",{{backgroundColor:"#ff2e63",duration:.15,yoyo:true,repeat:3}},{t(ra - .7)})',
+                               f'tl.set("#{iid}m{j}",{{textContent:"❌",opacity:1}},{t(ra - .1)})',
+                               f'tl.to("#{iid}o{j}",{{opacity:.45,duration:.3}},{t(ra)})']
+                snd += [('scratch', ra - .7, .45), ('chime', ra, .7)]
+            return q + opts, js, snd
         raise ValueError('unknown pop item: ' + k)
 
     # ------------------------------------------------ build

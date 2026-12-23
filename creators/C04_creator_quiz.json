@@ -1,0 +1,67 @@
+{
+ "id": "C04", "name": "C04-CreatorQuiz", "engine": "pop", "seed": 4404, "music": ["synth", 100], "end_hold": 2.6,
+ "voice": {"speaker": "kabir", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Game-show quiz for creators: who profits from your viral reel? Then: what if the orders came to YOUR store?",
+ "lines": [
+  {"say": "क्विज़ टाइम, क्रिएटर्स!", "cap": "Quiz time, creators!"},
+  {"say": "सवाल नंबर एक। आपकी रील वायरल हुई। फायदा किसका हुआ?", "cap": "Sawaal number 1: aapki reel viral hui. Fayda kiska hua?"},
+  {"say": "ऑप्शन ए, आपका। ऑप्शन बी, ब्रांड का।", "cap": "Option A: aapka. Option B: brand ka."},
+  {"say": "सही जवाब... ब्रांड का।", "cap": "Sahi jawaab… brand ka."},
+  {"say": "सवाल नंबर दो। अगर उसी रील से ऑर्डर्स आपके अपने स्टोर पर आएँ, तो?", "cap": "Sawaal number 2: agar usi reel se orders aapke apne store par aayein, toh?"},
+  {"say": "जवाब है, कूलेक्स क्रिएटर्स। आपके नाम का ऑनलाइन स्टोर, और हर सेल पर आपकी अर्निंग।", "cap": "Jawaab hai Koolex Creators: aapke naam ka online store, aur har sale par aapki earning."},
+  {"say": "डिस्काउंट कितना, अर्निंग कितनी, ये आप चुनोगे।", "cap": "Discount kitna, earning kitni, ye aap chunoge."},
+  {"say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स का सिरदर्द।", "cap": "Payment, shipping, support: sab Koolex ka sirdard."},
+  {"say": "लाइफलाइन चाहिए? बस एक पब्लिक इंस्टाग्राम अकाउंट।", "cap": "Lifeline chahiye? Bas ek public Instagram account."},
+  {"say": "और ये इनवाइट ओनली है।", "cap": "Aur ye invite-only hai."},
+  {"say": "फाइनल आंसर लॉक करो, कमेंट में स्टोर लिखो।", "cap": "Final answer lock karo: comment mein STORE likho."},
+  {"say": "हमारी टीम आपको खुद DM करेगी।", "cap": "Hamari team aapko khud DM karegi."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "stage", "items": [
+   {"k": "tag", "text": "🎤 QUIZ TIME", "y": 300, "size": 70, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "CREATORS, READY?", "y": 470, "size": 100, "color": "#fff", "at": -1},
+   {"k": "emoji", "e": "🧠", "y": 760, "size": 340, "at": -1},
+   {"k": "stk", "text": "Sirf 2 sawaal 👀", "x": 330, "y": 1170, "size": 48, "bg": "#fff", "rot": 4, "at": -1}
+  ]},
+  {"lines": [1, 2, 3], "bg": "stage", "enter": "zoom", "items": [
+   {"k": "tag", "text": "SAWAAL 1", "y": 280, "size": 50, "bg": "#ff5c93", "rot": -3, "at": -1},
+   {"k": "quiz", "y": 410, "q": "Reel viral hui 🚀\\nFayda kiska hua?", "opts": ["Aapka 🙋", "Brand ka 🏢"], "opt_ats": ["p2", "p2+1.3"], "answer": 1, "reveal_at": "p3+0.7", "qh": 280, "gap": 160},
+   {"k": "stamp", "text": "SAHI\\nJAWAAB", "x": 820, "y": 1000, "w": 300, "bg": "#2ecc71", "rot": 12, "at": "p3+0.9"}
+  ]},
+  {"lines": [4], "bg": "stage", "enter": "slide", "items": [
+   {"k": "tag", "text": "SAWAAL 2", "y": 280, "size": 50, "bg": "#4f8bff", "rot": 3, "at": -1},
+   {"k": "quiz", "y": 410, "q": "Agar orders aapke\\n*apne store* par aayein? 🤔", "opts": ["Sapna? 💭", "Koolex Creators ✨"], "opt_ats": ["p1+1.6", "p1+2.6"], "qh": 280, "gap": 160}
+  ]},
+  {"lines": [5], "bg": "gold", "enter": "pop", "items": [
+   {"k": "title", "text": "KOOLEX CREATORS", "y": 280, "size": 92, "at": -1},
+   {"k": "board", "y": 430, "h": 640, "handle": "koolex.in/ananya", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Ananya's Store 🛍️</div>", "at": -1},
+   {"k": "prod", "c": "grey", "x": 380, "y": 650, "w": 290, "at": 0.6},
+   {"k": "prod", "c": "pink", "x": 700, "y": 650, "w": 290, "at": 1.0},
+   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 1130, "size": 60, "bg": "#fff", "fg": "#111", "rot": -3, "at": "p1+3.2"},
+   {"k": "confetti", "y": 1100, "at": "p1+3.3"}
+  ]},
+  {"lines": [6], "bg": "stage", "enter": "zoom", "items": [
+   {"k": "title", "text": "AAPKA CONTROL 🎛️", "y": 300, "size": 84, "color": "#fff", "at": -1},
+   {"k": "slider", "y": 520, "left": "🎁 Discount", "right": "💰 Earning", "note": "Jo _aap_ chuno ✓", "at": 0.1, "move_at": 0.6}
+  ]},
+  {"lines": [7], "bg": "gold", "enter": "slide", "items": [
+   {"k": "title", "text": "SIRDARD? HUMARA 🤕", "y": 300, "size": 84, "at": -1},
+   {"k": "stk", "text": "💳 Payment", "x": 170, "y": 520, "size": 60, "bg": "#fff", "rot": -6, "at": 0.1},
+   {"k": "stk", "text": "📦 Shipping", "x": 470, "y": 700, "size": 60, "bg": "#9ff5d4", "rot": 5, "at": "p1+0.7"},
+   {"k": "stk", "text": "🎧 Support", "x": 200, "y": 880, "size": 60, "bg": "#ff8cbc", "rot": -4, "at": "p1+1.3"},
+   {"k": "stamp", "text": "KOOLEX\\nKA KAAM", "x": 760, "y": 960, "w": 320, "bg": "#111", "rot": 10, "at": "p1+2.2"}
+  ]},
+  {"lines": [8, 9], "bg": "stage", "enter": "up", "items": [
+   {"k": "tag", "text": "🛟 LIFELINE", "y": 290, "size": 64, "bg": "#ffd43b", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 470, "size": 48, "bg": "#fff", "rot": 2, "at": 0.8},
+   {"k": "title", "text": "INVITE ONLY 💌", "y": 690, "size": 104, "color": "#fff", "at": "p2"},
+   {"k": "emoji", "e": "🎟️", "y": 880, "size": 300, "at": "p2+0.2"}
+  ]},
+  {"lines": [10, 11], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "FINAL ANSWER? 🔒", "y": 290, "size": 88, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 470, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 710, "gap": 140, "list": ["Comment mein *STORE* likho", "Team ka *DM* aayega", "Store aapke naam ka 🏆"], "ats": ["p1+1.6", "p2", "p2+1.2"]}
+  ]}
+ ],
+ "caption": "Quiz time, creators 🎤 Aapki viral reel ka fayda kisko hua?\nAapka jawaab A ya B? Comment karo 👇\n\n#creatorsofindia #contentcreator #reelsinstagram #influencer #koolex\nFinal answer lock karo: comment mein STORE likho."
+}
