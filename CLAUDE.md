@@ -36,3 +36,7 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Render: workflow `story.yml` (one runner per still, DreamShaper XL Lightning on CPU, ~10 min/still in parallel). Output -> Telegram + `media` branch `stories/`.
 - Telegram: `stories` lists scripts, `story` makes the next, `story S004`, `story all`.
 - Voice: Sarvam if SARVAM_API_KEY secret exists, else Microsoft neural Hindi (hi-IN-SwaraNeural via edge-tts).
+
+## Auto reels to Drive (no chat needed)
+- Workflow `auto.yml` runs every 3 h: `studio/auto_run.py` -> `autowriter.py` (Gemini writes a new Version B Pop script, rule checker, `autolayout.py` places items) -> `creator.py` render -> Gemini visual check (retry up to 3) -> upload to Drive folder "Buffer Upload - Version B Reels" through the Apps Script in `tools/drive-uploader.gs` -> script + `state/auto_reels.json` committed, mp4 backup on `media`.
+- Secrets: GEMINI_API_KEY, DRIVE_UPLOAD_URL (Apps Script web app URL), SARVAM_API_KEY1. Stops at `until` (default C122) in state/auto_reels.json.
