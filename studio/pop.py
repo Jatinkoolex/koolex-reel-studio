@@ -201,10 +201,12 @@ class PopReel(premium.Reel):
                 c = it['answer']
                 for j in range(len(it['opts'])):
                     if j == c:
-                        js += [f'tl.to("#{iid}o{j}",{{backgroundColor:"#2ecc71",borderColor:"#fff",scale:1.06,duration:.25,ease:"back.out(2)"}},{t(ra)})',
+                        js += [f'tl.set("#{iid}o{j}",{{background:"#2ecc71",borderColor:"#ffffff"}},{t(ra)})',
+                               f'tl.fromTo("#{iid}o{j}",{{scale:1}},{{scale:1.07,duration:.18,yoyo:true,repeat:1,ease:"power2.out",immediateRender:false}},{t(ra)})',
                                f'tl.set("#{iid}m{j}",{{textContent:"✅",opacity:1}},{t(ra)})']
                     else:
-                        js += [f'tl.to("#{iid}o{j}",{{backgroundColor:"#ff2e63",duration:.15,yoyo:true,repeat:3}},{t(ra - .7)})',
+                        js += [f'tl.set("#{iid}o{j}",{{background:"#ff2e63"}},{t(ra - .7)})', f'tl.set("#{iid}o{j}",{{background:"#1c1550"}},{t(ra - .5)})',
+                               f'tl.set("#{iid}o{j}",{{background:"#ff2e63"}},{t(ra - .3)})',
                                f'tl.set("#{iid}m{j}",{{textContent:"❌",opacity:1}},{t(ra - .1)})',
                                f'tl.to("#{iid}o{j}",{{opacity:.45,duration:.3}},{t(ra)})']
                 snd += [('scratch', ra - .7, .45), ('chime', ra, .7)]
