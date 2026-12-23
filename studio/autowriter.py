@@ -21,7 +21,7 @@ KINDS = {'title', 'tag', 'stk', 'emoji', 'board', 'prod', 'checks', 'slider', 's
          'counter', 'confetti', 'quiz', 'chat', 'compare', 'strike', 'ticker', 'poll', 'letterbox', 'scratch'}
 PRODUCTS = ['pink', 'grey', 'purple', 'blue']
 
-RULES = """You write ONE Instagram Reel script (9:16, 25-40 seconds) for the Koolex Creators program (Version B), in the exact JSON format shown.
+RULES = """You write ONE Instagram Reel script (9:16, 40-60 seconds) for the Koolex Creators program (Version B), in the exact JSON format shown.
 
 THE OFFER (say all of it, in your own fresh words):
 - An Instagram creator gets their OWN online store with their name on it, selling Koolhug (a soft plush hug companion) to their followers.
@@ -36,12 +36,18 @@ HARD RULES:
 - Never say anything about follower counts being small/low (no "kam followers", "chhote creators", "follower count doesn't matter"). Never show real brands, apps or people.
 - No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
 - Hinglish. Each line: "say" = the spoken line in Devanagari Hindi (English words may be written in Devanagari) for the voice engine; "cap" = the same line in Roman Hinglish for subtitles (*word* = pink highlight in on-screen text only, never in cap).
-- 7 to 11 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.
+- 10 to 16 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.
 - The FIRST line is a scroll-stopping hook (a question, a bold claim, a relatable pain, a format setup).
 - Every reel must use a NEW creative concept/format that is NOT in the list of past concepts. Think like the No.1 viral reel editor: formats like games, parodies, POVs, mock news, quizzes, chats, countdowns, challenges, mock ads, rituals, comparisons, etc. Be fun and clever.
 
+CLARITY FIRST (Jatin loved these two scripts because everything was super clear):
+Model script A: "Influencers, ek sawaal. | Aapki ek reel se brand ne laakhon kamaaye... | Aur badle mein aapko kya mila? | Thank you so much! Reel bahut achhi perform hui. | Product aap rakh lijiye. | Bas? Ek free product? | Ek second ruko... socho. | Logon ne brand dekhkar nahi khareeda tha. | Aap par bharosa karke. | Aur ye baat brands kabhi nahi chahenge ki aapko pata chale... | Ki ye bharosa, ek business hai. Aapka business. | Toh kisi aur ki dukaan kyun chalao? | Koolex ke saath aapko milta hai aapka apna online store, aapke naam se. | Followers ko kitna discount dena hai, aap decide karo. Aapki kamaai kitni hogi, aap decide karo. | Aur har sale par... aap kamaate ho. | Payment, shipping, customer support, sab Koolex sambhaalega. | Aapko bas wahi karna hai... content banana. | (who can join + CTA)"
+Model script B: "Aapki wajah se sale hoti hai. | Lekin credit kise milta hai? | Aap ek product recommend karte hain. | Aapke followers aapse poochte hain. | Woh aapki baat par trust karke khareedte hain. | Lekin poora fayda... brand ko. | Ab imagine kijiye, agar wahi followers aapke apne store se khareedein. | Jahan store aapke naam se ho. | Aur apni earning bhi aap khud choose karein. | Har sale... aapke store se... aapki earning. | Payments, shipping aur customer support, sab Koolex sambhalega. | Aap bas apna content banaiye. | Humein aapki creativity dekhni hai. | Bas Instagram account public hona chahiye. | Comment STORE. Hamari team aapko personally DM karegi, poori details ke saath."
+Why they work: a relatable story first (the problem the creator feels), a clear turn ("ab imagine kijiye" / "ek second socho"), then the offer explained ONE idea per line in plain everyday Hinglish, each benefit its own beat, then who can join, then a simple CTA. A viewer who never heard of Koolex understands everything.
+Copy that clarity and that arc, but NOT those exact lines or their concept: every reel needs its own new idea, hook, story and wording.
+
 SCENES (Pop visual style: bold solid colour backgrounds, black-outlined stickers):
-- 6 to 9 scenes. Each scene lists the line indexes it covers ("lines": [i, ...]); all lines must be covered exactly once, in order.
+- 8 to 14 scenes (a new visual every 2-4 seconds). Each scene lists the line indexes it covers ("lines": [i, ...]); all lines must be covered exactly once, in order.
 - Each scene: "bg" one of %(bgs)s, optional "enter" one of pop|slide|zoom|up, and 2-5 "items".
 - Item kinds and their fields (do not invent others; y/x positions are set automatically, so leave them out):
   title {text, size 80-150, color?}   tag {text, size 44-80, bg, fg, rot}   stk {text, size 40-70, bg, fg?, rot}
@@ -126,8 +132,8 @@ def check(d):
     """return a list of problems (empty = ok)"""
     bad = []
     L = d.get('lines') or []
-    if not 6 <= len(L) <= 12:
-        bad.append('need 7-11 lines')
+    if not 9 <= len(L) <= 17:
+        bad.append('need 10-16 lines')
     alltxt = ' '.join(l.get('say', '') + ' ' + l.get('cap', '') for l in L) + ' ' + json.dumps(d.get('scenes', []), ensure_ascii=False)
     caps = ' '.join(l.get('cap', '') for l in L).lower()
     if re.search(r'₹|rupe|rs\.? ?\d|\d+ ?%(?! *$)|refund|money back|paise wapas|पैसे वापस|रिफंड', alltxt, re.I) and not re.search(r'pcts', alltxt):
