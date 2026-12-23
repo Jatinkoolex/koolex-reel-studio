@@ -24,6 +24,7 @@ def main(path):
     for i, l in enumerate(s['lines']):
         raw = os.path.join(work, 'l%02d.wav' % i)
         if not os.path.exists(raw):
+            tts.SPEAKER = l.get('speaker', os.environ.get('SARVAM_SPEAKER', tts.SPEAKER))
             tts.speak(l['say'], raw)
         clip = os.path.join(work, 'c%02d.wav' % i)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af',

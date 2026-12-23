@@ -1,0 +1,52 @@
+{
+ "id": "C15", "name": "C15-ScratchCard", "engine": "pop", "seed": 1515, "music": ["funk", 108], "end_hold": 2.6,
+ "voice": {"speaker": "aditya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Scratch-card reveal: every scratch shows another part of the creator store offer. Game-show prize energy.",
+ "lines": [
+  {"say": "क्रिएटर्स, आपके लिए एक स्क्रैच कार्ड!", "cap": "Creators, aapke liye ek scratch card!"},
+  {"say": "स्क्रैच नंबर एक... आपके नाम का अपना ऑनलाइन स्टोर!", "cap": "Scratch number 1… aapke naam ka apna online store!"},
+  {"say": "स्क्रैच नंबर दो... हर सेल पर आपकी अर्निंग!", "cap": "Scratch number 2… har sale par aapki earning!"},
+  {"say": "स्क्रैच नंबर तीन... डिस्काउंट और अर्निंग, आपकी मर्ज़ी!", "cap": "Scratch number 3… discount aur earning, aapki marzi!"},
+  {"say": "और बोनस! पेमेंट, शिपिंग और सपोर्ट, सब कूलेक्स संभालेगा।", "cap": "Aur bonus! Payment, shipping aur support, sab Koolex sambhalega."},
+  {"say": "ये कार्ड है कूलेक्स क्रिएटर्स का।", "cap": "Ye card hai Koolex Creators ka."},
+  {"say": "शर्त? बस पब्लिक इंस्टाग्राम अकाउंट। और ये इनवाइट ओनली है।", "cap": "Shart? Bas public Instagram account. Aur ye invite-only hai."},
+  {"say": "अपना कार्ड क्लेम करना है? स्टोर कमेंट करो, हम DM करेंगे।", "cap": "Apna card claim karna hai? STORE comment karo, hum DM karenge."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "purple", "items": [
+   {"k": "tag", "text": "🎟️ SCRATCH & WIN", "y": 290, "size": 70, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "CREATORS KE LIYE", "y": 450, "size": 100, "color": "#fff", "at": -1},
+   {"k": "scratch", "y": 650, "h": 480, "prize": "🎁 ???", "cover": "SCRATCH HERE 🪙", "at": -1, "scratch_at": 99}
+  ]},
+  {"lines": [1], "bg": "yellow", "enter": "pop", "items": [
+   {"k": "tag", "text": "SCRATCH #1", "y": 290, "size": 60, "bg": "#111", "fg": "#fff", "rot": -2, "at": -1},
+   {"k": "scratch", "y": 450, "h": 520, "prize": "🛍️ Aapke naam ka\\n*online store*", "size": 70, "at": -1, "scratch_at": "p1+1.0"},
+   {"k": "prod", "c": "pink", "x": 540, "y": 1010, "w": 280, "at": "p1+2.0"}
+  ]},
+  {"lines": [2], "bg": "pink", "enter": "slide", "items": [
+   {"k": "tag", "text": "SCRATCH #2", "y": 290, "size": 60, "bg": "#fff", "fg": "#111", "rot": 2, "at": -1},
+   {"k": "scratch", "y": 450, "h": 520, "prize": "💸 Har sale par\\n*earning*", "size": 74, "at": -1, "scratch_at": "p1+1.0"},
+   {"k": "confetti", "y": 700, "at": "p1+1.9"}
+  ]},
+  {"lines": [3], "bg": "blue", "enter": "pop", "items": [
+   {"k": "tag", "text": "SCRATCH #3", "y": 290, "size": 60, "bg": "#ffd43b", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "scratch", "y": 450, "h": 520, "prize": "🎛️ Discount + earning\\n= _aapki marzi_", "size": 64, "at": -1, "scratch_at": "p1+1.0"}
+  ]},
+  {"lines": [4], "bg": "gold", "enter": "zoom", "items": [
+   {"k": "stamp", "text": "BONUS!", "x": 540, "y": 260, "w": 320, "bg": "#e63946", "rot": -6, "at": -1},
+   {"k": "checks", "y": 640, "title": "Koolex sambhalega:", "rows": [{"text": "💳 Payment", "at": "p1+1.0"}, {"text": "📦 Shipping", "at": "p1+1.5"}, {"text": "🎧 Support", "at": "p1+2.0"}], "at": 0.6}
+  ]},
+  {"lines": [5, 6], "bg": "mint", "enter": "slide", "items": [
+   {"k": "title", "text": "KOOLEX CREATORS", "y": 290, "size": 96, "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 160, "y": 500, "size": 50, "bg": "#fff", "rot": -2, "at": "p2"},
+   {"k": "stk", "text": "💌 Invite-only", "x": 330, "y": 660, "size": 64, "bg": "#ff5c93", "fg": "#fff", "rot": 3, "at": "p2+2.0"},
+   {"k": "prod", "c": "purple", "x": 540, "y": 830, "w": 330, "at": 0.4}
+  ]},
+  {"lines": [7], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "CARD CLAIM KARO 🎟️", "y": 290, "size": 88, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 480, "word": "STORE", "at": 0.3},
+   {"k": "stamp", "text": "CLAIM\\nNOW", "x": 540, "y": 740, "w": 360, "bg": "#ffd43b", "rot": 8, "at": "p1+1.6"}
+  ]}
+ ],
+ "caption": "Creators ke liye scratch card 🎟️ Scratch karo, dekho kya mila!\nAapko kaunsa scratch sabse pasand aaya? Comment karo 👇\n\n#scratchcard #creators #contentcreator #creatorsofindia #koolex\nCard claim karna hai? STORE comment karo."
+}

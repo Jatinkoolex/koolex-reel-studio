@@ -1,0 +1,53 @@
+{
+ "id": "C14", "name": "C14-MummyKaSawaal", "engine": "pop", "seed": 1414, "music": ["uke", 110], "end_hold": 2.6,
+ "voice": {"speaker": "simran", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Family comedy: Mummy asks 'reels se milta kya hai?' The creator shows her store orders. Two voices.",
+ "lines": [
+  {"say": "बेटा, ये दिन भर रील्स बनाती रहती है... इससे मिलता क्या है?", "cap": "Mummy: \"Beta, ye din bhar reels banaati rehti hai… isse milta kya hai?\"", "speaker": "priya"},
+  {"say": "हर इंडियन क्रिएटर ने ये सवाल सुना है।", "cap": "Har Indian creator ne ye sawaal suna hai."},
+  {"say": "पहले मेरे पास जवाब नहीं था। अब है।", "cap": "Pehle mere paas jawaab nahi tha. Ab hai."},
+  {"say": "मम्मी, ये देखो। मेरा अपना ऑनलाइन स्टोर, मेरे नाम से। कूलेक्स क्रिएटर्स से।", "cap": "\"Mummy, ye dekho: mera apna online store, mere naam se. Koolex Creators se.\""},
+  {"say": "मेरे फॉलोअर्स यहाँ से खरीदते हैं, और हर सेल पर मेरी अर्निंग होती है।", "cap": "\"Mere followers yahan se khareedte hain, aur har sale par meri earning hoti hai.\""},
+  {"say": "अच्छा? और ये सामान भेजता कौन है?", "cap": "Mummy: \"Achha? Aur ye saamaan bhejta kaun hai?\"", "speaker": "priya"},
+  {"say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स संभालता है। और डिस्काउंट कितना देना है, वो मैं तय करती हूँ।", "cap": "\"Payment, shipping, support, sab Koolex sambhalta hai. Aur discount kitna dena hai, wo main tay karti hoon.\""},
+  {"say": "अरे वाह! पड़ोस वाली शर्मा आंटी को बताती हूँ।", "cap": "Mummy: \"Arey waah! Padosi Sharma aunty ko batati hoon.\"", "speaker": "priya"},
+  {"say": "आपको भी मम्मी को जवाब देना है? इस रील पर स्टोर कमेंट करो।", "cap": "Aapko bhi Mummy ko jawaab dena hai? Is reel par STORE comment karo."},
+  {"say": "बस पब्लिक इंस्टाग्राम चाहिए। ये इनवाइट ओनली है, टीम आपको DM करेगी।", "cap": "Bas public Instagram chahiye. Ye invite-only hai, team aapko DM karegi."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "orange", "items": [
+   {"k": "tag", "text": "POV: MUMMY KA SAWAAL 👩‍🦱", "y": 290, "size": 54, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "title", "text": "\"ISSE MILTA KYA HAI?\"", "y": 450, "size": 100, "at": -1},
+   {"k": "emoji", "e": "👩‍🦱", "y": 760, "size": 340, "at": -1},
+   {"k": "stk", "text": "🤨", "x": 700, "y": 760, "size": 90, "bg": "#ffd43b", "rot": 10, "at": -1}
+  ]},
+  {"lines": [1, 2], "bg": "cream", "enter": "slide", "items": [
+   {"k": "title", "text": "HAR CREATOR NE SUNA HAI 😅", "y": 300, "size": 86, "at": -1},
+   {"k": "strike", "text": "Pehle: \"pata nahi mummy\" 🙈", "y": 560, "at": "p2", "strike_at": "p2+1.2"},
+   {"k": "tag", "text": "Ab jawaab hai 😎", "y": 780, "size": 76, "bg": "#2ecc71", "fg": "#fff", "rot": 3, "at": "p2+1.4"}
+  ]},
+  {"lines": [3, 4], "bg": "lime", "enter": "pop", "items": [
+   {"k": "tag", "text": "\"Mummy, ye dekho 📱\"", "y": 280, "size": 58, "bg": "#111", "fg": "#fff", "rot": -2, "at": -1},
+   {"k": "board", "y": 420, "h": 600, "handle": "koolex.in/simran", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff8a3d;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Simran's Store 🛍️</div>", "at": 0.3},
+   {"k": "prod", "c": "grey", "x": 540, "y": 610, "w": 330, "at": 1.2},
+   {"k": "notif", "y": 1060, "e": "🛍️", "text": "New order! Har sale = *Earning*", "sub": "now", "at": "p2+1.6"}
+  ]},
+  {"lines": [5, 6], "bg": "pink", "enter": "slide", "items": [
+   {"k": "tag", "text": "Mummy: \"Bhejta kaun hai?\" 🤔", "y": 280, "size": 54, "bg": "#fff", "fg": "#111", "rot": 3, "at": -1},
+   {"k": "checks", "y": 430, "title": "Koolex sambhalta hai:", "rows": [{"text": "💳 Payment", "at": "p2"}, {"text": "📦 Shipping", "at": "p2+0.5"}, {"text": "🎧 Support", "at": "p2+1.0"}], "at": "p2-0.2"},
+   {"k": "stk", "text": "🎁 Discount? Main tay karti hoon", "x": 120, "y": 1010, "size": 44, "bg": "#ffd43b", "rot": -3, "at": "p2+2.6"}
+  ]},
+  {"lines": [7], "bg": "yellow", "enter": "zoom", "items": [
+   {"k": "title", "text": "\"AREY WAAH!\"", "y": 300, "size": 130, "at": -1},
+   {"k": "emoji", "e": "😍", "y": 560, "size": 340, "at": 0.2},
+   {"k": "stk", "text": "Sharma aunty ko batati hoon 📞", "x": 150, "y": 950, "size": 48, "bg": "#fff", "rot": -3, "at": "p1+1.0"},
+   {"k": "confetti", "y": 700, "at": 0.3}
+  ]},
+  {"lines": [8, 9], "bg": "purple", "enter": "pop", "items": [
+   {"k": "title", "text": "MUMMY KO JAWAAB DO 😎", "y": 290, "size": 84, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 480, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 720, "gap": 140, "list": ["Reel par *STORE* comment", "Public Instagram ✓", "Team ka *DM* 💌"], "ats": ["p1+1.4", "p2", "p2+1.6"]}
+  ]}
+ ],
+ "caption": "\"Beta, reels se milta kya hai?\" 👩‍🦱 Har creator ne suna hai 😅\nAapki mummy kya kehti hain? Comment karo 👇\n\n#mummy #creators #desifamily #contentcreator #koolex\nMummy ko jawaab do: is reel par STORE comment karo."
+}

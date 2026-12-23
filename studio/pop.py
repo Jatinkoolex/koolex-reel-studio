@@ -259,6 +259,15 @@ class PopReel(premium.Reel):
             txt = (' ' + esc(it['text']) + ' •') * 6
             html = f'<div class="tick" style="top:{y}px;background:{it.get("bg", "#ffd43b")};transform:rotate({rot}deg)"><div id="{iid}">{txt}</div></div>'
             return html, [f'tl.fromTo("#{iid}",{{x:0}},{{x:-1400,duration:{max(1, b - a):.2f},ease:"none"}},{t(a)})'], []
+        if k == 'scratch':
+            sa = self.when(it.get('scratch_at', 'p1+1'), lines, a)
+            html = (f'<div class="card" id="{iid}" style="top:{y}px;height:{it.get("h", 520)}px;display:flex;align-items:center;justify-content:center;text-align:center;'
+                    f'font-weight:900;font-size:{it.get("size", 76)}px;line-height:1.1;background:{it.get("bg", "#fff")};transform:rotate({rot}deg)">'
+                    f'<div>{mark(it["prize"])}</div><div id="{iid}c" style="position:absolute;inset:0;border-radius:22px;background:repeating-linear-gradient(45deg,#b9b9c9 0 22px,#a6a6b8 22px 44px);'
+                    f'display:flex;align-items:center;justify-content:center;font-size:56px;color:#555">{esc(it.get("cover", "SCRATCH HERE 🪙"))}</div></div>')
+            js = [f'tl.fromTo("#{iid}",{{opacity:0,scale:.5,rotation:{rot - 10}}},{{opacity:1,scale:1,rotation:{rot},duration:.45,ease:"back.out(1.8)"}},{t(at)})',
+                  f'tl.fromTo("#{iid}c",{{clipPath:"inset(0% 0% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 100%)",duration:.9,ease:"power2.inOut"}},{t(sa)})']
+            return html, js, [('swish', sa, .7), ('chime', sa + .8, .7)]
         raise ValueError('unknown pop item: ' + k)
 
     # ------------------------------------------------ build
