@@ -51,12 +51,11 @@ class PopReel(premium.Reel):
         if a > 0:
             if enter == 'slide':
                 self.add(f'tl.fromTo("#{sid}",{{x:1080}},{{x:0,duration:.38,ease:"expo.out"}},{t(a)})')
-            elif enter == 'drop':
-                self.add(f'tl.fromTo("#{sid}",{{y:-1920}},{{y:0,duration:.5,ease:"bounce.out"}},{t(a)})')
+
             elif enter == 'up':
                 self.add(f'tl.fromTo("#{sid}",{{y:1920}},{{y:0,duration:.4,ease:"expo.out"}},{t(a)})')
-            elif enter == 'spin':
-                self.add(f'tl.fromTo("#{sid}",{{rotation:-12,scale:.4,opacity:0}},{{rotation:0,scale:1,opacity:1,duration:.45,ease:"back.out(1.6)"}},{t(a)})')
+            elif enter in ('zoom', 'spin', 'drop'):   # zoom-fade over the previous scene (never shows black)
+                self.add(f'tl.fromTo("#{sid}",{{scale:1.35,opacity:0}},{{scale:1,opacity:1,duration:.38,ease:"power3.out"}},{t(a)})')
             else:  # pop: punch-in with a white flash
                 self.add(f'tl.fromTo("#{sid}c",{{scale:1.18}},{{scale:1,duration:.32,ease:"back.out(2)"}},{t(a)})',
                          f'tl.fromTo("#{sid}f",{{opacity:.85}},{{opacity:0,duration:.28,immediateRender:false}},{t(a)})')
@@ -134,8 +133,9 @@ class PopReel(premium.Reel):
                   f'tl.to("#{iid}k",{{left:"46%",duration:.8,ease:"back.out(1.6)"}},{t(mv + 1.0)})']
             return html, js, [('swish', mv, .5), ('pop', mv + 1.0, .5)]
         if k == 'stamp':
-            html = (f'<div class="stamp" id="{iid}" style="left:{it.get("x", 700) - 150}px;top:{y}px;background:{it.get("bg", "#ff2e63")};'
-                    f'transform:rotate({rot}deg)">{mark(it["text"])}</div>')
+            w = it.get('w', 380)
+            html = (f'<div class="stamp" id="{iid}" style="left:{it.get("x", 700) - w / 2}px;top:{y}px;width:{w}px;height:{w}px;font-size:{int(w * .16)}px;'
+                    f'background:{it.get("bg", "#ff2e63")};transform:rotate({rot}deg)">{mark(it["text"])}</div>')
             self.add(f'tl.fromTo("#{iid}",{{opacity:0,scale:3,rotation:{rot - 30}}},{{opacity:1,scale:1,rotation:{rot},duration:.22,ease:"power4.in"}},{t(at)})')
             self.shake(cam, at + .22, 24)
             return html, [], [('thump', at + .2, .8)]
@@ -193,7 +193,7 @@ class PopReel(premium.Reel):
         for k, s in enumerate(sc):
             a, b = starts[k], ends[k]
             sid = f'p{k}'
-            enter = s.get('enter', ['pop', 'slide', 'pop', 'up', 'spin', 'drop'][k % 6])
+            enter = s.get('enter', ['pop', 'slide', 'zoom', 'up', 'pop', 'slide'][k % 6])
             parts, js_all, sfx = [], [], []
             for i, it in enumerate(s['items']):
                 html, js, snd = self.item(sid, i, it, s['lines'], a, b, f'#{sid}c')
