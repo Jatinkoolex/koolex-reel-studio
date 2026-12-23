@@ -78,6 +78,8 @@ class PopReel(premium.Reel):
         if k == 'title':
             words = mark(it['text']).split(' ')
             spans = ' '.join(f'<span class="w" id="{iid}w{j}" style="display:inline-block">{w}</span>' for j, w in enumerate(words))
+            if a == 0 and it.get('at') == -1:      # cover frame: the hook title is already complete at t=0
+                return (f'<div class="it ttl" style="top:{y}px;font-size:{it.get("size", 92)}px;padding:0 70px;color:{it.get("color", "#111")}">{spans}</div>', [], [])
             return (f'<div class="it ttl" style="top:{y}px;font-size:{it.get("size", 92)}px;padding:0 70px;color:{it.get("color", "#111")}">{spans}</div>',
                     [f'tl.fromTo("#{iid}w{j}",{{opacity:0,y:50,scale:.6}},{{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"}},{t(at + j * it.get("stagger", .07))})'
                      for j in range(len(words))], [('pop', at, .5)])
