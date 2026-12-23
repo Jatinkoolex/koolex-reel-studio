@@ -1,0 +1,53 @@
+"""Script (JSON) -> Sarvam voice line by line -> exact timing table -> premium reel.
+Usage: python studio/creator.py creators/C01_x.json"""
+import json, os, subprocess, sys
+import numpy as np, soundfile as sf
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+
+
+def main(path):
+    s = json.load(open(path))
+    name = s['name']
+    work = os.path.join(ROOT, 'work', name)
+    os.makedirs(work, exist_ok=True)
+    import tts
+    SR = 48000
+    gap = float(s.get('gap', 0.28))
+    out, tab, t = [], [], 0.25
+    out.append(np.zeros(int(SR * .25), np.float32))
+    for i, l in enumerate(s['lines']):
+        raw = os.path.join(work, 'l%02d.wav' % i)
+        if not os.path.exists(raw):
+            tts.speak(l['say'], raw)
+        clip = os.path.join(work, 'c%02d.wav' % i)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af',
+                        'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
+                        '-ar', str(SR), '-ac', '1', clip], check=True)
+        a, _ = sf.read(clip, dtype='float32')
+        tab.append({'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'text': l['cap']})
+        out.append(a)
+        t += len(a) / SR
+        g = gap + (0.15 if l['cap'].rstrip().endswith(('?', '.')) else 0)
+        out.append(np.zeros(int(SR * g), np.float32))
+        t += g
+    out.append(np.zeros(int(SR * .4), np.float32))
+    voice = np.concatenate(out)
+    voice = voice / max(1e-6, np.abs(voice).max()) * 0.89
+    wav = os.path.join(work, 'voice.wav')
+    sf.write(wav, voice, SR)
+    json.dump(tab, open(os.path.join(work, 'timing_table.json'), 'w'), ensure_ascii=False, indent=0)
+    print('timing', json.dumps(tab, ensure_ascii=False))
+    import premium
+    src, reel = premium.make(tab, wav, work, name, int(s.get('seed', abs(hash(name)) % 10000)), s.get('style', ''))
+    os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
+    dst = os.path.join(ROOT, 'out', name + '.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M',
+                    '-bufsize', '14M', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-b:a', '192k', os.path.join(ROOT, 'out', name + '-voice.mp3')], check=True)
+    print('music', getattr(reel, 'music', None), 'done', dst)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])
