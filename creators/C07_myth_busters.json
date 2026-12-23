@@ -1,0 +1,56 @@
+{
+ "id": "C07", "name": "C07-MythBusters", "engine": "pop", "seed": 7707, "music": ["cine", 80], "end_hold": 2.6,
+ "voice": {"speaker": "priya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Myth busters: 3 lies creators believe about starting their own business, busted one by one.",
+ "lines": [
+  {"say": "तीन झूठ, जो हर क्रिएटर मानता है।", "cap": "Teen jhooth, jo har creator maanta hai."},
+  {"say": "झूठ नंबर एक। अपना स्टोर खोलने के लिए बहुत पैसा चाहिए।", "cap": "Jhooth number 1: apna store kholne ke liye bahut paisa chahiye."},
+  {"say": "बस्टेड! कूलेक्स क्रिएटर्स में आपका ऑनलाइन स्टोर हम बनाते हैं।", "cap": "Busted! Koolex Creators mein aapka online store hum banate hain."},
+  {"say": "झूठ नंबर दो। शिपिंग, पेमेंट, सपोर्ट, सब खुद करना पड़ेगा।", "cap": "Jhooth number 2: shipping, payment, support, sab khud karna padega."},
+  {"say": "बस्टेड! ये सब कूलेक्स संभालता है।", "cap": "Busted! Ye sab Koolex sambhalta hai."},
+  {"say": "झूठ नंबर तीन। अर्निंग तो ब्रांड तय करेगा।", "cap": "Jhooth number 3: earning toh brand tay karega."},
+  {"say": "बस्टेड! फॉलोअर्स का डिस्काउंट और आपकी अर्निंग, आप खुद तय करते हो।", "cap": "Busted! Followers ka discount aur aapki earning, aap khud tay karte ho."},
+  {"say": "और हर सेल पर आपकी अर्निंग।", "cap": "Aur har sale par aapki earning."},
+  {"say": "ज़रूरत बस एक पब्लिक इंस्टाग्राम अकाउंट की। ये इनवाइट ओनली है।", "cap": "Zaroorat bas ek public Instagram account ki. Ye invite-only hai."},
+  {"say": "सच जानना है? कमेंट में स्टोर लिखो, हम DM में सब बताएँगे।", "cap": "Sach jaanna hai? Comment mein STORE likho, hum DM mein sab batayenge."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "red", "items": [
+   {"k": "tag", "text": "⚠️ MYTH BUSTERS", "y": 290, "size": 60, "bg": "#111", "fg": "#ffd43b", "rot": -3, "at": -1},
+   {"k": "title", "text": "3 JHOOTH JO HAR CREATOR MAANTA HAI", "y": 440, "size": 92, "color": "#fff", "at": -1},
+   {"k": "emoji", "e": "🤥", "y": 830, "size": 360, "at": -1}
+  ]},
+  {"lines": [1, 2], "bg": "cream", "enter": "zoom", "items": [
+   {"k": "tag", "text": "JHOOTH #1", "y": 280, "size": 54, "bg": "#e63946", "rot": -3, "at": -1},
+   {"k": "strike", "text": "Bahut paisa chahiye 💸", "y": 440, "at": 0.3, "strike_at": "p2", "fall_at": "p2+0.8"},
+   {"k": "stamp", "text": "BUSTED!", "x": 760, "y": 340, "w": 300, "bg": "#e63946", "rot": 12, "at": "p2"},
+   {"k": "board", "y": 650, "h": 600, "handle": "koolex.in/your-name", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:56px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>", "at": "p2+0.9"},
+   {"k": "prod", "c": "pink", "x": 540, "y": 840, "w": 320, "at": "p2+1.5"}
+  ]},
+  {"lines": [3, 4], "bg": "mint", "enter": "slide", "items": [
+   {"k": "tag", "text": "JHOOTH #2", "y": 280, "size": 54, "bg": "#e63946", "rot": 3, "at": -1},
+   {"k": "strike", "text": "Sab khud karna padega 😩", "y": 440, "at": 0.3, "strike_at": "p2", "fall_at": "p2+0.8"},
+   {"k": "stamp", "text": "BUSTED!", "x": 300, "y": 340, "w": 300, "bg": "#e63946", "rot": -12, "at": "p2"},
+   {"k": "checks", "y": 660, "title": "Koolex sambhalta hai:", "rows": [{"text": "📦 Shipping", "at": "p2+0.8"}, {"text": "💳 Payment", "at": "p2+1.2"}, {"text": "🎧 Support", "at": "p2+1.6"}], "at": "p2+0.6"}
+  ]},
+  {"lines": [5, 6, 7], "bg": "purple", "enter": "up", "items": [
+   {"k": "tag", "text": "JHOOTH #3", "y": 280, "size": 54, "bg": "#ffd43b", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "strike", "text": "Earning brand tay karega 🏢", "y": 440, "at": 0.3, "strike_at": "p2", "fall_at": "p2+0.8"},
+   {"k": "stamp", "text": "BUSTED!", "x": 780, "y": 330, "w": 300, "bg": "#e63946", "rot": 10, "at": "p2"},
+   {"k": "slider", "y": 660, "left": "🎁 Discount", "right": "💰 Earning", "note": "Aap _khud_ tay karo ✓", "at": "p2+0.7", "move_at": "p2+1.2"},
+   {"k": "tag", "text": "Har sale = *Earning* 💸", "y": 1080, "size": 58, "bg": "#fff", "fg": "#111", "rot": 3, "at": "p3"}
+  ]},
+  {"lines": [8], "bg": "blue", "enter": "pop", "items": [
+   {"k": "title", "text": "SACH KYA HAI?", "y": 300, "size": 100, "color": "#fff", "at": -1},
+   {"k": "stk", "text": "📸 Public Instagram account", "x": 150, "y": 500, "size": 48, "bg": "#fff", "rot": -2, "at": 0.3},
+   {"k": "stk", "text": "💌 Invite-only", "x": 330, "y": 660, "size": 60, "bg": "#ffd43b", "rot": 3, "at": "p1+2.4"},
+   {"k": "prod", "c": "blue", "x": 540, "y": 840, "w": 340, "at": "p1+2.6"}
+  ]},
+  {"lines": [9], "bg": "dark", "enter": "zoom", "items": [
+   {"k": "title", "text": "SACH JAANNA HAI? 🕵️", "y": 290, "size": 84, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 470, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 710, "gap": 140, "list": ["Comment mein *STORE*", "Hum *DM* karenge", "Saare jhooth clear ✅"], "ats": ["p1+1.2", "p1+2.2", "p1+3.0"]}
+  ]}
+ ],
+ "caption": "3 jhooth jo har creator maanta hai 🤥 (aur sach)\nAap kaunsa jhooth maante the? Comment karo 👇\n\n#creators #mythbusters #contentcreator #creatorsofindia #koolex\nSach jaanna hai? Comment mein STORE likho."
+}

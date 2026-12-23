@@ -69,3 +69,20 @@ img{display:block}
 .qopt{position:absolute;left:150px;width:780px;background:#1c1550;color:#fff;border:5px solid #ffd43b;border-radius:60px;padding:22px 36px;font-weight:800;font-size:46px;display:flex;align-items:center;gap:22px}
 .qopt b{color:#ffd43b;font-weight:900}
 .qopt .mk{margin-left:auto;font-size:52px;opacity:0}
+.red{background:radial-gradient(900px 900px at 50% 40%,#ff6b6b,#e63946)}
+.chat{position:absolute;left:130px;width:820px;background:#fff;border:7px solid #111;border-radius:40px;box-shadow:12px 12px 0 #111;overflow:hidden}
+.chat .ch{display:flex;align-items:center;gap:18px;padding:22px 26px;border-bottom:5px solid #111;background:#f4f1ff}
+.chat .ch .av{width:76px;height:76px;border-radius:50%;border:4px solid #111;display:flex;align-items:center;justify-content:center;font-size:40px;background:#ffd43b}
+.chat .ch b{font-size:38px;font-weight:900}.chat .ch small{display:block;font-size:24px;color:#667;font-weight:600}
+.chat .cb{padding:26px;display:flex;flex-direction:column;gap:18px}
+.bub{max-width:600px;font-weight:700;font-size:38px;line-height:1.3;padding:16px 24px;border:4px solid #111;border-radius:28px}
+.bub.l{align-self:flex-start;background:#fff;border-bottom-left-radius:6px}
+.bub.r{align-self:flex-end;background:#a35cff;color:#fff;border-bottom-right-radius:6px}
+.seen{align-self:flex-end;font-weight:700;font-size:24px;color:#e63946;margin-top:-10px}
+.cmp{position:absolute;left:80px;width:920px;display:flex;gap:24px}
+.cmp .col{flex:1;background:#fff;border:7px solid #111;border-radius:30px;box-shadow:10px 10px 0 #111;padding:22px}
+.cmp .col h3{font-size:42px;font-weight:900;text-align:center;padding:10px;border-radius:18px;margin-bottom:12px;border:4px solid #111}
+.cmp .ci{font-weight:800;font-size:32px;padding:12px 6px;border-bottom:3px dashed #ccc}
+.strk{position:absolute;left:0;width:1080px;text-align:center}
+.strk span{position:relative;display:inline-block;font-weight:900;font-size:64px;background:#fff;border:6px solid #111;border-radius:20px;box-shadow:8px 8px 0 #111;padding:10px 30px}
+.strk i{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:#e63946;border:3px solid #111;transform-origin:left center;transform:scaleX(0) rotate(-4deg)}

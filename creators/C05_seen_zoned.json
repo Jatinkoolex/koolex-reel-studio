@@ -1,0 +1,59 @@
+{
+ "id": "C05", "name": "C05-SeenZoned", "engine": "pop", "seed": 5505, "music": ["lofi", 84], "end_hold": 2.6,
+ "voice": {"speaker": "simran", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Chat story: creator pitches a brand, gets left on Seen. Then a different DM arrives: your own store.",
+ "lines": [
+  {"say": "हर क्रिएटर ने ये चैट कभी न कभी देखी है।", "cap": "Har creator ne ye chat kabhi na kabhi dekhi hai."},
+  {"say": "हाय! मुझे आपके साथ कोलैब करना है।", "cap": "\"Hi! Mujhe aapke saath collab karna hai.\""},
+  {"say": "और फिर... सीन। कोई जवाब नहीं।", "cap": "Aur phir… Seen. Koi jawaab nahi."},
+  {"say": "रुको। एक और DM आया है।", "cap": "Ruko. Ek aur DM aaya hai."},
+  {"say": "हम आपको आपका अपना ऑनलाइन स्टोर देंगे, आपके नाम से।", "cap": "\"Hum aapko aapka apna online store denge, aapke naam se.\""},
+  {"say": "आपके फॉलोअर्स वहाँ से खरीदेंगे, और हर सेल पर आपकी अर्निंग।", "cap": "Aapke followers wahan se khareedenge, aur har sale par aapki earning."},
+  {"say": "डिस्काउंट और अर्निंग का बैलेंस, आप तय करोगे।", "cap": "Discount aur earning ka balance, aap tay karoge."},
+  {"say": "पेमेंट, शिपिंग और सपोर्ट, सब कूलेक्स संभालेगा।", "cap": "Payment, shipping aur support, sab Koolex sambhalega."},
+  {"say": "बस पब्लिक इंस्टाग्राम अकाउंट चाहिए। ये इनवाइट ओनली है।", "cap": "Bas public Instagram account chahiye. Ye invite-only hai."},
+  {"say": "ये DM आपको भी चाहिए? इस रील पर स्टोर कमेंट करो।", "cap": "Ye DM aapko bhi chahiye? Is reel par STORE comment karo."},
+  {"say": "हम सीन पर नहीं छोड़ेंगे, पक्का।", "cap": "Hum Seen par nahi chhodenge, pakka."}
+ ],
+ "scenes": [
+  {"lines": [0, 1, 2], "bg": "blue", "items": [
+   {"k": "tag", "text": "HAR CREATOR KI KAHANI 😮‍💨", "y": 280, "size": 46, "bg": "#fff", "fg": "#111", "rot": -2, "at": -1},
+   {"k": "chat", "y": 420, "name": "big.brand.official", "sub": "Business account", "avatar": "🏢", "at": -1,
+    "msgs": [{"t": "Hi! Mujhe aapke saath collab karna hai 🙏", "me": true, "at": "p2"}, {"t": "Mera content dekho na 🥺", "me": true, "at": "p2+1.2"}], "seen_at": "p3+0.5"},
+   {"k": "stamp", "text": "SEEN\\nZONED 💀", "x": 780, "y": 1020, "w": 320, "bg": "#111", "rot": 10, "at": "p3+1.4"}
+  ]},
+  {"lines": [3, 4], "bg": "lime", "enter": "zoom", "items": [
+   {"k": "notif", "y": 290, "e": "💌", "text": "Koolex Creators sent you a DM", "sub": "just now", "at": -1},
+   {"k": "chat", "y": 470, "name": "koolex.creators", "sub": "Active now", "avatar": "🧸", "at": 0.3,
+    "msgs": [{"t": "Hi! Aapka content pasand aaya 💜", "at": "p2-0.3"}, {"t": "Aapka *apna online store* banayein? 🛍️", "at": "p2+1.0"}, {"t": "Haan!! 😍", "me": true, "at": "p2+2.4"}]}
+  ]},
+  {"lines": [5], "bg": "cream", "enter": "slide", "items": [
+   {"k": "title", "text": "SIMRAN'S STORE 🛍️", "y": 290, "size": 84, "at": -1},
+   {"k": "prod", "c": "grey", "x": 330, "y": 470, "w": 330, "at": 0.1},
+   {"k": "prod", "c": "pink", "x": 750, "y": 470, "w": 330, "at": 0.4},
+   {"k": "notif", "y": 900, "e": "🛍️", "text": "New order on your store!", "sub": "now", "at": "p1+1.4"},
+   {"k": "notif", "y": 1060, "e": "💸", "text": "Earning added ✓", "sub": "now", "at": "p1+2.4"}
+  ]},
+  {"lines": [6], "bg": "purple", "enter": "up", "items": [
+   {"k": "title", "text": "BALANCE = AAPKA CALL", "y": 300, "size": 80, "color": "#fff", "at": -1},
+   {"k": "slider", "y": 540, "left": "🎁 Discount", "right": "💰 Earning", "note": "Aap _tay_ karo ✓", "at": 0.1, "move_at": 0.5},
+   {"k": "emoji", "e": "😎", "y": 960, "size": 280, "at": "p1+1.6"}
+  ]},
+  {"lines": [7], "bg": "mint", "enter": "pop", "items": [
+   {"k": "title", "text": "AAP BAS CREATE KARO", "y": 300, "size": 82, "at": -1},
+   {"k": "checks", "y": 500, "title": "Koolex ka kaam:", "rows": [{"text": "💳 Payment", "at": "p1"}, {"text": "📦 Shipping", "at": "p1+0.6"}, {"text": "🎧 Support", "at": "p1+1.3"}], "at": -1},
+   {"k": "emoji", "e": "🎬", "x": 820, "y": 1080, "size": 200, "at": "p1+2.0"}
+  ]},
+  {"lines": [8], "bg": "orange", "enter": "slide", "items": [
+   {"k": "stk", "text": "📸 Public Instagram account ✓", "x": 140, "y": 340, "size": 48, "bg": "#fff", "rot": -3, "at": -1},
+   {"k": "title", "text": "INVITE ONLY", "y": 560, "size": 130, "at": "p1+1.6"},
+   {"k": "emoji", "e": "💌", "y": 800, "size": 320, "at": "p1+1.8"}
+  ]},
+  {"lines": [9, 10], "bg": "dark", "enter": "pop", "items": [
+   {"k": "title", "text": "YE DM CHAHIYE? 💌", "y": 290, "size": 86, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 470, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 710, "gap": 140, "list": ["Reel par *STORE* comment", "Hamara *DM* aayega", "No Seen-zone, pakka 🤝"], "ats": ["p1+1.4", "p1+2.4", "p2"]}
+  ]}
+ ],
+ "caption": "Seen zone se Store tak 💌\nKabhi kisi brand ne Seen pe chhoda? Comment mein batao 👇\n\n#creators #instagramcreator #brandcollab #creatorsofindia #koolex\nYe DM chahiye? Is reel par STORE comment karo."
+}

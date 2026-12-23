@@ -1,0 +1,63 @@
+{
+ "id": "C06", "name": "C06-TwoLives", "engine": "pop", "seed": 6606, "music": ["uke", 110], "end_hold": 2.6,
+ "voice": {"speaker": "aditya", "pace": 1.2, "pitch": 0, "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"},
+ "concept": "Split screen: Creator A chases brand deals, Creator B runs her own store. Which life do you want?",
+ "lines": [
+  {"say": "दो क्रिएटर्स। एक जैसा कंटेंट। अलग अलग ज़िंदगी।", "cap": "Do creators. Ek jaisa content. Alag alag zindagi."},
+  {"say": "क्रिएटर ए, ब्रांड्स को पिच करती है, और इंतज़ार करती है।", "cap": "Creator A brands ko pitch karti hai, aur intezaar karti hai."},
+  {"say": "क्रिएटर बी, अपने स्टोर से हर दिन सेल्स देखती है।", "cap": "Creator B apne store se har din sales dekhti hai."},
+  {"say": "फर्क? बी के पास कूलेक्स क्रिएटर्स वाला अपना ऑनलाइन स्टोर है।", "cap": "Farak? B ke paas Koolex Creators wala apna online store hai."},
+  {"say": "उसके फॉलोअर्स वहीं से खरीदते हैं, और हर सेल पर उसकी अर्निंग होती है।", "cap": "Uske followers wahin se khareedte hain, aur har sale par uski earning hoti hai."},
+  {"say": "डिस्काउंट कितना देना है, वो भी वो खुद चुनती है।", "cap": "Discount kitna dena hai, wo bhi wo khud chunti hai."},
+  {"say": "पेमेंट, शिपिंग, सपोर्ट? कूलेक्स संभालता है।", "cap": "Payment, shipping, support? Koolex sambhalta hai."},
+  {"say": "तो आप कौन बनोगे? ए या बी?", "cap": "Toh aap kaun banoge? A ya B?"},
+  {"say": "बी बनना है? इस रील पर स्टोर लिखो।", "cap": "B banna hai? Is reel par STORE likho."},
+  {"say": "बस पब्लिक इंस्टाग्राम चाहिए, और हमारी टीम आपको DM करेगी।", "cap": "Bas public Instagram chahiye, aur hamari team aapko DM karegi."}
+ ],
+ "scenes": [
+  {"lines": [0], "bg": "orange", "items": [
+   {"k": "title", "text": "2 CREATORS", "y": 280, "size": 120, "at": -1},
+   {"k": "tag", "text": "same content, alag zindagi 👀", "y": 440, "size": 50, "bg": "#fff", "fg": "#111", "rot": -3, "at": -1},
+   {"k": "emoji", "e": "🙋‍♀️", "x": 320, "y": 640, "size": 300, "at": -1},
+   {"k": "emoji", "e": "💁‍♀️", "x": 760, "y": 640, "size": 300, "at": -1},
+   {"k": "stk", "text": "A", "x": 280, "y": 990, "size": 90, "bg": "#e63946", "fg": "#fff", "rot": -6, "at": -1},
+   {"k": "stk", "text": "B", "x": 720, "y": 990, "size": 90, "bg": "#2ecc71", "fg": "#fff", "rot": 6, "at": -1}
+  ]},
+  {"lines": [1, 2], "bg": "cream", "enter": "slide", "items": [
+   {"k": "compare", "y": 300, "left": {"title": "A 😩", "rows": ["Pitch #1 📩", "Pitch #2 📩", "Seen… 😶", "Wait 3 weeks ⏳"]},
+    "right": {"title": "B 😎", "rows": ["New order 🛍️", "New order 🛍️", "Earning ✓", "Store busy 🔥"]}, "at": -1, "right_at": "p2", "dim_left_at": "p2+2.2"}
+  ]},
+  {"lines": [3], "bg": "lime", "enter": "zoom", "items": [
+   {"k": "title", "text": "FARAK?", "y": 290, "size": 130, "at": -1},
+   {"k": "board", "y": 480, "h": 700, "handle": "koolex.in/kavya", "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#2ecc71;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Kavya's Store 🛍️</div>", "at": "p1+0.4"},
+   {"k": "prod", "c": "purple", "x": 540, "y": 700, "w": 380, "at": "p1+1.2"}
+  ]},
+  {"lines": [4], "bg": "blue", "enter": "up", "items": [
+   {"k": "title", "text": "FOLLOWERS ➜ STORE ➜ 💸", "y": 300, "size": 72, "color": "#fff", "at": -1},
+   {"k": "notif", "y": 480, "e": "🛍️", "text": "Kavya's Store: order #21", "sub": "now", "at": 0.3},
+   {"k": "notif", "y": 640, "e": "🛍️", "text": "Kavya's Store: order #22", "sub": "now", "at": 0.9},
+   {"k": "notif", "y": 800, "e": "🛍️", "text": "Kavya's Store: order #23", "sub": "now", "at": 1.5},
+   {"k": "tag", "text": "Har sale = *Earning*", "y": 1010, "size": 64, "bg": "#fff", "fg": "#111", "rot": 3, "at": "p1+2.6"},
+   {"k": "confetti", "y": 1000, "at": "p1+2.7"}
+  ]},
+  {"lines": [5, 6], "bg": "pink", "enter": "slide", "items": [
+   {"k": "slider", "y": 300, "left": "🎁 Discount", "right": "💰 Earning", "note": "B _khud_ chunti hai ✓", "at": -1, "move_at": 0.3},
+   {"k": "stk", "text": "💳 Payment", "x": 150, "y": 760, "size": 54, "bg": "#fff", "rot": -5, "at": "p2"},
+   {"k": "stk", "text": "📦 Shipping", "x": 560, "y": 760, "size": 54, "bg": "#ffd43b", "rot": 4, "at": "p2+0.5"},
+   {"k": "stk", "text": "🎧 Support", "x": 330, "y": 920, "size": 54, "bg": "#9ff5d4", "rot": -3, "at": "p2+1.0"},
+   {"k": "stamp", "text": "KOOLEX\\nSAMBHALE", "x": 800, "y": 1000, "w": 300, "bg": "#111", "rot": 10, "at": "p2+1.8"}
+  ]},
+  {"lines": [7], "bg": "yellow", "enter": "pop", "items": [
+   {"k": "title", "text": "AAP KAUN BANOGE?", "y": 300, "size": 96, "at": -1},
+   {"k": "stk", "text": "A 😩", "x": 170, "y": 600, "size": 110, "bg": "#e63946", "fg": "#fff", "rot": -8, "at": 0.4},
+   {"k": "stk", "text": "B 😎", "x": 600, "y": 600, "size": 110, "bg": "#2ecc71", "fg": "#fff", "rot": 8, "at": 0.8},
+   {"k": "emoji", "e": "🤔", "y": 930, "size": 280, "at": 1.0}
+  ]},
+  {"lines": [8, 9], "bg": "dark", "enter": "zoom", "items": [
+   {"k": "title", "text": "B BANNA HAI? 😎", "y": 290, "size": 90, "color": "#fff", "at": -1},
+   {"k": "comment", "y": 470, "word": "STORE", "at": 0.3},
+   {"k": "steps", "y": 710, "gap": 140, "list": ["Reel par *STORE* likho", "Public Instagram ✓", "Team ka *DM* aayega 💌"], "ats": ["p1+1.2", "p2", "p2+1.6"]}
+  ]}
+ ],
+ "caption": "Creator A vs Creator B 👀 Same content, alag zindagi.\nAap A ho ya B? Comment karo 👇\n\n#creators #contentcreator #creatoreconomy #instagramreels #koolex\nB banna hai? Is reel par STORE likho."
+}

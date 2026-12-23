@@ -211,6 +211,50 @@ class PopReel(premium.Reel):
                                f'tl.to("#{iid}o{j}",{{opacity:.45,duration:.3}},{t(ra)})']
                 snd += [('scratch', ra - .7, .45), ('chime', ra, .7)]
             return q + opts, js, snd
+        if k == 'chat':
+            msgs = it['msgs']
+            body, js, snd = '', [], []
+            for j, m in enumerate(msgs):
+                ma = self.when(m.get('at'), lines, a) if m.get('at') is not None else at + .5 + j * .9
+                cls = 'r' if m.get('me') else 'l'
+                body += f'<div class="bub {cls}" id="{iid}b{j}">{mark(m["t"])}</div>'
+                js.append(f'tl.fromTo("#{iid}b{j}",{{opacity:0,y:30,scale:.8}},{{opacity:1,y:0,scale:1,duration:.3,ease:"back.out(2)"}},{t(ma)})')
+                snd.append(('pop', ma, .5))
+            if it.get('seen_at') is not None:
+                sa = self.when(it['seen_at'], lines, a)
+                body += f'<div class="seen" id="{iid}sn">Seen ✓✓</div>'
+                js.append(f'tl.fromTo("#{iid}sn",{{opacity:0}},{{opacity:1,duration:.2}},{t(sa)})')
+                snd.append(('tick', sa, .6))
+            html = (f'<div class="chat" id="{iid}" style="top:{y}px"><div class="ch"><div class="av">{it.get("avatar", "🏢")}</div><div><b>{esc(it.get("name", "brand.official"))}</b>'
+                    f'<small>{esc(it.get("sub", "Active now"))}</small></div></div><div class="cb">{body}</div></div>')
+            js.insert(0, f'tl.fromTo("#{iid}",{{opacity:0,y:300}},{{opacity:1,y:0,duration:.45,ease:"back.out(1.5)"}},{t(at)})')
+            return html, js, snd
+        if k == 'compare':
+            L, Rr = it['left'], it['right']
+            def col(c, side, color, bg):
+                rows = ''.join(f'<div class="ci" id="{iid}{side}{j}">{mark(x)}</div>' for j, x in enumerate(c['rows']))
+                return f'<div class="col" id="{iid}{side}"><h3 style="background:{bg};color:{color}">{mark(c["title"])}</h3>{rows}</div>'
+            html = f'<div class="cmp" style="top:{y}px">{col(L, "l", "#fff", "#e63946")}{col(Rr, "r", "#111", "#2ecc71")}</div>'
+            ra = self.when(it.get('right_at', 'p2'), lines, a)
+            js = [f'tl.fromTo("#{iid}l",{{opacity:0,x:-400}},{{opacity:1,x:0,duration:.45,ease:"back.out(1.5)"}},{t(at)})',
+                  f'tl.fromTo("#{iid}r",{{opacity:0,x:400}},{{opacity:1,x:0,duration:.45,ease:"back.out(1.5)"}},{t(ra)})']
+            snd = [('swish', at, .5), ('swish', ra, .5)]
+            for j in range(len(L['rows'])):
+                js.append(f'tl.fromTo("#{iid}l{j}",{{opacity:0}},{{opacity:1,duration:.25}},{t(at + .4 + j * .35)})')
+            for j in range(len(Rr['rows'])):
+                js.append(f'tl.fromTo("#{iid}r{j}",{{opacity:0,x:40}},{{opacity:1,x:0,duration:.25}},{t(ra + .4 + j * .4)})')
+                snd.append(('tick', ra + .4 + j * .4, .6))
+            if it.get('dim_left_at') is not None:
+                js.append(f'tl.to("#{iid}l",{{opacity:.4,scale:.94,duration:.3}},{t(self.when(it["dim_left_at"], lines, a))})')
+            return html, js, snd
+        if k == 'strike':
+            sa = self.when(it.get('strike_at', 'p1+1.2'), lines, a)
+            html = f'<div class="strk" style="top:{y}px"><span id="{iid}">{mark(it["text"])}<i id="{iid}x"></i></span></div>'
+            js = [f'tl.fromTo("#{iid}",{{opacity:0,scale:1.6,rotation:-6}},{{opacity:1,scale:1,rotation:{rot},duration:.3,ease:"back.out(2)"}},{t(at)})',
+                  f'tl.fromTo("#{iid}x",{{scaleX:0}},{{scaleX:1,duration:.25,ease:"power3.out"}},{t(sa)})']
+            if it.get('fall_at') is not None:
+                js.append(f'tl.to("#{iid}",{{y:900,rotation:25,opacity:0,duration:.6,ease:"power2.in"}},{t(self.when(it["fall_at"], lines, a))})')
+            return html, js, [('pop', at, .5), ('scratch', sa, .45)]
         raise ValueError('unknown pop item: ' + k)
 
     # ------------------------------------------------ build
