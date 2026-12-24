@@ -123,16 +123,23 @@ def pick_models(key, want='text'):
     return names or MODELS
 
 
+_MODELS = []
+
+
 def gemini(prompt, key):
     last = None
-    for model in pick_models(key):
+    if not _MODELS:
+        _MODELS.extend(pick_models(key))
+    t0 = time.time()
+    print(time.strftime('%H:%M:%S'), 'asking gemini', flush=True)
+    for model in _MODELS[:5]:
         url = f'https://generativelanguage.googleapis.com/v1beta/models/{model.strip()}:generateContent?key={key}'
         body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
                 'generationConfig': {'temperature': 1.0, 'responseMimeType': 'application/json', 'maxOutputTokens': 16000}}
         for attempt in range(2):
             try:
                 r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(body).encode(),
-                                                                  headers={'Content-Type': 'application/json'}), timeout=240)
+                                                                  headers={'Content-Type': 'application/json'}), timeout=150)
                 d = json.loads(r.read())
                 txt = ''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'])
                 print('model', model, flush=True)
@@ -140,8 +147,8 @@ def gemini(prompt, key):
             except urllib.error.HTTPError as e:
                 last = f'{model}: {e.code} {e.read()[:300]}'
                 print('gemini', last, flush=True)
-                if e.code == 503:
-                    time.sleep(20)
+                if e.code == 503 and attempt == 0:
+                    time.sleep(10)
                     continue
                 break                      # 404 / 429 quota: try the next model
             except Exception as e:

@@ -58,7 +58,7 @@ jobs:
           python studio/drive_pending.py "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" || true
           for i in $(seq 1 $count); do
             rm -f /tmp/last_mp4
-            python studio/auto_run.py || { echo "skipped one"; continue; }
+            timeout 2700 python -u studio/auto_run.py 2>&1 | tee -a /tmp/run.log; [ ${PIPESTATUS[0]} -eq 0 ] || { echo "skipped one"; continue; }
             mp4=$(cat /tmp/last_mp4)
             [ -f "$mp4" ] || continue
             file=$(basename "$mp4")
@@ -75,6 +75,13 @@ jobs:
             git add -A && git commit -qm "auto $file" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
             cd $GITHUB_WORKSPACE
           done
+      - name: Save log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-log
+          path: /tmp/run.log
+          if-no-files-found: ignore
       - name: Start the next reel (about one per hour)
         if: always() && steps.gate.outputs.go == 'yes'
         env:
