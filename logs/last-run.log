@@ -1,20 +1,21 @@
 models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
-21:27:03 asking gemini
+22:22:08 asking gemini
 gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3-flash-preview: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+key out of quota, trying next key
 Traceback (most recent call last):
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 77, in <module>
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 81, in <module>
     main()
     ~~~~^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 52, in main
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 56, in main
     path = autowriter.write()
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 338, in write
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 360, in write
     fam = fams[-1] if fams and len(fams[-1]['variants']) < fams[-1].get('want', 3) else new_family(st, key)
                                                                                         ~~~~~~~~~~^^^^^^^^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 296, in new_family
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 318, in new_family
         d = jcall(f"""You are the creative head of India's most viral reel studio. Brand: Koolex. Offer: anyone with a public Instagram
             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     account can get their own online store with their name on it, selling Koolhug (a soft plush hug companion with a warm hot-water
@@ -24,8 +25,8 @@ Traceback (most recent call last):
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     Return JSON {"concepts": [{"title": "...", "audience": "...", "idea": "2-3 sentences", "why_viral": "...", "score": 0-10}]}""", key)
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 282, in jcall
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 304, in jcall
     txt = gemini(prompt, key)
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 159, in gemini
+  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 149, in gemini
     raise RuntimeError('Gemini failed: ' + str(last))
 RuntimeError: Gemini failed: gemini-3-flash-preview: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
