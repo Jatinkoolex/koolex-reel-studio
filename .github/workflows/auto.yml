@@ -46,14 +46,28 @@ jobs:
         if: steps.gate.outputs.go == 'yes'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
-          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY1: ${{ secrets.GEMINI_API_KEY1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY3: ${{ secrets.GEMINI_API_KEY3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY4: ${{ secrets.GEMINI_API_KEY4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY5: ${{ secrets.GEMINI_API_KEY5 }}
+          SARVAM_API_KEY_1: ${{ secrets.SARVAM_API_KEY_1 }}
           SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
           SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY2: ${{ secrets.SARVAM_API_KEY2 }}
           SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY3: ${{ secrets.SARVAM_API_KEY3 }}
           SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY4: ${{ secrets.SARVAM_API_KEY4 }}
+          SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
+          SARVAM_API_KEY5: ${{ secrets.SARVAM_API_KEY5 }}
         run: |
           count="${{ github.event.inputs.count }}"; count=${count:-1}
           # first: retry any earlier reels that didn't reach Drive
@@ -84,11 +98,10 @@ jobs:
           rm -rf /tmp/lg && git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/lg
           mkdir -p /tmp/lg/logs && tail -c 200000 /tmp/run.log > /tmp/lg/logs/last-run.log
           cd /tmp/lg && git add logs && git commit -qm "run log" && (git push -q || (git pull -q --rebase && git push -q)) || true
-      - name: Start the next reel (about one per hour)
+      - name: Start the next reel right away
         if: always() && steps.gate.outputs.go == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          left=$(( 3300 - ( $(date +%s) - $(cat /tmp/job_start) ) ))
-          [ $left -gt 0 ] && sleep $left
+          sleep 20
           gh workflow run auto.yml -R ${{ github.repository }} -f count=1 || true

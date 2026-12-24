@@ -128,8 +128,12 @@ _MODELS = []
 
 
 def all_keys():
-    ks = [os.environ.get('GEMINI_API_KEY')] + [os.environ.get(f'GEMINI_API_KEY_{i}') for i in range(2, 6)]
-    return [k for k in ks if k]
+    ks = [os.environ.get('GEMINI_API_KEY')] + [os.environ.get(f'GEMINI_API_KEY_{i}') for i in range(1, 6)] + [os.environ.get(f'GEMINI_API_KEY{i}') for i in range(1, 6)]
+    out = []
+    for k in ks:
+        if k and k not in out:
+            out.append(k)
+    return out
 
 
 _DEAD = set()

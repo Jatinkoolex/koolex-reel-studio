@@ -22,7 +22,7 @@ STATE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def keys():
     ks = []
-    for n in ['SARVAM_API_KEYS', 'SARVAM_API_KEY', 'SARVAM_API_KEY1'] + [f'SARVAM_API_KEY_{i}' for i in range(2, 11)]:
+    for n in ['SARVAM_API_KEYS', 'SARVAM_API_KEY', 'SARVAM_API_KEY1'] + [f'SARVAM_API_KEY_{i}' for i in range(2, 11)] + [f'SARVAM_API_KEY{i}' for i in range(2, 11)]:
         for k in re.split(r'[\s,;]+', os.environ.get(n, '') or ''):
             if k and k not in ks:
                 ks.append(k)
