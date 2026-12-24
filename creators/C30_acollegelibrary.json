@@ -1,0 +1,349 @@
+{
+ "concept": "A college library scenario where a boyfriend helps his girlfriend with period cramps using a Koolhug, revealing he sells them via his own store. Focuses on the ease of having a Koolex store.",
+ "lines": [
+  {
+   "say": "लाइब्रेरी की फ्रीज़िंग ठंड, ऊपर से एग्ज़ाम्स का स्ट्रेस...",
+   "cap": "Library ki freezing thand, upar se exams ka stress..."
+  },
+  {
+   "say": "और तभी, पीरियड क्रैम्प्स ने हालत खराब कर दी।",
+   "cap": "Aur tabhi, period cramps ne halat kharab kar di."
+  },
+  {
+   "say": "सब कहते हैं ग्रीन फ्लैग चाहिए... पर मेरा ग्रीन फ्लैग थोड़ा अलग है।",
+   "cap": "Sab kehte hain green flag chahiye... par mera green flag thoda alag hai."
+  },
+  {
+   "say": "वो मेरे लिए कूलहग लाया—वही वॉर्म हग वाला प्लशी।",
+   "cap": "Woh mere liye Koolhug laya—vahi warm hug wala plushie."
+  },
+  {
+   "say": "मेरे फ्रेंड्स ने पूछा—कहाँ से मँगवाया? इतना क्यूट है!",
+   "cap": "Mere friends ne pucha—kahan se mangwaya? Itna cute hai!"
+  },
+  {
+   "say": "उसने दिखाया अपना खुद का ऑनलाइन स्टोर—राहुल का स्टोर।",
+   "cap": "Usne dikhaya apna khud ka online store—Rahul's Store."
+  },
+  {
+   "say": "हाँ, कूलेक्स क्रिएटर्स के साथ उसका अपना स्टोर है, वो भी उसके नाम से।",
+   "cap": "Haan, Koolex Creators ke saath uska apna store hai, wo bhi uske naam se."
+  },
+  {
+   "say": "डिस्काउंट कितना देना है और अपनी अर्निंग कितनी रखनी है, आप खुद चुनते हो।",
+   "cap": "Discount kitna dena hai aur apni earning kitni rakhni hai, aap khud chunte ho."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट? वो सब कूलेक्स संभालेगा।",
+   "cap": "Payment, shipping aur customer support? Wo sab Koolex sambhalega."
+  },
+  {
+   "say": "आपको बस क्रिएटिव कंटेंट बनाना है, जैसे ये रील।",
+   "cap": "Aapko bas creative content banana hai, jaise ye reel."
+  },
+  {
+   "say": "हम सिर्फ एक लिमिटेड बैच को सिलेक्ट कर रहे हैं जिनका कंटेंट हमें पसंद आए।",
+   "cap": "Hum sirf ek limited batch ko select kar rahe hain jinka content humein pasand aaye."
+  },
+  {
+   "say": "क्या आप भी अपना स्टोर शुरू करना चाहते हो?",
+   "cap": "Kya aap bhi apna store shuru karna chahte ho?"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखो, हमारी टीम आपको खुद DM करेगी।",
+   "cap": "Comment mein STORE likho, hamari team aapko khud DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "blue",
+   "items": [
+    {
+     "k": "tag",
+     "text": "LIBRARY VIBES 📚",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 369
+    },
+    {
+     "k": "title",
+     "text": "EXAMS + CRAMPS",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 524
+    },
+    {
+     "k": "emoji",
+     "e": "🥶",
+     "size": 300,
+     "at": -1,
+     "y": 757,
+     "x": 540
+    },
+    {
+     "k": "notif",
+     "e": "😫",
+     "text": "Period cramps again...",
+     "sub": "Library cold is not helping!",
+     "at": "p2",
+     "y": 1101
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "GREEN FLAG ALERT ✅",
+     "size": 54,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 2,
+     "at": -1,
+     "y": 458
+    },
+    {
+     "k": "stk",
+     "text": "He brought Koolhug! 🧸",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -4,
+     "at": "p2",
+     "x": 212,
+     "y": 604
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "at": "p2+0.8",
+     "w": 400,
+     "y": 742,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "pink",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Friends: \"Kahan se liya?\" 🧐",
+     "size": 50,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 298
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/rahul",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#111;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Rahul's Store 🛍️</div>",
+     "at": "p2",
+     "y": 438
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "at": "p2",
+     "w": 330,
+     "x": 540,
+     "y": 653
+    },
+    {
+     "k": "emoji",
+     "e": "✨",
+     "size": 200,
+     "at": "p2+0.5",
+     "y": 1102,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "yellow",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "KOOLEX CREATORS",
+     "size": 156,
+     "at": -1,
+     "y": 464
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aapka decision ✓",
+     "at": "p2",
+     "move_at": "p2+0.6",
+     "y": 835
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "purple",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "NO SIRDARD! 🧠",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 435
+    },
+    {
+     "k": "checks",
+     "title": "Koolex handles:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": "p1+0.5"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+1.0"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+1.5"
+      }
+     ],
+     "at": "p1",
+     "y": 573
+    },
+    {
+     "k": "stk",
+     "text": "You: Content Maker 🎥",
+     "size": 50,
+     "bg": "#ffd43b",
+     "rot": 3,
+     "at": "p2",
+     "x": 215,
+     "y": 1067
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "dark",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "LIMITED BATCH",
+     "size": 123,
+     "color": "#fff",
+     "at": -1,
+     "y": 459
+    },
+    {
+     "k": "emoji",
+     "e": "🎟️",
+     "size": 380,
+     "at": 0.3,
+     "y": 761,
+     "x": 540
+    },
+    {
+     "k": "stamp",
+     "text": "INVITE ONLY",
+     "bg": "#ff5c93",
+     "rot": -10,
+     "w": 340,
+     "at": 0.7,
+     "x": 780,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "bg": "orange",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNA STORE?",
+     "size": 140,
+     "at": -1,
+     "y": 470
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": "p2",
+     "y": 808
+    },
+    {
+     "k": "stk",
+     "text": "Check your DM 💌",
+     "size": 60,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+1.2",
+     "x": 245,
+     "y": 1017
+    },
+    {
+     "k": "confetti",
+     "at": "p2+0.5",
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Library ki thand aur period cramps? 🥶 Green flag to the rescue! 🧸\nTag someone who needs a Koolhug right now 👇\n\n#college #greenflag #creators #periodcramps #koolex\nApna online store shuru karo: comment mein STORE likho.",
+ "id": "C30",
+ "name": "C30-ACollegeLibrary",
+ "engine": "pop",
+ "seed": 3030,
+ "end_hold": 2.6,
+ "family": "F002",
+ "variant": 3,
+ "music": [
+  "funk",
+  108
+ ],
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
