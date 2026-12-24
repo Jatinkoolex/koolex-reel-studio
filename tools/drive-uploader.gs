@@ -1,7 +1,7 @@
 // Koolex reel sync. Every hour it copies new reels (C23 onwards) from the reel machine into
 // "Buffer Upload - Version B Reels". Setup: paste this, press Ctrl+S, choose "setup" and click Run once, then Allow.
 var FOLDER_ID = '1O_o49B5nRCM-rSPWE1e5PRwSaqNgtVqx';
-var LIST = 'https://api.github.com/repos/Jatinkoolex/koolex-reel-studio/contents/creators?ref=media';
+var RAW = 'https://raw.githubusercontent.com/Jatinkoolex/koolex-reel-studio/media/creators/';
 
 function setup() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
@@ -11,7 +11,8 @@ function setup() {
 
 function syncReels() {
   var folder = DriveApp.getFolderById(FOLDER_ID);
-  var items = JSON.parse(UrlFetchApp.fetch(LIST, {headers: {'User-Agent': 'koolex-sync'}}).getContentText());
+  var names = UrlFetchApp.fetch(RAW + 'list.txt?t=' + Date.now()).getContentText().split('\n');
+  var items = names.map(function (n) { n = n.trim(); return {name: n, download_url: RAW + encodeURIComponent(n)}; });
   var start = Date.now(), done = 0;
   items.forEach(function (it) {
     var m = /^C(\d+)-.*\.mp4$/.exec(it.name);
