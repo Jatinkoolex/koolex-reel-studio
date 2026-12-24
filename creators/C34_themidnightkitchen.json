@@ -1,0 +1,433 @@
+{
+ "concept": "The Midnight Kitchen Confession: Homemaker seeking her own identity late at night transforms her scroll time into her own online store with Koolex.",
+ "hook": "Raat ke 11:30 baje, jab poora ghar so jaata hai, tab ek sawaal dimaag mein aata hai...",
+ "lines": [
+  {
+   "say": "रात के 11:30 बजे, जब पूरा घर सो जाता है, तब एक सवाल दिमाग में आता है...",
+   "cap": "Raat ke 11:30 baje, jab poora ghar so jaata hai, tab ek sawaal dimaag mein aata hai..."
+  },
+  {
+   "say": "दिन भर सबकी देखभाल करते-करते, मेरी अपनी इंडिपेंडेंट पहचान कहाँ गई?",
+   "cap": "Din bhar sabki dekhbhal karte-karte, meri apni independent pehchaan kahan gayi?"
+  },
+  {
+   "say": "फिर मैंने सोचा, क्यों न इस लेट-नाइट स्क्रॉल टाइम को अपनी खुद की शुरुआत में बदलें?",
+   "cap": "Phir maine socha, kyun na is late-night scroll time ko apni khud ki shuruaat mein badlein?"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ आपको मिलता है आपके अपने नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex Creators ke saath aapko milta hai aapke apne naam ka online store."
+  },
+  {
+   "say": "जहाँ आप सेल करोगे कूलहग, एक सॉफ्ट प्लश साथी वॉर्म हॉट-वाटर बॉटल के साथ।",
+   "cap": "Jahan aap sell karoge Koolhug, ek soft plush companion warm hot-water bottle ke saath."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और आपकी अपनी अर्निंग, सब आप खुद चुनोगे।",
+   "cap": "Followers ka discount aur aapki apni earning, sab aap khud chunoge."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और सपोर्ट सब कूलेक्स संभालेगा, आपको बस घर बैठे सिंपल कंटेंट बनाना है।",
+   "cap": "Payment, shipping aur support sab Koolex sambhalega, aapko bas ghar baithe simple content banana hai."
+  },
+  {
+   "say": "चाहे आप होममेकर हों या स्टूडेंट, बस एक पब्लिक इंस्टाग्राम अकाउंट होना चाहिए।",
+   "cap": "Chahe aap homemaker hon ya student, bas ek public Instagram account hona chahiye."
+  },
+  {
+   "say": "हम सिर्फ लिमिटेड लोगों का बैच सेलेक्ट कर रहे हैं।",
+   "cap": "Hum sirf limited logon ka batch select kar rahe hain."
+  },
+  {
+   "say": "अपनी खुद की पहचान की शुरुआत करने के लिए, कमेंट में स्टोर लिखो।",
+   "cap": "Apni khud ki pehchaan ki shuruaat karne ke liye, comment mein STORE likho."
+  },
+  {
+   "say": "हमारी टीम आपको पर्सनली DM करके आगे की गाइडेंस देगी।",
+   "cap": "Hamari team aapko personally DM karke aage ki guidance degi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "night",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🌙 11:30 PM CONFESSION",
+     "size": 54,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 381
+    },
+    {
+     "k": "title",
+     "text": "SAB SO GAYE...",
+     "size": 100,
+     "color": "#fff",
+     "at": -1,
+     "y": 527
+    },
+    {
+     "k": "emoji",
+     "e": "🛋️",
+     "size": 300,
+     "at": -1,
+     "y": 781,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Quiet kitchen thoughts 💭",
+     "size": 48,
+     "bg": "#fff",
+     "rot": 4,
+     "at": -1,
+     "x": 169,
+     "y": 1125
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "bg": "dark",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "AN HONEST QUESTION 💭",
+     "size": 52,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 412
+    },
+    {
+     "k": "title",
+     "text": "MERI APNI PEHCHAAN?",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 555
+    },
+    {
+     "k": "emoji",
+     "e": "🥺",
+     "size": 280,
+     "at": 0.3,
+     "y": 775,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Family first... par main kahan? 🤷‍♀️",
+     "size": 44,
+     "bg": "#ffd43b",
+     "rot": 3,
+     "at": 0.8,
+     "x": 100,
+     "y": 1099
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNI NAYI SHURUAAT ✨",
+     "size": 136,
+     "color": "#fff",
+     "at": -1,
+     "y": 517
+    },
+    {
+     "k": "stk",
+     "text": "Late-night scroll 📱 ➔ Apni earning 💰",
+     "size": 48,
+     "bg": "#ffd43b",
+     "rot": -3,
+     "at": 0.2,
+     "x": 100,
+     "y": 989
+    },
+    {
+     "k": "confetti",
+     "at": 0.8,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "gold",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS 🚀",
+     "size": 56,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 347
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/neha",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Neha's Store 🌸</div>",
+     "at": -1,
+     "y": 496
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 290,
+     "at": "p2",
+     "x": 540,
+     "y": 711
+    },
+    {
+     "k": "tag",
+     "text": "Koolhug plush companion 🧸",
+     "size": 48,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p2+0.8",
+     "y": 1160
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "stage",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA DECISION 🎛️",
+     "size": 131,
+     "color": "#fff",
+     "at": -1,
+     "y": 490
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap khud decide karo ✓",
+     "at": 0.2,
+     "move_at": 0.7,
+     "y": 809
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "NO HEADACHE FOR YOU 💆‍♀️",
+     "size": 80,
+     "at": -1,
+     "y": 400
+    },
+    {
+     "k": "checks",
+     "title": "Koolex handles everything:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.3
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.8
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.3
+      }
+     ],
+     "at": 0.2,
+     "y": 612
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas content banao 🤳",
+     "size": 48,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": 1.8,
+     "x": 183,
+     "y": 1106
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "cream",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "WHO CAN JOIN? 🙋‍♀️",
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 536
+    },
+    {
+     "k": "stk",
+     "text": "👩‍🍳 Homemakers",
+     "size": 50,
+     "bg": "#ffd43b",
+     "rot": 3,
+     "at": 0.2,
+     "x": 305,
+     "y": 688
+    },
+    {
+     "k": "stk",
+     "text": "🎓 Students",
+     "size": 50,
+     "bg": "#ff8cbc",
+     "rot": -4,
+     "at": 0.6,
+     "x": 365,
+     "y": 829
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram Account",
+     "size": 48,
+     "bg": "#9ff5d4",
+     "rot": 2,
+     "at": 1.0,
+     "x": 140,
+     "y": 970
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "red",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "LIMITED BATCH SELECTION 🎟️",
+     "size": 101,
+     "color": "#fff",
+     "at": -1,
+     "y": 456
+    },
+    {
+     "k": "stamp",
+     "text": "LIMITED\\nSPOTS",
+     "w": 320,
+     "bg": "#ffd43b",
+     "rot": -8,
+     "at": 0.4,
+     "x": 780,
+     "y": 900
+    },
+    {
+     "k": "emoji",
+     "e": "⏳",
+     "size": 325,
+     "at": 0.2,
+     "y": 818,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNI PEHCHAAN BANAYO ✨",
+     "size": 80,
+     "color": "#fff",
+     "at": -1,
+     "y": 379
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 591
+    },
+    {
+     "k": "steps",
+     "gap": 140,
+     "list": [
+      "Comment *STORE* on this reel",
+      "Team ka *DM* aayega",
+      "Apna store setup karo 🏆"
+     ],
+     "ats": [
+      "p1+0.8",
+      "p2",
+      "p2+1.0"
+     ],
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Raat ke 11:30 baje, jab poora ghar so jaata hai, tab ek sawaal dimaag mein aata hai... 🌙\nKya aap bhi apni ek nayi pehchaan banana chahte hain? Comment karo 👇\n\n#homemaker #womenentrepreneurs #creatorsofindia #koolex #contentcreator\nApni khud ki pehchaan ki shuruaat karne ke liye, comment mein STORE likho.",
+ "id": "C34",
+ "name": "C34-TheMidnightKitchen",
+ "engine": "pop",
+ "seed": 3434,
+ "end_hold": 2.6,
+ "family": "F003",
+ "variant": 3,
+ "music": [
+  "cine",
+  80
+ ],
+ "voice": {
+  "speaker": "priya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
