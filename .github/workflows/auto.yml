@@ -77,11 +77,11 @@ jobs:
           done
       - name: Save log
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: run-log
-          path: /tmp/run.log
-          if-no-files-found: ignore
+        run: |
+          [ -f /tmp/run.log ] || exit 0
+          rm -rf /tmp/lg && git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/lg
+          mkdir -p /tmp/lg/logs && tail -c 200000 /tmp/run.log > /tmp/lg/logs/last-run.log
+          cd /tmp/lg && git add logs && git commit -qm "run log" && (git push -q || (git pull -q --rebase && git push -q)) || true
       - name: Start the next reel (about one per hour)
         if: always() && steps.gate.outputs.go == 'yes'
         env:
