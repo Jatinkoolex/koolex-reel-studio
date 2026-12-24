@@ -1,0 +1,344 @@
+{
+ "concept": "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves.",
+ "lines": [
+  {
+   "say": "आप किसी और की दुकान क्यों चला रहे हो?",
+   "cap": "Aap kisi aur ki dukaan kyun chala rahe ho?"
+  },
+  {
+   "say": "अमेज़न या फ्लिपकार्ट के लिंक्स शेयर करके आपको क्या मिलता है?",
+   "cap": "Bade marketplaces ke links share karke aapko kya milta hai?"
+  },
+  {
+   "say": "सिर्फ चिल्लर कमीशन? और सारी मेहनत आपकी?",
+   "cap": "Sirf chillar commission? Aur saari mehnat aapki?"
+  },
+  {
+   "say": "अब गेम बदलो। जीरो इन्वेस्टमेंट में खुद का ब्रांड खड़े करो।",
+   "cap": "Ab game badlo. Zero Investment mein khud ka brand khade karo."
+  },
+  {
+   "say": "कूलेक्स के साथ आपको मिलता है आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex ke saath aapko milta hai aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "जैसे रिया का ऑफिशियल स्टोर। जहाँ आप बेचते हो ये सुपर सॉफ्ट कूलहग।",
+   "cap": "Jaise 'Riya's Official Store'. Jahan aap bechte ho ye super soft Koolhug."
+  },
+  {
+   "say": "फॉलोअर्स को डिस्काउंट और अपनी अर्निंग, दोनों आप खुद तय करोगे।",
+   "cap": "Followers ko discount aur apni earning, dono aap khud tay karoge."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, कस्टमर सपोर्ट... ये सारा सिरदर्द कूलेक्स का है।",
+   "cap": "Payment, shipping, customer support... ye saara sirdard Koolex ka hai."
+  },
+  {
+   "say": "आपका काम सिर्फ एक है... कमाल का कंटेंट बनाना।",
+   "cap": "Aapka kaam sirf ek hai... kamaal ka content banana."
+  },
+  {
+   "say": "हमें सिर्फ एक पब्लिक इंस्टाग्राम अकाउंट चाहिए।",
+   "cap": "Humein sirf ek public Instagram account chahiye."
+  },
+  {
+   "say": "ये एक लिमिटेड इनवाइट-ओनली बैच है।",
+   "cap": "Ye ek limited invite-only batch hai."
+  },
+  {
+   "say": "क्या आप सिलेक्ट होने के लिए तैयार हो?",
+   "cap": "Kya aap select hone ke liye taiyaar ho?"
+  },
+  {
+   "say": "अभी कमेंट में स्टोर लिखो।",
+   "cap": "Abhi comment mein STORE likho."
+  },
+  {
+   "say": "हमारी टीम आपकी प्रोफाइल चेक करके खुद डी-एम करेगी।",
+   "cap": "Hamari team aapki profile check karke khud DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "title",
+     "text": "KISI AUR KI DUKAAN? 🏪",
+     "size": 140,
+     "color": "#fff",
+     "at": -1,
+     "y": 509
+    },
+    {
+     "k": "stk",
+     "text": "Kyun chala rahe ho? 🤔",
+     "size": 50,
+     "bg": "#ff5c93",
+     "rot": -3,
+     "at": -1,
+     "x": 200,
+     "y": 994
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "AFFILIATE LINKS = PEANUTS 🥜",
+     "size": 54,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 470
+    },
+    {
+     "k": "strike",
+     "text": "Small Commission 💸",
+     "at": "p2",
+     "strike_at": "p2+0.8",
+     "y": 616
+    },
+    {
+     "k": "emoji",
+     "e": "😤",
+     "size": 350,
+     "at": "p2+1.0",
+     "y": 780,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "ZERO\\nINVESTMENT",
+     "w": 340,
+     "bg": "#111",
+     "rot": -10,
+     "at": -1,
+     "x": 780,
+     "y": 900
+    },
+    {
+     "k": "title",
+     "text": "OWN BRAND 👑",
+     "size": 160,
+     "at": "p2",
+     "y": 561
+    },
+    {
+     "k": "stk",
+     "text": "Aapke naam ka store ✨",
+     "size": 50,
+     "bg": "#fff",
+     "rot": 4,
+     "at": "p2+0.5",
+     "x": 200,
+     "y": 941
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "pink",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/riya",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:55px;background:#111;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Riya's Store 🛍️</div>",
+     "at": -1,
+     "y": 318
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "at": 0.2,
+     "w": 330,
+     "x": 540,
+     "y": 533
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap decide karo ✓",
+     "at": "p2",
+     "move_at": "p2+1.2",
+     "y": 982
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "mint",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "NO HEADACHE 💆‍♀️",
+     "size": 90,
+     "at": -1,
+     "y": 389
+    },
+    {
+     "k": "checks",
+     "title": "Koolex handles:",
+     "rows": [
+      {
+       "text": "📦 Shipping",
+       "at": 0.3
+      },
+      {
+       "text": "💳 Payments",
+       "at": 0.8
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.3
+      }
+     ],
+     "at": 0.1,
+     "y": 622
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas Content banao 📸",
+     "size": 48,
+     "bg": "#ffd43b",
+     "rot": -2,
+     "at": "p2",
+     "x": 183,
+     "y": 1116
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "bg": "purple",
+   "enter": "up",
+   "items": [
+    {
+     "k": "tag",
+     "text": "ELIGIBILITY ✅",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 392
+    },
+    {
+     "k": "stk",
+     "text": "Public Insta Account 📸",
+     "size": 54,
+     "bg": "#9ff5d4",
+     "rot": 3,
+     "at": 0.5,
+     "x": 158,
+     "y": 547
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY 🎟️",
+     "size": 100,
+     "color": "#fff",
+     "at": "p2",
+     "y": 694
+    },
+    {
+     "k": "emoji",
+     "e": "⏳",
+     "size": 260,
+     "at": "p3",
+     "y": 948,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": -1,
+     "y": 485
+    },
+    {
+     "k": "steps",
+     "gap": 150,
+     "list": [
+      "Comment *STORE*",
+      "Team will check profile",
+      "Get your invite 💌"
+     ],
+     "ats": [
+      0.5,
+      1.5,
+      2.5
+     ],
+     "y": 694
+    },
+    {
+     "k": "confetti",
+     "at": 2.8,
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Aap kisi aur ki dukaan kyun chala rahe ho? 🏪 Zero investment mein apna brand shuru karo ✨\n\nReady to own your store? Comment karo 👇\n\n#brandowner #entrepreneur #contentcreator #creatorsofindia #koolex\n\nAbhi comment mein STORE likho.",
+ "id": "C27",
+ "name": "C27-TheAntiAffiliate",
+ "engine": "pop",
+ "seed": 2727,
+ "end_hold": 2.6,
+ "family": "F001",
+ "variant": 3,
+ "music": [
+  "uke",
+  110
+ ],
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}

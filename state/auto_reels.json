@@ -1,17 +1,19 @@
 {
- "next": 27,
+ "next": 28,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
   "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride.",
-  "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional validation."
+  "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional validation.",
+  "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves."
  ],
  "done": [],
  "pending": [
   "C23-DoctorSPrescription.mp4",
   "C24-TechUnboxingParody.mp4",
   "C25-FamilyDramaTwist.mp4",
-  "C26-FamilyDramaPayoff.mp4"
+  "C26-FamilyDramaPayoff.mp4",
+  "C27-TheAntiAffiliate.mp4"
  ],
  "families": [
   {
@@ -33,6 +35,12 @@
      "hook": "Papa gusse mein: \"Phir se fizool-kharchi? Ye parcel kiska hai?\"",
      "cta": "Hamari team aapko personally guide karegi.",
      "story": "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional va"
+    },
+    {
+     "reel": "C27-TheAntiAffiliate",
+     "hook": "Aap kisi aur ki dukaan kyun chala rahe ho?",
+     "cta": "Hamari team aapki profile check karke khud DM karegi.",
+     "story": "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves."
     }
    ]
   }
