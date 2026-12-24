@@ -1,0 +1,351 @@
+{
+ "concept": "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride.",
+ "hook": "Papa: \"Phir se online shopping? Paise kahan se aate hain?\" 📦",
+ "lines": [
+  {
+   "say": "पापा चिल्लाए: फिर कुछ ऑनलाइन मंगा लिया? ये पैसे कहाँ से आते हैं?",
+   "cap": "Papa chillaaye: \"Phir se online shopping? Ye paise kahan se aate hain?\""
+  },
+  {
+   "say": "लेकिन जैसे ही उन्होंने बॉक्स का लेबल देखा, उनकी बोलती बंद हो गई।",
+   "cap": "Lekin jaise hi unhone box ka label dekha, unki bolti band ho gayi."
+  },
+  {
+   "say": "वहां लिखा था... 'सेंडर: रियाज़ ऑफिशियल स्टोर'!",
+   "cap": "Wahan likha tha... Sender: Riya's Official Store!"
+  },
+  {
+   "say": "पापा, ये खर्चा नहीं है, ये मेरा अपना ऑनलाइन बिज़नेस है!",
+   "cap": "Papa, ye kharcha nahi hai, ye mera apna online business hai!"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ अब मेरा अपना स्टोर है, मेरे नाम से।",
+   "cap": "Koolex Creators ke saath ab mera apna store hai, mere naam se."
+  },
+  {
+   "say": "मेरे फॉलोअर्स यहाँ से ये प्यारा 'कूलहग' खरीदते हैं।",
+   "cap": "Mere followers yahan se ye pyaara Koolhug khareedte hain."
+  },
+  {
+   "say": "और हर सेल पर, मुझे अपनी अर्निंग मिलती है।",
+   "cap": "Aur har sale par, mujhe apni earning milti hai."
+  },
+  {
+   "say": "डिस्काउंट और प्रॉफिट, दोनों मैं खुद सेट करती हूँ।",
+   "cap": "Discount aur profit, dono main khud set karti hoon."
+  },
+  {
+   "say": "पेमेंट से लेकर डिलीवरी तक, सारा सिरदर्द कूलेक्स का है।",
+   "cap": "Payment se lekar delivery tak, saara sirdard Koolex ka hai."
+  },
+  {
+   "say": "मुझे बस अपना बेस्ट कंटेंट बनाना है।",
+   "cap": "Mujhe bas apna best content banana hai."
+  },
+  {
+   "say": "आप स्टूडेंट हो या होममेकर, बस इंस्टाग्राम पब्लिक होना चाहिए।",
+   "cap": "Aap student ho ya homemaker, bas Instagram public hona chahiye."
+  },
+  {
+   "say": "हम सिर्फ लिमिटेड लोगों को ही इनवाइट भेज रहे हैं।",
+   "cap": "Hum sirf limited logon ko hi invite bhej rahe hain."
+  },
+  {
+   "say": "पापा को ये सरप्राइज़ देना है? कमेंट में स्टोर लिखो।",
+   "cap": "Papa ko ye surprise dena hai? Comment mein STORE likho."
+  },
+  {
+   "say": "हमारी टीम आपको पर्सनली मैसेज करेगी सारी डिटेल्स के साथ।",
+   "cap": "Hamari team aapko personally message karegi saari details ke saath."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "red",
+   "items": [
+    {
+     "k": "tag",
+     "text": "POV: ANGRY PAPA 🤨",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -4,
+     "at": -1,
+     "y": 425
+    },
+    {
+     "k": "title",
+     "text": "\"KAHAN SE AATE\\nHAIN PAISE?\"",
+     "size": 110,
+     "color": "#fff",
+     "at": -1,
+     "y": 580
+    },
+    {
+     "k": "emoji",
+     "e": "📦",
+     "size": 320,
+     "at": -1,
+     "y": 855,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "blue",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "THE TWIST 🔄",
+     "size": 56,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 464
+    },
+    {
+     "k": "tag",
+     "text": "SENDER: RIYA'S STORE",
+     "w": 380,
+     "bg": "#fff",
+     "rot": 8,
+     "at": "p2",
+     "size": 54,
+     "fg": "#111",
+     "y": 613
+    },
+    {
+     "k": "emoji",
+     "e": "😲",
+     "size": 376,
+     "at": "p2+0.5",
+     "y": 759,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "MY OWN BRAND! ✨",
+     "size": 95,
+     "at": -1,
+     "y": 418
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/riya",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Riya's Store 🛍️</div>",
+     "at": "p2",
+     "y": 561
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "orange",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "THE KOOLHUG 🧸",
+     "size": 125,
+     "at": -1,
+     "y": 378
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 400,
+     "at": 0.4,
+     "y": 684,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Soft & Warm Partner 🔥",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": 0.8,
+     "x": 222,
+     "y": 1128
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "night",
+   "enter": "up",
+   "items": [
+    {
+     "k": "notif",
+     "e": "💸",
+     "text": "New Order Received!",
+     "sub": "Earning added to wallet",
+     "at": -1,
+     "y": 558
+    },
+    {
+     "k": "notif",
+     "e": "🔥",
+     "text": "Viral Sale!",
+     "sub": "30 orders shipped",
+     "at": "p2",
+     "y": 732
+    },
+    {
+     "k": "ticker",
+     "text": "REAL BUSINESS • REAL EARNINGS • YOUR STORE",
+     "at": -1,
+     "y": 1190
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA CONTROL 🎛️",
+     "size": 131,
+     "color": "#fff",
+     "at": -1,
+     "y": 490
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Profit",
+     "note": "Set it yourself ✓",
+     "at": 0.5,
+     "move_at": 1.0,
+     "y": 809
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "yellow",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "checks",
+     "title": "Koolex handles everything:",
+     "rows": [
+      {
+       "text": "💳 All Payments",
+       "at": "p1+0.4"
+      },
+      {
+       "text": "📦 Global Shipping",
+       "at": "p1+0.9"
+      },
+      {
+       "text": "🎧 24/7 Support",
+       "at": "p1+1.4"
+      }
+     ],
+     "at": -1,
+     "y": 502
+    },
+    {
+     "k": "tag",
+     "text": "Aap sirf content banao! 🤳",
+     "size": 54,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 3,
+     "at": "p2",
+     "y": 996
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "PROUD MOMENT? 🏆",
+     "size": 84,
+     "at": -1,
+     "y": 419
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": "p3",
+     "y": 551
+    },
+    {
+     "k": "steps",
+     "list": [
+      "Comment STORE",
+      "Get Personal DM",
+      "Start Your Store"
+     ],
+     "ats": [
+      "p3+0.5",
+      "p3+1.2",
+      "p3+1.8"
+     ],
+     "gap": 130,
+     "y": 760
+    }
+   ]
+  }
+ ],
+ "caption": "Papa ko proud feel karana hai? 📦✨ Ab aapka naam sirf ID card par nahi, aapke apne online business par hoga.\n\nKiske naam ka store dekhna chahte ho? Comment karo 👇\n\n#contentcreator #proudmoment #desifamily #entrepreneur #koolex\nApne sapne poore karne ki baari aapki: comment mein STORE likho.",
+ "id": "C25",
+ "name": "C25-FamilyDramaTwist",
+ "engine": "pop",
+ "seed": 2525,
+ "end_hold": 2.6,
+ "family": "F001",
+ "variant": 1,
+ "music": [
+  "lofi",
+  84
+ ],
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}

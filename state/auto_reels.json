@@ -1,12 +1,32 @@
 {
- "next": 25,
+ "next": 26,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
-  "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature."
+  "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
+  "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride."
  ],
  "done": [],
  "pending": [
   "C23-DoctorSPrescription.mp4",
-  "C24-TechUnboxingParody.mp4"
+  "C24-TechUnboxingParody.mp4",
+  "C25-FamilyDramaTwist.mp4"
+ ],
+ "families": [
+  {
+   "id": "F001",
+   "title": "The Name on the Box Twist",
+   "audience": "Aspirants who want respect at home",
+   "idea": "A cinematic POV of a delivery driver handing a box to a skeptical Desi father. The father grumbles about 'online shopping wastes money' until he looks at the label: the 'Sender' name is his daughter's name with 'Official Store' written next to it. She walks in, hugs him with a Koolhug, and the screen text says: Your name isn't just for ID cards anymore.",
+   "why_viral": "Hits the deep emotional chord of 'proving yourself' to parents without using the word money.",
+   "want": 3,
+   "variants": [
+    {
+     "reel": "C25-FamilyDramaTwist",
+     "hook": "Papa chillaaye: \"Phir se online shopping? Ye paise kahan se aate hain?\"",
+     "cta": "Hamari team aapko personally message karegi saari details ke saath.",
+     "story": "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride."
+    }
+   ]
+  }
  ]
 }
