@@ -1,0 +1,320 @@
+{
+ "concept": "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional validation.",
+ "hook": "Papa gusse mein: \"Phir se fizool-kharchi? Ye parcel kiska hai?\"",
+ "lines": [
+  {
+   "say": "पापा गुस्से में: फिर से फ़िज़ूल-खर्ची? ये पार्सल किसका है?",
+   "cap": "Papa gusse mein: \"Phir se fizool-kharchi? Ye parcel kiska hai?\""
+  },
+  {
+   "say": "जैसे ही उन्होंने सेंडर का नाम पढ़ा, उनका गुस्सा शांत हो गया।",
+   "cap": "Jaise hi unhone sender ka naam padha, unka gussa shaant ho gaya."
+  },
+  {
+   "say": "बॉक्स पर लिखा था... काव्यास ऑफिशियल स्टोर।",
+   "cap": "Box par likha tha... Kavya's Official Store."
+  },
+  {
+   "say": "तभी मेरे फोन पर नोटिफिकेशन आया: न्यू सेल ऑन योर स्टोर!",
+   "cap": "Tabhi mere phone par notification aaya: New Sale on your store!"
+  },
+  {
+   "say": "पापा बोले... ये रील वाली लड़की अब अपनी दुकान चला रही है?",
+   "cap": "Papa bole... \"Ye reel wali ladki ab apni dukaan chala rahi hai?\""
+  },
+  {
+   "say": "ये पॉवर है कूलेक्स क्रिएटर्स की। जहाँ आपका नाम सिर्फ आईडी कार्ड पर नहीं, आपके ब्रांड पर होगा।",
+   "cap": "Ye power hai Koolex Creators ki. Jahan aapka naam sirf ID card par nahi, aapke brand par hoga."
+  },
+  {
+   "say": "आपको मिलता है आपके नाम का अपना ऑनलाइन स्टोर, जहाँ आप कूलहग बेचते हो।",
+   "cap": "Aapko milta hai aapke naam ka apna online store, jahan aap Koolhug bechte ho."
+  },
+  {
+   "say": "फॉलोअर्स के लिए डिस्काउंट और अपनी अर्निंग, आप खुद बैलेंस करो।",
+   "cap": "Followers ke liye discount aur apni earning, aap khud balance karo."
+  },
+  {
+   "say": "पेमेंट से लेकर शिपिंग तक, सारा सिरदर्द कूलेक्स का। आप बस कंटेंट बनाओ।",
+   "cap": "Payment se lekar shipping tak, saara sirdard Koolex ka. Aap bas content banao."
+  },
+  {
+   "say": "आपका इंस्टाग्राम पब्लिक होना चाहिए। टीम खुद टैलेंटेड लोगों को सेलेक्ट कर रही है।",
+   "cap": "Aapka Instagram public hona chahiye. Team khud talented logon ko select kar rahi hai."
+  },
+  {
+   "say": "अगर आप भी अपना नाम रोशन करना चाहते हो, तो कमेंट करो STORE।",
+   "cap": "Agar aap bhi apna naam roshan karna chahte ho, toh comment karo STORE."
+  },
+  {
+   "say": "हमारी टीम आपको पर्सनली गाइड करेगी।",
+   "cap": "Hamari team aapko personally guide karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "orange",
+   "items": [
+    {
+     "k": "tag",
+     "text": "POV: DESI PAPA VS PARCEL 📦",
+     "size": 50,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 463
+    },
+    {
+     "k": "title",
+     "text": "\"PAISE KAHA SE AAYE?\"",
+     "size": 90,
+     "at": -1,
+     "y": 603
+    },
+    {
+     "k": "emoji",
+     "e": "😡",
+     "size": 300,
+     "at": -1,
+     "y": 836,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "night",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "SENDER: KAVYA'S STORE",
+     "bg": "#ffd43b",
+     "rot": -5,
+     "w": 380,
+     "at": "p2",
+     "size": 54,
+     "fg": "#111",
+     "y": 455
+    },
+    {
+     "k": "title",
+     "text": "SUDDEN SILENCE 🤫",
+     "size": 89,
+     "color": "#fff",
+     "at": -1,
+     "y": 601
+    },
+    {
+     "k": "emoji",
+     "e": "🧐",
+     "size": 313,
+     "at": 0.2,
+     "y": 831,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "Kavya's Store: NEW SALE!",
+     "sub": "Customer paid successfully",
+     "at": 0.5,
+     "y": 574
+    },
+    {
+     "k": "title",
+     "text": "PAPA IS SHOCKED 😲",
+     "size": 132,
+     "at": "p2",
+     "y": 748
+    },
+    {
+     "k": "confetti",
+     "at": 0.8,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "gold",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "BE YOUR OWN BOSS 👑",
+     "size": 80,
+     "at": -1,
+     "y": 384
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/kavya",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:55px;background:#111;color:#fff;border:6px solid #fff;border-radius:22px;padding:12px'>Kavya's Store 🛍️</div>",
+     "at": "p2",
+     "y": 596
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 280,
+     "at": "p2+0.8",
+     "x": 540,
+     "y": 811
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aapka poora control ✓",
+     "at": 0.2,
+     "move_at": 1.2,
+     "y": 403
+    },
+    {
+     "k": "checks",
+     "title": "Hum sambhalenge:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": "p2+0.4"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p2+0.8"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p2+1.2"
+      }
+     ],
+     "at": "p2",
+     "y": 747
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "white",
+   "enter": "up",
+   "items": [
+    {
+     "k": "stk",
+     "text": "📸 Public IG Account",
+     "size": 55,
+     "bg": "#4f8bff",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "x": 201,
+     "y": 454
+    },
+    {
+     "k": "title",
+     "text": "LIMITED SPOTS 🎟️",
+     "size": 95,
+     "at": 0.2,
+     "y": 602
+    },
+    {
+     "k": "emoji",
+     "e": "⏳",
+     "size": 300,
+     "at": 0.2,
+     "y": 845,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "NAME ROSHAN KARO 🌟",
+     "size": 80,
+     "color": "#fff",
+     "at": -1,
+     "y": 379
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.5,
+     "y": 591
+    },
+    {
+     "k": "steps",
+     "gap": 150,
+     "list": [
+      "Comment *STORE*",
+      "Team will *DM*",
+      "Start your *Brand*"
+     ],
+     "ats": [
+      "1.2",
+      "p2",
+      "p2+0.8"
+     ],
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Jab Papa ne delivery box par 'Sender' mein beti ke store ka naam dekha... 🥹❤️\nAb reels sirf entertainment nahi, aapka business hain! \n\n#creatorsofindia #entrepreneurmindset #desifamily #reelsindia #koolex\nApna brand shuru karne ke liye comment mein likho STORE.",
+ "id": "C26",
+ "name": "C26-FamilyDramaPayoff",
+ "engine": "pop",
+ "seed": 2626,
+ "end_hold": 2.6,
+ "family": "F001",
+ "variant": 2,
+ "music": [
+  "synth",
+  100
+ ],
+ "voice": {
+  "speaker": "kabir",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
