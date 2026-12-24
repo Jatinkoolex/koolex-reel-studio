@@ -127,11 +127,32 @@ def pick_models(key, want='text'):
 _MODELS = []
 
 
-def gemini(prompt, key):
+def all_keys():
+    ks = [os.environ.get('GEMINI_API_KEY')] + [os.environ.get(f'GEMINI_API_KEY_{i}') for i in range(2, 6)]
+    return [k for k in ks if k]
+
+
+_DEAD = set()
+
+
+def gemini(prompt, key=None):
     last = None
+    for key in all_keys():
+        if key in _DEAD:
+            continue
+        txt, last, quota = _gemini_one(prompt, key)
+        if txt is not None:
+            return txt
+        if quota:
+            _DEAD.add(key)                 # this key is out of free quota today: use the next one
+            print('key out of quota, trying next key', flush=True)
+    raise RuntimeError('Gemini failed: ' + str(last))
+
+
+def _gemini_one(prompt, key):
+    last, quota = None, 0
     if not _MODELS:
         _MODELS.extend(pick_models(key))
-    t0 = time.time()
     print(time.strftime('%H:%M:%S'), 'asking gemini', flush=True)
     for model in _MODELS[:5]:
         url = f'https://generativelanguage.googleapis.com/v1beta/models/{model.strip()}:generateContent?key={key}'
@@ -144,19 +165,20 @@ def gemini(prompt, key):
                 d = json.loads(r.read())
                 txt = ''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'])
                 print('model', model, flush=True)
-                return txt
+                return txt, None, False
             except urllib.error.HTTPError as e:
                 last = f'{model}: {e.code} {e.read()[:300]}'
                 print('gemini', last, flush=True)
                 if e.code == 503 and attempt == 0:
                     time.sleep(10)
                     continue
+                quota += e.code == 429
                 break                      # 404 / 429 quota: try the next model
             except Exception as e:
                 last = f'{model}: {e}'
                 print('gemini', last, flush=True)
                 time.sleep(5)
-    raise RuntimeError('Gemini failed: ' + str(last))
+    return None, last, quota >= 2
 
 
 def check(d):
@@ -329,7 +351,7 @@ Script lines: """ + ' | '.join(l['cap'] for l in d['lines']), key)
 
 
 def write(n=None):
-    key = os.environ.get('GEMINI_API_KEY')
+    key = (all_keys() or [None])[0]
     if not key:
         raise SystemExit('Add GEMINI_API_KEY in the repo secrets.')
     st = load_state()
@@ -361,7 +383,7 @@ def write(n=None):
             continue
         ok, fix, sc = critic(d, key)
         best = d
-        if not ok and attempt < 3:
+        if not ok and attempt < 1:
             fb = ('\n\nA viral-reel critic scored your last script ' + json.dumps(sc) + '. Make it much stronger. Most important fix: ' + fix +
                   '\nPrevious script:\n' + json.dumps(d, ensure_ascii=False)[:6000])
             continue

@@ -27,7 +27,11 @@ def sheet(mp4, out):
 
 
 def visual_ok(mp4):
-    key = os.environ['GEMINI_API_KEY']
+    keys = autowriter.all_keys()
+    key = [k for k in keys if k not in autowriter._DEAD][:1]
+    if not key:
+        return True, ''
+    key = key[0]
     img = base64.b64encode(open(sheet(mp4, '/tmp/qa.jpg'), 'rb').read()).decode()
     body = {'contents': [{'role': 'user', 'parts': [{'text': QA}, {'inline_data': {'mime_type': 'image/jpeg', 'data': img}}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}

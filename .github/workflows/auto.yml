@@ -29,7 +29,7 @@ jobs:
           date +%s > /tmp/job_start
           n=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('next',23))" 2>/dev/null || echo 23)
           until=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('until',100000))" 2>/dev/null || echo 100000)
-          if [ -z "$GEMINI_API_KEY" ] || [ -z "$DRIVE_UPLOAD_URL" ]; then echo "keys missing"; echo go=no >> $GITHUB_OUTPUT
+          if [ -z "$GEMINI_API_KEY" ]; then echo "keys missing"; echo go=no >> $GITHUB_OUTPUT
           elif [ "$n" -gt "$until" ]; then echo "target reached"; echo go=no >> $GITHUB_OUTPUT
           else echo go=yes >> $GITHUB_OUTPUT; fi
       - name: Install
@@ -46,6 +46,8 @@ jobs:
         if: steps.gate.outputs.go == 'yes'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
