@@ -11,7 +11,8 @@ jobs:
           DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
         run: |
           git config --global user.name koolex-bot; git config --global user.email bot@koolex.in
-          python studio/drive_pending.py "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" 2>&1 | tee /tmp/drive.log
+          ffmpeg -v error -f lavfi -i color=c=pink:s=360x640:d=1 -pix_fmt yuv420p /tmp/zz-connection-test.mp4 && python studio/drive_upload.py /tmp/zz-connection-test.mp4 2>&1 | tee /tmp/drive.log
+          python studio/drive_pending.py "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" 2>&1 | tee -a /tmp/drive.log
           git fetch -q origin main && git checkout -q origin/main -- state 2>/dev/null; true
           rm -rf /tmp/m && git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/m
           mkdir -p /tmp/m/logs && cp /tmp/drive.log /tmp/m/logs/drive.log && cd /tmp/m && git add logs && git commit -qm "drive log" && git push -q
