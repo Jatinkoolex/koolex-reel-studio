@@ -1,11 +1,12 @@
 {
- "next": 28,
+ "next": 29,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
   "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride.",
   "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional validation.",
-  "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves."
+  "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves.",
+  "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store."
  ],
  "done": [],
  "pending": [
@@ -13,7 +14,8 @@
   "C24-TechUnboxingParody.mp4",
   "C25-FamilyDramaTwist.mp4",
   "C26-FamilyDramaPayoff.mp4",
-  "C27-TheAntiAffiliate.mp4"
+  "C27-TheAntiAffiliate.mp4",
+  "C28-CollegeGreenFlag.mp4"
  ],
  "families": [
   {
@@ -41,6 +43,22 @@
      "hook": "Aap kisi aur ki dukaan kyun chala rahe ho?",
      "cta": "Hamari team aapki profile check karke khud DM karegi.",
      "story": "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves."
+    }
+   ]
+  },
+  {
+   "id": "F002",
+   "title": "Period Cramp Rescue in the Library",
+   "audience": "College couples and empathetic Gen-Z students",
+   "idea": "A girl is doubled over with painful period cramps in a freezing college library during semester exams. Her boyfriend rushes in and hands her a warm, soothing Koolhug plush. When her friends ask which luxury site he ordered it from, he shows it came directly from his own personalized Koolex store.",
+   "why_viral": "Hits strong emotional green-flag relationship tropes while showcasing the Koolhug's hot water bottle functional benefit naturally.",
+   "want": 4,
+   "variants": [
+    {
+     "reel": "C28-CollegeGreenFlag",
+     "hook": "Socho, semester exams hain, library mein bohot thand hai aur period cramps bhi!",
+     "cta": "Apna store shuru karne ke liye comment mein STORE likhiye!",
+     "story": "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store."
     }
    ]
   }

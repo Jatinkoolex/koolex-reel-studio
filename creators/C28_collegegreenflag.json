@@ -1,0 +1,345 @@
+{
+ "concept": "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store.",
+ "lines": [
+  {
+   "say": "सोचो, सेमिस्टर एग्जाम्स हैं, लाइब्रेरी में बहुत ठंड है और पीरियड क्रैम्प्स भी!",
+   "cap": "Socho, semester exams hain, library mein bohot thand hai aur period cramps bhi!"
+  },
+  {
+   "say": "तभी आता है आपका 'ग्रीन फ्लैग' बॉयफ्रेंड ये प्यारा तोहफा लेकर।",
+   "cap": "Tabhi aata hai aapka 'green flag' boyfriend ye pyaara tohfa lekar."
+  },
+  {
+   "say": "ये है कूलहग! सुपर सॉफ्ट प्लश और अंदर गरम पानी की बोतल का सुकून।",
+   "cap": "Ye hai Koolhug! Super soft plush aur andar garam paani ki botal ka sukoon."
+  },
+  {
+   "say": "दोस्त पूछेंगे, 'वाह, कौन सी लक्ज़री वेबसाइट से मंगाया?'",
+   "cap": "Dost poochenge, 'Waah, kaun si luxury website se mangaaya?'"
+  },
+  {
+   "say": "और जवाब होगा... ये मेरे अपने ऑनलाइन स्टोर से है!",
+   "cap": "Aur jawaab hoga... ye mere apne online store se hai!"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ अब आपका अपना स्टोर होगा, आपके नाम का।",
+   "cap": "Koolex Creators ke saath ab aapka apna store hoga, aapke naam ka."
+  },
+  {
+   "say": "अपने फॉलोअर्स के लिए डिस्काउंट और अपनी अर्निंग, दोनों आप खुद तय करो।",
+   "cap": "Apne followers ke liye discount aur apni earning, dono aap khud tay karo."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट? वो सब कूलेक्स का काम है।",
+   "cap": "Payment, shipping aur customer support? Wo sab Koolex ka kaam hai."
+  },
+  {
+   "say": "आपको बस रील बनानी है, जैसे ये वाली!",
+   "cap": "Aapko bas reel banaani hai, jaise ye wali!"
+  },
+  {
+   "say": "अगर आपका इंस्टाग्राम अकाउंट पब्लिक है, तो टीम आपको चुन सकती है।",
+   "cap": "Agar aapka Instagram account public hai, toh team aapko chun sakti hai."
+  },
+  {
+   "say": "पर याद रहे, हम सिर्फ एक लिमिटेड बैच को ही एंट्री दे रहे हैं।",
+   "cap": "Par yaad rahe, hum sirf ek limited batch ko hi entry de rahe hain."
+  },
+  {
+   "say": "अपना स्टोर शुरू करने के लिए कमेंट में स्टोर लिखिए!",
+   "cap": "Apna store shuru karne ke liye comment mein STORE likhiye!"
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "cream",
+   "items": [
+    {
+     "k": "tag",
+     "text": "POV: LIBRARY + CRAMPS 🥶",
+     "size": 50,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 436
+    },
+    {
+     "k": "title",
+     "text": "SEMESTER EXAMS\n+ PERIOD PAIN",
+     "size": 90,
+     "at": -1,
+     "y": 576
+    },
+    {
+     "k": "emoji",
+     "e": "🌡️",
+     "size": 260,
+     "at": -1,
+     "y": 903,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "GREEN FLAG ENERGY ✅",
+     "size": 55,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 457
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "at": 0.2,
+     "w": 400,
+     "y": 604,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Cramp Rescue Hero 🧸",
+     "size": 48,
+     "bg": "#ffd43b",
+     "rot": -4,
+     "at": "p2",
+     "x": 241,
+     "y": 1048
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "pink",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "chat",
+     "name": "Bestie ✨",
+     "sub": "Online",
+     "msgs": [
+      {
+       "t": "OMG where is this from?? 😍",
+       "at": 0.2
+      },
+      {
+       "t": "Luxury site se order kiya?",
+       "at": 1.2
+      }
+     ],
+     "y": 610
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "board",
+     "handle": "koolex.in/aryan",
+     "h": 620,
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Aryan's Store 🛍️</div>",
+     "at": -1,
+     "y": 421
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "at": -1,
+     "w": 330,
+     "x": 540,
+     "y": 636
+    },
+    {
+     "k": "title",
+     "text": "MY OWN STORE!",
+     "size": 90,
+     "at": "p2",
+     "y": 1085
+    },
+    {
+     "k": "confetti",
+     "at": "p2+0.5",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "YOU DECIDE 🎮",
+     "size": 156,
+     "color": "#fff",
+     "at": -1,
+     "y": 464
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Perfect Balance ✓",
+     "at": 0.2,
+     "move_at": 1.0,
+     "y": 835
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "checks",
+     "title": "Humari Zimmedari:",
+     "rows": [
+      {
+       "text": "💳 All Payments",
+       "at": 0.5
+      },
+      {
+       "text": "📦 Fast Shipping",
+       "at": 1.0
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.5
+      }
+     ],
+     "at": -1,
+     "y": 506
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas content banao 🤳",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -3,
+     "at": "p2",
+     "x": 183,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "night",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "INVITE ONLY 💌",
+     "size": 160,
+     "color": "#fff",
+     "at": -1,
+     "y": 560
+    },
+    {
+     "k": "stk",
+     "text": "Public IG Required 📸",
+     "size": 52,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "at": 0.6,
+     "x": 203,
+     "y": 940,
+     "rot": -3
+    },
+    {
+     "k": "stamp",
+     "text": "LIMITED\nBATCH",
+     "bg": "#ff5c93",
+     "rot": 15,
+     "w": 320,
+     "at": "p2",
+     "x": 780,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "bg": "red",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "WANT YOUR STORE?",
+     "size": 132,
+     "color": "#fff",
+     "at": -1,
+     "y": 489
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.4,
+     "y": 810
+    },
+    {
+     "k": "stk",
+     "text": "Check your DM for link! 🔗",
+     "size": 46,
+     "bg": "#fff",
+     "rot": -2,
+     "at": 1.2,
+     "x": 170,
+     "y": 1019
+    }
+   ]
+  }
+ ],
+ "caption": "Semester exams and period cramps? 🥶 Not anymore with this green flag surprise! 🧸✨\n\nTag that person who needs this rescue! 👇\n\n#periodcramps #college #greenflag #creatorsofindia #koolex\n\nGet your own store: comment STORE",
+ "id": "C28",
+ "name": "C28-CollegeGreenFlag",
+ "engine": "pop",
+ "seed": 2828,
+ "end_hold": 2.6,
+ "family": "F002",
+ "variant": 1,
+ "music": [
+  "cine",
+  80
+ ],
+ "voice": {
+  "speaker": "priya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
