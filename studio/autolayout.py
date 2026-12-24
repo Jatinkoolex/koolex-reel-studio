@@ -8,7 +8,8 @@ OVERLAY = {'stamp', 'confetti', 'letterbox', 'ticker'}
 
 def tw(text, size):
     """rough text width in px for Poppins heavy"""
-    return len(text) * size * 0.58
+    caps = sum(c.isupper() for c in text) > len(text) * .5
+    return len(text) * size * (0.7 if caps else 0.6)
 
 
 def height(it):
@@ -16,7 +17,7 @@ def height(it):
     s = it.get('size')
     if k == 'title':
         s = s or 92
-        lines = max(1, math.ceil(tw(it['text'], s) / 900))
+        lines = max(1, math.ceil(tw(it['text'].upper(), s) / 860)) + it['text'].count('\\n')
         return int(s * 1.05 * lines)
     if k == 'tag':
         return int((s or 64) * 1.45 + 24)

@@ -34,7 +34,8 @@ THE OFFER (explain it clearly in your own fresh words; the store + earning on ev
 HARD RULES:
 - Never mention refunds or money back. Never show any rupee amount, ₹ sign, commission %, or guaranteed earnings.
 - Never talk about follower counts at all (no "kam followers", "chhote creators", "followers kitne bhi ho"). Never show real brands, apps or people.
-- No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
+- Never invent features: no global/international shipping, no 24/7, no free product, no guaranteed sales. Only the offer above.
+- A character may tell the story as a POV / imagined skit ('POV:', 'socho agar...'), but never present it as a real person's real results. No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
 - Hinglish. Each line: "say" = the spoken line in Devanagari Hindi (English words may be written in Devanagari) for the voice engine; "cap" = the same line in Roman Hinglish for subtitles (*word* = pink highlight in on-screen text only, never in cap).
 - 10 to 16 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.
 - The FIRST line is a scroll-stopping hook (a question, a bold claim, a relatable pain, a format setup).
@@ -189,6 +190,8 @@ def check(d):
         bad.append('scenes must cover lines 0..n-1 once, in order')
     if not any(it.get('k') == 'comment' for it in (S[-1].get('items', []) if S else [])):
         bad.append('last scene needs a comment item with word STORE')
+    if re.search(r'global|international|worldwide|24 ?/ ?7|24x7|guarantee', alltxt, re.I):
+        bad.append('do not invent features (global shipping, 24/7, guarantees)')
     if not any(it.get('k') == 'prod' for sc in S for it in sc.get('items', [])):
         bad.append('show the real product (prod item) at least once')
     return bad
@@ -231,6 +234,15 @@ def clean(d):
                     continue
             items.append(it)
         sc['items'] = items
+    for sc in d['scenes']:
+        its = sc['items']
+        for i, it in enumerate(its):              # a store board always shows the real product inside
+            if it['k'] == 'board' and not (i + 1 < len(its) and its[i + 1]['k'] == 'prod'):
+                its.insert(i + 1, {'k': 'prod', 'c': random.choice(PRODUCTS), 'at': it.get('at', -1)})
+                break
+        for it in its:                            # the main picture is there from the start: no empty screens
+            if it['k'] in ('title', 'tag', 'emoji', 'board', 'prod') and isinstance(it.get('at'), (int, float)) and it['at'] > .4:
+                it['at'] = .2
     for l in d['lines']:
         l['cap'] = l['cap'].replace('*', '').replace('_', ' ').strip()
     for sc in d['scenes']:
