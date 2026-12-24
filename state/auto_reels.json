@@ -1,5 +1,5 @@
 {
- "next": 32,
+ "next": 33,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -9,10 +9,13 @@
   "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store.",
   "Period cramp rescue in library turned green-flag story: showing how he got the Koolhug plush companion from his own Koolex store.",
   "A college library scenario where a boyfriend helps his girlfriend with period cramps using a Koolhug, revealing he sells them via his own store. Focuses on the ease of having a Koolex store.",
-  "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store."
+  "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store.",
+  "Midnight kitchen confession: A tired homemaker finds warmth in Koolhug late at night, transforming that comforting ritual into her own identity and branded store."
  ],
  "done": [],
- "pending": [],
+ "pending": [
+  "C32-MidnightKitchenConfession.mp4"
+ ],
  "families": [
   {
    "id": "F001",
@@ -73,6 +76,22 @@
      "hook": "Library ki freezing thand, aur upar se period cramps wala torture.",
      "cta": "Hamari team aapko khud DM karegi.",
      "story": "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store."
+    }
+   ]
+  },
+  {
+   "id": "F003",
+   "title": "The Midnight Kitchen Confession",
+   "audience": "Homemakers feeling invisible late at night",
+   "idea": "Cinematic, moody footage at 11:30 PM in a dimly lit kitchen after the utensils are dried, tiffins prepped, and the house sleeps. A soft, whispery voiceover asks: 'When did your identity become just someone's mummy and someone's wife?' She holds a warm Koolhug plush to her chest for soothing comfort, taps her phone screen to view her active storefront bearing her maiden name, and whispers, 'Start something that is strictly yours.'",
+   "why_viral": "Raw, unfiltered emotional vulnerability hits homemakers during late-night scrolling, leading to intense saves and deep comment engagement.",
+   "want": 4,
+   "variants": [
+    {
+     "reel": "C32-MidnightKitchenConfession",
+     "hook": "Raat ke 11:30 baje… poora ghar so gaya, kitchen ki light band hui.",
+     "cta": "Hamari team aapko personally DM karegi poori details ke saath.",
+     "story": "Midnight kitchen confession: A tired homemaker finds warmth in Koolhug late at night, transforming that comforting ritual into her own identity and branded store."
     }
    ]
   }
