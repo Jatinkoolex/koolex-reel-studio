@@ -1,0 +1,382 @@
+{
+ "concept": "Period cramp rescue in library turned green-flag story: showing how he got the Koolhug plush companion from his own Koolex store.",
+ "lines": [
+  {
+   "say": "लाइब्रेरी की चिल्ड ठंड में जब पीरियड क्रैम्प्स से हाल बेहाल था...",
+   "cap": "Library ki chilled thand mein jab period cramps se haal behaal tha..."
+  },
+  {
+   "say": "तब मेरे बॉयफ्रेंड ने ये प्यारा सा वॉर्म कूलहग दिया।",
+   "cap": "Tab mere boyfriend ne ye pyaara sa warm Koolhug diya."
+  },
+  {
+   "say": "सबने पूछा... ये सॉफ्ट प्लश हॉट वॉटर बॉटल कहाँ से ली?",
+   "cap": "Sabne poocha... ye soft plush hot water bottle kahan se li?"
+  },
+  {
+   "say": "उसने कहा, किसी वेबसाइट से नहीं... मेरे अपने ऑनलाइन स्टोर से!",
+   "cap": "Usne kaha, kisi website se nahi... mere apne online store se!"
+  },
+  {
+   "say": "हाँ, कूलहग जैसे वायरल प्रोडक्ट्स बेचने के लिए अब ब्रांड्स के चक्कर नहीं काटने।",
+   "cap": "Haan, Koolhug jaise viral products bechne ke liye ab brands ke chakkar nahi kaatne."
+  },
+  {
+   "say": "कूलेक्स के साथ आपका अपना स्टोर बनता है, आपके अपने नाम से।",
+   "cap": "Koolex ke saath aapka apna store banta hai, aapke apne naam se."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और अपनी अर्निंग... दोनों आप खुद चुनते हो।",
+   "cap": "Followers ka discount aur apni earning... dono aap khud chunte ho."
+  },
+  {
+   "say": "और हर सेल पर आपकी अर्निंग पक्की।",
+   "cap": "Aur har sale par aapki earning pakki."
+  },
+  {
+   "say": "पेमेंट्स, शिपिंग और कस्टमर सपोर्ट... सब कूलेक्स का सिरदर्द।",
+   "cap": "Payments, shipping aur customer support... sab Koolex ka sirdard."
+  },
+  {
+   "say": "आपको बस कूलहग जैसे क्यूट प्रोडक्ट्स का कंटेंट बनाना है।",
+   "cap": "Aapko bas Koolhug jaise cute products ka content banana hai."
+  },
+  {
+   "say": "सिर्फ एक पब्लिक इंस्टाग्राम अकाउंट चाहिए, और ये लिमिटेड सीट्स के लिए है।",
+   "cap": "Sirf ek public Instagram account chahiye, aur ye limited seats ke liye hai."
+  },
+  {
+   "say": "अगर आप भी अपना स्टोर स्टार्ट करना चाहते हो, तो अभी स्टोर कमेंट करो।",
+   "cap": "Agar aap bhi apna store start karna chahte ho, toh abhi STORE comment karo."
+  },
+  {
+   "say": "हमारी टीम आपको पर्सनली DM में सारी डिटेल्स भेजेगी।",
+   "cap": "Hamari team aapko personally DM mein saari details bheji."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "blue",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📚 LIBRARY EXAMS",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 396
+    },
+    {
+     "k": "title",
+     "text": "CRAMPS + FREEZING AC 😭",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 551
+    },
+    {
+     "k": "emoji",
+     "e": "🥶",
+     "size": 300,
+     "at": -1,
+     "y": 771,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Green flag boyfriend to the rescue 🧸",
+     "size": 44,
+     "bg": "#ffd43b",
+     "rot": 2,
+     "at": -1,
+     "x": 100,
+     "y": 1115
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "pink",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLHUG WARM PLUSH 🔥",
+     "size": 54,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 331
+    },
+    {
+     "k": "title",
+     "text": "KIS WEBSITE SE LIA? 🤔",
+     "size": 80,
+     "at": -1,
+     "y": 477
+    },
+    {
+     "k": "board",
+     "h": 580,
+     "handle": "koolex.in/rahul",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:56px;background:#111;color:#ff8cbc;border:6px solid #111;border-radius:22px;padding:10px'>Rahul's Store 🛍️</div>",
+     "at": "p2",
+     "y": 689
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 300,
+     "at": "p2+0.8",
+     "x": 540,
+     "y": 904
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA APNA STORE 🛍️",
+     "size": 90,
+     "at": -1,
+     "y": 458
+    },
+    {
+     "k": "stk",
+     "text": "Apne naam se store launch karo ✨",
+     "size": 50,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": 0.4,
+     "x": 100,
+     "y": 691
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "w": 310,
+     "at": "p2+0.5",
+     "y": 832,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "stage",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA CONTROL 🎛️",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 465
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aap decide karo ✓",
+     "at": 0.2,
+     "move_at": 0.8,
+     "y": 685
+    },
+    {
+     "k": "tag",
+     "text": "Har sale par *Earning* 💸",
+     "size": 56,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": "p2",
+     "y": 1029
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "SIRDARD? HUMARA 💆‍♂️",
+     "size": 84,
+     "at": -1,
+     "y": 465
+    },
+    {
+     "k": "checks",
+     "title": "Koolex sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.2
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.7
+      },
+      {
+       "text": "🎧 Customer Support",
+       "at": 1.2
+      }
+     ],
+     "at": 0.1,
+     "y": 685
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "purple",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA ONLY KAAM 📸",
+     "size": 94,
+     "color": "#fff",
+     "at": -1,
+     "y": 445
+    },
+    {
+     "k": "stk",
+     "text": "Koolhug ka cute content banao 🧸",
+     "size": 52,
+     "bg": "#fff",
+     "rot": -3,
+     "at": 0.4,
+     "x": 100,
+     "y": 686
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "w": 324,
+     "at": 0.2,
+     "y": 830,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram Account",
+     "size": 48,
+     "bg": "#fff",
+     "rot": 2,
+     "at": -1,
+     "x": 140,
+     "y": 464
+    },
+    {
+     "k": "title",
+     "text": "LIMITED SEATS 🎟️",
+     "size": 100,
+     "at": 0.4,
+     "y": 602
+    },
+    {
+     "k": "emoji",
+     "e": "🎟️",
+     "size": 280,
+     "at": 0.2,
+     "y": 856,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "GET YOUR STORE NOW ⚡",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 375
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 595
+    },
+    {
+     "k": "steps",
+     "gap": 140,
+     "list": [
+      "Comment mein *STORE* likho",
+      "Team ka DM aayega 💌",
+      "Apna store chalao 🏆"
+     ],
+     "ats": [
+      "p1+0.8",
+      "p2",
+      "p2+1.0"
+     ],
+     "y": 804
+    }
+   ]
+  }
+ ],
+ "caption": "Library ki chilled thand mein period cramps rescue 🧸\nKya aapka partner bhi aisa green flag hai? Tag them 👇\n\n#greenflag #college #couples #koolex #contentcreator\nApna store start karne ke liye: comment mein STORE likho.",
+ "id": "C29",
+ "name": "C29-PeriodCrampRescue",
+ "engine": "pop",
+ "seed": 2929,
+ "end_hold": 2.6,
+ "family": "F002",
+ "variant": 2,
+ "music": [
+  "chip",
+  140
+ ],
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}

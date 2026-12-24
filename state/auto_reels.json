@@ -1,12 +1,13 @@
 {
- "next": 29,
+ "next": 30,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
   "Family drama twist: Skeptical Papa scolds for 'wasting money' until he sees the sender label on the delivery box says 'Official Store' with his daughter's name. Focus on business pride.",
   "Family drama payoff: Papa's anger turns to shock as he sees his daughter's name on the 'Sender' label of a business parcel, followed by a 'New Sale' notification on her phone. High stakes emotional validation.",
   "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves.",
-  "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store."
+  "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store.",
+  "Period cramp rescue in library turned green-flag story: showing how he got the Koolhug plush companion from his own Koolex store."
  ],
  "done": [],
  "pending": [
@@ -15,7 +16,8 @@
   "C25-FamilyDramaTwist.mp4",
   "C26-FamilyDramaPayoff.mp4",
   "C27-TheAntiAffiliate.mp4",
-  "C28-CollegeGreenFlag.mp4"
+  "C28-CollegeGreenFlag.mp4",
+  "C29-PeriodCrampRescue.mp4"
  ],
  "families": [
   {
@@ -59,6 +61,12 @@
      "hook": "Socho, semester exams hain, library mein bohot thand hai aur period cramps bhi!",
      "cta": "Apna store shuru karne ke liye comment mein STORE likhiye!",
      "story": "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store."
+    },
+    {
+     "reel": "C29-PeriodCrampRescue",
+     "hook": "Library ki chilled thand mein jab period cramps se haal behaal tha...",
+     "cta": "Hamari team aapko personally DM mein saari details bheji.",
+     "story": "Period cramp rescue in library turned green-flag story: showing how he got the Koolhug plush companion from his own Koolex store."
     }
    ]
   }
