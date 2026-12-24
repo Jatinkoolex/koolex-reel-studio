@@ -2,7 +2,7 @@ name: Auto reels to Drive
 # Writes a brand-new Version B reel with Gemini, renders it, and uploads it to the Drive buffer folder.
 on:
   schedule:
-    - cron: '17 */3 * * *'        # every 3 hours = 8 reels a day
+    - cron: '17 * * * *'          # backup timer; each run also starts the next one itself
   workflow_dispatch:
     inputs:
       count:
@@ -10,6 +10,7 @@ on:
         default: '1'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: auto-reels
   cancel-in-progress: false
@@ -25,8 +26,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
         run: |
+          date +%s > /tmp/job_start
           n=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('next',23))" 2>/dev/null || echo 23)
-          until=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('until',122))" 2>/dev/null || echo 122)
+          until=$(python -c "import json;print(json.load(open('state/auto_reels.json')).get('until',100000))" 2>/dev/null || echo 100000)
           if [ -z "$GEMINI_API_KEY" ] || [ -z "$DRIVE_UPLOAD_URL" ]; then echo "keys missing"; echo go=no >> $GITHUB_OUTPUT
           elif [ "$n" -gt "$until" ]; then echo "target reached"; echo go=no >> $GITHUB_OUTPUT
           else echo go=yes >> $GITHUB_OUTPUT; fi
@@ -47,6 +49,9 @@ jobs:
           DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
         run: |
           count="${{ github.event.inputs.count }}"; count=${count:-1}
           # first: retry any earlier reels that didn't reach Drive
@@ -59,7 +64,7 @@ jobs:
             file=$(basename "$mp4")
             python studio/drive_upload.py "$mp4" || python -c "import json,sys;p='state/auto_reels.json';d=json.load(open(p));d.setdefault('pending',[]).append(sys.argv[1]);json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)" "$(basename $mp4)"
             # keep the script + numbering in the repo
-            git add creators state/auto_reels.json
+            git add creators state/auto_reels.json state/reel_log.csv
             git commit -qm "auto reel $file"
             for k in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
             # backup copy on the media branch
@@ -70,3 +75,11 @@ jobs:
             git add -A && git commit -qm "auto $file" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
             cd $GITHUB_WORKSPACE
           done
+      - name: Start the next reel (about one per hour)
+        if: always() && steps.gate.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(( 3300 - ( $(date +%s) - $(cat /tmp/job_start) ) ))
+          [ $left -gt 0 ] && sleep $left
+          gh workflow run auto.yml -R ${{ github.repository }} -f count=1 || true

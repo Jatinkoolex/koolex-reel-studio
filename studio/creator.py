@@ -36,8 +36,13 @@ def main(path):
                 os.environ['VOICE_ENGINE'] = 'edge'
                 male = tts.SPEAKER in ('aditya', 'kabir', 'rohan', 'abhilash', 'karun', 'hitesh', 'anand', 'rahul', 'amit')
                 mp3 = raw[:-4] + '.mp3'
-                subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', 'hi-IN-MadhurNeural' if male else 'hi-IN-SwaraNeural',
-                                '--rate=+18%', '--text', l['say'], '--write-media', mp3], check=True)
+                import time
+                for t_ in range(5):
+                    r_ = subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', 'hi-IN-MadhurNeural' if male else 'hi-IN-SwaraNeural',
+                                         '--rate=+18%', '--text', l['say'], '--write-media', mp3])
+                    if r_.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
+                        break
+                    time.sleep(8 * (t_ + 1))
                 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-ar', '48000', '-ac', '1', raw], check=True)
         clip = os.path.join(work, 'c%02d.wav' % i)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af',

@@ -47,7 +47,8 @@ def visual_ok(mp4):
 def main():
     last = None
     for attempt in range(3):
-        before = {p: open(p).read() for p in [autowriter.STATE] if os.path.exists(p)}
+        LOG = os.path.join(ROOT, 'state', 'reel_log.csv')
+        before = {p: open(p).read() for p in [autowriter.STATE, LOG] if os.path.exists(p)}
         path = autowriter.write()
         name = json.load(open(path))['name']
         r = subprocess.run([sys.executable, os.path.join(HERE, 'creator.py'), path])
@@ -63,8 +64,9 @@ def main():
         os.remove(path)
         for p, txt in before.items():
             open(p, 'w').write(txt)
-        if not before and os.path.exists(autowriter.STATE):
-            os.remove(autowriter.STATE)
+        for p in (autowriter.STATE, LOG):
+            if p not in before and os.path.exists(p):
+                os.remove(p)
         for f in glob.glob(os.path.join(ROOT, 'out', name + '*')):
             os.remove(f)
         print('retrying, last problem:', last or 'render failed', flush=True)

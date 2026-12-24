@@ -23,22 +23,22 @@ PRODUCTS = ['pink', 'grey', 'purple', 'blue']
 
 RULES = """You write ONE Instagram Reel script (9:16, 40-60 seconds) for the Koolex Creators program (Version B), in the exact JSON format shown.
 
-THE OFFER (say all of it, in your own fresh words):
-- An Instagram creator gets their OWN online store with their name on it, selling Koolhug (a soft plush hug companion) to their followers.
-- The creator chooses the balance between their followers' discount and their own earnings.
-- They earn on every sale from their store.
-- Koolex handles payments, shipping and customer support. The creator only makes content.
-- Requirement: a public Instagram account. It is invite-only: the Koolex team reaches out personally.
-- CTA (last scene): comment the word STORE on the reel, then the team DMs them. Word the CTA differently every time, but the word STORE must appear in CAPITALS in the last line's cap, and the last scene must have a "comment" item with word "STORE".
+THE GOAL: as many people as possible comment STORE (then buy Koolhug, make content and earn). The reel must be made to go VIRAL.
+THE OFFER (explain it clearly in your own fresh words; the store + earning on every sale + Koolex handling the hard work are a must, the rest when it fits):
+- Anyone with a public Instagram account (even someone who has never posted, a student, a homemaker, a meme page, an existing creator) can get their OWN online store with their name on it, selling Koolhug (a soft plush hug companion with a warm hot-water bottle inside).
+- They choose the balance between their followers' discount and their own earnings, and earn on every sale from their store.
+- Koolex handles payments, shipping and customer support. They only make content.
+- Selection: only a limited set of people is taken in. You may say it is invite-only, limited spots, a limited batch, or that the team picks people whose content they like, or leave it out. Don't use the same wording reel after reel.
+- CTA (last scene): comment the word STORE on the reel, then the team DMs them. Word the CTA differently every time (a dare, a challenge, a secret code, a reward, FOMO...), but the word STORE must appear in CAPITALS in the last line's cap, and the last scene must have a "comment" item with word "STORE".
 
 HARD RULES:
 - Never mention refunds or money back. Never show any rupee amount, ₹ sign, commission %, or guaranteed earnings.
-- Never say anything about follower counts being small/low (no "kam followers", "chhote creators", "follower count doesn't matter"). Never show real brands, apps or people.
+- Never talk about follower counts at all (no "kam followers", "chhote creators", "followers kitne bhi ho"). Never show real brands, apps or people.
 - No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
 - Hinglish. Each line: "say" = the spoken line in Devanagari Hindi (English words may be written in Devanagari) for the voice engine; "cap" = the same line in Roman Hinglish for subtitles (*word* = pink highlight in on-screen text only, never in cap).
 - 10 to 16 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.
 - The FIRST line is a scroll-stopping hook (a question, a bold claim, a relatable pain, a format setup).
-- Every reel must use a NEW creative concept/format that is NOT in the list of past concepts. Think like the No.1 viral reel editor: formats like games, parodies, POVs, mock news, quizzes, chats, countdowns, challenges, mock ads, rituals, comparisons, etc. Be fun and clever.
+- Think like India's No.1 viral reel editor. Ask yourself while writing: would people stop scrolling, watch till the end, share it, tag a friend, and comment STORE? Use real virality levers: a relatable pain, a surprising twist, humour, curiosity gaps, FOMO, a 'tag that friend' moment, desi family/college/office life, trends and formats (POV, parodies, mock news, quizzes, chats, countdowns, challenges, rituals, comparisons, storytimes...).
 
 CLARITY FIRST (Jatin loved these two scripts because everything was super clear):
 Model script A: "Influencers, ek sawaal. | Aapki ek reel se brand ne laakhon kamaaye... | Aur badle mein aapko kya mila? | Thank you so much! Reel bahut achhi perform hui. | Product aap rakh lijiye. | Bas? Ek free product? | Ek second ruko... socho. | Logon ne brand dekhkar nahi khareeda tha. | Aap par bharosa karke. | Aur ye baat brands kabhi nahi chahenge ki aapko pata chale... | Ki ye bharosa, ek business hai. Aapka business. | Toh kisi aur ki dukaan kyun chalao? | Koolex ke saath aapko milta hai aapka apna online store, aapke naam se. | Followers ko kitna discount dena hai, aap decide karo. Aapki kamaai kitni hogi, aap decide karo. | Aur har sale par... aap kamaate ho. | Payment, shipping, customer support, sab Koolex sambhaalega. | Aapko bas wahi karna hai... content banana. | (who can join + CTA)"
@@ -161,10 +161,10 @@ def check(d):
     caps = ' '.join(l.get('cap', '') for l in L).lower()
     if re.search(r'₹|rupe|rs\.? ?\d|\d+ ?%(?! *$)|refund|money back|paise wapas|पैसे वापस|रिफंड', alltxt, re.I) and not re.search(r'pcts', alltxt):
         bad.append('no money amounts, %, refunds')
-    if re.search(r'kam followers|low follow|chhote creator|small creator|follower count|followers? (zaroori|matter)|कम फॉलोअर्स', alltxt, re.I):
+    if re.search(r'kam followers|low follow|chhote creator|small creator|follower count|followers? (zaroori|matter|kitne)|कम फॉलोअर्स', alltxt, re.I):
         bad.append('do not mention follower counts')
-    for need, pat in (('store', r'store|dukaan'), ('earning', r'earning|kamaai|kamai'), ('discount', r'discount'),
-                      ('payment/shipping/support', r'shipping'), ('public instagram', r'public'), ('invite-only', r'invite')):
+    for need, pat in (('store', r'store|dukaan'), ('earning', r'earn|kamaa?i|kamao|kamate'),
+                      ('Koolex handles shipping/payments/support', r'shipping|payment|delivery|support')):
         if not re.search(pat, caps):
             bad.append('must mention ' + need)
     if not L or 'STORE' not in L[-1].get('cap', '') and 'STORE' not in (L[-2].get('cap', '') if len(L) > 1 else ''):
@@ -242,48 +242,135 @@ def slug(s):
     return ''.join(w[:3]) or 'Reel'
 
 
+AUDIENCES = [
+    'people who have never posted a reel but dream of earning from their phone',
+    'college students who want their own pocket money',
+    'homemakers who want an income of their own',
+    'creators who keep doing free collabs and barter deals',
+    'meme pages and fan pages',
+    'girls who love cute, cosy, aesthetic things',
+    'office workers looking for a side hustle',
+    'small-town creators who think big opportunities are only for metro cities',
+    'friends who always send each other reels (tag-a-friend energy)',
+    'people who love gifting and shopping',
+    'aspiring creators who think they need fancy cameras and editing skills',
+    'existing creators who feel their content earns money for everyone except them',
+]
+
+
+def jcall(prompt, key):
+    for _ in range(3):
+        txt = gemini(prompt, key)
+        try:
+            d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
+            return d[0] if isinstance(d, list) else d
+        except Exception:
+            prompt += '\n\nReturn only valid JSON.'
+    raise RuntimeError('no JSON')
+
+
+def new_family(st, key):
+    """brainstorm many concepts for the next audience, keep the most viral one"""
+    fams = st.setdefault('families', [])
+    aud = AUDIENCES[len(fams) % len(AUDIENCES)]
+    past = [f['title'] + ': ' + f['idea'] for f in fams][-60:] + past_concepts(st)[-30:]
+    d = jcall(f"""You are the creative head of India's most viral reel studio. Brand: Koolex. Offer: anyone with a public Instagram
+account can get their own online store with their name on it, selling Koolhug (a soft plush hug companion with a warm hot-water
+bottle inside); they choose their followers' discount vs their own earning and earn on every sale; Koolex handles payments,
+shipping and support; a limited set of people is selected. Goal: millions of views and thousands of people commenting STORE.
+Target audience for this concept: {aud}.
+Brainstorm 12 wildly different reel concepts (storyline + format + emotional/funny angle) that could hit 10 million views with this
+audience. Be aggressive and original: desi life, family, college, office, relationships, trends, parodies, POVs, twists, games,
+challenges, confessions, experiments... Never about follower counts, no money amounts, no fake testimonials, no real brands or people.
+Score each 1-10 for: stops the scroll, watched till the end, shared/tagged, makes people comment STORE.
+Avoid anything close to these past concepts:\n- """ + '\n- '.join(past) + """
+Return JSON {"concepts": [{"title": "...", "audience": "...", "idea": "2-3 sentences", "why_viral": "...", "score": 0-10}]}""", key)
+    best = max(d['concepts'], key=lambda c: float(c.get('score', 0)))
+    fam = {'id': f"F{len(fams) + 1:03d}", 'title': best['title'], 'audience': best.get('audience', aud), 'idea': best['idea'],
+           'why_viral': best.get('why_viral', ''), 'want': random.choice([3, 3, 4]), 'variants': []}
+    fams.append(fam)
+    print('new concept family:', fam['id'], fam['title'], flush=True)
+    return fam
+
+
+def critic(d, key):
+    """second opinion: score the script, return (ok, feedback)"""
+    try:
+        r = jcall("""Be a harsh viral-reel critic for Indian Instagram. Rate this reel script 1-10 on: hook (first 2 seconds stop the scroll),
+watch (people watch till the end), share (people share or tag friends), clarity (a stranger fully understands the offer),
+cta (people will actually comment STORE). Give the single most important fix.
+Return JSON {"hook":n,"watch":n,"share":n,"clarity":n,"cta":n,"fix":"..."}.
+Script lines: """ + ' | '.join(l['cap'] for l in d['lines']), key)
+        scores = [float(r.get(k, 10)) for k in ('hook', 'watch', 'share', 'clarity', 'cta')]
+        print('critic:', r, flush=True)
+        return min(scores) >= 7.5, r.get('fix', ''), r
+    except Exception as e:
+        print('critic error', e, flush=True)
+        return True, '', {}
+
+
 def write(n=None):
     key = os.environ.get('GEMINI_API_KEY')
     if not key:
         raise SystemExit('Add GEMINI_API_KEY in the repo secrets.')
     st = load_state()
     num = int(n or st['next'])
-    past = past_concepts(st)
+    fams = st.setdefault('families', [])
+    fam = fams[-1] if fams and len(fams[-1]['variants']) < fams[-1].get('want', 3) else new_family(st, key)
+    k = len(fam['variants']) + 1
     ex = examples()
-    R = random.Random(num * 7919)
-    prompt = (RULES.replace('%(bgs)s', '|'.join(BGS)) +
-              '\n\nPAST CONCEPTS (do something clearly different):\n- ' + '\n- '.join(past) +
+    brief = (f"\n\nCONCEPT FAMILY {fam['id']}: {fam['title']}\nAudience: {fam['audience']}\nIdea: {fam['idea']}\nWhy it can go viral: {fam['why_viral']}\n"
+             f"This is variant {k} of {fam.get('want', 3)} of this concept. Speak directly to this audience.")
+    if fam['variants']:
+        brief += ("\nEarlier variants of this concept (DO NOT repeat their hook, storyline, wording, format details, selection line or CTA; "
+                  "keep only the core idea and try a clearly different way of telling it):\n- " +
+                  '\n- '.join(f"hook: {v['hook']} | cta: {v['cta']} | story: {v['story']}" for v in fam['variants']))
+    prompt = (RULES.replace('%(bgs)s', '|'.join(BGS)) + brief +
               '\n\nEXAMPLES of the exact JSON format (copy the format, NOT the ideas):\n' + '\n\n'.join(ex) +
-              f'\n\nNow write reel number C{num}. Make it at least as good as the examples, ideally better.')
-    fb = ''
-    for attempt in range(4):
-        txt = gemini(prompt + fb, key)
+              f'\n\nNow write reel number C{num}.')
+    fb, best = '', None
+    for attempt in range(5):
         try:
-            d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
+            d = jcall(prompt + fb, key)
         except Exception as e:
-            fb = f'\n\nYour last answer was not valid JSON ({e}). Return only the JSON object.'
+            fb = ''
             continue
-        if isinstance(d, list):
-            d = d[0]
         probs = check(d)
         if probs:
             print('rejected:', probs, flush=True)
             fb = '\n\nYour last script broke these rules, fix them: ' + '; '.join(probs) + '\nPrevious script:\n' + json.dumps(d, ensure_ascii=False)[:6000]
             continue
-        d = autolayout.layout(clean(d))
-        name = f'C{num}-' + slug(d.get('concept', 'reel'))
-        d.update({'id': f'C{num}', 'name': name, 'engine': 'pop', 'seed': num * 101, 'end_hold': 2.6,
-                  'music': MUSIC[num % len(MUSIC)],
-                  'voice': {'speaker': VOICES[num % len(VOICES)], 'pace': 1.2, 'pitch': 0, 'models': 'bulbul:v4-flash,bulbul:v4,bulbul:v3'}})
-        path = os.path.join(ROOT, 'creators', f'C{num}_{name.split("-", 1)[1].lower()}.json')
-        json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
-        st['next'] = num + 1
-        st.setdefault('concepts', []).append(d.get('concept', ''))
-        os.makedirs(os.path.dirname(STATE), exist_ok=True)
-        json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
-        print(path)
-        return path
-    raise SystemExit('could not get a valid script')
+        ok, fix, sc = critic(d, key)
+        best = d
+        if not ok and attempt < 3:
+            fb = ('\n\nA viral-reel critic scored your last script ' + json.dumps(sc) + '. Make it much stronger. Most important fix: ' + fix +
+                  '\nPrevious script:\n' + json.dumps(d, ensure_ascii=False)[:6000])
+            continue
+        break
+    if not best:
+        raise SystemExit('could not get a valid script')
+    d = autolayout.layout(clean(best))
+    name = f'C{num}-' + slug(d.get('concept', fam['title']))
+    d.update({'id': f'C{num}', 'name': name, 'engine': 'pop', 'seed': num * 101, 'end_hold': 2.6, 'family': fam['id'], 'variant': k,
+              'music': MUSIC[num % len(MUSIC)],
+              'voice': {'speaker': VOICES[num % len(VOICES)], 'pace': 1.2, 'pitch': 0, 'models': 'bulbul:v3,bulbul:v4'}})
+    path = os.path.join(ROOT, 'creators', f'C{num}_{name.split("-", 1)[1].lower()}.json')
+    json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
+    fam['variants'].append({'reel': name, 'hook': d['lines'][0]['cap'], 'cta': d['lines'][-1]['cap'],
+                            'story': d.get('concept', '')[:200]})
+    st['next'] = num + 1
+    st.setdefault('concepts', []).append(d.get('concept', ''))
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
+    log = os.path.join(ROOT, 'state', 'reel_log.csv')
+    new = not os.path.exists(log)
+    with open(log, 'a', encoding='utf-8') as f:
+        if new:
+            f.write('reel,concept_family,variant,audience,hook,cta\n')
+        q = lambda x: '"' + str(x).replace('"', "'") + '"'
+        f.write(','.join(map(q, [name, fam['id'] + ' ' + fam['title'], k, fam['audience'], d['lines'][0]['cap'], d['lines'][-1]['cap']])) + '\n')
+    print(path)
+    return path
 
 
 if __name__ == '__main__':
