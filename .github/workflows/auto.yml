@@ -58,7 +58,7 @@ jobs:
           python studio/drive_pending.py "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" || true
           for i in $(seq 1 $count); do
             rm -f /tmp/last_mp4
-            timeout 2700 python -u studio/auto_run.py 2>&1 | tee -a /tmp/run.log; [ ${PIPESTATUS[0]} -eq 0 ] || { echo "skipped one"; continue; }
+            if ! timeout 2700 python -u studio/auto_run.py 2>&1 | tee -a /tmp/run.log; then echo "skipped one"; continue; fi
             mp4=$(cat /tmp/last_mp4)
             [ -f "$mp4" ] || continue
             file=$(basename "$mp4")
