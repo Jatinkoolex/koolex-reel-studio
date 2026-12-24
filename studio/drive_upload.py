@@ -20,12 +20,26 @@ def upload(path):
         print('uploaded to Drive:', name, r.status, flush=True); return True
     if not d.get('ready'):
         print('drive uploader said:', d, '(paste the new tools/drive-uploader.gs and deploy a new version)'); return False
-    import base64
-    body = json.dumps({'name': name, 'data': base64.b64encode(open(path, 'rb').read()).decode()}).encode()
-    txt = urllib.request.urlopen(urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'}), timeout=600).read().decode('utf-8', 'replace')
-    ok = '"saved":true' in txt.replace(' ', '')
-    print('uploaded to Drive:' if ok else 'drive save failed:', name, txt[:200], flush=True)
-    return ok
+    import base64, re, time
+    raw = open(path, 'rb').read()
+    CH = 3 * 1024 * 1024
+    parts = [raw[i:i + CH] for i in range(0, len(raw), CH)]
+    def post(obj):
+        t = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(obj).encode(),
+                                   headers={'Content-Type': 'application/json'}), timeout=600).read().decode('utf-8', 'replace')
+        try:
+            return json.loads(t)
+        except Exception:
+            m = re.findall(r'>([^<>]{8,300})<', t)
+            return {'error': ' | '.join(x.strip() for x in m if 'function' not in x and 'window' not in x)[:400]}
+    up = str(int(time.time()))
+    for i, p in enumerate(parts):
+        r = post({'name': name, 'up': up, 'i': i, 'n': len(parts), 'data': base64.b64encode(p).decode()})
+        if r.get('error') or not (r.get('got') or r.get('saved')):
+            print('drive save failed:', name, 'part', i, r, flush=True)
+            return False
+    print('uploaded to Drive:', name, r, flush=True)
+    return bool(r.get('saved'))
 
 
 if __name__ == '__main__':
