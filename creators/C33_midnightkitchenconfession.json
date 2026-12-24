@@ -1,0 +1,424 @@
+{
+ "concept": "Midnight kitchen confession: Homemaker finds comfort in Koolhug and transforms her late-night scroll into her own identity with a branded Koolex store.",
+ "lines": [
+  {
+   "say": "11:30 PM... बर्तनों की आवाज़ बंद, पूरा घर सो गया।",
+   "cap": "11:30 PM... bartanon ki aawaaz band, poora ghar so gaya."
+  },
+  {
+   "say": "पर गरम पानी की बोतल वाला ये सॉफ्ट plush toy, Koolhug, आपको गले लगाता है।",
+   "cap": "Par garam paani ki bottle wala ye soft plush toy, Koolhug, aapko gale lagaata hai."
+  },
+  {
+   "say": "अपनी थकान में आपको सुकून चाहिए, पर क्या सिर्फ इतना ही?",
+   "cap": "Apni thakaan mein aapko sukoon chahiye, par kya sirf itna hi?"
+  },
+  {
+   "say": "अपनी खुद की पहचान के बारे में कब सोचोगी?",
+   "cap": "Apni khud ki pehchaan ke baare mein kab sochogi?"
+  },
+  {
+   "say": "सोचो, अगर इसी Koolhug को बेचकर आपका अपना ऑनलाइन स्टोर हो?",
+   "cap": "Socho, agar isi Koolhug ko bechkar aapka apna online store ho?"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स पर आपके अपने नाम का ब्रांडेड स्टोर बनता है।",
+   "cap": "Koolex Creators par aapke apne naam ka branded store banta hai."
+  },
+  {
+   "say": "हर सेल पर आपकी अर्निंग, और डिस्काउंट कितना देना है... ये भी आप तय करोगे।",
+   "cap": "Har sale par aapki earning, aur discount kitna dena hai... ye bhi aap tay karoge."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट, सब कूलेक्स का काम।",
+   "cap": "Payment, shipping aur customer support, sab Koolex ka kaam."
+  },
+  {
+   "say": "आपको बस घर बैठे अपना सिंपल कंटेंट बनाना है।",
+   "cap": "Aapko bas ghar baithe apna simple content banana hai."
+  },
+  {
+   "say": "कोई बड़ा क्रिएटर होना ज़रूरी नहीं, बस पब्लिक इंस्टाग्राम अकाउंट चाहिए।",
+   "cap": "Koi bada creator hona zaroori nahi, bas public Instagram account chahiye."
+  },
+  {
+   "say": "हम इस बैच में सिर्फ कुछ ख़ास लोगों को सिलेक्ट कर रहे हैं।",
+   "cap": "Hum is batch mein sirf kuch khaas logon ko select kar rahe hain."
+  },
+  {
+   "say": "अपने नाम से शुरुआत करने के लिए, कमेंट में स्टोर लिखो।",
+   "cap": "Apne naam se shuruat karne ke liye, comment mein STORE likho."
+  },
+  {
+   "say": "हमारी टीम आपको खुद पर्सनल DM भेजेगी।",
+   "cap": "Hamari team aapko khud personal DM bheji."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "night",
+   "items": [
+    {
+     "k": "ticker",
+     "text": "11:30 PM • KITCHEN IS QUIET",
+     "at": -1,
+     "y": 1190
+    },
+    {
+     "k": "title",
+     "text": "SILENT NIGHTS 🌙",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 384
+    },
+    {
+     "k": "emoji",
+     "e": "🌙",
+     "size": 280,
+     "at": -1,
+     "y": 617,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Poora ghar so gaya... 🤫",
+     "size": 48,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "x": 183,
+     "y": 941
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "cream",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "MEET KOOLHUG 🧸",
+     "size": 60,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 395
+    },
+    {
+     "k": "title",
+     "text": "PLUSH + HOT WATER BOTTLE",
+     "size": 76,
+     "color": "#111",
+     "at": 0.3,
+     "y": 550
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 320,
+     "at": 0.2,
+     "y": 753,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Warm hug for tired nights 💖",
+     "size": 44,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p2",
+     "x": 158,
+     "y": 1117
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "chalk",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "YOUR OWN IDENTITY?",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 408
+    },
+    {
+     "k": "strike",
+     "text": "Sharma family ki bahu",
+     "at": 0.3,
+     "strike_at": 1.2,
+     "y": 641
+    },
+    {
+     "k": "stk",
+     "text": "Aapka apna wajood ✨",
+     "size": 54,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "rot": -2,
+     "at": 1.5,
+     "x": 207,
+     "y": 805
+    },
+    {
+     "k": "emoji",
+     "e": "💭",
+     "size": 240,
+     "at": 0.2,
+     "y": 952,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "gold",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "SOCHO AGAR... 💡",
+     "size": 60,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1,
+     "y": 342
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/sunita-verma",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:55px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:12px'>Sunita's Store 🛍️</div>",
+     "at": "p2",
+     "y": 497
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "w": 290,
+     "at": "p2+0.8",
+     "x": 540,
+     "y": 712
+    },
+    {
+     "k": "tag",
+     "text": "Aapke maiden naam se! ✨",
+     "size": 50,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p2+1.4",
+     "y": 1161
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "stage",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA CONTROL ⚖️",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 453
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Jo aap decide karo ✓",
+     "at": 0.3,
+     "move_at": 1.0,
+     "y": 673
+    },
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "New Order!",
+     "sub": "Har sale = *Earning*",
+     "at": 1.6,
+     "y": 1017
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "mint",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "ZERO SIRDARD 💆‍♀️",
+     "size": 84,
+     "at": -1,
+     "y": 396
+    },
+    {
+     "k": "checks",
+     "title": "Koolex sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.4
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.9
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.4
+      }
+     ],
+     "at": 0.2,
+     "y": 616
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas simple content banao 🤳",
+     "size": 48,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p2+0.5",
+     "x": 100,
+     "y": 1110
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "purple",
+   "enter": "up",
+   "items": [
+    {
+     "k": "tag",
+     "text": "WHO CAN JOIN?",
+     "size": 52,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 512
+    },
+    {
+     "k": "stk",
+     "text": "📸 Bas public Instagram account",
+     "size": 48,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 2,
+     "at": 0.6,
+     "x": 100,
+     "y": 655
+    },
+    {
+     "k": "title",
+     "text": "LIMITED BATCH 🎟️",
+     "size": 140,
+     "color": "#fff",
+     "at": "p2",
+     "y": 793
+    },
+    {
+     "k": "stamp",
+     "text": "LIMITED\nSPOTS",
+     "w": 300,
+     "bg": "#ff5c93",
+     "rot": -10,
+     "at": "p2+0.8",
+     "x": 780,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "START YOUR IDENTITY 🌟",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 375
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 595
+    },
+    {
+     "k": "steps",
+     "gap": 130,
+     "list": [
+      "Comment STORE below",
+      "Team sends personal DM",
+      "Get your own store 🛍️"
+     ],
+     "ats": [
+      "p1+1.2",
+      "p2",
+      "p2+1.0"
+     ],
+     "y": 804
+    }
+   ]
+  }
+ ],
+ "caption": "11:30 PM... poora ghar so gaya, par aapki pehchaan kab shuru hogi? 🌙✨\n\nKya aap bhi apne naam ka business shuru karna chahti hain? Comment karo 👇\n\n#homemaker #housewife #identity #womanentrepreneur #koolex\nApne naam se shuruat karne ke liye, comment mein STORE likho.",
+ "id": "C33",
+ "name": "C33-MidnightKitchenConfession",
+ "engine": "pop",
+ "seed": 3333,
+ "end_hold": 2.6,
+ "family": "F003",
+ "variant": 2,
+ "music": [
+  "uke",
+  110
+ ],
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
