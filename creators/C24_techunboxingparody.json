@@ -1,0 +1,398 @@
+{
+ "concept": "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
+ "lines": [
+  {
+   "say": "क्रिएटर लाइफ का सबसे बड़ा अपडेट अनबॉक्स करें?",
+   "cap": "Creator life ka sabse bada update unbox karein?"
+  },
+  {
+   "say": "दिन भर रील्स बनाओ, वायरल जाओ, पर कमाई सिर्फ दूसरों की होती है।",
+   "cap": "Din bhar reels banao, viral jao, par kamai sirf doosron ki hoti hai."
+  },
+  {
+   "say": "लेकिन अब सीन बदलने वाला है।",
+   "cap": "Lekin ab scene badalne wala hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ आपको मिलता है आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators ke saath aapko milta hai aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "जहाँ आपके फॉलोअर्स खरीद सकते हैं कूलहग, एक सॉफ्ट प्लश हग कंपैनियन।",
+   "cap": "Jahan aapke followers khareed sakte hain Koolhug, ek soft plush hug companion."
+  },
+  {
+   "say": "और आपके स्टोर से होने वाली हर सेल पर आपकी अर्निंग होती है।",
+   "cap": "Aur aapke store se hone wali har sale par aapki earning hoti hai."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और अपनी अर्निंग, दोनों का बैलेंस आप खुद तय करते हो।",
+   "cap": "Followers ka discount aur apni earning, dono ka balance aap khud tay karte ho."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट, सब कूलेक्स संभालता है।",
+   "cap": "Payment, shipping aur customer support, sab Koolex sambhalta hai."
+  },
+  {
+   "say": "आपको बस वही करना है जो आप बेस्ट करते हो... कंटेंट बनाना।",
+   "cap": "Aapko bas wahi karna hai jo aap best karte ho… content banana."
+  },
+  {
+   "say": "बस आपका इंस्टाग्राम अकाउंट पब्लिक होना चाहिए।",
+   "cap": "Bas aapka Instagram account public hona chahiye."
+  },
+  {
+   "say": "ये एक एक्सक्लूसिव इनवाइट ओनली प्रोग्राम है।",
+   "cap": "Ye ek exclusive invite-only program hai."
+  },
+  {
+   "say": "स्टोर अनबॉक्स करना है? बस कमेंट सेक्शन में जाएँ।",
+   "cap": "Store unbox karna hai? Bas comment section mein jayein."
+  },
+  {
+   "say": "कमेंट में स्टोर लिखो, हमारी टीम आपको पर्सनली डीएम करेगी।",
+   "cap": "Comment mein STORE likho, hamari team aapko personally DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📦 UNBOXING TIME",
+     "size": 60,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 434
+    },
+    {
+     "k": "title",
+     "text": "CREATOR UPDATE 🚀",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 589
+    },
+    {
+     "k": "emoji",
+     "e": "🎁",
+     "size": 300,
+     "at": -1,
+     "y": 727,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Sabse bada upgrade 👀",
+     "size": 48,
+     "bg": "#fff",
+     "rot": 3,
+     "at": -1,
+     "x": 236,
+     "y": 1071
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "VIRAL REELS 📈",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 447
+    },
+    {
+     "k": "strike",
+     "text": "Kamai sirf doosron ki 💔",
+     "at": 0.5,
+     "strike_at": 1.5,
+     "y": 585
+    },
+    {
+     "k": "tag",
+     "text": "Ab scene badlega 😎",
+     "size": 66,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p2",
+     "y": 749
+    },
+    {
+     "k": "emoji",
+     "e": "🔄",
+     "size": 240,
+     "at": "p2+0.2",
+     "y": 912,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "✨ AAPKA ONLINE STORE",
+     "size": 56,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 2,
+     "at": -1,
+     "y": 346
+    },
+    {
+     "k": "board",
+     "handle": "koolex.in/riya",
+     "h": 620,
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:56px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Riya's Store 🛍️</div>",
+     "at": 0.2,
+     "y": 495
+    },
+    {
+     "k": "stk",
+     "text": "Aapke naam se ✨",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -3,
+     "at": 0.8,
+     "x": 306,
+     "y": 1159
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "pink",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "KOOLHUG 🧸",
+     "size": 112,
+     "at": -1,
+     "y": 470
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 358,
+     "at": 0.3,
+     "y": 631,
+     "x": 540
+    },
+    {
+     "k": "tag",
+     "text": "Soft plush hug companion 🤗",
+     "size": 50,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": 0.8,
+     "y": 1033
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "gold",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "HAR SALE = EARNING 💰",
+     "size": 131,
+     "at": -1,
+     "y": 490
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Balance aap tay karo ✓",
+     "at": "p2",
+     "move_at": "p2+0.6",
+     "y": 809
+    },
+    {
+     "k": "confetti",
+     "at": "p1+0.8",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "stage",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "NO SIRDARD 💆‍♀️",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 437
+    },
+    {
+     "k": "checks",
+     "title": "Koolex handles:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": 0.4
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.9
+      },
+      {
+       "text": "🎧 Customer support",
+       "at": 1.4
+      }
+     ],
+     "at": 0.2,
+     "y": 575
+    },
+    {
+     "k": "stk",
+     "text": "Aap bas content banao 🎥",
+     "size": 48,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": "p2+0.5",
+     "x": 194,
+     "y": 1069
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📋 REQUIREMENTS",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 439
+    },
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram account",
+     "size": 48,
+     "bg": "#ffd43b",
+     "rot": 2,
+     "at": 0.5,
+     "x": 153,
+     "y": 594
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY 💌",
+     "size": 100,
+     "color": "#fff",
+     "at": "p2",
+     "y": 732
+    },
+    {
+     "k": "emoji",
+     "e": "🎟️",
+     "size": 280,
+     "at": "p2+0.3",
+     "y": 881,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "bg": "mint",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "UNBOX YOUR STORE 📦",
+     "size": 86,
+     "at": -1,
+     "y": 418
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 552
+    },
+    {
+     "k": "steps",
+     "list": [
+      "Comment mein *STORE* write karo",
+      "Koolex team ka *DM* aayega",
+      "Store live ho jayega 🚀"
+     ],
+     "gap": 140,
+     "ats": [
+      "p1+0.8",
+      "p2",
+      "p2+0.8"
+     ],
+     "y": 761
+    }
+   ]
+  }
+ ],
+ "caption": "Creator life ka sabse bada update unbox karein? 📦\nAapka favorite store feature kaunsa hai? Comment karo 👇\n\n#unboxing #contentcreator #creators #reelsindia #koolex\nComment mein STORE likho, hamari team aapko personally DM karegi.",
+ "id": "C24",
+ "name": "C24-TechUnboxingParody",
+ "engine": "pop",
+ "seed": 2424,
+ "end_hold": 2.6,
+ "music": [
+  "funk",
+  108
+ ],
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ }
+}

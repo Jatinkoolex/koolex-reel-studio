@@ -1,10 +1,12 @@
 {
- "next": 24,
+ "next": 25,
  "concepts": [
-  "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store."
+  "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
+  "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature."
  ],
  "done": [],
  "pending": [
-  "C23-DoctorSPrescription.mp4"
+  "C23-DoctorSPrescription.mp4",
+  "C24-TechUnboxingParody.mp4"
  ]
 }
