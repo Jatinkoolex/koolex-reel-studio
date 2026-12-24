@@ -1,32 +1,55 @@
 models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
-22:22:08 asking gemini
+22:59:27 asking gemini
 gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 gemini gemini-3-flash-preview: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
 key out of quota, trying next key
-Traceback (most recent call last):
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 81, in <module>
-    main()
-    ~~~~^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/auto_run.py", line 56, in main
-    path = autowriter.write()
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 360, in write
-    fam = fams[-1] if fams and len(fams[-1]['variants']) < fams[-1].get('want', 3) else new_family(st, key)
-                                                                                        ~~~~~~~~~~^^^^^^^^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 318, in new_family
-        d = jcall(f"""You are the creative head of India's most viral reel studio. Brand: Koolex. Offer: anyone with a public Instagram
-            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    account can get their own online store with their name on it, selling Koolhug (a soft plush hug companion with a warm hot-water
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<7 lines>...
-    Avoid anything close to these past concepts:\n- """ + '\n- '.join(past) + """
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    Return JSON {"concepts": [{"title": "...", "audience": "...", "idea": "2-3 sentences", "why_viral": "...", "score": 0-10}]}""", key)
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 304, in jcall
-    txt = gemini(prompt, key)
-  File "/home/runner/work/koolex-reel-studio/koolex-reel-studio/studio/autowriter.py", line 149, in gemini
-    raise RuntimeError('Gemini failed: ' + str(last))
-RuntimeError: Gemini failed: gemini-3-flash-preview: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+22:59:28 asking gemini
+model gemini-3.8-flash
+new concept family: F003 The Resume Blank Page Tear
+23:00:07 asking gemini
+model gemini-3.8-flash
+23:02:17 asking gemini
+gemini gemini-3.8-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+model gemini-3.8-flash
+critic: {'hook': 6, 'watch': 4, 'share': 3, 'clarity': 5, 'cta': 6, 'fix': "Fix the jarring tonal whiplash between heavy emotional career-empowerment and selling a specific 'hot-water bottle plushie', which makes the opportunity feel like a cheap MLM bait-and-switch."}
+23:05:31 asking gemini
+gemini gemini-3.8-flash: The read operation timed out
+model gemini-3.8-flash
+23:08:50 asking gemini
+model gemini-3.8-flash
+critic: {'hook': 7, 'watch': 5, 'share': 4, 'clarity': 6, 'cta': 6, 'fix': "The jarring pivot from a deeply emotional hook about women's career gaps and lost identity into selling a 'warm plush toy' destroys credibility and feels like a cheap dropshipping scam; either reframe the product as a serious business vertical or keep the focus entirely on financial independence and e-commerce without trivializing the emotion with plushies."}
+/home/runner/work/koolex-reel-studio/koolex-reel-studio/creators/C32_addressingeducatedwomen.json
+timing [{"start": 0.25, "end": 4.734, "text": "Degree almari mein hai, aur resume par likha hai: 7 saal ka career gap?"}, {"start": 5.164, "end": 10.99, "text": "Corporate poochta hai itne saal kya kiya… jaise ghar sambhalna koi skill hi na ho."}, {"start": 11.42, "end": 13.841, "text": "Us puraane resume ko ab alvida kahiye."}, {"start": 14.271, "end": 17.732, "text": "Kyunki apni nayi pehchaan banane ke liye kisi ke approval ki zaroorat nahi hai."}, {"start": 18.162, "end": 23.497, "text": "Koolex Creators ke saath aap shuru karti hain apna online store, aapke apne naam se."}, {"start": 23.927, "end": 28.907, "text": "Flagship product hai Koolhug, ek warm plush hug companion, jo har kisi ko sukoon deta hai."}, {"start": 29.337, "end": 33.429, "text": "Discount aur apni kamai ka balance aap khud decide karti hain, aur har sale par kamati hain."}, {"start": 33.859, "end": 38.574, "text": "Payments, shipping aur customer support, ye saara bhaari kaam Koolex sambhalega."}, {"start": 39.004, "end": 44.143, "text": "Na warehouse ka jhanjhat, na koi inventory risk. Aapko bas phone se content banana hai."}, {"start": 44.573, "end": 48.693, "text": "Chahe aapne kabhi post bhi na kiya ho, bas Instagram public hona chahiye."}, {"start": 49.123, "end": 51.61, "text": "Ye special batch sirf selected invites ke liye khula hai."}, {"start": 52.04, "end": 54.664, "text": "Apna store shuru karne ke liye comment mein likhiye STORE."}, {"start": 55.094, "end": 58.135, "text": "Hamari team aapko personally DM mein poori details bhejegi."}]
+music ('synth', 100) done /home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C32-AddressingEducatedWomen.mp4
+models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
+visual check error HTTP Error 503: Service Unavailable
+visual check: {'ok': False, 'problems': "Frame 3: Text on the yellow starburst sticker is obscured and cut off by the 'Aapka naya chapter' sticker overlapping it."}
+retrying, last problem: Frame 3: Text on the yellow starburst sticker is obscured and cut off by the 'Aapka naya chapter' sticker overlapping it.
+23:14:26 asking gemini
+gemini gemini-3.8-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+gemini gemini-3.8-flash: The read operation timed out
+gemini gemini-3.7-flash: The read operation timed out
+model gemini-3.7-flash
+new concept family: F003 The Midnight Kitchen Confession
+23:20:21 asking gemini
+model gemini-3.8-flash
+23:20:51 asking gemini
+model gemini-3.8-flash
+critic: {'hook': 5, 'watch': 4, 'share': 3, 'clarity': 6, 'cta': 5, 'fix': "Eliminate the jarring tonal whiplash: jumping from a deep, existential housewife identity crisis straight into selling plush toys ('Koolhug') instantly destroys emotional trust and feels like a cheap dropshipping trap."}
+23:21:01 asking gemini
+model gemini-3.8-flash
+23:21:35 asking gemini
+gemini gemini-3.8-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+model gemini-3.8-flash
+critic: {'hook': 5, 'watch': 4, 'share': 3, 'clarity': 4, 'cta': 6, 'fix': "Kill the bizarre pivot from emotional plushie review to dropshipping pitch; commit 100% to the earning opportunity angle from frame one so viewers aren't confused about whether you're selling a toy or a business."}
+/home/runner/work/koolex-reel-studio/koolex-reel-studio/creators/C32_midnightkitchenconfession.json
+timing [{"start": 0.25, "end": 4.165, "text": "Raat ke 11:30 baje… poora ghar so gaya, kitchen ki light band hui."}, {"start": 4.595, "end": 8.053, "text": "Din bhar sabki dekhbhaal ke baad… aakhir mein sirf thakaan bachi."}, {"start": 8.483, "end": 13.009, "text": "Kab aakhri baar kisi ne poocha tha: \"Aapke apne sapne kaise hain?\""}, {"start": 13.289, "end": 16.179, "text": "Jab aap thak kar baithti hain, seene se lagaati hain Koolhug…"}, {"start": 16.459, "end": 21.223, "text": "Ek soft warm plush companion, jo soothing warmth aur sukoon deta hai."}, {"start": 21.653, "end": 23.911, "text": "Aur isi sukoon se shuru hoti hai aapki apni pehchaan."}, {"start": 24.341, "end": 29.553, "text": "Koolex Creators ke saath aapko milta hai aapke naam ka apna online store."}, {"start": 29.983, "end": 33.801, "text": "Yahi warm comfort share kijiye, aur har sale par aap kamaate hain."}, {"start": 34.231, "end": 38.306, "text": "Followers ka discount aur apni earning, dono aap khud decide karti hain."}, {"start": 38.736, "end": 42.788, "text": "Payments, packaging, shipping aur support… sab Koolex sambhaalega."}, {"start": 43.218, "end": 46.518, "text": "Chahe pehle kabhi post na kiya ho, bas account public hona chahiye."}, {"start": 46.948, "end": 49.918, "text": "Hum select kar rahe hain limited homemakers ko is special batch mein."}, {"start": 50.348, "end": 53.057, "text": "Apni pehchaan wapas paane ke liye, comment kijiye STORE."}, {"start": 53.487, "end": 56.815, "text": "Hamari team aapko personally DM karegi poori details ke saath."}]
+music ('synth', 100) done /home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C32-MidnightKitchenConfession.mp4
+models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
+visual check error HTTP Error 503: Service Unavailable
+visual check error The read operation timed out
+visual check: {'ok': True, 'problems': 'none'}
+/home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C32-MidnightKitchenConfession.mp4
