@@ -1,5 +1,5 @@
 {
- "next": 31,
+ "next": 32,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -8,7 +8,8 @@
   "The Anti-Affiliate Provocation: Calling out the 'peanuts' creators get from promoting big marketplaces and offering a 'Zero Investment' way to own the brand themselves.",
   "College Green-Flag: A girl in the freezing library during exams has period cramps. Her boyfriend brings her a Koolhug. Her friends are shocked he has his own store.",
   "Period cramp rescue in library turned green-flag story: showing how he got the Koolhug plush companion from his own Koolex store.",
-  "A college library scenario where a boyfriend helps his girlfriend with period cramps using a Koolhug, revealing he sells them via his own store. Focuses on the ease of having a Koolex store."
+  "A college library scenario where a boyfriend helps his girlfriend with period cramps using a Koolhug, revealing he sells them via his own store. Focuses on the ease of having a Koolex store.",
+  "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store."
  ],
  "done": [],
  "pending": [
@@ -19,7 +20,8 @@
   "C27-TheAntiAffiliate.mp4",
   "C28-CollegeGreenFlag.mp4",
   "C29-PeriodCrampRescue.mp4",
-  "C30-ACollegeLibrary.mp4"
+  "C30-ACollegeLibrary.mp4",
+  "C31-CollegeGreenFlag.mp4"
  ],
  "families": [
   {
@@ -75,6 +77,12 @@
      "hook": "Library ki freezing thand, upar se exams ka stress...",
      "cta": "Comment mein STORE likho, hamari team aapko khud DM karegi.",
      "story": "A college library scenario where a boyfriend helps his girlfriend with period cramps using a Koolhug, revealing he sells them via his own store. Focuses on the ease of having a Koolex store."
+    },
+    {
+     "reel": "C31-CollegeGreenFlag",
+     "hook": "Library ki freezing thand, aur upar se period cramps wala torture.",
+     "cta": "Hamari team aapko khud DM karegi.",
+     "story": "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store."
     }
    ]
   }
