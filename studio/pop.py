@@ -28,7 +28,16 @@ class PopReel(premium.Reel):
         self.total = round(self.dur + float(spec.get('end_extra', 2.4)), 3)
 
     # ------------------------------------------------ timing
-    def when(self, v, lines, a):
+    def when(self, *args, **kw):
+        """never schedule anything later than 0.6 s before its scene ends, so every element is seen"""
+        v = self._when(*args, **kw)
+        b = getattr(self, '_b', None)
+        try:
+            return min(v, b - .6) if b is not None and v < 90 else v
+        except TypeError:
+            return v
+
+    def _when(self, v, lines, a):
         if v is None:
             return a + .1
         if isinstance(v, (int, float)):
@@ -45,6 +54,7 @@ class PopReel(premium.Reel):
 
     # ------------------------------------------------ scene shell
     def pscene(self, sid, a, b, inner, bg, enter):
+        self._b = None
         self.n += 1
         self.h.append(f'<div id="{sid}" class="clip scene" data-start="{a:.3f}" data-duration="{min(self.total, b + .6) - a:.3f}" data-track-index="1" style="z-index:{10 * self.n}">'
                       f'<div class="pbg {bg}"></div>{self.wm(bg)}<div class="cam" id="{sid}c"><div class="fit">{inner}</div></div><div class="flash" id="{sid}f"></div></div>')
@@ -79,6 +89,7 @@ class PopReel(premium.Reel):
 
     # ------------------------------------------------ items
     def item(self, sid, i, it, lines, a, b, cam):
+        self._b = b
         k = it['k']
         iid = f'{sid}i{i}'
         at = self.when(it.get('at'), lines, a)
