@@ -1,0 +1,355 @@
+{
+ "concept": "Dramatic reading of a soul-crushing barter DM where a brand asks for 'unlimited usage rights' in exchange for a 'shoutout', transitioning into the creator owning their own storefront and profit margins.",
+ "hook": "एक और बकवास बार्टर डील! इस बार तो हद ही हो गई। 📜",
+ "lines": [
+  {
+   "say": "मेरे DMs में एक और बकवास बार्टर डील आई है। ध्यान से सुनना।",
+   "cap": "Mere DMs mein ek aur bakwaas barter deal aayi hai. Dhyaan se sunna."
+  },
+  {
+   "say": "डियर क्रिएटर, 7 रील्स बनाओ, 5 स्टोरीज़ डालो और बदले में... हम आपको टैग करेंगे!",
+   "cap": "\"Dear Creator, 7 reels banao, 5 stories daalo aur badle mein... hum aapko tag karenge!\""
+  },
+  {
+   "say": "वाह! मेरा घर तो आपके एक 'टैग' से ही चलेगा ना? क्या मज़ाक है!",
+   "cap": "Wah! Mera ghar toh aapke ek 'tag' se hi chalega na? Kya mazaak hai!"
+  },
+  {
+   "say": "कब तक ब्रांड्स के लिए मज़दूरी करोगे? अब अपनी मेहनत का पूरा फायदा खुद रखो।",
+   "cap": "Kab tak brands ke liye mazdoori karoge? Ab apni mehnat ka poora fayda khud rakho."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स में आपको मिलता है अपना ऑनलाइन स्टोर, आपके खुद के नाम से।",
+   "cap": "Koolex Creators mein aapko milta hai apna online store, aapke khud ke naam se."
+  },
+  {
+   "say": "स्टोर पर बेचो कूलहग—वो वायरल हॉट-वाटर प्लश जो सबको पसंद है।",
+   "cap": "Store par becho Koolhug—wo viral hot-water plush jo sabko pasand hai."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और अपनी अर्निंग आप खुद सेट करो। हर सेल पर आपकी कमाई।",
+   "cap": "Followers ka discount aur apni earning aap khud set karo. Har sale par aapki kamaai."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर के नखरे... सब कूलेक्स झेलेगा। आप बस कंटेंट बनाओ।",
+   "cap": "Payment, shipping aur customer ke nakhre... sab Koolex jhelega. Aap bas content banao."
+  },
+  {
+   "say": "अब किसी और की गुलामी नहीं, अपनी खुद की दुकान चलाओ।",
+   "cap": "Ab kisi aur ki gulaami nahi, apni khud ki dukaan chalao."
+  },
+  {
+   "say": "टीम सिर्फ उन लोगों को चुन रही है जिनका कंटेंट सॉलिड है।",
+   "cap": "Team sirf un logon ko chun rahi hai jinka content solid hai."
+  },
+  {
+   "say": "अपना बिज़नेस शुरू करना है? कमेंट में लिखो STORE, टीम आपको खुद DM करेगी।",
+   "cap": "Apna business shuru karna hai? Comment mein STORE likho, team aapko khud DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "stage",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🎭 DRAMATIC READING",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 350
+    },
+    {
+     "k": "title",
+     "text": "ANOTHER DAY\\nANOTHER SCAM 📜",
+     "size": 100,
+     "color": "#fff",
+     "at": -1,
+     "y": 505
+    },
+    {
+     "k": "emoji",
+     "e": "😤",
+     "size": 280,
+     "at": -1,
+     "y": 969,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "white",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "chat",
+     "name": "Cheap Brand PR",
+     "sub": "online",
+     "avatar": "🤡",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Give us 7 Reels + 5 Stories! 🎬",
+       "at": 0.5
+      },
+      {
+       "t": "Badle mein we will Tag You! ✨",
+       "at": "p1+2.0"
+      },
+      {
+       "t": "Audacity dekho inki... 💀",
+       "me": true,
+       "at": "p2+0.5"
+      }
+     ],
+     "y": 557
+    },
+    {
+     "k": "stamp",
+     "text": "EXPLOITATION 🚫",
+     "bg": "#ff4d4d",
+     "rot": -10,
+     "at": "p2+1.5",
+     "w": 380,
+     "x": 780,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "STOP WORKING\\nFOR FREE 🛑",
+     "size": 110,
+     "color": "#fff",
+     "at": -1,
+     "y": 397
+    },
+    {
+     "k": "emoji",
+     "e": "🙅‍♂️",
+     "size": 300,
+     "at": 0.4,
+     "y": 903,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "BE YOUR OWN BOSS ✨",
+     "size": 55,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1,
+     "y": 416
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/aapka-naam",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ffcc33;color:#111;border:6px solid #111;border-radius:22px;padding:10px'>Aapka Store 🛍️</div>",
+     "at": 0.2,
+     "y": 563
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "w": 341,
+     "at": "p2+0.3",
+     "x": 540,
+     "y": 778
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "YOU CONTROL\\nTHE PROFIT 🎛️",
+     "size": 90,
+     "at": -1,
+     "y": 354
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Fan Discount",
+     "right": "💰 My Earning",
+     "note": "Set your own balance",
+     "at": 0.1,
+     "move_at": 1.2,
+     "y": 681
+    },
+    {
+     "k": "emoji",
+     "e": "🤑",
+     "size": 220,
+     "at": 0.2,
+     "y": 1025,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "checks",
+     "title": "Koolex Handles:",
+     "rows": [
+      {
+       "text": "💳 Payouts",
+       "at": 0.2
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.8
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.4
+      }
+     ],
+     "at": -1,
+     "y": 497
+    },
+    {
+     "k": "stk",
+     "text": "Zero Tension 😌",
+     "size": 60,
+     "bg": "#fff",
+     "rot": -4,
+     "at": "p1+2.0",
+     "x": 263,
+     "y": 991
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "compare",
+     "left": {
+      "title": "Barter 🤡",
+      "rows": [
+       "Free work",
+       "No money",
+       "Only exposure"
+      ]
+     },
+     "right": {
+      "title": "Store 😎",
+      "rows": [
+       "Your brand",
+       "Real earning",
+       "Solid selection"
+      ]
+     },
+     "at": -1,
+     "right_at": "p2+0.2",
+     "y": 542
+    },
+    {
+     "k": "ticker",
+     "text": "INVITE ONLY • INVITE ONLY • INVITE ONLY",
+     "at": "p2+1.0",
+     "y": 1190
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "OWN YOUR\\nFUTURE 🚀",
+     "size": 110,
+     "at": -1,
+     "y": 290
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.2,
+     "y": 680
+    },
+    {
+     "k": "steps",
+     "gap": 110,
+     "list": [
+      "Comment *STORE*",
+      "Team will DM 💌",
+      "Public Account ✓"
+     ],
+     "ats": [
+      0.8,
+      1.8,
+      2.8
+     ],
+     "y": 889
+    }
+   ]
+  }
+ ],
+ "caption": "Brands ke bakwaas barter DMs are getting out of hand! 😭 '7 reels for a tag'? Stop working for free.\nAapko milta hai aapka apna store with your name. You decide the earnings, Koolex handles the headache of shipping & support.\n#koolex #koolhug #creatorlife #branddeals #sidehustleindia\nEnough with the exposure, let’s talk business. Comment STORE 🚀",
+ "id": "C43",
+ "name": "C43-DramaticReadingOf",
+ "engine": "pop",
+ "seed": 4343,
+ "end_hold": 2.6,
+ "family": "F004",
+ "variant": 1,
+ "music": [
+  "lofi",
+  84
+ ],
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}
