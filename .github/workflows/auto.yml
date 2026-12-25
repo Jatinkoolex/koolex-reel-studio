@@ -2,7 +2,7 @@ name: Auto reels to Drive
 # Writes a brand-new Version B reel with Gemini, renders it, and uploads it to the Drive buffer folder.
 on:
   schedule:
-    - cron: '17 * * * *'          # backup timer; each run also starts the next one itself
+    - cron: '17 1,4,7,10,13,16,19 * * *'   # 7 reels a day
   workflow_dispatch:
     inputs:
       count:
@@ -98,10 +98,3 @@ jobs:
           rm -rf /tmp/lg && git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/lg
           mkdir -p /tmp/lg/logs && tail -c 200000 /tmp/run.log > /tmp/lg/logs/last-run.log
           cd /tmp/lg && git add logs && git commit -qm "run log" && (git push -q || (git pull -q --rebase && git push -q)) || true
-      - name: Start the next reel right away
-        if: always() && steps.gate.outputs.go == 'yes'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          sleep 20
-          gh workflow run auto.yml -R ${{ github.repository }} -f count=1 || true
