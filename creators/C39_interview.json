@@ -84,7 +84,7 @@
      "k": "title",
      "text": "\"EXPERIENCE\\nKITNA HAI?\" 🧐",
      "y": 440,
-     "size": 110,
+     "size": 102,
      "at": -1
     },
     {
@@ -107,7 +107,7 @@
      "k": "title",
      "text": "\"6 SAAL SE\\nREELS DEKH RAHA HOON\" 😎",
      "y": 300,
-     "size": 96,
+     "size": 60,
      "at": -1
     },
     {
@@ -152,7 +152,7 @@
      "k": "title",
      "text": "\"HUM AAPKO\\nCALL KARENGE\" 📞",
      "y": 300,
-     "size": 100,
+     "size": 88,
      "color": "#fff",
      "at": -1
     },
@@ -197,7 +197,7 @@
      "k": "title",
      "text": "YAHI EXPERIENCE =\\nQUALIFICATION 🏆",
      "y": 460,
-     "size": 100,
+     "size": 80,
      "color": "#fff",
      "at": 0.3
     },
@@ -221,7 +221,7 @@
      "k": "tag",
      "text": "KOOLEX CREATORS INTERVIEW 🎤",
      "y": 280,
-     "size": 52,
+     "size": 48,
      "bg": "#a35cff",
      "fg": "#fff",
      "rot": -2,
@@ -256,12 +256,12 @@
     {
      "k": "stamp",
      "text": "SELECTED ✅",
-     "x": 780,
+     "x": 700,
      "y": 300,
      "bg": "#2ecc71",
      "rot": 8,
      "at": -1,
-     "w": 360
+     "w": 320
     },
     {
      "k": "board",

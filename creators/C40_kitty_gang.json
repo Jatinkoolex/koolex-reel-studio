@@ -82,7 +82,7 @@
      "k": "title",
      "text": "BAS EK PHOTO\\nDAALI… 📸",
      "y": 440,
-     "size": 116,
+     "size": 112,
      "color": "#fff",
      "at": -1
     },
@@ -172,7 +172,7 @@
      "k": "title",
      "text": "YE TOH EK\\nBUSINESS HAI 🤯",
      "y": 480,
-     "size": 120,
+     "size": 96,
      "color": "#fff",
      "at": 0.3
     },
@@ -238,9 +238,9 @@
    "items": [
     {
      "k": "title",
-     "text": "DISCOUNT? MAIN TAY KARTI HOON 💁‍♀️",
+     "text": "DISCOUNT? MERA CALL 💁‍♀️",
      "y": 290,
-     "size": 84,
+     "size": 96,
      "at": -1
     },
     {
@@ -311,7 +311,7 @@
      "k": "title",
      "text": "APNI KAMAAI\\nAPNE NAAM SE 👑",
      "y": 320,
-     "size": 116,
+     "size": 96,
      "at": -1
     },
     {
@@ -362,9 +362,9 @@
      ],
      "ats": [
       0.9,
+      "p2+0.6",
       "p2+1.4",
-      "p2+2.8",
-      "p2+0.6"
+      "p2+2.8"
      ]
     }
    ]

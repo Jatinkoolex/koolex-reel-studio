@@ -82,7 +82,7 @@
      "k": "title",
      "text": "CONTENT SHURU\\nKARNE WALE THE? 👀",
      "y": 440,
-     "size": 108,
+     "size": 80,
      "color": "#fff",
      "at": -1
     },
@@ -128,9 +128,9 @@
     },
     {
      "k": "tag",
-     "text": "Phone ka camera kaafi hai 📱✅",
+     "text": "Phone camera kaafi hai ✅",
      "y": 700,
-     "size": 58,
+     "size": 46,
      "bg": "#2ecc71",
      "fg": "#fff",
      "rot": -2,
@@ -170,7 +170,7 @@
      "k": "tag",
      "text": "Simple reel bhi chalti hai ✅",
      "y": 700,
-     "size": 58,
+     "size": 46,
      "bg": "#111",
      "fg": "#fff",
      "rot": 2,
@@ -211,7 +211,7 @@
      "k": "tag",
      "text": "Ye hum hal karte hain 🧸",
      "y": 700,
-     "size": 60,
+     "size": 56,
      "bg": "#fff",
      "fg": "#111",
      "rot": -2,
@@ -263,7 +263,7 @@
     {
      "k": "stk",
      "text": "🎁 Log gift bhi karte hain",
-     "x": 180,
+     "x": 160,
      "y": 1090,
      "size": 50,
      "bg": "#fff",
@@ -343,7 +343,7 @@
      "k": "tag",
      "text": "Wahi, jo aap banaoge 🔥",
      "y": 700,
-     "size": 62,
+     "size": 58,
      "bg": "#ffd43b",
      "fg": "#111",
      "rot": 3,
@@ -369,12 +369,12 @@
     {
      "k": "stamp",
      "text": "BAHAANE\\nKHATAM ✅",
-     "x": 780,
+     "x": 700,
      "y": 280,
      "bg": "#2ecc71",
      "rot": 8,
      "at": -1,
-     "w": 360
+     "w": 320
     },
     {
      "k": "comment",
@@ -394,9 +394,9 @@
      ],
      "ats": [
       1.0,
+      "p2+0.4",
       "p2+1.2",
-      "p2+2.8",
-      "p2+0.4"
+      "p2+2.8"
      ]
     }
    ]

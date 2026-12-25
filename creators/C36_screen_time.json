@@ -82,7 +82,7 @@
      "k": "title",
      "text": "SCREEN TIME\\nAA GAYA 😬",
      "y": 450,
-     "size": 124,
+     "size": 120,
      "color": "#fff",
      "at": -1
     },
@@ -288,7 +288,7 @@
      "text": "🧸 Soft hug buddy + 🔥 garam bottle",
      "x": 110,
      "y": 1100,
-     "size": 44,
+     "size": 40,
      "bg": "#fff",
      "rot": -2,
      "at": "p2+0.3"
