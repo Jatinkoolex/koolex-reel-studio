@@ -40,4 +40,4 @@ jobs:
         run: |
           python studio/sarvam_probe.py
           git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/m
-          mkdir -p /tmp/m/logs && cp /tmp/probe.txt /tmp/m/logs/sarvam.txt && cd /tmp/m && git -c user.name=bot -c user.email=b@k.in commit -qam x -q; git add logs; git -c user.name=bot -c user.email=b@k.in commit -qm probe; git push -q
+          mkdir -p /tmp/m/logs && cp /tmp/probe.txt /tmp/m/logs/sarvam.txt && cd /tmp/m && git add logs && git -c user.name=bot -c user.email=b@k.in commit -qm probe && git push -q
