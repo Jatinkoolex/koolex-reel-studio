@@ -86,7 +86,9 @@ def past_concepts(state):
 
 
 def examples():
-    picks = ['C04_creator_quiz.json', 'C14_mummy_sawaal.json', 'C17_story_poll.json']
+    pool = ['C36_screen_time.json', 'C37_kahan_se_liya.json', 'C38_month_end.json', 'C39_interview.json',
+            'C40_kitty_gang.json', 'C41_excuses.json', 'C42_barter_deal.json']
+    picks = random.sample(pool, 3)
     out = []
     for p in picks:
         try:

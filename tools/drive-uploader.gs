@@ -1,5 +1,6 @@
-// Koolex reel sync. Every hour it copies new reels (C23 onwards) from the reel machine into
-// "Buffer Upload - Version B Reels". Setup: paste this, press Ctrl+S, choose "setup" and click Run once, then Allow.
+// Koolex reel sync (v5). Every hour: copies approved reels into "Buffer Upload - Version B Reels"
+// and moves rejected ones (listed in remove.txt) to the Drive trash.
+// Setup: paste this, Ctrl+S, choose "setup", click Run once (Allow if asked).
 var FOLDER_ID = '1O_o49B5nRCM-rSPWE1e5PRwSaqNgtVqx';
 var RAW = 'https://raw.githubusercontent.com/Jatinkoolex/koolex-reel-studio/media/creators/';
 
@@ -9,19 +10,25 @@ function setup() {
   syncReels();
 }
 
+function lines(name) {
+  try {
+    return UrlFetchApp.fetch(RAW + name + '?t=' + Date.now()).getContentText().split('\n')
+      .map(function (n) { return n.trim(); }).filter(function (n) { return n; });
+  } catch (e) { return []; }
+}
+
 function syncReels() {
   var folder = DriveApp.getFolderById(FOLDER_ID);
-  var names = UrlFetchApp.fetch(RAW + 'list.txt?t=' + Date.now()).getContentText().split('\n');
-  var items = names.map(function (n) { n = n.trim(); return {name: n, download_url: RAW + encodeURIComponent(n)}; });
-  var start = Date.now(), done = 0;
-  items.forEach(function (it) {
-    var m = /^C(\d+)-.*\.mp4$/.exec(it.name);
-    if (!m || Number(m[1]) < 23) return;
-    if (Date.now() - start > 4 * 60 * 1000) return;          // stay inside Google's time limit, rest next hour
-    if (folder.getFilesByName(it.name).hasNext()) return;
-    var blob = UrlFetchApp.fetch(it.download_url).getBlob().setName(it.name).setContentType('video/mp4');
-    folder.createFile(blob);
-    done++;
+  lines('remove.txt').forEach(function (n) {
+    var it = folder.getFilesByName(n);
+    while (it.hasNext()) { var f = it.next(); if (!f.isTrashed()) f.setTrashed(true); }
   });
-  Logger.log('copied ' + done + ' new reels');
+  var start = Date.now();
+  lines('list.txt').forEach(function (n) {
+    if (!/\.mp4$/.test(n) || Date.now() - start > 4 * 60 * 1000) return;
+    var it = folder.getFilesByName(n), have = false;
+    while (it.hasNext()) { if (!it.next().isTrashed()) have = true; }
+    if (have) return;
+    folder.createFile(UrlFetchApp.fetch(RAW + encodeURIComponent(n)).getBlob().setName(n).setContentType('video/mp4'));
+  });
 }
