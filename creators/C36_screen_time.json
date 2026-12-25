@@ -1,0 +1,426 @@
+{
+ "id": "C36",
+ "name": "C36-ScreenTimeReport",
+ "concept": "Weekly screen-time report parody: you give Instagram hours every day, Instagram gives you nothing back. Flip: the same reels habit can run your own store.",
+ "engine": "pop",
+ "seed": 3601,
+ "music": [
+  "synth",
+  100
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "आपके फ़ोन ने अभी-अभी आपकी वीकली रिपोर्ट भेजी है।",
+   "cap": "Aapke phone ne abhi-abhi aapki weekly report bheji hai."
+  },
+  {
+   "say": "इंस्टाग्राम पर रोज़ के पाँच घंटे।",
+   "cap": "Instagram par roz ke paanch ghante."
+  },
+  {
+   "say": "और इन पाँच घंटों से आपकी कमाई? ज़ीरो।",
+   "cap": "Aur in paanch ghanton se aapki kamaai? Zero."
+  },
+  {
+   "say": "टाइम आपका, अटेंशन आपकी, और फ़ायदा? किसी और का।",
+   "cap": "Time aapka, attention aapki, aur fayda? Kisi aur ka."
+  },
+  {
+   "say": "अब सोचो, अगर यही स्क्रॉलिंग वाला टाइम आपका बिज़नेस बन जाए।",
+   "cap": "Ab socho, agar yahi scrolling wala time aapka business ban jaaye."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ, आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators ke saath, aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "उसमें बिकता है कूलहग, एक सॉफ्ट हग बडी, जिसके अंदर गरम पानी की बॉटल है।",
+   "cap": "Usme bikta hai Koolhug, ek soft hug buddy, jiske andar garam paani ki bottle hai."
+  },
+  {
+   "say": "आप उसकी एक रील बनाओ। आपके स्टोर से जो भी खरीदे, हर सेल पर आपकी अर्निंग।",
+   "cap": "Aap uski ek reel banao. Aapke store se jo bhi khareede, har sale par aapki earning."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, कस्टमर सपोर्ट, सब कूलेक्स संभालता है।",
+   "cap": "Payment, shipping, customer support, sab Koolex sambhalta hai."
+  },
+  {
+   "say": "अगली वीकली रिपोर्ट अलग दिखनी चाहिए?",
+   "cap": "Agli weekly report alag dikhni chahiye?"
+  },
+  {
+   "say": "तो इस रील पर स्टोर लिखो। हमारी टीम आपको खुद DM करेगी। बस इंस्टाग्राम पब्लिक होना चाहिए।",
+   "cap": "Toh is reel par STORE likho. Hamari team aapko khud DM karegi. Bas Instagram public hona chahiye."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "night",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📱 WEEKLY REPORT",
+     "y": 300,
+     "size": 60,
+     "bg": "#4f8bff",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "SCREEN TIME\\nAA GAYA 😬",
+     "y": 450,
+     "size": 124,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 820,
+     "e": "⏱️",
+     "text": "Your weekly report is ready",
+     "sub": "Screen Time • now",
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "📱",
+     "y": 1000,
+     "size": 250,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Instagram 📸",
+     "y": 290,
+     "size": 60,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": 2,
+     "at": -1
+    },
+    {
+     "k": "counter",
+     "y": 440,
+     "from": 0,
+     "to": 5,
+     "suffix": " GHANTE/DIN",
+     "size": 100,
+     "at": 0.1,
+     "dur": 1.2
+    },
+    {
+     "k": "stamp",
+     "text": "KAMAAI:\\nZERO 😶",
+     "x": 540,
+     "y": 760,
+     "bg": "#111",
+     "rot": -8,
+     "at": "p2+1.4",
+     "w": 440
+    },
+    {
+     "k": "stk",
+     "text": "Roz. Har din. 🔁",
+     "x": 150,
+     "y": 1180,
+     "size": 54,
+     "bg": "#ffd43b",
+     "rot": -3,
+     "at": "p1+1.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "FAYDA KISKA? 🤔",
+     "y": 290,
+     "size": 110,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "compare",
+     "y": 470,
+     "left": {
+      "title": "Aap 🙋",
+      "rows": [
+       "⏰ Time diya",
+       "👀 Attention di",
+       "💸 Mila: kuch nahi"
+      ]
+     },
+     "right": {
+      "title": "Baaki sab 🏢",
+      "rows": [
+       "📈 Views",
+       "🛍️ Sales",
+       "💰 Kamaai"
+      ]
+     },
+     "at": 0.2,
+     "right_at": "p1+1.6",
+     "dim_left_at": 99
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Ab socho… 💭",
+     "y": 300,
+     "size": 64,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "Scrolling ka time ⏳",
+     "y": 520,
+     "at": 0.2,
+     "strike_at": "p1+1.6"
+    },
+    {
+     "k": "title",
+     "text": "= _AAPKA BUSINESS_ 🚀",
+     "y": 720,
+     "size": 104,
+     "color": "#fff",
+     "at": "p1+2.0"
+    },
+    {
+     "k": "emoji",
+     "e": "💡",
+     "y": 980,
+     "size": 260,
+     "at": "p1+2.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 640,
+     "handle": "koolex.in/ananya",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Ananya's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "x": 540,
+     "y": 620,
+     "w": 380,
+     "at": 0.8
+    },
+    {
+     "k": "stk",
+     "text": "🧸 Soft hug buddy + 🔥 garam bottle",
+     "x": 110,
+     "y": 1100,
+     "size": 44,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+0.3"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "1 REEL BANAO 🎬",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 520,
+     "e": "🛍️",
+     "text": "New order — Ananya's Store",
+     "sub": "just now",
+     "at": "p1+1.4"
+    },
+    {
+     "k": "notif",
+     "y": 670,
+     "e": "🛍️",
+     "text": "New order — Ananya's Store",
+     "sub": "just now",
+     "at": "p1+2.0"
+    },
+    {
+     "k": "notif",
+     "y": 820,
+     "e": "💰",
+     "text": "Har sale par *aapki earning*",
+     "sub": "Koolex Creators",
+     "at": "p1+2.6"
+    },
+    {
+     "k": "emoji",
+     "e": "🤑",
+     "y": 1000,
+     "size": 230,
+     "at": "p1+2.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAAKI SAB? 😌",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "checks",
+     "y": 470,
+     "title": "Koolex sambhalta hai:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": 0.3
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.9
+      },
+      {
+       "text": "🎧 Customer support",
+       "at": 1.5
+      }
+     ],
+     "at": 0.1
+    },
+    {
+     "k": "stk",
+     "text": "Aap? Bas reels 🎥",
+     "x": 260,
+     "y": 1080,
+     "size": 60,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -3,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "night",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "AGLI REPORT\\nAISI HO 👇",
+     "y": 280,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 540,
+     "e": "📊",
+     "text": "This week: *Store orders* 🛍️",
+     "sub": "Screen Time",
+     "at": 0.2
+    },
+    {
+     "k": "comment",
+     "y": 720,
+     "word": "STORE",
+     "at": "p2-0.2"
+    },
+    {
+     "k": "steps",
+     "y": 920,
+     "gap": 130,
+     "list": [
+      "Reel par *STORE* likho",
+      "Team ka *DM* aayega 💌",
+      "Public Instagram ✓"
+     ],
+     "ats": [
+      "p2+0.4",
+      "p2+2.2",
+      "p2+4.0"
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Screen time report dekh ke dar lagta hai? 😬\nInstagram ko roz ghante dete ho… usse kamaate kya ho?\nApne naam ka online store, Koolex handles payment, shipping & support. Aap bas reels banao.\n#koolex #koolhug #sidehustle #reelsindia #creators\nAgli report alag chahiye? Comment STORE 👇"
+}
