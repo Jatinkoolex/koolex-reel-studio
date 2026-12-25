@@ -85,7 +85,7 @@ img{display:block}
 .cmp .ci{font-weight:800;font-size:32px;padding:12px 6px;border-bottom:3px dashed #ccc}
 .strk{position:absolute;left:0;width:1080px;text-align:center}
 .strk span{position:relative;display:inline-block;font-weight:900;font-size:64px;background:#fff;border:6px solid #111;border-radius:20px;box-shadow:8px 8px 0 #111;padding:10px 30px}
-.strk i{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:#e63946;border:3px solid #111;transform-origin:left center;transform:scaleX(0) rotate(-4deg)}
+.strk i{position:absolute;left:-3%;width:0;top:44%;height:14px;background:#e63946;border:3px solid #111;transform:rotate(-4deg);z-index:2}
 .tick{position:absolute;left:-40px;width:1160px;height:96px;background:#ffd43b;border-top:6px solid #111;border-bottom:6px solid #111;overflow:hidden;white-space:nowrap}
 .tick div{display:inline-block;font-weight:900;font-size:50px;line-height:84px;padding-left:40px}
 .night{background:radial-gradient(900px 900px at 50% 30%,#3b2a8a,#140c3a)}

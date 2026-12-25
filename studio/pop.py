@@ -271,7 +271,7 @@ class PopReel(premium.Reel):
             sa = self.when(it.get('strike_at', 'p1+1.2'), lines, a)
             html = f'<div class="strk" style="top:{y}px"><span id="{iid}">{mark(it["text"])}<i id="{iid}x"></i></span></div>'
             js = [f'tl.fromTo("#{iid}",{{opacity:0,scale:1.6,rotation:-6}},{{opacity:1,scale:1,rotation:{rot},duration:.3,ease:"back.out(2)"}},{t(at)})',
-                  f'tl.fromTo("#{iid}x",{{scaleX:0}},{{scaleX:1,duration:.25,ease:"power3.out"}},{t(sa)})']
+                  f'tl.fromTo("#{iid}x",{{width:"0%"}},{{width:"106%",duration:.28,ease:"power3.out",immediateRender:true}},{t(sa)})']
             if it.get('fall_at') is not None:
                 js.append(f'tl.to("#{iid}",{{y:900,rotation:25,opacity:0,duration:.6,ease:"power2.in"}},{t(self.when(it["fall_at"], lines, a))})')
             return html, js, [('pop', at, .5), ('scratch', sa, .45)]
