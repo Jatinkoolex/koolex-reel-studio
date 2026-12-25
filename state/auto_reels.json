@@ -1,5 +1,5 @@
 {
- "next": 35,
+ "next": 36,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -12,11 +12,13 @@
   "College Green-Flag: A library scenario where a boyfriend saves the day during period cramps with a Koolhug, revealing he has his own Koolex store.",
   "Midnight kitchen confession: A tired homemaker finds warmth in Koolhug late at night, transforming that comforting ritual into her own identity and branded store.",
   "Midnight kitchen confession: Homemaker finds comfort in Koolhug and transforms her late-night scroll into her own identity with a branded Koolex store.",
-  "The Midnight Kitchen Confession: Homemaker seeking her own identity late at night transforms her scroll time into her own online store with Koolex."
+  "The Midnight Kitchen Confession: Homemaker seeking her own identity late at night transforms her scroll time into her own online store with Koolex.",
+  "The Midnight Kitchen Confession: Homemaker shows Koolhug plush right in the hook at 11:30 PM, revealing how her late-night scroll became her own online storefront and identity."
  ],
  "done": [],
  "pending": [
-  "C34-TheMidnightKitchen.mp4"
+  "C34-TheMidnightKitchen.mp4",
+  "C35-TheMidnightKitchen.mp4"
  ],
  "families": [
   {
@@ -106,6 +108,12 @@
      "hook": "Raat ke 11:30 baje, jab poora ghar so jaata hai, tab ek sawaal dimaag mein aata hai...",
      "cta": "Hamari team aapko personally DM karke aage ki guidance degi.",
      "story": "The Midnight Kitchen Confession: Homemaker seeking her own identity late at night transforms her scroll time into her own online store with Koolex."
+    },
+    {
+     "reel": "C35-TheMidnightKitchen",
+     "hook": "Raat 11:30 baje... jab sab so jaate hain, tab ye warm Koolhug aur meri apni dukaan saath hoti hai.",
+     "cta": "Toh comment mein STORE likho. Hamari team aapko turant DM karegi.",
+     "story": "The Midnight Kitchen Confession: Homemaker shows Koolhug plush right in the hook at 11:30 PM, revealing how her late-night scroll became her own online storefront and identity."
     }
    ]
   }

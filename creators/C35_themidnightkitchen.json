@@ -1,0 +1,329 @@
+{
+ "concept": "The Midnight Kitchen Confession: Homemaker shows Koolhug plush right in the hook at 11:30 PM, revealing how her late-night scroll became her own online storefront and identity.",
+ "hook": "Raat 11:30 baje... jab sab so jaate hain, tab ye warm Koolhug aur meri apni dukaan saath hoti hai.",
+ "lines": [
+  {
+   "say": "रात 11:30 बजे... जब सब सो जाते हैं, तब ये वार्म कूलहग और मेरी अपनी दुकान साथ होती है।",
+   "cap": "Raat 11:30 baje... jab sab so jaate hain, tab ye warm Koolhug aur meri apni dukaan saath hoti hai."
+  },
+  {
+   "say": "दिन भर 'राहुल की मम्मी' या 'शर्माजी की वाइफ'... पर अब मेरी अपनी पहचान है।",
+   "cap": "Din bhar 'Rahul ki mummy' ya 'Sharma ji ki wife'... par ab meri apni pehchaan hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स पर मेरा अपना ऑनलाइन स्टोर... 'अंजली का स्टोर'।",
+   "cap": "Koolex Creators par mera apna online store... 'Anjali's Store'."
+  },
+  {
+   "say": "जहाँ मैं सेल करती हूँ कूलहग... एक सुपर सॉफ्ट प्लश जिसके अंदर हॉट-वॉटर बॉटल है।",
+   "cap": "Jahan main sell karti hoon Koolhug... ek super soft plush jiske andar hot-water bottle hai."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और अपनी अर्निंग... दोनों का बैलेंस मैं खुद चुनती हूँ।",
+   "cap": "Followers ka discount aur apni earning... dono ka balance main khud chunti hoon."
+  },
+  {
+   "say": "और हर सेल पर सीधे मेरी अर्निंग होती है।",
+   "cap": "Aur har sale par seedhe meri earning hoti hai."
+  },
+  {
+   "say": "पेमेंट्स, शिपिंग और कस्टमर सपोर्ट? सब कूलेक्स संभालता है।",
+   "cap": "Payments, shipping aur customer support? Sab Koolex sambhalta hai."
+  },
+  {
+   "say": "मेरा काम सिर्फ एक है... सुकून से रील्स और कंटेंट बनाना।",
+   "cap": "Mera kaam sirf ek hai... sukoon se reels aur content banana."
+  },
+  {
+   "say": "इसके लिए बस एक पब्लिक इंस्टाग्राम अकाउंट चाहिए, चाहे आपने कभी पोस्ट भी न किया हो।",
+   "cap": "Iske liye bas ek public Instagram account chahiye, chahe aapne kabhi post bhi na kiya ho."
+  },
+  {
+   "say": "ये एक लिमिटेड इनवाइट-ओनली बैच है।",
+   "cap": "Ye ek limited invite-only batch hai."
+  },
+  {
+   "say": "अगर आपको भी अपनी खुद की पहचान बनानी है...",
+   "cap": "Agar aapko bhi apni khud ki pehchaan banani hai..."
+  },
+  {
+   "say": "तो कमेंट में STORE लिखो। हमारी टीम आपको तुरंत DM करेगी।",
+   "cap": "Toh comment mein STORE likho. Hamari team aapko turant DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "night",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🌙 11:30 PM CONFESSION",
+     "size": 54,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 385
+    },
+    {
+     "k": "title",
+     "text": "MY KOOLHUG & MY STORE",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 531
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 320,
+     "at": -1,
+     "y": 751,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "Apni pehchaan ✨",
+     "size": 52,
+     "bg": "#ff5c93",
+     "rot": 4,
+     "at": -1,
+     "x": 281,
+     "y": 1115
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "MERA APNA STORE 🛍️",
+     "size": 88,
+     "at": -1,
+     "y": 308
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/anjali",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:60px;background:#111;color:#ffd43b;border:6px solid #111;border-radius:22px;padding:10px'>Anjali's Store 🌸</div>",
+     "at": 0.2,
+     "y": 536
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "w": 300,
+     "at": 0.2,
+     "x": 540,
+     "y": 751
+    },
+    {
+     "k": "stk",
+     "text": "Soft plush + Warm bottle 🔥",
+     "size": 46,
+     "bg": "#fff",
+     "rot": -3,
+     "at": "p2+1.2",
+     "x": 156,
+     "y": 1200
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA CONTROL 🎛️",
+     "size": 86,
+     "color": "#fff",
+     "at": -1,
+     "y": 451
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Main khud chunti hoon ✓",
+     "at": 0.2,
+     "move_at": 0.8,
+     "y": 675
+    },
+    {
+     "k": "notif",
+     "e": "💸",
+     "text": "Earning credited!",
+     "sub": "Every sale from your store",
+     "at": "p2+0.5",
+     "y": 1019
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "SIRDARD ZERO 💆‍♀️",
+     "size": 88,
+     "at": -1,
+     "y": 389
+    },
+    {
+     "k": "checks",
+     "title": "Koolex handles it all:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.3
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.8
+      },
+      {
+       "text": "🎧 Customer Support",
+       "at": 1.3
+      }
+     ],
+     "at": -1,
+     "y": 617
+    },
+    {
+     "k": "tag",
+     "text": "Mera kaam: Sirf content 📸",
+     "size": 52,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p2+0.8",
+     "y": 1111
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "stage",
+   "enter": "up",
+   "items": [
+    {
+     "k": "stk",
+     "text": "📸 Public Instagram Account",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "x": 140,
+     "y": 427
+    },
+    {
+     "k": "stk",
+     "text": "Pehle post nahi kiya? Fine! 👍",
+     "size": 46,
+     "bg": "#ffd43b",
+     "rot": 3,
+     "at": 0.8,
+     "x": 114,
+     "y": 565
+    },
+    {
+     "k": "title",
+     "text": "INVITE ONLY BATCH 🎟️",
+     "size": 90,
+     "color": "#fff",
+     "at": "p2",
+     "y": 700
+    },
+    {
+     "k": "emoji",
+     "e": "⏳",
+     "size": 240,
+     "at": "p2+0.4",
+     "y": 933,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNI PEHCHAAN BANAO ✨",
+     "size": 80,
+     "color": "#fff",
+     "at": -1,
+     "y": 379
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 591
+    },
+    {
+     "k": "steps",
+     "gap": 130,
+     "list": [
+      "Comment *STORE*",
+      "Team ka *DM* aayega",
+      "Store aapka live 🚀"
+     ],
+     "ats": [
+      "p2",
+      "p2+0.8",
+      "p2+1.5"
+     ],
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Raat 11:30 baje... 🌙 Sab so gaye, par aapka apna kya hai? \n\nKya aap bhi apne naam ka store start karna chahte hain? Comment karke bataiye 👇\n\n#homemaker #mompreneur #identity #contentcreator #koolex\nApni pehchaan banana chahte ho? Comment mein STORE likho.",
+ "id": "C35",
+ "name": "C35-TheMidnightKitchen",
+ "engine": "pop",
+ "seed": 3535,
+ "end_hold": 2.6,
+ "family": "F003",
+ "variant": 4,
+ "music": [
+  "chip",
+  140
+ ],
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3,bulbul:v4"
+ }
+}
