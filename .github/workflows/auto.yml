@@ -87,7 +87,7 @@ jobs:
             rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && git init -q
             git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
             git fetch -q --depth 1 o media && git checkout -q -b media FETCH_HEAD
-            mkdir -p creators && cp "$mp4" creators/ && (cd creators && ls C*.mp4 > list.txt)
+            mkdir -p creators && cp "$mp4" creators/
             git add -A && git commit -qm "auto $file" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
             cd $GITHUB_WORKSPACE
           done
