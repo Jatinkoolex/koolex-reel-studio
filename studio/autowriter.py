@@ -387,7 +387,7 @@ def write(n=None):
             continue
         ok, fix, sc = critic(d, key)
         best = d
-        if not ok and attempt < 1:
+        if not ok and attempt < 2:
             fb = ('\n\nA viral-reel critic scored your last script ' + json.dumps(sc) + '. Make it much stronger. Most important fix: ' + fix +
                   '\nPrevious script:\n' + json.dumps(d, ensure_ascii=False)[:6000])
             continue
