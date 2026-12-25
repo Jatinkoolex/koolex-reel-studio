@@ -1,0 +1,315 @@
+{
+ "concept": "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex.",
+ "hook": "Hum aapko ek keychain denge, lekin video ki lighting 4K honi chahiye.",
+ "lines": [
+  {
+   "say": "हम आपको एक की-चेन देंगे, लेकिन वीडियो की लाइटिंग 4K होनी चाहिए।",
+   "cap": "\"Hum aapko ek keychain denge, lekin video ki lighting 4K honi chahiye.\""
+  },
+  {
+   "say": "ऐसे मैसेजेस को ना, आर्काइव नहीं, डिलीट करने का वक़्त आ गया है।",
+   "cap": "Aise messages ko na, archive nahi, delete karne ka waqt aa gaya hai."
+  },
+  {
+   "say": "जब मेहनत आपकी है, तो क्रेडिट किसी और का क्यों?",
+   "cap": "Jab mehnat aapki hai, toh credit kisi aur ka kyun?"
+  },
+  {
+   "say": "दूसरों की दुकान चलाना बंद करो और अपनी खुद की शुरू करो।",
+   "cap": "Dusron ki dukaan chalana band karo aur apni khud ki shuru karo."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ आपको मिलता है आपका अपना स्टोरफ्रंट, बिना किसी इन्वेस्टमेंट के।",
+   "cap": "Koolex Creators ke saath aapko milta hai aapka apna storefront, bina kisi investment ke."
+  },
+  {
+   "say": "स्टोर आपके नाम से होगा, जैसे रियाज़ स्टोर या कवि का शॉप।",
+   "cap": "Store aapke naam se hoga, jaise 'Riya's Store' ya 'Kavi's Shop'."
+  },
+  {
+   "say": "यहाँ आप एम्प्लॉई नहीं, बॉस हो। अर्निंग कितनी होगी, आप खुद डिसाइड करो।",
+   "cap": "Yahan aap employee nahi, boss ho. Earning kitni hogi, aap khud decide karo."
+  },
+  {
+   "say": "हर एक सेल पर, आपकी डायरेक्ट कमाई।",
+   "cap": "Har ek sale par, aapki direct kamaai."
+  },
+  {
+   "say": "पैकिंग, शिपिंग और कस्टमर सपोर्ट का सारा झंझट कूलेक्स संभालेगा।",
+   "cap": "Packing, shipping aur customer support ka saara jhanjhat Koolex sambhalega."
+  },
+  {
+   "say": "आपको बस कंटेंट बनाना है। नो हेसल, ओनली ओनर वाइब्स।",
+   "cap": "Aapko bas content banana hai. No hassle, only owner vibes."
+  },
+  {
+   "say": "हम सिर्फ उन लोगों को सिलेक्ट कर रहे हैं जिनका कंटेंट हमें पसंद आए।",
+   "cap": "Hum sirf un logon ko select kar rahe hain jinka content humein pasand aaye."
+  },
+  {
+   "say": "कमेंट करो STORE। टीम आपको खुद DM करेगी। बस इंस्टाग्राम पब्लिक होना चाहिए।",
+   "cap": "Comment karo STORE. Team aapko khud DM karegi. Bas Instagram public hona chahiye."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "stage",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🎭 DRAMATIC READING",
+     "size": 55,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 478
+    },
+    {
+     "k": "chat",
+     "name": "Greedy Brand",
+     "sub": "Last seen 2m ago",
+     "msgs": [
+      {
+       "t": "Send 10 Reels for 1 Keychain 🔑",
+       "me": false,
+       "at": -1
+      },
+      {
+       "t": "Lighting must be perfect! 💡",
+       "me": false,
+       "at": 0.8
+      }
+     ],
+     "y": 621
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "DELETE\\nTHIS 🚮",
+     "bg": "#111",
+     "rot": 10,
+     "at": 0.2,
+     "w": 320,
+     "x": 700,
+     "y": 890
+    },
+    {
+     "k": "emoji",
+     "e": "🙄",
+     "size": 313,
+     "at": "p2+0.2",
+     "y": 423,
+     "x": 540
+    },
+    {
+     "k": "title",
+     "text": "MEHNAT AAPKI,\\nPROFIT UNKA?",
+     "size": 89,
+     "color": "#fff",
+     "at": "p2+0.5",
+     "y": 776
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "BE THE OWNER 👑",
+     "size": 156,
+     "color": "#fff",
+     "at": -1,
+     "y": 496
+    },
+    {
+     "k": "strike",
+     "text": "Brand's Free Promoter",
+     "at": 0.5,
+     "strike_at": 1.2,
+     "y": 863
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "lime",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "ZERO INVESTMENT 💸",
+     "size": 60,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1,
+     "y": 339
+    },
+    {
+     "k": "board",
+     "h": 650,
+     "handle": "koolex.in/riya",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Riya's Store 🛍️</div>",
+     "at": 0.4,
+     "y": 490
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 357,
+     "at": 0.2,
+     "x": 540,
+     "y": 705
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "yellow",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "slider",
+     "left": "Discount 🏷️",
+     "right": "Earning 💰",
+     "note": "Aapka poora control ✨",
+     "at": -1,
+     "move_at": 1.5,
+     "y": 505
+    },
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "New Sale — Direct Earning",
+     "sub": "Koolex Creators",
+     "at": "p2+0.5",
+     "y": 845
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "mint",
+   "enter": "up",
+   "items": [
+    {
+     "k": "checks",
+     "title": "Koolex handles:",
+     "rows": [
+      {
+       "text": "📦 Shipping",
+       "at": 0.2
+      },
+      {
+       "text": "💳 Payments",
+       "at": 0.7
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.2
+      }
+     ],
+     "at": -1,
+     "y": 448
+    },
+    {
+     "k": "stk",
+     "text": "No Stress. Only Content. 🎥",
+     "size": 48,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p2+0.5",
+     "x": 140,
+     "y": 938
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "LIMITED\\nSPOTS 🎟️",
+     "bg": "#f1c40f",
+     "rot": -8,
+     "at": -1,
+     "w": 320,
+     "x": 700,
+     "y": 890
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": "p2+0.2",
+     "y": 427
+    },
+    {
+     "k": "steps",
+     "gap": 110,
+     "list": [
+      "Comment *STORE*",
+      "Team handles the rest 💌",
+      "Public Insta only ✓"
+     ],
+     "ats": [
+      "p2+0.5",
+      "p2+1.8",
+      "p2+3.0"
+     ],
+     "y": 632
+    }
+   ]
+  }
+ ],
+ "caption": "10 reels ke badle 1 keychain? Brand deals ke naam pe mazak band karo! 🤡\nAb dusron ki dukaan nahi, apni khud ki brand chalao with zero investment. \nYour name, your earnings, Koolex handles the hard work. \n#koolex #koolhug #contentcreator #ownyourbrand #reelsindia\nBoss banna hai? Comment STORE 👇",
+ "id": "C45",
+ "name": "C45-DramaticReadingOf",
+ "engine": "pop",
+ "seed": 4545,
+ "end_hold": 2.6,
+ "family": "F004",
+ "variant": 3,
+ "music": [
+  "uke",
+  110
+ ],
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}

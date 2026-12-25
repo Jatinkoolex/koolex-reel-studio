@@ -1,5 +1,5 @@
 {
- "next": 45,
+ "next": 46,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -15,10 +15,13 @@
   "The Midnight Kitchen Confession: Homemaker seeking her own identity late at night transforms her scroll time into her own online store with Koolex.",
   "The Midnight Kitchen Confession: Homemaker shows Koolhug plush right in the hook at 11:30 PM, revealing how her late-night scroll became her own online storefront and identity.",
   "Dramatic reading of a soul-crushing barter DM where a brand asks for 'unlimited usage rights' in exchange for a 'shoutout', transitioning into the creator owning their own storefront and profit margins.",
-  "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free promo."
+  "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free promo.",
+  "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex."
  ],
  "done": [],
- "pending": [],
+ "pending": [
+  "C45-DramaticReadingOf.mp4"
+ ],
  "families": [
   {
    "id": "F001",
@@ -135,6 +138,12 @@
      "hook": "Suniye! Aaj ke sabse mahaan brand collab ka farmaan aaya hai.",
      "cta": "Hum sirf kuch chuninda creators ko le rahe hain. Apna store shuru karne ke liye abhi comment karo STORE.",
      "story": "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free prom"
+    },
+    {
+     "reel": "C45-DramaticReadingOf",
+     "hook": "\"Hum aapko ek keychain denge, lekin video ki lighting 4K honi chahiye.\"",
+     "cta": "Comment karo STORE. Team aapko khud DM karegi. Bas Instagram public hona chahiye.",
+     "story": "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex."
     }
    ]
   }
