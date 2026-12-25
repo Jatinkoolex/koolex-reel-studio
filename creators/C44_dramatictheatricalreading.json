@@ -1,0 +1,398 @@
+{
+ "concept": "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free promo.",
+ "hook": "Suniye! Aaj ke sabse mahaan brand collab ka farmaan aaya hai.",
+ "lines": [
+  {
+   "say": "सुनिए! आज के सबसे महान ब्रांड कोलैब का फ़रमान आया है।",
+   "cap": "Suniye! Aaj ke sabse mahaan brand collab ka farmaan aaya hai."
+  },
+  {
+   "say": "डियर क्रिएटर, तीन रील बनाओ, 4K फ़ुटेज भेजो, बदले में हम आपको देंगे... हमारा मिनी सोप बार!",
+   "cap": "\"Dear creator, teen reels banao, 4K footage bhejo, badle mein hum denge... hamara mini soap bar!\""
+  },
+  {
+   "say": "मतलब आपकी क्रिएटिविटी, आपका पूरा दिन, और बदले में मुफ़्त का साबुन?",
+   "cap": "Matlab aapki creativity, aapka poora din, aur badle mein muft ka sabun?"
+  },
+  {
+   "say": "ब्रांड्स के इन बकवास बार्टर डील्स को अब बाय-बाय बोलने का टाइम आ गया है।",
+   "cap": "Brands ke in bakwaas barter deals ko ab bye-bye bolne ka time aa gaya hai."
+  },
+  {
+   "say": "जब लोग आपकी बात पर भरोसा करते हैं, तो किसी और की दुकान क्यों सजाना?",
+   "cap": "Jab log aapki baat par bharosa karte hain, toh kisi aur ki dukaan kyun sajaana?"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ सीधे अपना खुद का स्टोर लॉन्च करो, अपने नाम से।",
+   "cap": "Koolex Creators ke saath seedhe apna khud ka store launch karo, aapke naam se."
+  },
+  {
+   "say": "स्टोर में है वायरल कूलहग, एक सुपर सॉफ्ट प्लश बडी जिसमें गरम पानी की बॉटल अंदर है।",
+   "cap": "Store mein hai viral Koolhug, ek super soft plush buddy jisme garam paani ki bottle andar hai."
+  },
+  {
+   "say": "गिफ़्टिंग और क्रैम्प्स का बेस्ट कम्फ़र्ट, जो रील पर देखते ही बिकता है।",
+   "cap": "Gifting aur cramps ka best comfort, jo reel par dekhte hi bikta hai."
+  },
+  {
+   "say": "डिस्काउंट और अपनी कमाई का बैलेंस आप चुनो, हर सेल पर सीधा प्रॉफ़िट आपका।",
+   "cap": "Discount aur apni kamaai ka balance aap chuno, har sale par seedha profit aapka."
+  },
+  {
+   "say": "पैकिंग, शिपिंग, पेमेंट्स और कस्टमर सपोर्ट, सब कुछ कूलेक्स संभालेगा।",
+   "cap": "Packing, shipping, payments aur customer support, sab kuch Koolex sambhaalega."
+  },
+  {
+   "say": "आपको सिर्फ़ मज़ेदार कंटेंट बनाना है। कोई पुराना अनुभव नहीं चाहिए, बस इंस्टाग्राम पब्लिक हो।",
+   "cap": "Aapko sirf mazedaar content banana hai. Koi puraana experience nahi chahiye, bas Instagram public ho."
+  },
+  {
+   "say": "हम सिर्फ़ कुछ चुनिंदा क्रिएटर्स को ले रहे हैं। अपना स्टोर शुरू करने के लिए अभी कमेंट करो STORE।",
+   "cap": "Hum sirf kuch chuninda creators ko le rahe hain. Apna store shuru karne ke liye abhi comment karo STORE."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📜 DRAMATIC READING",
+     "size": 52,
+     "bg": "#ff4757",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 372
+    },
+    {
+     "k": "title",
+     "text": "MAHAAN BRAND DM 🤡",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 511
+    },
+    {
+     "k": "chat",
+     "name": "Generous Brand 🧼",
+     "sub": "Active now",
+     "avatar": "🧴",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Collab: Post 3 reels + send 4K footage! ✨",
+       "at": -1
+      },
+      {
+       "t": "In return: 1 complimentary mini soap bar! 🧼🫧",
+       "at": "p2+0.8"
+      }
+     ],
+     "y": 727
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "CREATIVITY AAPKI...\\nSOAP INKA? 🧼",
+     "size": 82,
+     "color": "#fff",
+     "at": -1,
+     "y": 273
+    },
+    {
+     "k": "strike",
+     "text": "3 Reels = 1 Mini Soap?",
+     "at": 0.1,
+     "strike_at": "p1+1.0",
+     "y": 657
+    },
+    {
+     "k": "tag",
+     "text": "Barter deals ko bye-bye 🛑",
+     "size": 52,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 2,
+     "at": "p2+0.8",
+     "y": 817
+    },
+    {
+     "k": "emoji",
+     "e": "🤦‍♂️",
+     "size": 250,
+     "at": "p2+1.1",
+     "y": 956,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Socho ek second 💡",
+     "size": 56,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 323
+    },
+    {
+     "k": "title",
+     "text": "APNA KHUD KA\\nSTORE LAUNCH KARO 🚀",
+     "size": 88,
+     "color": "#fff",
+     "at": 0.2,
+     "y": 468
+    },
+    {
+     "k": "emoji",
+     "e": "🏪",
+     "size": 280,
+     "at": 0.2,
+     "y": 877,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "size": 56,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 292
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/tanya",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Tanya's Store 🛍️</div>",
+     "at": 0.2,
+     "y": 437
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 341,
+     "at": 0.2,
+     "x": 540,
+     "y": 652
+    },
+    {
+     "k": "stk",
+     "text": "🧸 Warm Hot-Water Bottle Inside",
+     "size": 46,
+     "bg": "#fff",
+     "rot": 2,
+     "at": "p2+0.8",
+     "x": 101,
+     "y": 1097
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "yellow",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNA PROFIT\\nKHUD SET KARO 🎛️",
+     "size": 84,
+     "at": -1,
+     "y": 353
+    },
+    {
+     "k": "slider",
+     "left": "Follower Discount",
+     "right": "Aapki Kamaai",
+     "note": "Har sale par direct profit ✓",
+     "at": 0.1,
+     "move_at": 1.0,
+     "y": 657
+    },
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "New sale on Tanya's Store!",
+     "sub": "Koolex Creators",
+     "at": 1.4,
+     "y": 997
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "mint",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "ZERO HEADACHE 🧘‍♀️",
+     "size": 88,
+     "at": -1,
+     "y": 403
+    },
+    {
+     "k": "checks",
+     "title": "Koolex sambhaalta hai:",
+     "rows": [
+      {
+       "text": "💳 All Payments",
+       "at": 0.3
+      },
+      {
+       "text": "📦 Packing & Shipping",
+       "at": 1.1
+      },
+      {
+       "text": "🎧 Customer Care",
+       "at": 1.9
+      }
+     ],
+     "at": 0.1,
+     "y": 627
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "blue",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAS CONTENT BANAO 🎬",
+     "size": 90,
+     "color": "#fff",
+     "at": -1,
+     "y": 421
+    },
+    {
+     "k": "emoji",
+     "e": "🤳",
+     "size": 270,
+     "at": 0.3,
+     "y": 650,
+     "x": 540
+    },
+    {
+     "k": "tag",
+     "text": "Public Instagram = Eligible ✅",
+     "size": 52,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": 0.2,
+     "y": 960
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "CHUNINDA CREATORS 🎟️",
+     "size": 36,
+     "bg": "#2ecc71",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 270
+    },
+    {
+     "k": "title",
+     "text": "APNA STORE BANAO 👇",
+     "size": 36,
+     "color": "#fff",
+     "at": 0.2,
+     "y": 386
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.6,
+     "y": 463
+    },
+    {
+     "k": "steps",
+     "gap": 112,
+     "list": [
+      "Comment *STORE*",
+      "Team verifies profile",
+      "Get private invite 💌",
+      "Store goes live 🚀"
+     ],
+     "ats": [
+      0.8,
+      1.6,
+      2.4,
+      3.2
+     ],
+     "y": 668
+    }
+   ]
+  }
+ ],
+ "caption": "Aaya ek aur brand ka farmaan: 3 reels ke badle ek mini soap bar 🤡\nKab tak free samples ke liye doosron ki dukaanein sajate rahoge? Ab time hai apna online store kholne ka. Har sale par aapki kamai, baaki sab Koolex karega.\n#koolex #koolhug #creatorproblems #branddeals #contentcreator\nAapko aayi sabse ajeeb barter deal kaunsi thi? Niche share karo 👇 aur shuru karne ke liye comment STORE",
+ "id": "C44",
+ "name": "C44-DramaticTheatricalReading",
+ "engine": "pop",
+ "seed": 4444,
+ "end_hold": 2.6,
+ "family": "F004",
+ "variant": 2,
+ "music": [
+  "synth",
+  100
+ ],
+ "voice": {
+  "speaker": "kabir",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}
