@@ -246,7 +246,13 @@ def clean(d):
                 it['c'] = random.choice(PRODUCTS)
             if k == 'comment':
                 it['word'] = 'STORE'
-            if k == 'board' and not it.get('html'):
+            if k == 'board':
+                nm = re.sub(r"'s.*$", '', re.sub(r'<[^>]+>', ' ', it.get('html', '')).strip()).split()
+                nm = (nm[-1] if nm else 'Your')[:9]
+                fs = 60 if len(nm) <= 6 else 50
+                it['html'] = (f"<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:{fs}px;background:#ff5c93;"
+                              f"color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>{nm}'s Store 🛍️</div>")
+            if False:
                 it['html'] = ("<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff5c93;"
                               "color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>")
             if k == 'poll' and len(it.get('pcts', [])) != len(it.get('opts', [])):

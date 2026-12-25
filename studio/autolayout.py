@@ -2,7 +2,7 @@
 inside the Instagram safe zone (y 270-1330), so nothing overlaps or hides under the subtitles."""
 import math
 
-TOP, BOTTOM, GAP = 270, 1330, 44
+TOP, BOTTOM, GAP = 270, 1210, 40   # Pop scales content 1.12x: 1210 lands just above the subtitles
 OVERLAY = {'stamp', 'confetti', 'letterbox', 'ticker'}
 
 
@@ -73,7 +73,7 @@ def shrink(it, f):
 
 def layout_scene(sc):
     global BOTTOM
-    BOTTOM = 1150 if any(x.get('k') == 'ticker' for x in sc['items']) else 1330
+    BOTTOM = 1100 if any(x.get('k') == 'ticker' for x in sc['items']) else 1210
     items = [it for it in sc['items'] if it.get('k')]
     flow = []
     i = 0
