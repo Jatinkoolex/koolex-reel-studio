@@ -1,54 +1,34 @@
 models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
-02:41:36 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3-flash-preview: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-key out of quota, trying next key
-02:41:37 asking gemini
-gemini gemini-3.8-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-model gemini-3.6-flash
-new concept family: F004 Reading Annoying Brand DMs Out Loud
-02:42:22 asking gemini
-model gemini-3.8-flash
-02:44:28 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+11:33:23 asking gemini
+gemini gemini-3.8-flash: The read operation timed out
+gemini gemini-3.8-flash: The read operation timed out
 gemini gemini-3.7-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-model gemini-3.6-flash
-critic: {'hook': 7, 'watch': 5, 'share': 8, 'clarity': 6, 'cta': 7, 'fix': 'The energy completely collapses in the middle when you shift from a high-relatability funny creator rant to a boring, corporate pitch selling a specific plushie (Koolhug)—cut the wordy product details and keep the fast, punchy rant style through the pitch.'}
-02:45:00 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-model gemini-3.6-flash
-02:46:24 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
+gemini gemini-3.7-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+gemini gemini-3.6-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+gemini gemini-3.6-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+gemini gemini-3.5-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+gemini gemini-3.5-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
 model gemini-3-flash-preview
-critic: {'hook': 8, 'watch': 7, 'share': 8, 'clarity': 9, 'cta': 8, 'fix': "The middle section feels too much like a standard corporate ad; keep the 'angry creator' persona consistent throughout the pitch to prevent viewers from scrolling once the venting ends."}
-02:46:29 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-model gemini-3-flash-preview
-02:46:44 asking gemini
-gemini gemini-3.8-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.7-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.6-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-gemini gemini-3.5-flash: 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* '
-model gemini-3-flash-preview
-critic: {'hook': 6, 'watch': 7, 'share': 4, 'clarity': 8, 'cta': 7, 'fix': "The 'Mere DMs mein...' intro is a tired 2022 template; start directly with the sarcastic 'Dear Creator' screenshot and your 'Ghar kaise chalega' reaction to trigger the relatability factor instantly."}
-/home/runner/work/koolex-reel-studio/koolex-reel-studio/creators/C43_dramaticreadingof.json
-timing [{"start": 0.25, "end": 3.985, "text": "Mere DMs mein ek aur bakwaas barter deal aayi hai. Dhyaan se sunna."}, {"start": 4.415, "end": 9.654, "text": "\"Dear Creator, 7 reels banao, 5 stories daalo aur badle mein... hum aapko tag karenge!\""}, {"start": 9.934, "end": 13.997, "text": "Wah! Mera ghar toh aapke ek 'tag' se hi chalega na? Kya mazaak hai!"}, {"start": 14.277, "end": 18.149, "text": "Kab tak brands ke liye mazdoori karoge? Ab apni mehnat ka poora fayda khud rakho."}, {"start": 18.579, "end": 22.812, "text": "Koolex Creators mein aapko milta hai apna online store, aapke khud ke naam se."}, {"start": 23.242, "end": 26.979, "text": "Store par becho Koolhug—wo viral hot-water plush jo sabko pasand hai."}, {"start": 27.409, "end": 31.439, "text": "Followers ka discount aur apni earning aap khud set karo. Har sale par aapki kamaai."}, {"start": 31.869, "end": 36.465, "text": "Payment, shipping aur customer ke nakhre... sab Koolex jhelega. Aap bas content banao."}, {"start": 36.895, "end": 39.803, "text": "Ab kisi aur ki gulaami nahi, apni khud ki dukaan chalao."}, {"start": 40.233, "end": 43.361, "text": "Team sirf un logon ko chun rahi hai jinka content solid hai."}, {"start": 43.791, "end": 47.908, "text": "Apna business shuru karna hai? Comment mein STORE likho, team aapko khud DM karegi."}]
-music ('lofi', 84) done /home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C43-DramaticReadingOf.mp4
+11:41:10 asking gemini
+gemini gemini-3.8-flash: The read operation timed out
+model gemini-3.8-flash
+critic: {'hook': 6, 'watch': 5, 'share': 6, 'clarity': 7, 'cta': 6, 'fix': "Show the insulting brand DM screenshot in frame 1 with audio sound-effects, and scrap the unsexy 'garam paani ki bottle' explanation—creators care about how much profit/margin they make per sale, not plushie details."}
+11:45:36 asking gemini
+model gemini-3.8-flash
+11:46:41 asking gemini
+gemini gemini-3.8-flash: 503 b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+model gemini-3.8-flash
+critic: {'hook': 8, 'watch': 5, 'share': 4, 'clarity': 6, 'cta': 6, 'fix': "The sudden transition from a fiery creator-rights rant into pitching a random stuffed toy ('Koolhug') completely kills your authority; replace the plushie mention with hard earning proof or a multi-category store preview so you don't look like a cheap dropshipper."}
+11:47:01 asking gemini
+model gemini-3.8-flash
+11:49:05 asking gemini
+model gemini-3.8-flash
+critic: {'hook': 5, 'watch': 5, 'share': 4, 'clarity': 6, 'cta': 5, 'fix': "Kill the slow 'Suniye' opening and start directly with an on-screen screenshot of an insulting barter DM, then smooth out the jarring pivot from creator-rant to pitching a single hot-water-bottle plushie."}
+/home/runner/work/koolex-reel-studio/koolex-reel-studio/creators/C44_dramatictheatricalreading.json
+timing [{"start": 0.25, "end": 3.816, "text": "Suniye! Aaj ke sabse mahaan brand collab ka farmaan aaya hai."}, {"start": 4.246, "end": 12.262, "text": "\"Dear creator, teen reels banao, 4K footage bhejo, badle mein hum denge... hamara mini soap bar!\""}, {"start": 12.542, "end": 16.682, "text": "Matlab aapki creativity, aapka poora din, aur badle mein muft ka sabun?"}, {"start": 17.112, "end": 21.007, "text": "Brands ke in bakwaas barter deals ko ab bye-bye bolne ka time aa gaya hai."}, {"start": 21.437, "end": 25.219, "text": "Jab log aapki baat par bharosa karte hain, toh kisi aur ki dukaan kyun sajaana?"}, {"start": 25.649, "end": 30.082, "text": "Koolex Creators ke saath seedhe apna khud ka store launch karo, aapke naam se."}, {"start": 30.512, "end": 36.32, "text": "Store mein hai viral Koolhug, ek super soft plush buddy jisme garam paani ki bottle andar hai."}, {"start": 36.75, "end": 41.461, "text": "Gifting aur cramps ka best comfort, jo reel par dekhte hi bikta hai."}, {"start": 41.891, "end": 46.637, "text": "Discount aur apni kamaai ka balance aap chuno, har sale par seedha profit aapka."}, {"start": 47.067, "end": 51.923, "text": "Packing, shipping, payments aur customer support, sab kuch Koolex sambhaalega."}, {"start": 52.353, "end": 58.259, "text": "Aapko sirf mazedaar content banana hai. Koi puraana experience nahi chahiye, bas Instagram public ho."}, {"start": 58.689, "end": 64.521, "text": "Hum sirf kuch chuninda creators ko le rahe hain. Apna store shuru karne ke liye abhi comment karo STORE."}]
+music ('synth', 100) done /home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C44-DramaticTheatricalReading.mp4
 models: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash', 'gemini-omni-1.2-flash', 'gemini-omni-1.1-flash']
-visual check error HTTP Error 429: Too Many Requests
-visual check error HTTP Error 429: Too Many Requests
-visual check error HTTP Error 429: Too Many Requests
-/home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C43-DramaticReadingOf.mp4
+visual check error HTTP Error 503: Service Unavailable
+visual check error HTTP Error 503: Service Unavailable
+visual check: {'ok': True, 'problems': 'none'}
+/home/runner/work/koolex-reel-studio/koolex-reel-studio/out/C44-DramaticTheatricalReading.mp4
