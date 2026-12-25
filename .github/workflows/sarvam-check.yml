@@ -1,5 +1,7 @@
 name: Sarvam check
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -9,6 +11,12 @@ jobs:
         env:
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY2: ${{ secrets.SARVAM_API_KEY2 }}
+          SARVAM_API_KEY3: ${{ secrets.SARVAM_API_KEY3 }}
+          SARVAM_API_KEY4: ${{ secrets.SARVAM_API_KEY4 }}
         run: |
           sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q soundfile numpy
@@ -18,3 +26,18 @@ jobs:
           tts.speak('नमस्ते, मैं कूलेक्स की आवाज़ हूँ।', '/tmp/t.wav')
           import soundfile as sf; i=sf.info('/tmp/t.wav'); print('SARVAM_OK', round(i.frames/i.samplerate,2), 's')
           " && cat ../state/tts.json 2>/dev/null
+      - name: Probe
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY2: ${{ secrets.SARVAM_API_KEY2 }}
+          SARVAM_API_KEY3: ${{ secrets.SARVAM_API_KEY3 }}
+          SARVAM_API_KEY4: ${{ secrets.SARVAM_API_KEY4 }}
+        if: always()
+        run: |
+          python studio/sarvam_probe.py
+          git clone -q --depth 1 --branch media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/m
+          mkdir -p /tmp/m/logs && cp /tmp/probe.txt /tmp/m/logs/sarvam.txt && cd /tmp/m && git -c user.name=bot -c user.email=b@k.in commit -qam x -q; git add logs; git -c user.name=bot -c user.email=b@k.in commit -qm probe; git push -q
