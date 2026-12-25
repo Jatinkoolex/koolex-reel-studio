@@ -35,6 +35,7 @@ HARD RULES:
 - Never mention refunds or money back. Never show any rupee amount, ₹ sign, commission %, or guaranteed earnings.
 - Never talk about follower counts at all (no "kam followers", "chhote creators", "followers kitne bhi ho"). Never show real brands, apps or people.
 - Never invent features: no global/international shipping, no 24/7, no free product, no guaranteed sales. Only the offer above.
+- Never call other brands, barter deals or collabs a scam, fraud or exploitation; poke fun lightly, no accusations.
 - A character may tell the story as a POV / imagined skit ('POV:', 'socho agar...'), but never present it as a real person's real results. No fake testimonials. Generic sample names for stores are fine ("Riya's Store", "Kavya's Store").
 - Hinglish. Each line: "say" = the spoken line in Devanagari Hindi (English words may be written in Devanagari) for the voice engine; "cap" = the same line in Roman Hinglish for subtitles (*word* = pink highlight in on-screen text only, never in cap).
 - 10 to 16 lines. Each line under 110 Devanagari characters. Short, punchy, spoken style.

@@ -151,12 +151,13 @@ def layout_scene(sc):
     for it in sc['items']:              # overlays
         if it['k'] == 'stamp':
             it.setdefault('w', 300)
-            it['x'] = it.get('x') if it.get('x') in (300, 540, 780, 800) else 780
+            it['w'] = min(it['w'], 320)
+            it['x'] = 380 if it.get('x', 700) < 540 else 700
             it['y'] = min(max(TOP, it.get('y', 900)), BOTTOM - it['w'])
         elif it['k'] == 'confetti':
             it['y'] = 800
         elif it['k'] == 'ticker':
-            it['y'] = 1190
+            it['y'] = 1110
     return sc
 
 
