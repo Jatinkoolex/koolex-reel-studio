@@ -398,7 +398,7 @@ def write(n=None):
     name = f'C{num}-' + slug(d.get('concept', fam['title']))
     d.update({'id': f'C{num}', 'name': name, 'engine': 'pop', 'seed': num * 101, 'end_hold': 2.6, 'family': fam['id'], 'variant': k,
               'music': MUSIC[num % len(MUSIC)],
-              'voice': {'speaker': VOICES[num % len(VOICES)], 'pace': 1.2, 'pitch': 0, 'models': 'bulbul:v3,bulbul:v4'}})
+              'voice': {'speaker': VOICES[num % len(VOICES)], 'pace': 1.2, 'pitch': 0, 'models': 'bulbul:v3'}})
     path = os.path.join(ROOT, 'creators', f'C{num}_{name.split("-", 1)[1].lower()}.json')
     json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
     fam['variants'].append({'reel': name, 'hook': d['lines'][0]['cap'], 'cta': d['lines'][-1]['cap'],
