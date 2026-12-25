@@ -353,27 +353,19 @@
     {
      "k": "steps",
      "y": 760,
-     "gap": 130,
+     "gap": 112,
      "list": [
       "Reel par *STORE* likhiye",
       "Seemit jagah 🎟️",
-      "Team ka *message* 💌"
+      "Team ka *message* 💌",
+      "Public Instagram ✓"
      ],
      "ats": [
       0.9,
       "p2+1.4",
-      "p2+2.8"
+      "p2+2.8",
+      "p2+0.6"
      ]
-    },
-    {
-     "k": "stk",
-     "text": "Public Instagram ✓",
-     "x": 300,
-     "y": 1130,
-     "size": 48,
-     "bg": "#fff",
-     "rot": -2,
-     "at": "p2+0.6"
     }
    ]
   }

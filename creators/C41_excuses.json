@@ -384,28 +384,20 @@
     },
     {
      "k": "steps",
-     "y": 840,
-     "gap": 130,
+     "y": 784,
+     "gap": 112,
      "list": [
       "Comment *STORE*",
       "Kuch hi log 🎟️",
-      "Team ka *DM* 💌"
+      "Team ka *DM* 💌",
+      "Public Instagram ✓"
      ],
      "ats": [
       1.0,
       "p2+1.2",
-      "p2+2.8"
+      "p2+2.8",
+      "p2+0.4"
      ]
-    },
-    {
-     "k": "stk",
-     "text": "Public Instagram ✓",
-     "x": 300,
-     "y": 1130,
-     "size": 46,
-     "bg": "#fff",
-     "rot": -2,
-     "at": "p2+0.4"
     }
    ]
   }

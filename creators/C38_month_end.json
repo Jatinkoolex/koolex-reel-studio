@@ -95,7 +95,7 @@
     {
      "k": "stk",
      "text": "Har mahine 🔁",
-     "x": 620,
+     "x": 500,
      "y": 1130,
      "size": 56,
      "bg": "#fff",
@@ -398,28 +398,20 @@
     },
     {
      "k": "steps",
-     "y": 800,
-     "gap": 130,
+     "y": 784,
+     "gap": 112,
      "list": [
       "Comment *STORE*",
       "Limited seats 🎟️",
-      "Team ka *DM* 💌"
+      "Team ka *DM* 💌",
+      "Public Instagram ✓"
      ],
      "ats": [
       0.9,
       "p2",
-      "p2+1.6"
+      "p2+1.6",
+      "p2+3.0"
      ]
-    },
-    {
-     "k": "stk",
-     "text": "Public Instagram ✓",
-     "x": 300,
-     "y": 1130,
-     "size": 48,
-     "bg": "#fff",
-     "rot": -2,
-     "at": "p2+3.0"
     }
    ]
   }

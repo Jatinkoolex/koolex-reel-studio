@@ -145,7 +145,7 @@
     {
      "k": "stk",
      "text": "+19 more 😮",
-     "x": 600,
+     "x": 500,
      "y": 1130,
      "size": 56,
      "bg": "#ffd43b",
@@ -411,7 +411,7 @@
     {
      "k": "steps",
      "y": 830,
-     "gap": 130,
+     "gap": 112,
      "list": [
       "Comment *STORE*",
       "Team ka *DM* 💌",

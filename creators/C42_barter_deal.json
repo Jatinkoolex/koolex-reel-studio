@@ -341,27 +341,19 @@
     {
      "k": "steps",
      "y": 760,
-     "gap": 130,
+     "gap": 112,
      "list": [
       "Reel par *STORE* likho",
       "Invite-only 🎟️",
-      "Team ka *DM* 💌"
+      "Team ka *DM* 💌",
+      "Public Instagram ✓"
      ],
      "ats": [
       0.9,
       "p2",
-      "p2+2.2"
+      "p2+2.2",
+      "p2+1.2"
      ]
-    },
-    {
-     "k": "stk",
-     "text": "Public Instagram ✓",
-     "x": 300,
-     "y": 1130,
-     "size": 48,
-     "bg": "#fff",
-     "rot": -2,
-     "at": "p2+1.2"
     }
    ]
   }
