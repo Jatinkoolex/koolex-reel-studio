@@ -1,4 +1,5 @@
 import sys
+VLOG = []
 """Script (JSON) -> Sarvam voice line by line -> exact timing table -> premium reel.
 Usage: python studio/creator.py creators/C01_x.json"""
 import json, os, subprocess, sys
@@ -30,9 +31,11 @@ def main(path):
                 if os.environ.get('VOICE_ENGINE') == 'edge':
                     raise RuntimeError('using free voice')
                 tts.speak(l['say'], raw)
+                VLOG.append(f"line {len(VLOG) + 1}: sarvam {tts._state().get('model')} {tts.SPEAKER}")
             except Exception as e:
                 # Sarvam out of credit: free Microsoft neural Hindi voice, same gender as the chosen Sarvam voice
                 print('voice fallback:', str(e)[:160], flush=True)
+                VLOG.append(f"line {len(VLOG) + 1}: FREE VOICE ({str(e)[:200]})")
                 os.environ['VOICE_ENGINE'] = 'edge'
                 male = tts.SPEAKER in ('aditya', 'kabir', 'rohan', 'abhilash', 'karun', 'hitesh', 'anand', 'rahul', 'amit')
                 mp3 = raw[:-4] + '.mp3'
@@ -74,6 +77,7 @@ def main(path):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '7M',
                     '-bufsize', '14M', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-b:a', '192k', os.path.join(ROOT, 'out', name + '-voice.mp3')], check=True)
+    open(os.path.join(ROOT, 'out', name + '-voice.txt'), 'w').write('\n'.join(VLOG))
     print('music', getattr(reel, 'music', None), 'done', dst)
 
 
