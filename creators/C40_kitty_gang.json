@@ -1,0 +1,382 @@
+{
+ "id": "C40",
+ "name": "C40-KittyGang",
+ "concept": "Homemaker posts one cosy photo in the kitty-party WhatsApp group; every aunty asks where it is from. She turns the group chat into her own store and finally has income of her own.",
+ "engine": "pop",
+ "seed": 4001,
+ "music": [
+  "funk",
+  104
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "ishita",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "किटी पार्टी ग्रुप में मैंने बस एक फोटो डाली। सोफ़े पर, मेरा कूलहग।",
+   "cap": "Kitty party group mein maine bas ek photo daali. Sofe par, mera Koolhug."
+  },
+  {
+   "say": "दो मिनट में, पचास मैसेज।",
+   "cap": "Do minute mein, pachaas message."
+  },
+  {
+   "say": "ये कहाँ से लिया? मुझे भी चाहिए! मेरी बहू के लिए भी!",
+   "cap": "\"Ye kahan se liya?\" \"Mujhe bhi chahiye!\" \"Meri bahu ke liye bhi!\""
+  },
+  {
+   "say": "तब समझ आया। जो पूरा ग्रुप पूछ रहा है, वो तो एक बिज़नेस है।",
+   "cap": "Tab samajh aaya: jo poora group pooch raha hai, wo toh ek business hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स ने मुझे दिया मेरा अपना ऑनलाइन स्टोर, मेरे नाम से।",
+   "cap": "Koolex Creators ne mujhe diya mera apna online store, mere naam se."
+  },
+  {
+   "say": "अब ग्रुप में लिंक जाता है मेरे स्टोर का, और हर सेल पर मेरी अर्निंग।",
+   "cap": "Ab group mein link jaata hai mere store ka, aur har sale par meri earning."
+  },
+  {
+   "say": "डिस्काउंट कितना देना है, वो मैं तय करती हूँ। सहेलियाँ भी खुश।",
+   "cap": "Discount kitna dena hai, wo main tay karti hoon. Saheliyaan bhi khush."
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है। मैं तो बस फोटो और रील डालती हूँ।",
+   "cap": "Payment, delivery, support, sab Koolex karta hai. Main toh bas photo aur reel daalti hoon."
+  },
+  {
+   "say": "अपनी कमाई, अपने नाम से। घर बैठे।",
+   "cap": "Apni kamaai, apne naam se. Ghar baithe."
+  },
+  {
+   "say": "आपको भी अपना स्टोर चाहिए? इस रील पर स्टोर लिखिए।",
+   "cap": "Aapko bhi apna store chahiye? Is reel par STORE likhiye."
+  },
+  {
+   "say": "बस इंस्टाग्राम पब्लिक हो। सीमित जगह हैं, टीम खुद मैसेज करेगी।",
+   "cap": "Bas Instagram public ho. Seemit jagah hain, team khud message karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "pink",
+   "items": [
+    {
+     "k": "tag",
+     "text": "💅 KITTY PARTY GROUP",
+     "y": 290,
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "BAS EK PHOTO\\nDAALI… 📸",
+     "y": 440,
+     "size": 116,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 740,
+     "h": 520,
+     "handle": "Kitty Gang 💅 • photo",
+     "html": "<div style='margin:22px auto 0;width:560px;text-align:center;font-weight:900;font-size:46px'>Sunday mood 🛋️☕</div>",
+     "at": -1
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "x": 540,
+     "y": 880,
+     "w": 320,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "white",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "counter",
+     "y": 290,
+     "from": 0,
+     "to": 50,
+     "suffix": " messages 📩",
+     "size": 96,
+     "at": 0.1,
+     "dur": 1.4,
+     "color": "#111"
+    },
+    {
+     "k": "chat",
+     "y": 430,
+     "name": "Kitty Gang 💅",
+     "sub": "Sharma aunty, Neha, +18",
+     "avatar": "👭",
+     "at": 0.2,
+     "msgs": [
+      {
+       "t": "Ye kahan se liya?? 😍",
+       "at": "p2"
+      },
+      {
+       "t": "Mujhe bhi chahiye!",
+       "at": "p2+0.9"
+      },
+      {
+       "t": "Meri bahu ke liye bhi 🙏",
+       "at": "p2+1.8"
+      },
+      {
+       "t": "Link bhejo jaldi 🏃‍♀️",
+       "at": "p2+2.6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "purple",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Tab samajh aaya 💡",
+     "y": 300,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "YE TOH EK\\n_BUSINESS_ HAI 🤯",
+     "y": 480,
+     "size": 120,
+     "color": "#fff",
+     "at": 0.3
+    },
+    {
+     "k": "emoji",
+     "e": "💡",
+     "y": 950,
+     "size": 270,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 620,
+     "handle": "koolex.in/sunita",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff8a3d;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Sunita's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 540,
+     "y": 620,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "notif",
+     "y": 1090,
+     "e": "🛍️",
+     "text": "Kitty Gang se order! *Earning* ✓",
+     "sub": "just now",
+     "at": "p2+1.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "cream",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "DISCOUNT? MAIN TAY KARTI HOON 💁‍♀️",
+     "y": 290,
+     "size": 84,
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 560,
+     "left": "🎁 Saheliyon ka discount",
+     "right": "💰 Meri earning",
+     "note": "Dono _khush_ ✓",
+     "at": 0.1,
+     "move_at": 1.2
+    },
+    {
+     "k": "emoji",
+     "e": "🥰",
+     "y": 1000,
+     "size": 230,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "compare",
+     "y": 300,
+     "left": {
+      "title": "Koolex 🧸",
+      "rows": [
+       "💳 Payment",
+       "🚚 Delivery",
+       "🎧 Support"
+      ]
+     },
+     "right": {
+      "title": "Main 💁‍♀️",
+      "rows": [
+       "📸 Photo",
+       "🎬 Reel",
+       "☕ Chai"
+      ]
+     },
+     "at": -1,
+     "right_at": "p1+2.6",
+     "dim_left_at": 99
+    },
+    {
+     "k": "emoji",
+     "e": "☕",
+     "y": 1020,
+     "size": 230,
+     "at": "p1+2.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "gold",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNI KAMAAI\\nAPNE NAAM SE 👑",
+     "y": 320,
+     "size": 116,
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "👑",
+     "y": 820,
+     "size": 300,
+     "at": 0.2
+    },
+    {
+     "k": "confetti",
+     "y": 700,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "pink",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAPKA BHI STORE? 👇",
+     "y": 290,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 540,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 760,
+     "gap": 130,
+     "list": [
+      "Reel par *STORE* likhiye",
+      "Seemit jagah 🎟️",
+      "Team ka *message* 💌"
+     ],
+     "ats": [
+      0.9,
+      "p2+1.4",
+      "p2+2.8"
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "Public Instagram ✓",
+     "x": 300,
+     "y": 1180,
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+0.6"
+    }
+   ]
+  }
+ ],
+ "caption": "Kitty group mein ek photo daali… 2 minute mein 50 message 😂 'kahan se liya?'\nJo poora group pooch raha hai, wo ek business hai. Apne naam ka online store, har sale par earning. Koolex handles payment, delivery & support.\n#koolex #koolhug #homemaker #kittyparty #workfromhome\nApni kitty gang ko tag karo 👇 aur comment STORE"
+}

@@ -1,0 +1,428 @@
+{
+ "id": "C38",
+ "name": "C38-MonthEndHostel",
+ "concept": "Every hostel student knows the 20th of the month: pocket money over, Maggi dinner, asking Papa again. Flip: a store in your name that earns while you study.",
+ "engine": "pop",
+ "seed": 3801,
+ "music": [
+  "chip",
+  140
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "हॉस्टल में हर महीने की बीस तारीख।",
+   "cap": "Hostel mein har mahine ki bees taareekh."
+  },
+  {
+   "say": "पॉकेट मनी ख़त्म, डिनर में मैगी, और पापा को फिर से वही कॉल।",
+   "cap": "Pocket money khatam, dinner mein Maggi, aur Papa ko phir se wahi call."
+  },
+  {
+   "say": "पापा, इस बार सच में ज़रूरी है।",
+   "cap": "\"Papa, is baar sach mein zaroori hai.\""
+  },
+  {
+   "say": "अब सोचो, अगर इसी फ़ोन से आपकी अपनी कमाई शुरू हो जाए।",
+   "cap": "Ab socho, agar isi phone se aapki apni kamaai shuru ho jaaye."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स आपको देता है अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators aapko deta hai apna online store, aapke naam se."
+  },
+  {
+   "say": "स्टोर में है कूलहग। हॉस्टल की ठंडी रातों और पीरियड क्रैम्प्स वाला बेस्ट फ्रेंड।",
+   "cap": "Store mein hai Koolhug. Hostel ki thandi raaton aur period cramps wala best friend."
+  },
+  {
+   "say": "आप उसकी रील बनाओ, आपके स्टोर से हर सेल पर आपकी अर्निंग।",
+   "cap": "Aap uski reel banao, aapke store se har sale par aapki earning."
+  },
+  {
+   "say": "ना स्टॉक रखना, ना पार्सल भेजना। पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स।",
+   "cap": "Na stock rakhna, na parcel bhejna. Payment, shipping, support, sab Koolex."
+  },
+  {
+   "say": "क्लास भी, कंटेंट भी, कमाई भी।",
+   "cap": "Class bhi, content bhi, kamaai bhi."
+  },
+  {
+   "say": "अगली बीस तारीख अलग चाहिए? इस रील पर स्टोर कमेंट करो।",
+   "cap": "Agli bees taareekh alag chahiye? Is reel par STORE comment karo."
+  },
+  {
+   "say": "सीटें लिमिटेड हैं, टीम खुद DM करेगी। बस इंस्टाग्राम पब्लिक रखना।",
+   "cap": "Seats limited hain, team khud DM karegi. Bas Instagram public rakhna."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "orange",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📅 HOSTEL LIFE",
+     "y": 290,
+     "size": 62,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "20 TAAREEKH 😩",
+     "y": 440,
+     "size": 136,
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🗓️",
+     "y": 700,
+     "size": 330,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "Har mahine 🔁",
+     "x": 620,
+     "y": 1130,
+     "size": 56,
+     "bg": "#fff",
+     "rot": 6,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "bg": "dark",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "checks",
+     "y": 300,
+     "title": "Mahine ka end 💀",
+     "rows": [
+      {
+       "text": "💸 Pocket money: khatam",
+       "at": 0.3
+      },
+      {
+       "text": "🍜 Dinner: Maggi (again)",
+       "at": "p1+1.4"
+      },
+      {
+       "text": "📞 Papa ko call",
+       "at": "p1+2.6"
+      }
+     ],
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🍜",
+     "y": 920,
+     "size": 280,
+     "at": "p1+1.5"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "white",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "chat",
+     "y": 300,
+     "name": "Papa ❤️",
+     "sub": "online",
+     "avatar": "👨",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Papa, is baar sach mein zaroori hai 🥺",
+       "me": true,
+       "at": 0.2
+      },
+      {
+       "t": "Pichle hafte bhi yahi bola tha 🤨",
+       "at": "p1+1.4"
+      }
+     ],
+     "seen_at": 99
+    },
+    {
+     "k": "emoji",
+     "e": "😬",
+     "y": 930,
+     "size": 280,
+     "at": "p1+1.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Ab socho 💭",
+     "y": 290,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "ISI PHONE SE\\n_APNI KAMAAI_ 📱",
+     "y": 460,
+     "size": 110,
+     "color": "#fff",
+     "at": 0.2
+    },
+    {
+     "k": "emoji",
+     "e": "📱",
+     "y": 900,
+     "size": 300,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 620,
+     "handle": "koolex.in/rohan",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#4f8bff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Rohan's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "x": 540,
+     "y": 620,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "stk",
+     "text": "🥶 Thandi raatein  •  🩸 Cramps",
+     "x": 120,
+     "y": 1090,
+     "size": 44,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+0.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "1 REEL 🎬 = STORE CHALU",
+     "y": 300,
+     "size": 92,
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 540,
+     "e": "🛍️",
+     "text": "New order — Rohan's Store",
+     "sub": "2:14 AM",
+     "at": "p1+1.0"
+    },
+    {
+     "k": "notif",
+     "y": 690,
+     "e": "🛍️",
+     "text": "New order — Rohan's Store",
+     "sub": "8:40 AM",
+     "at": "p1+1.6"
+    },
+    {
+     "k": "notif",
+     "y": 840,
+     "e": "💰",
+     "text": "Har sale par *aapki earning*",
+     "sub": "Koolex Creators",
+     "at": "p1+2.2"
+    },
+    {
+     "k": "emoji",
+     "e": "😴",
+     "y": 1010,
+     "size": 200,
+     "at": "p1+2.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "strike",
+     "text": "📦 Stock rakhna",
+     "y": 300,
+     "at": -1,
+     "strike_at": 0.6
+    },
+    {
+     "k": "strike",
+     "text": "🚚 Parcel bhejna",
+     "y": 440,
+     "at": -1,
+     "strike_at": 1.3
+    },
+    {
+     "k": "checks",
+     "y": 600,
+     "title": "Koolex karta hai:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": "p1+2.0"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+2.6"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+3.2"
+      }
+     ],
+     "at": "p1+1.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "blue",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "CLASS ✓\\nCONTENT ✓\\nKAMAAI ✓",
+     "y": 320,
+     "size": 120,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🎓",
+     "y": 900,
+     "size": 280,
+     "at": 0.2
+    },
+    {
+     "k": "confetti",
+     "y": 700,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "orange",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AGLI 20 TAAREEKH\\nALAG HO 👇",
+     "y": 280,
+     "size": 92,
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 600,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 800,
+     "gap": 130,
+     "list": [
+      "Comment *STORE*",
+      "Limited seats 🎟️",
+      "Team ka *DM* 💌"
+     ],
+     "ats": [
+      0.9,
+      "p2",
+      "p2+1.6"
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "Public Instagram ✓",
+     "x": 300,
+     "y": 1210,
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+3.0"
+    }
+   ]
+  }
+ ],
+ "caption": "Hostel ki 20 taareekh 💀 pocket money khatam, dinner Maggi, Papa ko call…\nIsi phone se apni kamaai? Apne naam ka online store, har sale par earning. Koolex handles payment, shipping & support.\n#koolex #koolhug #hostellife #collegelife #sidehustle\nApne hostel wale dost ko tag karo 👇 aur comment STORE"
+}

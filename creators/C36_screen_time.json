@@ -129,7 +129,8 @@
      "suffix": " GHANTE/DIN",
      "size": 100,
      "at": 0.1,
-     "dur": 1.2
+     "dur": 1.2,
+     "color": "#fff"
     },
     {
      "k": "stamp",
@@ -190,6 +191,13 @@
      "at": 0.2,
      "right_at": "p1+1.6",
      "dim_left_at": 99
+    },
+    {
+     "k": "emoji",
+     "e": "🫠",
+     "y": 1010,
+     "size": 240,
+     "at": "p1+1.8"
     }
    ]
   },
@@ -365,12 +373,19 @@
      "k": "stk",
      "text": "Aap? Bas reels 🎥",
      "x": 260,
-     "y": 1080,
+     "y": 960,
      "size": 60,
      "bg": "#ff5c93",
      "fg": "#fff",
      "rot": -3,
      "at": 2.0
+    },
+    {
+     "k": "emoji",
+     "e": "😌",
+     "y": 1180,
+     "size": 150,
+     "at": 2.2
     }
    ]
   },

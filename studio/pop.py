@@ -76,8 +76,19 @@ class PopReel(premium.Reel):
         y = it.get('y', 600)
         rot = it.get('rot', 0)
         if k == 'title':
-            words = mark(it['text']).split(' ')
-            spans = ' '.join(f'<span class="w" id="{iid}w{j}" style="display:inline-block">{w}</span>' for j, w in enumerate(words))
+            # highlight colours apply per word; '\\n' starts a new line (both used to break the HTML)
+            raw = it['text'].replace('\\n', ' \n ')
+            for m_ in re.findall(r'[*_](.+?)[*_]', raw):
+                raw = raw.replace(m_, m_.replace(' ', '\u00a0'))
+            words = [w for w in raw.split(' ') if w]
+            spans, j = '', 0
+            for w in words:
+                if w == '\n':
+                    spans += '<br>'
+                    continue
+                spans += f'<span class="w" id="{iid}w{j}" style="display:inline-block">{mark(w)}</span> '
+                j += 1
+            words = list(range(j))
             if a == 0 and it.get('at') == -1:      # cover frame: the hook title is already complete at t=0
                 return (f'<div class="it ttl" style="top:{y}px;font-size:{it.get("size", 92)}px;padding:0 70px;color:{it.get("color", "#111")}">{spans}</div>', [], [])
             return (f'<div class="it ttl" style="top:{y}px;font-size:{it.get("size", 92)}px;padding:0 70px;color:{it.get("color", "#111")}">{spans}</div>',

@@ -1,0 +1,370 @@
+{
+ "id": "C42",
+ "name": "C42-BarterDeal",
+ "concept": "Read the fine print of a typical barter collab aloud: 3 reels, 2 stories, 1 tag, for one free product. Then read the Koolex Creators \"contract\": your own store, your earning on every sale.",
+ "engine": "pop",
+ "seed": 4201,
+ "music": [
+  "lofi",
+  86
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "एक बार्टर कोलैब का कॉन्ट्रैक्ट पढ़ते हैं। ध्यान से।",
+   "cap": "Ek barter collab ka contract padhte hain. Dhyaan se."
+  },
+  {
+   "say": "तीन रील्स। दो स्टोरीज़। एक टैग। और आपकी तारीफ़ें।",
+   "cap": "Teen reels. Do stories. Ek tag. Aur aapki taareefein."
+  },
+  {
+   "say": "बदले में? एक फ्री प्रोडक्ट।",
+   "cap": "Badle mein? Ek free product."
+  },
+  {
+   "say": "और रील चल गई, तो सेल्स किसकी? ब्रांड की।",
+   "cap": "Aur reel chal gayi, toh sales kiski? Brand ki."
+  },
+  {
+   "say": "अब ये वाला कॉन्ट्रैक्ट पढ़ो।",
+   "cap": "Ab ye wala contract padho."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स। आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators. Aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "आपके स्टोर से जो भी बिके, हर सेल पर आपकी अर्निंग।",
+   "cap": "Aapke store se jo bhi bike, har sale par aapki earning."
+  },
+  {
+   "say": "फॉलोअर्स का डिस्काउंट और आपकी अर्निंग, बैलेंस आप सेट करते हो।",
+   "cap": "Followers ka discount aur aapki earning, balance aap set karte ho."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स। आप सिर्फ़ वही करो जो आप बेस्ट करते हो, कंटेंट।",
+   "cap": "Payment, shipping, support, sab Koolex. Aap sirf wahi karo jo aap best karte ho: content."
+  },
+  {
+   "say": "साइन करना है? इस रील पर स्टोर लिखो।",
+   "cap": "Sign karna hai? Is reel par STORE likho."
+  },
+  {
+   "say": "ये इनवाइट ओनली है। पब्लिक इंस्टाग्राम हो, तो टीम आपको खुद DM करेगी।",
+   "cap": "Ye invite-only hai. Public Instagram ho, toh team aapko khud DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "cream",
+   "items": [
+    {
+     "k": "tag",
+     "text": "📜 BARTER COLLAB",
+     "y": 290,
+     "size": 62,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "FINE PRINT\\nPADHTE HAIN 🔍",
+     "y": 440,
+     "size": 118,
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "🧐",
+     "y": 820,
+     "size": 330,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "white",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "checks",
+     "y": 290,
+     "title": "Aapko dena hai:",
+     "rows": [
+      {
+       "text": "🎬 3 reels",
+       "at": 0.2
+      },
+      {
+       "text": "📲 2 stories",
+       "at": 0.8
+      },
+      {
+       "text": "🏷️ 1 tag",
+       "at": 1.4
+      },
+      {
+       "text": "🙏 Taareefein",
+       "at": 2.0
+      }
+     ],
+     "at": -1
+    },
+    {
+     "k": "stamp",
+     "text": "BADLE MEIN:\\n1 FREE PRODUCT 🎁",
+     "x": 540,
+     "y": 880,
+     "bg": "#ff5c93",
+     "rot": -6,
+     "at": "p2+0.6",
+     "w": 520
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "red",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "quiz",
+     "y": 300,
+     "q": "Reel chal gayi 🚀\\nSales kiski?",
+     "opts": [
+      "Aapki 🙋‍♀️",
+      "Brand ki 🏢"
+     ],
+     "opt_ats": [
+      0.3,
+      0.8
+     ],
+     "answer": 1,
+     "reveal_at": "p1+2.0",
+     "qh": 280,
+     "gap": 160
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Ab ye wala 👇",
+     "y": 300,
+     "size": 70,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "📜 NAYA\\n_CONTRACT_",
+     "y": 470,
+     "size": 130,
+     "color": "#fff",
+     "at": 0.2
+    },
+    {
+     "k": "emoji",
+     "e": "✍️",
+     "y": 920,
+     "size": 280,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 620,
+     "handle": "koolex.in/tanvi",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Tanvi's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "x": 540,
+     "y": 620,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "notif",
+     "y": 1090,
+     "e": "💰",
+     "text": "Har sale par *aapki earning*",
+     "sub": "just now",
+     "at": "p2+1.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "BALANCE AAPKA 🎛️",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 540,
+     "left": "🎁 Followers ka discount",
+     "right": "💰 Aapki earning",
+     "note": "Aap *set* karo ✓",
+     "at": 0.1,
+     "move_at": 1.4
+    },
+    {
+     "k": "emoji",
+     "e": "😌",
+     "y": 990,
+     "size": 230,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "compare",
+     "y": 300,
+     "left": {
+      "title": "Barter 😩",
+      "rows": [
+       "3 reels → 1 product",
+       "Sales: brand ki",
+       "Next deal: ??"
+      ]
+     },
+     "right": {
+      "title": "Apna store 😎",
+      "rows": [
+       "Har sale: earning",
+       "Koolex: payment+shipping",
+       "Aap: sirf content"
+      ]
+     },
+     "at": -1,
+     "right_at": "p1+1.0",
+     "dim_left_at": "p1+3.0"
+    },
+    {
+     "k": "stk",
+     "text": "Faisla aapka 😉",
+     "x": 300,
+     "y": 1160,
+     "size": 60,
+     "bg": "#ffd43b",
+     "rot": -3,
+     "at": "p1+3.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "SIGN KARNA HAI? ✍️",
+     "y": 290,
+     "size": 96,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 540,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 760,
+     "gap": 130,
+     "list": [
+      "Reel par *STORE* likho",
+      "Invite-only 🎟️",
+      "Team ka *DM* 💌"
+     ],
+     "ats": [
+      0.9,
+      "p2",
+      "p2+2.2"
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "Public Instagram ✓",
+     "x": 300,
+     "y": 1180,
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+1.2"
+    }
+   ]
+  }
+ ],
+ "caption": "Barter collab ka fine print: 3 reels, 2 stories, 1 tag… badle mein 1 free product 🫠\nNaya contract: apne naam ka online store, har sale par aapki earning. Koolex handles payment, shipping & support.\n#koolex #koolhug #creators #brandcollab #influencerindia\nSign karna hai? Comment STORE ✍️"
+}

@@ -1,0 +1,421 @@
+{
+ "id": "C39",
+ "name": "C39-InterviewParody",
+ "concept": "Mock job interview: HR asks for experience, candidate says \"6 years of scrolling reels\" and gets rejected. Koolex interview: one question only, \"can you make a reel?\" Selected.",
+ "engine": "pop",
+ "seed": 3901,
+ "music": [
+  "funk",
+  108
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "kabir",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "इंटरव्यू में पहला सवाल। आपके पास कितना एक्सपीरियंस है?",
+   "cap": "Interview mein pehla sawaal: \"Aapke paas kitna experience hai?\"",
+   "speaker": "simran"
+  },
+  {
+   "say": "सर, छह साल से रील्स देख रहा हूँ। ट्रेंड्स मुझे सब पता हैं।",
+   "cap": "\"Sir, chhe saal se reels dekh raha hoon. Trends mujhe sab pata hain.\""
+  },
+  {
+   "say": "सॉरी, हम आपको कॉल करेंगे।",
+   "cap": "\"Sorry, hum aapko call karenge.\"",
+   "speaker": "simran"
+  },
+  {
+   "say": "और वो कॉल कभी नहीं आता।",
+   "cap": "Aur wo call kabhi nahi aata."
+  },
+  {
+   "say": "लेकिन एक जगह, आपका यही एक्सपीरियंस सबसे बड़ी क्वालिफिकेशन है।",
+   "cap": "Lekin ek jagah, aapka yahi experience sabse badi qualification hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स का इंटरव्यू। सिर्फ़ एक सवाल। क्या आप एक रील बना सकते हो?",
+   "cap": "Koolex Creators ka interview. Sirf ek sawaal: kya aap ek reel bana sakte ho?"
+  },
+  {
+   "say": "हाँ? तो आपको मिलता है अपना ऑनलाइन स्टोर, आपके नाम से, कूलहग के साथ।",
+   "cap": "Haan? Toh aapko milta hai apna online store, aapke naam se, Koolhug ke saath."
+  },
+  {
+   "say": "आपके स्टोर से हर सेल पर आपकी अर्निंग। और डिस्काउंट कितना देना है, आपकी मर्ज़ी।",
+   "cap": "Aapke store se har sale par aapki earning. Aur discount kitna dena hai, aapki marzi."
+  },
+  {
+   "say": "पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स संभालता है। ना ऑफिस, ना बॉस।",
+   "cap": "Payment, shipping, support, sab Koolex sambhalta hai. Na office, na boss."
+  },
+  {
+   "say": "इंटरव्यू देना है? कमेंट में स्टोर लिखो।",
+   "cap": "Interview dena hai? Comment mein STORE likho."
+  },
+  {
+   "say": "हम सिर्फ़ कुछ लोगों को चुनते हैं। टीम खुद DM करेगी, बस इंस्टाग्राम पब्लिक होना चाहिए।",
+   "cap": "Hum sirf kuch logon ko chunte hain. Team khud DM karegi, bas Instagram public hona chahiye."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "white",
+   "items": [
+    {
+     "k": "tag",
+     "text": "💼 JOB INTERVIEW",
+     "y": 290,
+     "size": 62,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "\"EXPERIENCE\\nKITNA HAI?\" 🧐",
+     "y": 440,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "emoji",
+     "e": "👩‍💼",
+     "y": 820,
+     "size": 330,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "bg": "yellow",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "\"6 SAAL SE\\nREELS DEKH RAHA HOON\" 😎",
+     "y": 300,
+     "size": 96,
+     "at": -1
+    },
+    {
+     "k": "stk",
+     "text": "Trends expert ✅",
+     "x": 140,
+     "y": 760,
+     "size": 60,
+     "bg": "#fff",
+     "rot": -4,
+     "at": "p1+1.4"
+    },
+    {
+     "k": "stk",
+     "text": "Thumb speed 🔥",
+     "x": 560,
+     "y": 900,
+     "size": 60,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": 5,
+     "at": "p1+2.0"
+    },
+    {
+     "k": "emoji",
+     "e": "🤳",
+     "y": 1020,
+     "size": 230,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "\"HUM AAPKO\\nCALL KARENGE\" 📞",
+     "y": 300,
+     "size": 100,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "stamp",
+     "text": "REJECTED ❌",
+     "x": 540,
+     "y": 720,
+     "bg": "#111",
+     "rot": -10,
+     "at": 0.6,
+     "w": 520
+    },
+    {
+     "k": "notif",
+     "y": 1100,
+     "e": "📞",
+     "text": "0 missed calls",
+     "sub": "3 months later",
+     "at": "p2+0.4"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Lekin… 👀",
+     "y": 290,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "YAHI EXPERIENCE =\\n_QUALIFICATION_ 🏆",
+     "y": 460,
+     "size": 100,
+     "color": "#fff",
+     "at": 0.3
+    },
+    {
+     "k": "emoji",
+     "e": "🏆",
+     "y": 900,
+     "size": 300,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "bg": "cream",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS INTERVIEW 🎤",
+     "y": 280,
+     "size": 52,
+     "bg": "#a35cff",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "quiz",
+     "y": 420,
+     "q": "Sirf 1 sawaal 👇\\nReel bana sakte ho?",
+     "opts": [
+      "Haan 🙋",
+      "Bilkul 💯"
+     ],
+     "opt_ats": [
+      "p1+2.2",
+      "p1+2.8"
+     ],
+     "answer": 0,
+     "reveal_at": "p1+3.6",
+     "qh": 280,
+     "gap": 160
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "SELECTED ✅",
+     "x": 780,
+     "y": 300,
+     "bg": "#2ecc71",
+     "rot": 8,
+     "at": -1,
+     "w": 360
+    },
+    {
+     "k": "board",
+     "y": 420,
+     "h": 620,
+     "handle": "koolex.in/arjun",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#4f8bff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Arjun's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "x": 540,
+     "y": 640,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "stk",
+     "text": "Aapke naam ka store 🛍️",
+     "x": 200,
+     "y": 1100,
+     "size": 52,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p1+2.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "HAR SALE = EARNING 💰",
+     "y": 290,
+     "size": 96,
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 520,
+     "left": "🎁 Discount",
+     "right": "💰 Earning",
+     "note": "Aapki *marzi* ✓",
+     "at": 0.1,
+     "move_at": "p1+2.4"
+    },
+    {
+     "k": "notif",
+     "y": 950,
+     "e": "🛍️",
+     "text": "New order — Arjun's Store",
+     "sub": "just now",
+     "at": "p1+1.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "checks",
+     "y": 300,
+     "title": "Koolex sambhalta hai:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": 0.2
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.7
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.2
+      }
+     ],
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "🏢 Office",
+     "y": 820,
+     "at": -1,
+     "strike_at": "p1+2.2"
+    },
+    {
+     "k": "strike",
+     "text": "😤 Boss",
+     "y": 960,
+     "at": -1,
+     "strike_at": "p1+2.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "INTERVIEW DENA HAI? 🎤",
+     "y": 290,
+     "size": 90,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 540,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 760,
+     "gap": 130,
+     "list": [
+      "Comment *STORE*",
+      "Kuch hi log chune jaate hain 🎟️",
+      "Team ka *DM* 💌"
+     ],
+     "ats": [
+      0.9,
+      "p2",
+      "p2+1.6"
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "Public Instagram ✓",
+     "x": 300,
+     "y": 1180,
+     "size": 48,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+3.2"
+    }
+   ]
+  }
+ ],
+ "caption": "'Experience kitna hai?' 'Sir, 6 saal se reels dekh raha hoon' 😭\nWo call kabhi nahi aata… par yahan ek hi sawaal hai: reel bana sakte ho?\nApne naam ka online store, har sale par earning. Koolex handles payment, shipping & support.\n#koolex #koolhug #jobinterview #freshers #sidehustle\nInterview dena hai? Comment STORE 👇"
+}

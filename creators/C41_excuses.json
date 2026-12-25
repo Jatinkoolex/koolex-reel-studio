@@ -1,0 +1,414 @@
+{
+ "id": "C41",
+ "name": "C41-ExcuseList",
+ "concept": "Every person who wants to start content has the same excuse list: no good camera, no editing skills, log kya kahenge, kya bolunga. Knock them down one by one, then show the store.",
+ "engine": "pop",
+ "seed": 4101,
+ "music": [
+  "cine",
+  82
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.15,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "सच बताओ। आप भी कंटेंट शुरू करने वाले थे ना?",
+   "cap": "Sach batao. Aap bhi content shuru karne wale the na?"
+  },
+  {
+   "say": "लेकिन हर बार वही बहाने।",
+   "cap": "Lekin har baar wahi bahaane."
+  },
+  {
+   "say": "अच्छा कैमरा नहीं है। फ़ोन का कैमरा काफ़ी है।",
+   "cap": "\"Achha camera nahi hai.\" Phone ka camera kaafi hai."
+  },
+  {
+   "say": "एडिटिंग नहीं आती। सिंपल रील भी चलती है।",
+   "cap": "\"Editing nahi aati.\" Simple reel bhi chalti hai."
+  },
+  {
+   "say": "पर बेचूँगा क्या? ये सवाल हम हल कर देते हैं।",
+   "cap": "\"Par bechunga kya?\" Ye sawaal hum hal kar dete hain."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ आपको मिलता है अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators ke saath aapko milta hai apna online store, aapke naam se."
+  },
+  {
+   "say": "उसमें बिकता है कूलहग, एक सॉफ्ट हग बडी जिसमें गरम पानी की बॉटल है। ऐसी चीज़ जो लोग गिफ्ट भी करते हैं।",
+   "cap": "Usme bikta hai Koolhug, ek soft hug buddy jisme garam paani ki bottle hai. Aisi cheez jo log gift bhi karte hain."
+  },
+  {
+   "say": "आपके स्टोर से हर सेल पर आपकी अर्निंग। पेमेंट, शिपिंग, सपोर्ट, सब कूलेक्स।",
+   "cap": "Aapke store se har sale par aapki earning. Payment, shipping, support, sab Koolex."
+  },
+  {
+   "say": "आख़िरी बहाना, लोग क्या कहेंगे? लोग वही कहेंगे जो आप बनाओगे।",
+   "cap": "Aakhri bahaana: \"log kya kahenge?\" Log wahi kahenge jo aap banaoge."
+  },
+  {
+   "say": "तो बहाने ख़त्म। शुरुआत यहीं से। कमेंट में स्टोर लिखो।",
+   "cap": "Toh bahaane khatam. Shuruaat yahin se. Comment mein STORE likho."
+  },
+  {
+   "say": "बस पब्लिक इंस्टाग्राम चाहिए। हम कुछ ही लोगों को लेते हैं, टीम आपको DM करेगी।",
+   "cap": "Bas public Instagram chahiye. Hum kuch hi logon ko lete hain, team aapko DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🤫 SACH BATAO",
+     "y": 290,
+     "size": 62,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "CONTENT SHURU\\nKARNE WALE THE? 👀",
+     "y": 440,
+     "size": 108,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "poll",
+     "y": 800,
+     "q": "Kitni baar socha?",
+     "opts": [
+      "Bahut baar 😅",
+      "Har mahine 🔁"
+     ],
+     "pcts": [
+      71,
+      29
+     ],
+     "at": -1,
+     "vote_at": "p1+1.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAHAANA #1 📷",
+     "y": 290,
+     "size": 110,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "\"Achha camera nahi hai\"",
+     "y": 500,
+     "at": 0.1,
+     "strike_at": "p2+0.9"
+    },
+    {
+     "k": "tag",
+     "text": "Phone ka camera kaafi hai 📱✅",
+     "y": 700,
+     "size": 58,
+     "bg": "#2ecc71",
+     "fg": "#fff",
+     "rot": -2,
+     "at": "p2+1.0"
+    },
+    {
+     "k": "emoji",
+     "e": "📱",
+     "y": 930,
+     "size": 280,
+     "at": "p2+1.1"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "orange",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAHAANA #2 ✂️",
+     "y": 290,
+     "size": 110,
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "\"Editing nahi aati\"",
+     "y": 500,
+     "at": 0.1,
+     "strike_at": "p1+1.1"
+    },
+    {
+     "k": "tag",
+     "text": "Simple reel bhi chalti hai ✅",
+     "y": 700,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 2,
+     "at": "p1+1.2"
+    },
+    {
+     "k": "emoji",
+     "e": "🎬",
+     "y": 930,
+     "size": 280,
+     "at": "p1+1.3"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "BAHAANA #3 🤷",
+     "y": 290,
+     "size": 110,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "\"Par bechunga kya?\"",
+     "y": 500,
+     "at": 0.1,
+     "strike_at": "p1+1.4"
+    },
+    {
+     "k": "tag",
+     "text": "Ye hum hal karte hain 🧸",
+     "y": 700,
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": "p1+1.5"
+    },
+    {
+     "k": "emoji",
+     "e": "🤝",
+     "y": 930,
+     "size": 280,
+     "at": "p1+1.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 620,
+     "handle": "koolex.in/kabir",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#a35cff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Kabir's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "grey",
+     "x": 540,
+     "y": 620,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "stk",
+     "text": "🎁 Log gift bhi karte hain",
+     "x": 180,
+     "y": 1090,
+     "size": 50,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+1.6"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "notif",
+     "y": 290,
+     "e": "🛍️",
+     "text": "New order — Kabir's Store",
+     "sub": "just now",
+     "at": -1
+    },
+    {
+     "k": "notif",
+     "y": 440,
+     "e": "💰",
+     "text": "Har sale par *aapki earning*",
+     "sub": "Koolex Creators",
+     "at": 0.8
+    },
+    {
+     "k": "checks",
+     "y": 640,
+     "title": "Koolex karta hai:",
+     "rows": [
+      {
+       "text": "💳 Payment",
+       "at": "p1+2.4"
+      },
+      {
+       "text": "📦 Shipping",
+       "at": "p1+2.9"
+      },
+      {
+       "text": "🎧 Support",
+       "at": "p1+3.4"
+      }
+     ],
+     "at": "p1+2.2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "purple",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "AAKHRI BAHAANA 😶",
+     "y": 290,
+     "size": 104,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "\"Log kya kahenge?\"",
+     "y": 500,
+     "at": 0.1,
+     "strike_at": "p1+1.6"
+    },
+    {
+     "k": "tag",
+     "text": "Wahi, jo aap banaoge 🔥",
+     "y": 700,
+     "size": 62,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": 3,
+     "at": "p1+2.0"
+    },
+    {
+     "k": "emoji",
+     "e": "💪",
+     "y": 930,
+     "size": 280,
+     "at": "p1+2.1"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "bg": "dark",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "stamp",
+     "text": "BAHAANE\\nKHATAM ✅",
+     "x": 780,
+     "y": 280,
+     "bg": "#2ecc71",
+     "rot": 8,
+     "at": -1,
+     "w": 360
+    },
+    {
+     "k": "comment",
+     "y": 640,
+     "word": "STORE",
+     "at": 0.3
+    },
+    {
+     "k": "steps",
+     "y": 840,
+     "gap": 130,
+     "list": [
+      "Comment *STORE*",
+      "Kuch hi log 🎟️",
+      "Team ka *DM* 💌"
+     ],
+     "ats": [
+      1.0,
+      "p2+1.2",
+      "p2+2.8"
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "Public Instagram ✓",
+     "x": 300,
+     "y": 1240,
+     "size": 46,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p2+0.4"
+    }
+   ]
+  }
+ ],
+ "caption": "Content shuru karne wale the na? 👀 Camera, editing, 'log kya kahenge'…\nBahaane khatam. Apne naam ka online store, har sale par earning. Koolex handles payment, shipping & support.\n#koolex #koolhug #contentcreator #startnow #reelsindia\nApna sabse bada bahaana comment karo 👇 aur shuru karna hai toh STORE"
+}

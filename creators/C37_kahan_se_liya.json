@@ -1,0 +1,430 @@
+{
+ "id": "C37",
+ "name": "C37-KahanSeLiya",
+ "concept": "You gift a Koolhug, post it once, and 20 friends DM \"kahan se liya?\". You sent them all the link for free. Flip: next time every one of those orders could be on your own store.",
+ "engine": "pop",
+ "seed": 3701,
+ "music": [
+  "uke",
+  110
+ ],
+ "end_hold": 2.8,
+ "voice": {
+  "speaker": "simran",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ },
+ "lines": [
+  {
+   "say": "मैंने अपनी बहन को एक कूलहग गिफ्ट किया। उसने बस एक स्टोरी डाली।",
+   "cap": "Maine apni behen ko ek Koolhug gift kiya. Usne bas ek story daali."
+  },
+  {
+   "say": "और फिर उसके DMs में एक ही सवाल।",
+   "cap": "Aur phir uske DMs mein ek hi sawaal."
+  },
+  {
+   "say": "कहाँ से लिया? कहाँ से लिया? लिंक भेजो ना!",
+   "cap": "\"Kahan se liya?\" \"Kahan se liya?\" \"Link bhejo na!\""
+  },
+  {
+   "say": "उसने सबको लिंक भेज दिया। फ्री में।",
+   "cap": "Usne sabko link bhej diya. Free mein."
+  },
+  {
+   "say": "सोचो, अगर वो लिंक उसके अपने स्टोर का होता।",
+   "cap": "Socho, agar wo link uske apne store ka hota."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स में आपको मिलता है अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators mein aapko milta hai apna online store, aapke naam se."
+  },
+  {
+   "say": "आपके स्टोर से जितने भी कूलहग बिकें, हर सेल पर आपकी अर्निंग।",
+   "cap": "Aapke store se jitne bhi Koolhug bikein, har sale par aapki earning."
+  },
+  {
+   "say": "फॉलोअर्स को कितना डिस्काउंट देना है, ये भी आप तय करते हो।",
+   "cap": "Followers ko kitna discount dena hai, ye bhi aap tay karte ho."
+  },
+  {
+   "say": "डिलीवरी, पेमेंट, सपोर्ट, सब कूलेक्स का काम। आपका काम बस पोस्ट करना।",
+   "cap": "Delivery, payment, support, sab Koolex ka kaam. Aapka kaam bas post karna."
+  },
+  {
+   "say": "अगली बार कोई पूछे कहाँ से लिया, तो जवाब हो, मेरे स्टोर से।",
+   "cap": "Agli baar koi pooche \"kahan se liya\", toh jawaab ho: \"mere store se.\""
+  },
+  {
+   "say": "अपना स्टोर चाहिए? कमेंट में स्टोर लिखो, टीम आपको DM करेगी।",
+   "cap": "Apna store chahiye? Comment mein STORE likho, team aapko DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "pink",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🎁 EK GIFT. EK STORY.",
+     "y": 290,
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "k": "title",
+     "text": "PHIR JO HUA… 😳",
+     "y": 440,
+     "size": 120,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 640,
+     "h": 560,
+     "handle": "instagram story",
+     "html": "<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:52px'>Best gift ever 🥹💗</div>",
+     "at": -1
+    },
+    {
+     "k": "prod",
+     "c": "purple",
+     "x": 540,
+     "y": 830,
+     "w": 340,
+     "at": -1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "white",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "chat",
+     "y": 300,
+     "name": "DMs (23) 📩",
+     "sub": "Requests",
+     "avatar": "💬",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Kahan se liya?? 😍",
+       "at": "p2"
+      },
+      {
+       "t": "Kahan se liya??",
+       "at": "p2+0.6"
+      },
+      {
+       "t": "Link bhejo na plz 🙏",
+       "at": "p2+1.2"
+      },
+      {
+       "t": "Mujhe bhi chahiye!!",
+       "at": "p2+1.8"
+      },
+      {
+       "t": "Kahan se liyaaa 😭",
+       "at": "p2+2.4"
+      }
+     ]
+    },
+    {
+     "k": "stk",
+     "text": "+19 more 😮",
+     "x": 600,
+     "y": 1180,
+     "size": 56,
+     "bg": "#ffd43b",
+     "rot": 6,
+     "at": "p2+2.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "SABKO LINK\\nBHEJ DIYA 🔗",
+     "y": 300,
+     "size": 112,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "stamp",
+     "text": "FREE MEIN 🫠",
+     "x": 540,
+     "y": 720,
+     "bg": "#ff5c93",
+     "rot": -8,
+     "at": "p1+1.0",
+     "w": 460
+    },
+    {
+     "k": "emoji",
+     "e": "🤦‍♀️",
+     "y": 1030,
+     "size": 230,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "Socho… 💭",
+     "y": 290,
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 3,
+     "at": -1
+    },
+    {
+     "k": "strike",
+     "text": "🔗 kisi aur ka link",
+     "y": 500,
+     "at": 0.2,
+     "strike_at": "p1+1.2"
+    },
+    {
+     "k": "title",
+     "text": "🔗 _APNE STORE_ KA LINK",
+     "y": 700,
+     "size": 96,
+     "color": "#fff",
+     "at": "p1+1.6"
+    },
+    {
+     "k": "emoji",
+     "e": "😏",
+     "y": 960,
+     "size": 250,
+     "at": "p1+1.8"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "lime",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "y": 280,
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1
+    },
+    {
+     "k": "board",
+     "y": 400,
+     "h": 620,
+     "handle": "koolex.in/meera",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#a35cff;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Meera's Store 🛍️</div>",
+     "at": 0.2
+    },
+    {
+     "k": "prod",
+     "c": "blue",
+     "x": 540,
+     "y": 620,
+     "w": 370,
+     "at": 0.7
+    },
+    {
+     "k": "notif",
+     "y": 1090,
+     "e": "🛍️",
+     "text": "New order! Har sale = *earning*",
+     "sub": "just now",
+     "at": "p2+1.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "cream",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "DISCOUNT? AAPKA CALL 🎛️",
+     "y": 300,
+     "size": 92,
+     "at": -1
+    },
+    {
+     "k": "slider",
+     "y": 560,
+     "left": "🎁 Followers ka discount",
+     "right": "💰 Aapki earning",
+     "note": "Balance = _aap tay karo_ ✓",
+     "at": 0.1,
+     "move_at": 1.0
+    },
+    {
+     "k": "emoji",
+     "e": "😎",
+     "y": 1000,
+     "size": 230,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "compare",
+     "y": 300,
+     "left": {
+      "title": "Koolex 🧸",
+      "rows": [
+       "📦 Delivery",
+       "💳 Payment",
+       "🎧 Support"
+      ]
+     },
+     "right": {
+      "title": "Aap 🙋‍♀️",
+      "rows": [
+       "📸 Bas post karo",
+       "✨ Bas itna",
+       "😌 Done"
+      ]
+     },
+     "at": -1,
+     "right_at": "p1+2.2",
+     "dim_left_at": 99
+    },
+    {
+     "k": "stk",
+     "text": "Zero tension 🫶",
+     "x": 300,
+     "y": 1150,
+     "size": 60,
+     "bg": "#fff",
+     "rot": -3,
+     "at": "p1+3.0"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "yellow",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "chat",
+     "y": 300,
+     "name": "DMs 📩",
+     "sub": "Active now",
+     "avatar": "💬",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Kahan se liya?? 😍",
+       "at": 0.2
+      },
+      {
+       "t": "Mere store se 😌🛍️",
+       "me": true,
+       "at": "p1+2.2"
+      }
+     ]
+    },
+    {
+     "k": "confetti",
+     "y": 700,
+     "at": "p1+2.4"
+    },
+    {
+     "k": "emoji",
+     "e": "💅",
+     "y": 900,
+     "size": 260,
+     "at": "p1+2.3"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "pink",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "APNA STORE\\nCHAHIYE? 👇",
+     "y": 280,
+     "size": 104,
+     "color": "#fff",
+     "at": -1
+    },
+    {
+     "k": "comment",
+     "y": 620,
+     "word": "STORE",
+     "at": 0.2
+    },
+    {
+     "k": "steps",
+     "y": 830,
+     "gap": 130,
+     "list": [
+      "Comment *STORE*",
+      "Team ka *DM* 💌",
+      "Public Instagram ✓"
+     ],
+     "ats": [
+      0.8,
+      "p1+2.4",
+      "p1+3.4"
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Ek gift, ek story… aur 23 DMs 'kahan se liya?' 😭\nSabko free mein link bhej diya? Next time apne store ka bhejo.\nApne naam ka online store, har sale par earning. Koolex handles delivery, payment & support.\n#koolex #koolhug #giftideas #sidehustle #reelsindia\nTag that friend who always asks 'kahan se liya' 👇 aur apna store chahiye toh comment STORE"
+}
