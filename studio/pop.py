@@ -47,7 +47,7 @@ class PopReel(premium.Reel):
     def pscene(self, sid, a, b, inner, bg, enter):
         self.n += 1
         self.h.append(f'<div id="{sid}" class="clip scene" data-start="{a:.3f}" data-duration="{min(self.total, b + .6) - a:.3f}" data-track-index="1" style="z-index:{10 * self.n}">'
-                      f'<div class="pbg {bg}"></div><div class="cam" id="{sid}c">{inner}</div><div class="flash" id="{sid}f"></div></div>')
+                      f'<div class="pbg {bg}"></div>{self.wm(bg)}<div class="cam" id="{sid}c"><div class="fit">{inner}</div></div><div class="flash" id="{sid}f"></div></div>')
         if a > 0:
             if enter == 'slide':
                 self.add(f'tl.fromTo("#{sid}",{{x:1080}},{{x:0,duration:.38,ease:"expo.out"}},{t(a)})')
@@ -62,6 +62,15 @@ class PopReel(premium.Reel):
             self.s('whoosh', a - .04, .5)
         self.add(f'tl.fromTo("#{sid}c",{{y:0}},{{y:-18,duration:{max(.5, b - a):.2f},ease:"sine.inOut"}},{t(a)})')
         return f'#{sid}c'
+
+    def wm(self, bg):
+        """decorative lower band (under the Instagram caption area): a big soft product photo, so no frame looks half empty"""
+        self._wm = getattr(self, '_wm', -1) + 1
+        c = ['pink', 'blue', 'purple', 'grey'][self._wm % 4]
+        side = 'right:-140px' if self._wm % 2 else 'left:-140px'
+        rot = 12 if self._wm % 2 else -12
+        return (f'<img src="{self.P(c)}" style="position:absolute;{side};top:1440px;width:640px;opacity:.22;'
+                f'transform:rotate({rot}deg);filter:saturate(.9)">')
 
     def slap(self, sel, at, rot=0, snd='pop'):
         self.add(f'tl.fromTo("{sel}",{{opacity:0,scale:2.1,rotation:{rot - 14}}},{{opacity:1,scale:1,rotation:{rot},duration:.32,ease:"back.out(2.2)"}},{t(at)})')

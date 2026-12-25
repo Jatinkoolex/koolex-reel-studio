@@ -183,7 +183,7 @@
     },
     {
      "k": "title",
-     "text": "📜 NAYA\\n_CONTRACT_",
+     "text": "📜 NAYA\\nCONTRACT",
      "y": 470,
      "size": 130,
      "color": "#fff",
@@ -269,7 +269,7 @@
      "k": "emoji",
      "e": "😌",
      "y": 990,
-     "size": 230,
+     "size": 225,
      "at": 0.5
     }
    ]
@@ -308,7 +308,7 @@
      "k": "stk",
      "text": "Faisla aapka 😉",
      "x": 300,
-     "y": 1160,
+     "y": 1130,
      "size": 60,
      "bg": "#ffd43b",
      "rot": -3,
@@ -357,7 +357,7 @@
      "k": "stk",
      "text": "Public Instagram ✓",
      "x": 300,
-     "y": 1180,
+     "y": 1130,
      "size": 48,
      "bg": "#fff",
      "rot": -2,

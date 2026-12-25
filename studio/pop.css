@@ -102,3 +102,5 @@ img{display:block}
 .chalk ~ .cam .ttl{color:#fdfdf5;text-shadow:4px 4px 0 rgba(0,0,0,.5)}
 .white{background:#fbfaf7}
 .white:after{opacity:.0}
+
+.fit{position:absolute;inset:0;transform:scale(1.12);transform-origin:50% 12%}

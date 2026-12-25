@@ -88,8 +88,8 @@
     {
      "k": "emoji",
      "e": "🗓️",
-     "y": 700,
-     "size": 330,
+     "y": 640,
+     "size": 320,
      "at": -1
     },
     {
@@ -195,7 +195,7 @@
     },
     {
      "k": "title",
-     "text": "ISI PHONE SE\\n_APNI KAMAAI_ 📱",
+     "text": "ISI PHONE SE\\nAPNI KAMAAI 📱",
      "y": 460,
      "size": 110,
      "color": "#fff",
@@ -415,7 +415,7 @@
      "k": "stk",
      "text": "Public Instagram ✓",
      "x": 300,
-     "y": 1210,
+     "y": 1130,
      "size": 48,
      "bg": "#fff",
      "rot": -2,
