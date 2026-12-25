@@ -13,7 +13,7 @@
   "speaker": "simran",
   "pace": 1.2,
   "pitch": 0,
-  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+  "models": "bulbul:v3"
  },
  "lines": [
   {
