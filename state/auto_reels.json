@@ -1,5 +1,5 @@
 {
- "next": 46,
+ "next": 47,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -16,10 +16,13 @@
   "The Midnight Kitchen Confession: Homemaker shows Koolhug plush right in the hook at 11:30 PM, revealing how her late-night scroll became her own online storefront and identity.",
   "Dramatic reading of a soul-crushing barter DM where a brand asks for 'unlimited usage rights' in exchange for a 'shoutout', transitioning into the creator owning their own storefront and profit margins.",
   "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free promo.",
-  "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex."
+  "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex.",
+  "The 'Admin Reveal' Power Move. Instead of a face reveal, a meme page admin reveals their own online store, shifting from being a content creator to a brand CEO with Koolex."
  ],
  "done": [],
- "pending": [],
+ "pending": [
+  "C46-TheAdminReveal.mp4"
+ ],
  "families": [
   {
    "id": "F001",
@@ -142,6 +145,22 @@
      "hook": "\"Hum aapko ek keychain denge, lekin video ki lighting 4K honi chahiye.\"",
      "cta": "Comment karo STORE. Team aapko khud DM karegi. Bas Instagram public hona chahiye.",
      "story": "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex."
+    }
+   ]
+  },
+  {
+   "id": "F005",
+   "title": "The 'Admin Reveal' Power Move",
+   "audience": "Large fan pages",
+   "idea": "A high-production 'Face Reveal' video for a mysterious meme page admin. Instead of a face, the admin holds a Koolhug with a custom tag that has the page's name on it. The caption explains that the admin isn't just posting memes anymore, they're the CEO of their own store now.",
+   "why_viral": "Leverages the curiosity of anonymous followers and builds massive authority.",
+   "want": 3,
+   "variants": [
+    {
+     "reel": "C46-TheAdminReveal",
+     "hook": "Sab puchte hain... Admin bhai apna face reveal kab karoge?",
+     "cta": "Hamari team khud selected logon ko DM karegi. Mauka haath se mat jaane dena.",
+     "story": "The 'Admin Reveal' Power Move. Instead of a face reveal, a meme page admin reveals their own online store, shifting from being a content creator to a brand CEO with Koolex."
     }
    ]
   }

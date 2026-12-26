@@ -1,0 +1,330 @@
+{
+ "concept": "The 'Admin Reveal' Power Move. Instead of a face reveal, a meme page admin reveals their own online store, shifting from being a content creator to a brand CEO with Koolex.",
+ "hook": "Sub puchte hain... is page ke admin ka Face Reveal kab hoga? 👺",
+ "lines": [
+  {
+   "say": "सब पूछते हैं... एडमिन भाई अपना फेस रिवील कब करोगे?",
+   "cap": "Sab puchte hain... Admin bhai apna face reveal kab karoge?"
+  },
+  {
+   "say": "लेकिन मेरा चेहरा देख कर आपको क्या मिलेगा? कुछ भी नहीं।",
+   "cap": "Lekin mera chehra dekh kar aapko kya milega? Kuch bhi nahi."
+  },
+  {
+   "say": "आज मैं अपना चेहरा नहीं, अपनी 'असली पावर' रिवील कर रहा हूँ।",
+   "cap": "Aaj main apna chehra nahi, apni 'asli power' reveal kar raha hoon."
+  },
+  {
+   "say": "मेरा खुद का ऑनलाइन स्टोर। मेरे पेज के नाम से।",
+   "cap": "Mera khud ka online store. Mere page ke naam se."
+  },
+  {
+   "say": "स्टोर में है कूलहग। इंडिया का सबसे प्यारा हग बडी और हीटिंग पैड।",
+   "cap": "Store mein hai Koolhug. India ka sabse pyara hug buddy aur heating pad."
+  },
+  {
+   "say": "मैं बस रील बनाता हूँ, और मेरे स्टोर से होने वाली हर सेल पर मेरी अर्निंग।",
+   "cap": "Main bas reel banata hoon, aur har sale par meri earning."
+  },
+  {
+   "say": "फॉलोअर्स के लिए डिस्काउंट और अपनी कमाई, सब मैं खुद सेट करता हूँ।",
+   "cap": "Followers ke liye discount aur apni kamaai, sab main khud set karta hoon."
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट कूलेक्स संभालता है। मैं बस रिलैक्स करता हूँ।",
+   "cap": "Payment, shipping aur customer support Koolex sambhalta hai. Main bas relax karta hoon."
+  },
+  {
+   "say": "अब मैं सिर्फ मीम्स नहीं डालता, अपना ब्रांड चलाता हूँ।",
+   "cap": "Ab main sirf memes nahi dalta, apna brand chalata hoon."
+  },
+  {
+   "say": "अगर आपके पास एक पब्लिक इंस्टाग्राम अकाउंट है, तो आप भी ये कर सकते हो।",
+   "cap": "Agar aapke paas ek public Instagram account hai, toh aap bhi ye kar sakte ho."
+  },
+  {
+   "say": "अपना स्टोर शुरू करने का ये सीक्रेट कोड चाहिए? तो कमेंट में स्टोर लिखो।",
+   "cap": "Apna store shuru karne ka ye secret code chahiye? Toh comment mein STORE likho."
+  },
+  {
+   "say": "हमारी टीम खुद सिलेक्टेड लोगों को DM करेगी। मौका हाथ से मत जाने देना।",
+   "cap": "Hamari team khud selected logon ko DM karegi. Mauka haath se mat jaane dena."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "chat",
+     "name": "Followers",
+     "sub": "1.2M fans",
+     "avatar": "🔥",
+     "at": -1,
+     "msgs": [
+      {
+       "t": "Admin bhai face reveal kab? 😍",
+       "at": 0.2
+      },
+      {
+       "t": "Face dikhao sir! 👺",
+       "at": 1.0
+      }
+     ],
+     "y": 474
+    },
+    {
+     "k": "tag",
+     "text": "THE BIG REVEAL 🤫",
+     "size": 60,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -3,
+     "at": -1,
+     "y": 894
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "bg": "yellow",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "CHEHRA DEKH KE\\nKYA MILEGA? 🤔",
+     "size": 100,
+     "at": -1,
+     "y": 290
+    },
+    {
+     "k": "emoji",
+     "e": "🤷‍♂️",
+     "size": 280,
+     "at": 0.2,
+     "y": 750,
+     "x": 540
+    },
+    {
+     "k": "stk",
+     "text": "POWER REVEAL! ✨",
+     "size": 65,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": 5,
+     "at": "p2+0.6",
+     "x": 173,
+     "y": 1070
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "bg": "purple",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "board",
+     "h": 650,
+     "handle": "koolex.in/meme_king",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>King's Store 🛍️</div>",
+     "at": 0.2,
+     "y": 352
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 357,
+     "at": 0.2,
+     "x": 540,
+     "y": 567
+    },
+    {
+     "k": "stk",
+     "text": "Softest Buddy + Hot Bottle 🔥",
+     "size": 42,
+     "bg": "#ffd43b",
+     "rot": -2,
+     "at": "p2+0.4",
+     "x": 162,
+     "y": 1042
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "POST REEL = EARN 💰",
+     "size": 90,
+     "at": -1,
+     "y": 390
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 My Profit",
+     "note": "Aapka control ✅",
+     "at": 0.5,
+     "move_at": "p2+0.8",
+     "y": 619
+    },
+    {
+     "k": "notif",
+     "e": "💸",
+     "text": "Profit Added to Wallet",
+     "sub": "Meme King's Store",
+     "at": "p1+1.5",
+     "y": 959
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "checks",
+     "title": "Koolex Handles:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.3
+      },
+      {
+       "text": "🚚 Shipping",
+       "at": 0.8
+      },
+      {
+       "text": "🎧 Support",
+       "at": 1.3
+      }
+     ],
+     "at": -1,
+     "y": 515
+    },
+    {
+     "k": "stamp",
+     "text": "I AM THE CEO 💼",
+     "bg": "#111",
+     "rot": -8,
+     "at": "p2+0.5",
+     "w": 320,
+     "x": 700,
+     "y": 890
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "white",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "WHO CAN START? 🤳",
+     "size": 123,
+     "at": -1,
+     "y": 402
+    },
+    {
+     "k": "ticker",
+     "text": "Meme Pages • Fan Accounts • Anime Pages • Creators • Public Accounts",
+     "at": 0.4,
+     "y": 1110
+    },
+    {
+     "k": "emoji",
+     "e": "🚀",
+     "size": 268,
+     "at": 0.2,
+     "y": 700,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "night",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "WANT THE SECRET CODE? 🤫",
+     "size": 85,
+     "color": "#fff",
+     "at": -1,
+     "y": 318
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.2,
+     "y": 536
+    },
+    {
+     "k": "steps",
+     "gap": 110,
+     "list": [
+      "Comment *STORE*",
+      "Team will select you 🎟️",
+      "Get your invite DM 💌"
+     ],
+     "ats": [
+      0.8,
+      "p2+0.5",
+      "p2+1.8"
+     ],
+     "y": 741
+    },
+    {
+     "k": "confetti",
+     "at": "p2+2.2",
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Face reveal? Nahi, asli power reveal! 🤫🔥\nMeme page admin ho ya content creator, ab sirf post mat karo, apna brand chalao. Get your own online store, sell Koolhug, and earn on every sale. Koolex handles the hard work.\n#koolex #koolhug #memepage #facereveal #creatoreconomy #sidehustle\nWant your secret invite? Comment STORE 👇",
+ "id": "C46",
+ "name": "C46-TheAdminReveal",
+ "engine": "pop",
+ "seed": 4646,
+ "end_hold": 2.6,
+ "family": "F005",
+ "variant": 1,
+ "music": [
+  "cine",
+  80
+ ],
+ "voice": {
+  "speaker": "priya",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}
