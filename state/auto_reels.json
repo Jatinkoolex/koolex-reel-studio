@@ -1,5 +1,5 @@
 {
- "next": 48,
+ "next": 49,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -18,7 +18,8 @@
   "Dramatic theatrical reading of an absurd brand barter DM offering a mini soap bar in exchange for multiple 4K reels, pivoting to creators owning their own store with Koolhug instead of doing free promo.",
   "Dramatic reading of a soul-crushing brand DM where they demand cinematic quality for a 50-rupee keychain, followed by the flex of owning your own business with zero investment via Koolex.",
   "The 'Admin Reveal' Power Move. Instead of a face reveal, a meme page admin reveals their own online store, shifting from being a content creator to a brand CEO with Koolex.",
-  "Admin Reveal Parody: Instead of doing a standard face reveal for an anonymous meme page, the admin announces a 'Store Reveal'—turning page traffic into their own e-commerce store with Koolex Creators."
+  "Admin Reveal Parody: Instead of doing a standard face reveal for an anonymous meme page, the admin announces a 'Store Reveal'—turning page traffic into their own e-commerce store with Koolex Creators.",
+  "Admin Reveal Power Move (Variant 3): Anonymous admins cut the over-explaining and deliver a fast 30-second flex showing their page name live on their own custom Koolex store."
  ],
  "done": [],
  "pending": [
@@ -168,6 +169,12 @@
      "hook": "Sab soch rahe the ki is page ke peeche kaun hai... Face reveal?",
      "cta": "Admin se CEO banna hai? Comment karo STORE, hamari team DM karegi!",
      "story": "Admin Reveal Parody: Instead of doing a standard face reveal for an anonymous meme page, the admin announces a 'Store Reveal'—turning page traffic into their own e-commerce store with Koolex Creators."
+    },
+    {
+     "reel": "C48-AdminRevealPower",
+     "hook": "Admin face reveal ka wait kar rahe the?",
+     "cta": "Admin se CEO banna hai? Abhi comment karo STORE!",
+     "story": "Admin Reveal Power Move (Variant 3): Anonymous admins cut the over-explaining and deliver a fast 30-second flex showing their page name live on their own custom Koolex store."
     }
    ]
   }
