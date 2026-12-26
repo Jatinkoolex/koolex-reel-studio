@@ -1,0 +1,382 @@
+{
+ "concept": "Admin Reveal Parody: Instead of doing a standard face reveal for an anonymous meme page, the admin announces a 'Store Reveal'—turning page traffic into their own e-commerce store with Koolex Creators.",
+ "lines": [
+  {
+   "say": "सब सोच रहे थे कि इस बड़े पेज के पीछे कौन है... फेस रिवील?",
+   "cap": "Sab soch rahe the ki is page ke peeche kaun hai... Face reveal?"
+  },
+  {
+   "say": "फेस रिवील छोड़ो... आज एडमिन अपने खुद के स्टोर का रिवील कर रहा है!",
+   "cap": "Face reveal chhodo... aaj admin apne khud ke store ka reveal kar raha hai!"
+  },
+  {
+   "say": "दूसरों का कंटेंट प्रमोट करने के बजाय अब एडमिन अपना बिजनेस चलाएगा।",
+   "cap": "Doosron ka content promote karne ke bajay ab admin apna business chalaega."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ मिलता है आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators ke saath milta hai aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "जैसे 'Meme Boss Store', जहाँ बिकेगा आपका अपना प्रोडक्ट... कूलहग।",
+   "cap": "Jaise 'Meme Boss Store', jahan bikega aapka apna product... Koolhug."
+  },
+  {
+   "say": "ये एक क्यूट प्लश हग बडी है, जिसके अंदर वार्म हॉट-वाटर बॉटल होती है।",
+   "cap": "Ye ek cute plush hug buddy hai, jiske andar warm hot-water bottle hoti hai."
+  },
+  {
+   "say": "अपने फॉलोअर्स का डिस्काउंट और अपनी अर्निंग... दोनों आप खुद सेट करो।",
+   "cap": "Apne followers ka discount aur apni earning... dono aap khud set karo."
+  },
+  {
+   "say": "आपके स्टोर से जब भी कोई खरीदेगा, हर सेल पर आपकी सीधी कमाई।",
+   "cap": "Aapke store se jab bhi koi khareedega, har sale par aapki seedhi kamaai."
+  },
+  {
+   "say": "पेमेंट्स, शिपिंग और कस्टमर सपोर्ट... सब कूलेक्स की टीम संभालती है।",
+   "cap": "Payments, shipping aur customer support... sab Koolex ki team sambhalti hai."
+  },
+  {
+   "say": "आपका काम बस वही है... वायरल मीम्स और फ़न कंटेंट बनाना।",
+   "cap": "Aapka kaam bas wahi hai... viral memes aur fun content banana."
+  },
+  {
+   "say": "हम सिर्फ़ कुछ सिलेक्टेड पब्लिक पेजेस को इस बैच में इनवाइट कर रहे हैं।",
+   "cap": "Hum sirf kuch selected public pages ko is batch mein invite kar rahe hain."
+  },
+  {
+   "say": "एडमिन से CEO बनना है? कमेंट करो STORE, हमारी टीम DM करेगी!",
+   "cap": "Admin se CEO banna hai? Comment karo STORE, hamari team DM karegi!"
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "dark",
+   "items": [
+    {
+     "k": "tag",
+     "text": "🎭 FACE REVEAL?",
+     "size": 60,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 358
+    },
+    {
+     "k": "title",
+     "text": "FACE REVEAL CHHODO...\\nSTORE REVEAL! 🔥",
+     "size": 84,
+     "color": "#fff",
+     "at": -1,
+     "y": 509
+    },
+    {
+     "k": "emoji",
+     "e": "😎",
+     "size": 220,
+     "at": -1,
+     "y": 901,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "bg": "red",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "ADMIN POWERS ⚡",
+     "size": 64,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": 2,
+     "at": -1,
+     "y": 373
+    },
+    {
+     "k": "strike",
+     "text": "Doosron ke promos ❌",
+     "at": 0.1,
+     "strike_at": "p1+0.8",
+     "y": 529
+    },
+    {
+     "k": "title",
+     "text": "APNA BRAND CHALAO 👑",
+     "size": 133,
+     "color": "#fff",
+     "at": "p1+1.0",
+     "y": 689
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "bg": "lime",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 293
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/memeboss",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>🛍️'s Store 🛍️</div>",
+     "at": 0.2,
+     "y": 441
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 341,
+     "at": 0.2,
+     "x": 540,
+     "y": 656
+    },
+    {
+     "k": "stk",
+     "text": "🧸 Cute plush + 🔥 Warm water bottle",
+     "size": 42,
+     "bg": "#fff",
+     "rot": -2,
+     "at": "p3+0.3",
+     "x": 100,
+     "y": 1101
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "bg": "purple",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "BALANCE AAP TAY KARO 🎛️",
+     "size": 88,
+     "color": "#fff",
+     "at": -1,
+     "y": 358
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Followers discount",
+     "right": "💰 Aapki earning",
+     "note": "Balance = Aap tay karo ✓",
+     "at": 0.2,
+     "move_at": 1.0,
+     "y": 582
+    },
+    {
+     "k": "emoji",
+     "e": "🎚️",
+     "size": 200,
+     "at": 0.2,
+     "y": 922,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "bg": "yellow",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "title",
+     "text": "HAR SALE PAR...\\nAAPKI EARNING! 💸",
+     "size": 90,
+     "at": -1,
+     "y": 381
+    },
+    {
+     "k": "notif",
+     "e": "🛍️",
+     "text": "New Order — Meme Boss Store",
+     "sub": "just now",
+     "at": 0.3,
+     "y": 799
+    },
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "Har sale par *aapki earning*",
+     "sub": "Koolex Creators",
+     "at": 1.1,
+     "y": 969
+    },
+    {
+     "k": "confetti",
+     "at": 1.3,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "bg": "mint",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "title",
+     "text": "HARD WORK KOOLEX KARTA HAI 😌",
+     "size": 80,
+     "at": -1,
+     "y": 341
+    },
+    {
+     "k": "checks",
+     "title": "Koolex Sambhalega:",
+     "rows": [
+      {
+       "text": "💳 Payments",
+       "at": 0.3
+      },
+      {
+       "text": "📦 Shipping",
+       "at": 0.9
+      },
+      {
+       "text": "🎧 Customer Support",
+       "at": 1.5
+      }
+     ],
+     "at": 0.1,
+     "y": 549
+    },
+    {
+     "k": "stk",
+     "text": "Zero Ops Tension ✨",
+     "size": 52,
+     "bg": "#ff5c93",
+     "fg": "#fff",
+     "rot": -3,
+     "at": 2.0,
+     "x": 234,
+     "y": 1039
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "bg": "orange",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "AAPKA KAAM 🎬",
+     "size": 60,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 326
+    },
+    {
+     "k": "title",
+     "text": "BAS VIRAL MEMES\\nPOST KARO 🔥",
+     "size": 92,
+     "at": 0.2,
+     "y": 477
+    },
+    {
+     "k": "emoji",
+     "e": "🎭",
+     "size": 250,
+     "at": 0.2,
+     "y": 903,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "bg": "dark",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "tag",
+     "text": "INVITE-ONLY BATCH 🎟️",
+     "size": 58,
+     "bg": "#ffd43b",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 353
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 501
+    },
+    {
+     "k": "steps",
+     "gap": 110,
+     "list": [
+      "Public Instagram Page",
+      "Comment *STORE*",
+      "Team ka personal DM 💌"
+     ],
+     "ats": [
+      0.6,
+      "p2+0.3",
+      "p2+1.4"
+     ],
+     "y": 706
+    }
+   ]
+  }
+ ],
+ "caption": "Face reveal ka wait kar rahe the? 🎭 Usse bada surprise ye hai ki ab aapka favourite page apna online store chala raha hai!\nKoolex Creators ke saath apne page ke naam ka online store shuru karo. Payment, shipping aur support Koolex sambhalega, har sale par earning aapki.\n#koolex #koolhug #memepage #sidehustle #creators\nKis meme page ko apna store kholna chahiye? Tag them 👇 aur invite ke liye comment STORE",
+ "id": "C47",
+ "name": "C47-AdminRevealParody",
+ "engine": "pop",
+ "seed": 4747,
+ "end_hold": 2.6,
+ "family": "F005",
+ "variant": 2,
+ "music": [
+  "chip",
+  140
+ ],
+ "voice": {
+  "speaker": "rohan",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}
