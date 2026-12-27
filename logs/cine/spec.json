@@ -1,230 +1,213 @@
 {
- "id": "P46",
- "name": "P46-Haaziri",
- "engine": "chalk",
- "mood": "indie",
- "style": "a school classroom roll call; a loving strict madam and an enthusiastic student, perfect timing",
+ "id": "P47",
+ "name": "P47-Viral-Recipe",
+ "engine": "rasoi",
+ "mood": "play",
+ "emoji": [
+  "1f4aa",
+  "1f602",
+  "1f4a1",
+  "1f3ac",
+  "1f525"
+ ],
+ "style": "a warm, witty Indian cooking show host",
  "hold": 2.8,
  "cast": [
-  {
-   "a": "Gacrux",
-   "b": "Puck"
-  },
-  {
-   "a": "Vindemiatrix",
-   "b": "Leda"
-  },
-  {
-   "a": "Kore",
-   "b": "Puck"
-  }
+  "g:Achird",
+  "g:Iapetus",
+  "g:Laomedeia"
  ],
  "lines": [
   {
-   "who": "a",
-   "say": "कक्षा क्रिएटर्स! हाज़िरी लगेगी।",
-   "cap": "Kaksha creators! Haaziri lagegi.",
-   "tone": "strict but loving school teacher"
+   "say": "क्रिएटर्स, आज बनाएँगे... वायरल रील!",
+   "cap": "Creators, aaj banayenge… viral reel!",
+   "tone": "cheerful cooking show host"
   },
   {
-   "who": "a",
-   "say": "मेहनत?",
-   "cap": "Mehnat?",
-   "tone": "calling the register"
+   "say": "सबसे पहले, एक किलो मेहनत।",
+   "cap": "Sabse pehle, ek kilo mehnat.",
+   "tone": "cooking instruction, relishing"
   },
   {
-   "who": "b",
-   "say": "प्रेज़ेंट मैडम!",
-   "cap": "Present madam!",
-   "tone": "bright eager student"
+   "say": "दो चम्मच ह्यूमर। और हुक, स्वाद अनुसार।",
+   "cap": "Do chammach humour. Aur hook, swaad anusaar.",
+   "tone": "playful"
   },
   {
-   "who": "a",
-   "say": "व्यूज़?",
-   "cap": "Views?",
-   "tone": "calling the register"
+   "say": "अब धीमी आँच पर, रात भर एडिटिंग।",
+   "cap": "Ab dheemi aanch par, raat bhar editing.",
+   "tone": "slow, sleepy, funny"
   },
   {
-   "who": "b",
-   "say": "प्रेज़ेंट मैडम!",
-   "cap": "Present madam!",
-   "tone": "even more eager"
+   "say": "तैयार! और सब चट कर गए।",
+   "cap": "Taiyaar! Aur sab chat kar gaye.",
+   "tone": "proud, then startled"
   },
   {
-   "who": "a",
-   "say": "कहाँ से लिया पूछने वाले?",
-   "cap": "Kahan se liya poochne waale?",
-   "tone": "calling the register, amused"
+   "say": "आपके लिए बचा... थैंक यू।",
+   "cap": "Aapke liye bacha… thank you.",
+   "tone": "looking into an empty pan"
   },
   {
-   "who": "b",
-   "say": "प्रेज़ेंट! प्रेज़ेंट! प्रेज़ेंट!",
-   "cap": "Present! Present! Present!",
-   "tone": "shouting all at once"
+   "say": "इस बार डालिए, सीक्रेट इंग्रीडिएंट। अपना स्टोर।",
+   "cap": "Is baar daaliye, secret ingredient. Apna store.",
+   "tone": "chef leaning in with a secret"
   },
   {
-   "who": "a",
-   "say": "और... कमाई? ...कमाई?",
-   "cap": "Aur… kamai? …Kamai?",
-   "tone": "looking up, repeating, worried"
+   "say": "परोसिए, कूलहग के साथ।",
+   "cap": "Parosiye, Koolhug ke saath.",
+   "tone": "warm, serving"
   },
   {
-   "who": "b",
-   "say": "मैडम... वो आज भी नहीं आई।",
-   "cap": "Madam… wo aaj bhi nahi aayi.",
-   "tone": "small, sad voice"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के बर्तन, कूलेक्स धोएगा।",
+   "cap": "Payment, delivery, support ke bartan, Koolex dhoyega.",
+   "tone": "comic relief"
   },
   {
-   "who": "a",
-   "say": "कोई बात नहीं। कल से उसका एडमिशन, कूलेक्स में। आपके नाम का स्टोर।",
-   "cap": "Koi baat nahi. Kal se uska admission, Koolex mein. Aapke naam ka store.",
-   "tone": "kind, decisive"
+   "say": "और हर सेल पर, पहला निवाला आपका।",
+   "cap": "Aur har sale par, pehla nivaala aapka.",
+   "tone": "loving, satisfied"
   },
   {
-   "who": "a",
-   "say": "पेमेंट, डिलीवरी, सपोर्ट का होमवर्क भी, वही करेंगे।",
-   "cap": "Payment, delivery, support ka homework bhi, wahi karenge.",
-   "tone": "reassuring"
-  },
-  {
-   "who": "a",
-   "say": "और ये नए स्टूडेंट, कूलहग।",
-   "cap": "Aur ye naye student, Koolhug.",
-   "tone": "affectionate"
-  },
-  {
-   "who": "b",
-   "say": "मैडम! हर सेल पर, कमाई प्रेज़ेंट!",
-   "cap": "Madam! Har sale par, kamai present!",
-   "tone": "overjoyed"
-  },
-  {
-   "who": "a",
-   "say": "शाबाश! बाकी सब, कमेंट में लिखें, स्टोर।",
-   "cap": "Shabaash! Baaki sab, comment mein likhein, STORE.",
-   "tone": "proud, smiling"
+   "say": "पूरी रेसिपी चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Poori recipe chahiye? Comment mein likhiye, STORE.",
+   "tone": "smiling sign-off"
   }
  ],
  "shots": [
   {
-   "set": "hook",
+   "set": "s",
    "lines": [
     0
-   ],
-   "bell": 1
-  },
-  {
-   "set": "b",
-   "lines": [
-    1
-   ],
-   "row": "Mehnat"
-  },
-  {
-   "set": "b",
-   "lines": [
-    2
-   ],
-   "mark": "v",
-   "hands": 1
-  },
-  {
-   "set": "b",
-   "lines": [
-    3
-   ],
-   "row": "Views"
-  },
-  {
-   "set": "b",
-   "lines": [
-    4
-   ],
-   "mark": "v",
-   "hands": 1
-  },
-  {
-   "set": "b",
-   "lines": [
-    5
-   ],
-   "row": "Link?"
-  },
-  {
-   "set": "b",
-   "lines": [
-    6
-   ],
-   "mark": "v",
-   "hands": 2
-  },
-  {
-   "set": "b",
-   "lines": [
-    7
-   ],
-   "row": "Kamai"
-  },
-  {
-   "set": "b",
-   "lines": [
-    8
-   ],
-   "mark": "x"
-  },
-  {
-   "set": "b",
-   "lines": [
-    9
-   ],
-   "wipe": 1,
-   "say": [
-    "Aapke naam ka",
-    "STORE",
-    "by Koolex"
    ]
   },
   {
-   "set": "b",
+   "set": "s",
    "lines": [
-    10
+    1
    ],
-   "list": 1
+   "add": [
+    "1f4aa",
+    "1f4aa"
+   ],
+   "card": [
+    "1 kilo mehnat",
+    "taazi"
+   ]
   },
   {
-   "set": "b",
+   "set": "s",
    "lines": [
-    11
+    2
    ],
-   "photo": "pink"
+   "add": [
+    "1f602",
+    "1f602",
+    "1f4a1"
+   ],
+   "card": [
+    "2 chammach humour",
+    "hook swaad anusaar"
+   ]
   },
   {
-   "set": "b",
+   "set": "s",
    "lines": [
-    12
+    3
    ],
-   "say": [
+   "stir": 1,
+   "add": [
+    "1f3ac"
+   ],
+   "card": [
+    "Raat bhar editing",
+    "dheemi aanch par"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    4
+   ],
+   "eat": 1,
+   "card": [
+    "Taiyaar!",
+    "garma garam"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    5
+   ],
+   "empty": 1,
+   "card": [
+    "Aapke liye bacha"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    6
+   ],
+   "gold": 1,
+   "card": [
+    "Secret ingredient",
+    "Koolex se"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    7
+   ],
+   "photo": "pink",
+   "card": [
+    "Koolhug",
+    "garam bhi, naram bhi"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    8
+   ],
+   "list": 1,
+   "card": [
+    "Bartan: Koolex"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    9
+   ],
+   "gold2": 1,
+   "card": [
     "Har sale par",
-    "KAMAI",
-    "Present!"
-   ],
-   "hands": 2
+    "kamai aapki"
+   ]
   },
   {
    "set": "cta",
    "lines": [
-    13
+    10
    ]
   }
  ],
- "caption": "Mehnat? Present! Kamai? … 🏫\n\nAapki class mein aaj kaun absent tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #schooldays\n\nHaaziri lagaiye: Comment STORE",
+ "caption": "Viral reel ki asli recipe 🍲\n\nAapki reel ka secret ingredient kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #recipe\n\nPoori recipe: Comment STORE",
  "voice": {
-  "name": "Gacrux+Puck",
-  "score": 7.5,
-  "match": 0.86,
+  "name": "g:Iapetus",
+  "score": 8.35,
+  "match": 0.851,
   "judge": {
-   "score": null,
-   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+   "human": 8,
+   "warmth": 7,
+   "clarity": 10,
+   "energy": 9,
+   "wrong": [],
+   "note": "The delivery is punchy and clear, but the 'Hinglish' transitions and scripted breaths betray its AI origins.",
+   "score": 8.35
   },
   "tempo": 1.0
  }
