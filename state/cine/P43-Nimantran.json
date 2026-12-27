@@ -1,0 +1,16 @@
+{
+ "name": "P43-Nimantran",
+ "voice": "g:Achird",
+ "voice_score": 8.45,
+ "note": "The diction is impeccable and the 'Z' in 'Zaroor' is perfectly pronounced, but the pacing is a bit too formal and measured for a high-energy Instagram reel.",
+ "match": 0.92,
+ "look": {
+  "score": 6,
+  "defects": [
+   "Text unreadable in frame 6 due to overlapping layers",
+   "Header text in frames 1 and 2 is positioned too close to the top edge"
+  ]
+ },
+ "seconds": 31.2,
+ "delivered": false
+}
