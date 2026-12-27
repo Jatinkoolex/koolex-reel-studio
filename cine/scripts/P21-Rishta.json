@@ -1,0 +1,230 @@
+{
+ "id": "P21",
+ "name": "P21-Rishta",
+ "theme": "peach",
+ "mood": "play",
+ "style": "a funny rishta meeting over chai; polite, warm, sitcom timing, never mocking",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Achird",
+   "b": "Vindemiatrix"
+  }
+ ],
+ "lines": [
+  {
+   "say": "तो बेटा... करते क्या हो?",
+   "cap": "To beta… karte kya ho?",
+   "tone": "polite aunty, inspecting",
+   "who": "b"
+  },
+  {
+   "say": "जी, मैं क्रिएटर हूँ।",
+   "cap": "Ji, main creator hoon.",
+   "tone": "nervous, polite",
+   "who": "a"
+  },
+  {
+   "say": "वो तो ठीक है। पर... करते क्या हो?",
+   "cap": "Wo to theek hai. Par… karte kya ho?",
+   "tone": "sweet, not satisfied",
+   "who": "b"
+  },
+  {
+   "say": "जी, रील्स बनाता हूँ। लोग देख कर चीज़ें ख़रीदते हैं।",
+   "cap": "Ji, reels banata hoon. Log dekh kar cheezein khareedte hain.",
+   "tone": "trying hard to explain",
+   "who": "a"
+  },
+  {
+   "say": "अच्छा! तो दुकान है तुम्हारी?",
+   "cap": "Achha! To dukaan hai tumhari?",
+   "tone": "suddenly interested",
+   "who": "b"
+  },
+  {
+   "say": "जी... दुकान तो... किसी और की है।",
+   "cap": "Ji… dukaan to… kisi aur ki hai.",
+   "tone": "voice sinking",
+   "who": "a"
+  },
+  {
+   "say": "चाय वापस ले जाओ!",
+   "cap": "Chai waapas le jaao!",
+   "tone": "loud call to the kitchen, comic",
+   "who": "b"
+  },
+  {
+   "say": "रुकिए आंटी! कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, मेरी कमाई।",
+   "cap": "Rukiye aunty! Koolex creators ke naam ka store banata hai. Har sale par, meri kamai.",
+   "tone": "hurried, then proud",
+   "who": "a"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब वो देखते हैं।",
+   "cap": "Payment, delivery, support, sab wo dekhte hain.",
+   "tone": "confident now",
+   "who": "a"
+  },
+  {
+   "say": "अरे चाय लाओ! और समोसे भी!",
+   "cap": "Arre chai laao! Aur samose bhi!",
+   "tone": "delighted, loud",
+   "who": "b"
+  },
+  {
+   "say": "अपना स्टोर चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna store chahiye? Comment mein likhiye, STORE.",
+   "tone": "laughing, to the viewer",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "b"
+   ],
+   "text": "Karte kya ho?",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
+    },
+    "b": {
+     "top": "#7b3fd6",
+     "look": "mummy",
+     "long": false,
+     "skin": "#c98a5e",
+     "hair": "#8a7f86"
+    }
+   }
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Creator hoon"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Par karte kya ho?"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Reels, aunty ji"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Dukaan hai?!"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "Kisi aur ki…"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Chai waapas!"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.4",
+    "flip@2.6"
+   ],
+   "sign": "STORE",
+   "sign2": "MERA STORE",
+   "top": "#ffc24b",
+   "long": false
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Samose bhi!"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.2"
+   ]
+  }
+ ],
+ "caption": "“Creator hoon.” “Wo to theek hai… par karte kya ho?” 😅☕\n\nYe sawaal aapse kisne poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rishta\n\nApna store chahiye? Comment STORE"
+}

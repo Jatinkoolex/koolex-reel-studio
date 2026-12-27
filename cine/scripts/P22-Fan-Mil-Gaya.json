@@ -1,0 +1,213 @@
+{
+ "id": "P22",
+ "name": "P22-Fan-Mil-Gaya",
+ "theme": "mint",
+ "mood": "warm",
+ "style": "a sweet chance meeting between a creator and an excited follower; real, tender, a little funny",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Despina",
+   "b": "Achird"
+  },
+  {
+   "a": "Aoede",
+   "b": "Zubenelgenubi"
+  }
+ ],
+ "lines": [
+  {
+   "say": "दीदी! आप वही हो ना, रील वाली?",
+   "cap": "Didi! Aap wahi ho na, reel waali?",
+   "tone": "excited young man, breathless",
+   "who": "b"
+  },
+  {
+   "say": "हाँ... हाय!",
+   "cap": "Haan… hi!",
+   "tone": "shy, happy surprise",
+   "who": "a"
+  },
+  {
+   "say": "आपकी रील देख कर, मैंने मम्मी के लिए ये हग मँगवाया।",
+   "cap": "Aapki reel dekh kar, maine mummy ke liye ye hug mangwaya.",
+   "tone": "touched, sincere",
+   "who": "b"
+  },
+  {
+   "say": "सच में? मेरी वजह से?",
+   "cap": "Sach mein? Meri wajah se?",
+   "tone": "moved, soft",
+   "who": "a"
+  },
+  {
+   "say": "हाँ! बस... आपका स्टोर नहीं मिला, तो कहीं और से ले लिया।",
+   "cap": "Haan! Bas… aapka store nahi mila, to kahin aur se le liya.",
+   "tone": "innocent, matter of fact",
+   "who": "b"
+  },
+  {
+   "say": "मेरा... तो स्टोर है ही नहीं।",
+   "cap": "Mera… to store hai hi nahi.",
+   "tone": "realising, quiet",
+   "who": "a"
+  },
+  {
+   "say": "होना चाहिए था, दीदी।",
+   "cap": "Hona chahiye tha, didi.",
+   "tone": "simple, kind",
+   "who": "b"
+  },
+  {
+   "say": "और अब है। कूलेक्स ने बनाया, मेरे नाम से। हर सेल पर, मेरी कमाई।",
+   "cap": "Aur ab hai. Koolex ne banaya, mere naam se. Har sale par, meri kamai.",
+   "tone": "warm pride",
+   "who": "a"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, वो सँभालते हैं।",
+   "cap": "Payment, delivery, support, wo sambhaalte hain.",
+   "tone": "relaxed",
+   "who": "a"
+  },
+  {
+   "say": "क्रिएटर्स, आपको भी चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Creators, aapko bhi chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm invitation",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "b"
+   ],
+   "text": "Reel waali didi!",
+   "o": {
+    "a": {
+     "top": "#ff5c93",
+     "long": true,
+     "skin": "#e0a878"
+    },
+    "b": {
+     "top": "#ff8a3c",
+     "look": "",
+     "long": false,
+     "skin": "#a96b43"
+    }
+   }
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Hi!"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "parcel",
+   "cam": "front",
+   "do": [
+    "open@1.6"
+   ],
+   "color": "pink",
+   "label": "MUMMY KE LIYE"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Meri wajah se?"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Store nahi mila"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "Store hai hi nahi"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Hona chahiye!"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@0.9"
+   ],
+   "sign": "STORE",
+   "sign2": "MERA STORE",
+   "top": "#ff5c93",
+   "skin": "#e0a878"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.9"
+   ]
+  }
+ ],
+ "caption": "“Didi, aapka store nahi mila…” 🥹\n\nAapke kisi follower ne aapki wajah se kuch khareeda hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #followers\n\nApna store chahiye? Comment STORE"
+}

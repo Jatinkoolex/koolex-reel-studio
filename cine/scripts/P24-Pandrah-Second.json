@@ -1,0 +1,131 @@
+{
+ "id": "P24",
+ "name": "P24-Pandrah-Second",
+ "theme": "lilac",
+ "mood": "bright",
+ "style": "brisk, clear, smiling; a friend explaining quickly without rushing words",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, पंद्रह सेकंड दीजिए।",
+   "cap": "Creators, pandrah second dijiye.",
+   "tone": "crisp, friendly"
+  },
+  {
+   "say": "ये स्टोर, आपके नाम का।",
+   "cap": "Ye store, aapke naam ka.",
+   "tone": "clear"
+  },
+  {
+   "say": "इसमें मिलता है, कूलहग।",
+   "cap": "Isme milta hai, Koolhug.",
+   "tone": "fond"
+  },
+  {
+   "say": "आप रील बनाइए, जैसे रोज़ बनाते हैं।",
+   "cap": "Aap reel banaiye, jaise roz banate hain.",
+   "tone": "easy"
+  },
+  {
+   "say": "जो भी ख़रीदेगा, उसमें आपकी कमाई।",
+   "cap": "Jo bhi khareedega, usme aapki kamai.",
+   "tone": "happy"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारा।",
+   "cap": "Payment, delivery, support, hamara.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "बस। इतना ही। कमेंट में लिखिए, स्टोर।",
+   "cap": "Bas. Itna hi. Comment mein likhiye, STORE.",
+   "tone": "smiling finish"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "rec@0",
+    "talk@0"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0",
+    "flip@0.5"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "blue"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.1"
+   ]
+  }
+ ],
+ "caption": "15 second mein poori baat ⏱️\n\nKoi sawaal? Comment mein poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorindia\n\nApna store chahiye? Comment STORE"
+}

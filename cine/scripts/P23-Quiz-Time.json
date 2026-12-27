@@ -1,0 +1,184 @@
+{
+ "id": "P23",
+ "name": "P23-Quiz-Time",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "an energetic stadium quiz host, quick, cheerful, clear",
+ "hold": 2.8,
+ "cast": [
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, तीन सवाल। देखते हैं, कितने सही।",
+   "cap": "Creators, teen sawaal. Dekhte hain, kitne sahi.",
+   "tone": "energetic host"
+  },
+  {
+   "say": "पहला। कूलेक्स स्टोर बनाएगा, तो उस पर नाम किसका होगा?",
+   "cap": "Pehla. Koolex store banayega, to us par naam kiska hoga?",
+   "tone": "asking"
+  },
+  {
+   "say": "आपका। हर क्रिएटर का, अपना स्टोर।",
+   "cap": "Aapka. Har creator ka, apna store.",
+   "tone": "happy reveal"
+  },
+  {
+   "say": "दूसरा। पैकिंग और डिलीवरी, कौन करेगा?",
+   "cap": "Doosra. Packing aur delivery, kaun karega?",
+   "tone": "asking"
+  },
+  {
+   "say": "कूलेक्स। पेमेंट और सपोर्ट भी।",
+   "cap": "Koolex. Payment aur support bhi.",
+   "tone": "proud"
+  },
+  {
+   "say": "और आख़िरी। हर सेल पर, कमाई किसकी?",
+   "cap": "Aur aakhri. Har sale par, kamai kiski?",
+   "tone": "suspense"
+  },
+  {
+   "say": "आपकी!",
+   "cap": "Aapki!",
+   "tone": "big cheer"
+  },
+  {
+   "say": "नाम आपका, स्टोर आपका। और उसमें मिलता है, कूलहग।",
+   "cap": "Naam aapka, store aapka. Aur usme milta hai, Koolhug.",
+   "tone": "warm"
+  },
+  {
+   "say": "तीनों सही? तो कमेंट में लिखिए, स्टोर।",
+   "cap": "Teeno sahi? To comment mein likhiye, STORE.",
+   "tone": "smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "pitch",
+   "cam": "front",
+   "do": [],
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "pitch",
+   "cam": "board",
+   "do": [],
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "pitch",
+   "cam": "front",
+   "do": [
+    "score@0.1"
+   ],
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "pitch",
+   "cam": "board",
+   "do": [],
+   "id": "q2",
+   "top": "SAWAAL 2",
+   "sign": "DELIVERY?",
+   "sign2": "KOOLEX",
+   "long": false
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "pitch",
+   "cam": "front",
+   "do": [
+    "score@0.1"
+   ],
+   "id": "q2",
+   "top": "SAWAAL 2",
+   "sign": "DELIVERY?",
+   "sign2": "KOOLEX",
+   "long": false
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "pitch",
+   "cam": "board",
+   "do": [],
+   "id": "q3",
+   "top": "SAWAAL 3",
+   "sign": "KAMAI KISKI?",
+   "sign2": "AAPKI!",
+   "long": false
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "pitch",
+   "cam": "front",
+   "do": [
+    "score@0",
+    "cheer@0.2"
+   ],
+   "id": "q3",
+   "top": "SAWAAL 3",
+   "sign": "KAMAI KISKI?",
+   "sign2": "AAPKI!",
+   "long": false
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@0.5"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.2"
+   ]
+  }
+ ],
+ "caption": "3 sawaal, creators ke liye 🏟️\n\nAapke kitne sahi hue? Score comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #quiztime\n\nTeeno sahi? Comment STORE"
+}

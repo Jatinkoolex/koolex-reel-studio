@@ -1,0 +1,162 @@
+{
+ "id": "P25",
+ "name": "P25-Aapka-Naam",
+ "theme": "dusk",
+ "mood": "night",
+ "style": "poetic, warm and personal, unhurried, a lump-in-the-throat feeling that ends in a smile",
+ "hold": 2.8,
+ "cast": [
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, सोचिए, आपका नाम कहाँ-कहाँ लिखा है?",
+   "cap": "Creators, sochiye, aapka naam kahan kahan likha hai?",
+   "tone": "inviting, soft"
+  },
+  {
+   "say": "घर की नेमप्लेट पर।",
+   "cap": "Ghar ki nameplate par.",
+   "tone": "fond"
+  },
+  {
+   "say": "किसी के भेजे हुए, तोहफ़े पर।",
+   "cap": "Kisi ke bheje hue, tohfe par.",
+   "tone": "tender"
+  },
+  {
+   "say": "और उस रील के नीचे, जो आपने दिल से बनाई।",
+   "cap": "Aur us reel ke neeche, jo aapne dil se banayi.",
+   "tone": "proud, quiet"
+  },
+  {
+   "say": "पर जिस दुकान को आपने मशहूर किया... वहाँ?",
+   "cap": "Par jis dukaan ko aapne mashhoor kiya… wahan?",
+   "tone": "pause, honest"
+  },
+  {
+   "say": "वहाँ भी होना चाहिए।",
+   "cap": "Wahan bhi hona chahiye.",
+   "tone": "gentle certainty"
+  },
+  {
+   "say": "कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex, creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "warm, clear"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
+   "cap": "Payment, delivery, support, hamare zimme.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "आपका नाम लिखें? कमेंट कीजिए, स्टोर।",
+   "cap": "Aapka naam likhein? Comment kijiye, STORE.",
+   "tone": "smiling invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "door",
+   "cam": "plate",
+   "do": [],
+   "sign": "AAPKA GHAR",
+   "sign2": "AAPKA GHAR"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "parcel",
+   "cam": "front",
+   "do": [
+    "open@0.9"
+   ],
+   "color": "purple",
+   "label": "AAPKE LIYE"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "pink",
+   "handle": "aapka_naam"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "low",
+   "do": [
+    "open@0",
+    "crowd@0.3"
+   ],
+   "sign": "KISI AUR KA",
+   "sign2": "AAPKA NAAM"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.5"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.5"
+   ]
+  }
+ ],
+ "caption": "Aapka naam kahan kahan likha hai? ✨\n\nApne store ka naam kya rakhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nAapka naam likhein? Comment STORE"
+}
