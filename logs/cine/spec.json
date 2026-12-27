@@ -1,148 +1,137 @@
 {
- "id": "P53",
- "name": "P53-Bachpan-Ki-Dukaan",
+ "id": "P55",
+ "name": "P55-Do-Creators-Ek-Reel",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "paper",
- "mood": "indie",
+ "engine": "split",
+ "mood": "funk",
  "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f4f1",
+  "1f6d2",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
  "lines": [
   {
-   "say": "क्रिएटर्स, बचपन में अपनी दुकान का सपना था?",
-   "cap": "Creators, bachpan mein apni dukaan ka sapna tha?",
-   "tone": "fond, curious, like a friend"
-  },
-  {
-   "say": "ऐसी दुकान, जिस पर आपका नाम लिखा हो।",
-   "cap": "Aisi dukaan, jis par aapka naam likha ho.",
-   "tone": "fond"
-  },
-  {
-   "say": "आज आपकी रील देखकर, लोग रोज़ चीज़ें ख़रीदते हैं।",
-   "cap": "Aaj aapki reel dekhkar, log roz cheezein khareedte hain.",
+   "say": "दो क्रिएटर्स। एक ही रील। पर कमाई, सिर्फ़ एक की।",
+   "cap": "Do creators. Ek hi reel. Par kamai, sirf ek ki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर दुकान किसी और की होती है। और कमाई भी, उसी की।",
-   "cap": "Par dukaan kisi aur ki hoti hai. Aur kamai bhi, usi ki.",
-   "tone": "honest, a little sad"
-  },
-  {
-   "say": "हम कूलेक्स हैं, एक इंडियन ब्रांड। और ये है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Hum Koolex hain, ek Indian brand. Aur ye hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "दोनों ने एक प्रोडक्ट दिखाया। लोगों ने देखा, और ख़रीद भी लिया।",
+   "cap": "Dono ne ek product dikhaya. Logon ne dekha, aur khareed bhi liya.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हम आपके नाम का ऑनलाइन स्टोर बनाते हैं, जहाँ लोग कूलहग ख़रीद सकते हैं।",
-   "cap": "Hum aapke naam ka online store banate hain, jahan log Koolhug khareed sakte hain.",
+   "say": "पहले क्रिएटर ने, किसी और की दुकान का लिंक दिया था। तो कमाई, दुकान की हुई।",
+   "cap": "Pehle creator ne, kisi aur ki dukaan ka link diya tha. To kamai, dukaan ki hui.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप अपनी रील में स्टोर शेयर कीजिए। हर सेल पर, आप कमाएँगे।",
-   "cap": "Aap apni reel mein store share kijiye. Har sale par, aap kamayenge.",
+   "say": "दूसरे क्रिएटर के पास, अपने नाम का ऑनलाइन स्टोर था। तो हर सेल पर, कमाई उसकी हुई।",
+   "cap": "Doosre creator ke paas, apne naam ka online store tha. To har sale par, kamai uski hui.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स सँभालेगा।",
-   "cap": "Payment, delivery aur customer support, Koolex sambhaalega.",
+   "say": "ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Ye store, Koolex banata hai. Hum ek Indian brand hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फ़ॉलोअर्स कम हैं, तो भी चलेगा। बस आपका अकाउंट, पब्लिक होना चाहिए।",
-   "cap": "Followers kam hain, to bhi chalega. Bas aapka account, public hona chahiye.",
+   "say": "स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम करेंगे।",
-   "cap": "Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, hum aapko DM karenge.",
-   "tone": "warm invitation"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब हम करते हैं। आप बस रील में, अपना स्टोर शेयर कीजिए।",
+   "cap": "Payment, delivery, support, sab hum karte hain. Aap bas reel mein, apna store share kijiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दूसरा क्रिएटर बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Doosra creator banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "essay",
+   "set": "hook",
    "lines": [
     0
    ]
   },
   {
-   "set": "named",
+   "set": "buy",
    "lines": [
     1
    ]
   },
   {
-   "set": "phone",
+   "set": "a",
    "lines": [
     2
    ]
   },
   {
-   "set": "other",
+   "set": "b",
    "lines": [
     3
    ]
   },
   {
-   "set": "photo",
+   "set": "koolex",
    "lines": [
     4
-   ],
-   "color": "pink",
-   "t": "Koolex ka Koolhug"
+   ]
   },
   {
-   "set": "fresh",
+   "set": "toy",
    "lines": [
     5
    ]
   },
   {
-   "set": "people",
+   "set": "work",
    "lines": [
     6
-   ],
-   "t": "Har sale par kamai",
-   "s": "AAPKA"
+   ]
   },
   {
-   "set": "book",
+   "set": "who",
    "lines": [
     7
-   ],
-   "t": "Koolex karega"
-  },
-  {
-   "set": "book",
-   "lines": [
-    8
-   ],
-   "t": "Kaun kar sakta hai?",
-   "list": [
-    "Koi bhi creator",
-    "Followers kitne bhi",
-    "Account public"
-   ],
-   "z": 78
+   ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    8
    ]
   }
  ],
- "caption": "Bachpan mein aapne bhi apni dukaan socha tha? 📒\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nApna store chahiye? Comment STORE",
+ "caption": "Do creators. Ek hi reel. Kamai sirf ek ki. Kyun? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatortips\n\nDoosra creator banna hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
-  "score": 8.5,
-  "match": 0.922,
+  "score": 9.0,
+  "match": 0.93,
   "judge": {
-   "score": null,
-   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+   "human": 9,
+   "warmth": 8,
+   "clarity": 10,
+   "energy": 9,
+   "wrong": [],
+   "note": "Excellent delivery; the pacing and conversational tone are perfect for an Instagram reel.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
