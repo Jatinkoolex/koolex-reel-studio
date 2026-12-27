@@ -1,39 +1,46 @@
 {
- "id": "P60",
- "name": "P60-Store-Aisa-Dikhega",
+ "id": "P61",
+ "name": "P61-Kamai-Ka-Naksha",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "demo",
- "mood": "bright",
+ "engine": "naksha",
+ "mood": "warm",
  "style": "natural, warm, clear, like explaining to a friend across the table",
  "emoji": [
-  "1f446",
+  "26f5",
+  "1f334",
+  "1f9ed",
   "1f4b3",
   "1f4e6",
   "1f3a7"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आपका अपना ऑनलाइन स्टोर, कुछ ऐसा दिखेगा।",
-   "cap": "Creators, aapka apna online store, kuch aisa dikhega.",
+   "say": "क्रिएटर्स, ये रहा, आपकी रील से कमाई तक का नक्शा।",
+   "cap": "Creators, ye raha, aapki reel se kamai tak ka naksha.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "स्टोर का नाम, आपका नाम। मान लीजिए, आपका नाम रिया है।",
-   "cap": "Store ka naam, aapka naam. Maan lijiye, aapka naam Riya hai.",
+   "say": "अभी आप रील बनाते हैं, लोग देखकर सामान ख़रीदते हैं, पर उसमें आपका हिस्सा नहीं होता।",
+   "cap": "Abhi aap reel banate hain, log dekhkar saamaan khareedte hain, par usme aapka hissa nahi hota.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "तो ये रहा, रिया का स्टोर। इसे कूलेक्स बनाता है।",
-   "cap": "To ye raha, Riya ka store. Ise Koolex banata hai.",
+   "say": "यहाँ मिलता है कूलेक्स। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Yahan milta hai Koolex. Hum ek Indian brand hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इसमें मिलता है, कूलहग। कूलेक्स एक इंडियन ब्रांड है, और ये है हमारा सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Isme milta hai, Koolhug. Koolex ek Indian brand hai, aur ye hai hamara soft toy, garam paani ki bottle ke saath.",
+   "say": "हम आपके नाम से, एक ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Hum aapke naam se, ek online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -42,23 +49,13 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपके फ़ॉलोअर को पसंद आया, तो वो यहीं से ऑर्डर करता है।",
-   "cap": "Aapke follower ko pasand aaya, to wo yahin se order karta hai.",
+   "say": "कोई वहाँ से ख़रीदता है, तो उस सेल पर, आपकी कमाई होती है।",
+   "cap": "Koi wahan se khareedta hai, to us sale par, aapki kamai hoti hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "और हर ऑर्डर पर, आपकी कमाई होती है।",
-   "cap": "Aur har order par, aapki kamai hoti hai.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "फ़ॉलोअर्स को कितना डिस्काउंट देना है, और आपको कितना कमाना है, ये भी आप तय करते हैं।",
-   "cap": "Followers ko kitna discount dena hai, aur aapko kitna kamana hai, ye bhi aap tay karte hain.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।",
-   "cap": "Payment, delivery aur support, sab Koolex karta hai.",
+   "say": "पेमेंट, डिलीवरी और सपोर्ट, ये सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery aur support, ye sab Koolex sambhalta hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -67,92 +64,85 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अपने नाम का स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Apne naam ka store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "सफ़र शुरू करना है? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।",
+   "cap": "Safar shuru karna hai? Comment mein STORE likhiye. Poori jaankari, hum DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "hook",
+   "set": "start",
    "lines": [
     0
    ]
   },
   {
-   "set": "name",
+   "set": "gone",
    "lines": [
     1
    ],
-   "top": "Naam aapka"
+   "sign": "Abhi"
+  },
+  {
+   "set": "brand",
+   "lines": [
+    2
+   ],
+   "sign": "Pehla padaav"
   },
   {
    "set": "shop",
    "lines": [
-    2
-   ],
-   "top": "Store taiyaar"
+    3
+   ]
   },
   {
-   "set": "item",
+   "set": "toy",
    "lines": [
-    3
+    4
    ],
-   "top": "Product: Koolhug"
+   "sign": "Koolhug"
   },
   {
    "set": "share",
    "lines": [
-    4
-   ],
-   "top": "Reel mein share"
-  },
-  {
-   "set": "order",
-   "lines": [
     5
    ],
-   "top": "Follower ka order"
+   "sign": "Aapka kaam"
   },
   {
-   "set": "earn",
+   "set": "coins",
    "lines": [
     6
    ],
-   "top": "Kamai aapki"
-  },
-  {
-   "set": "split",
-   "lines": [
-    7
-   ],
-   "top": "Faisla aapka"
+   "sign": "Har sale par kamai"
   },
   {
    "set": "help",
    "lines": [
-    8
+    7
    ],
-   "top": "Kaam hamara"
+   "sign": "Koolex ka kaam"
   },
   {
    "set": "who",
    "lines": [
-    9
+    8
    ]
   },
   {
    "set": "cta",
    "lines": [
-    10
-   ]
+    9
+   ],
+   "sign": "Yahan se shuru"
   }
  ],
- "caption": "Aapke naam ka online store kuch aisa dikhega 👀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apne store ka kya naam rakhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nApna store chahiye? Comment STORE",
+ "caption": "Reel se kamai tak ka poora naksha 🗺️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap abhi kis padaav par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorjourney\n\nSafar shuru karna hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.872,
+  "match": 0.839,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
