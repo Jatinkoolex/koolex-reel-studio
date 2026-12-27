@@ -1,106 +1,103 @@
 {
- "id": "P37",
- "name": "P37-Creator-Raashifal",
- "engine": "rashi",
- "mood": "mystic",
- "style": "a theatrical TV astrologer with a twinkle in his eye; grand, warm, funny pauses",
+ "id": "P36",
+ "name": "P36-Breaking-News",
+ "theme": "lilac",
+ "look": "news",
+ "mood": "news",
+ "style": "a parody of a loud Hindi news bulletin; big energy, perfect comic timing, never mean",
  "hold": 2.8,
  "cast": [
-  "g:Algenib",
-  "g:Gacrux",
-  "g:Charon"
- ],
- "emoji": [
-  "1f4f1",
-  "1f4ac",
-  "1f6cd-fe0f",
-  "1f64f",
-  "2728",
-  "1f3ea",
-  "1f31f",
-  "1f52e",
-  "1f3a4",
-  "1f3a5",
-  "1f4a1",
-  "1f4f8",
-  "1f3ac",
-  "1f3a7",
-  "1f3a8",
-  "1f3b5",
-  "1f485",
-  "1f373",
-  "1f525",
-  "1f496"
- ],
- "wheel": [
-  "1f3a4",
-  "1f3a5",
-  "1f4a1",
-  "1f4f8",
-  "1f3ac",
-  "1f3a7",
-  "1f3a8",
-  "1f3b5",
-  "1f485",
-  "1f373",
-  "1f525",
-  "1f496"
+  {
+   "a": "Kore",
+   "b": "Puck"
+  },
+  {
+   "a": "Gacrux",
+   "b": "Achird"
+  },
+  {
+   "a": "Laomedeia",
+   "b": "Sadachbia"
+  }
  ],
  "lines": [
   {
-   "say": "क्रिएटर राशि वालों... आज का राशिफल।",
-   "cap": "Creator raashi waalon… aaj ka raashifal.",
-   "tone": "grand, mysterious"
+   "who": "a",
+   "say": "ब्रेकिंग न्यूज़! एक क्रिएटर ने कमाल कर दिया।",
+   "cap": "Breaking news! Ek creator ne kamaal kar diya.",
+   "tone": "over-dramatic Hindi news anchor, urgent"
   },
   {
-   "say": "आज आप रील बनाएँगे। और फ़ोन, तीन बार गिरेगा।",
-   "cap": "Aaj aap reel banayenge. Aur phone, teen baar girega.",
-   "tone": "predicting gravely, comic"
+   "who": "a",
+   "say": "उसने अपना... स्टोर खोल लिया है!",
+   "cap": "Usne apna… store khol liya hai!",
+   "tone": "shocked, suspense before store"
   },
   {
-   "say": "शाम तक सब पूछेंगे, कहाँ से लिया?",
-   "cap": "Shaam tak sab poochenge, kahan se liya?",
-   "tone": "knowing"
+   "who": "a",
+   "say": "सीधे चलते हैं हमारे रिपोर्टर के पास।",
+   "cap": "Seedhe chalte hain hamare reporter ke paas.",
+   "tone": "urgent, professional"
   },
   {
-   "say": "ख़रीदारी का योग है! ...पर किसी और की दुकान पर।",
-   "cap": "Khareedari ka yog hai! …Par kisi aur ki dukaan par.",
-   "tone": "delighted, then dropping"
+   "who": "b",
+   "say": "जी! मैं क्रिएटर के घर के बाहर हूँ। माहौल, एकदम शादी वाला है!",
+   "cap": "Ji! Main creator ke ghar ke bahar hoon. Maahaul, ekdam shaadi waala hai!",
+   "tone": "breathless field reporter, shouting over noise, happy"
   },
   {
-   "say": "और आपके धन के घर में, बैठा है... थैंक यू।",
-   "cap": "Aur aapke dhan ke ghar mein, baitha hai… thank you.",
-   "tone": "very grave, comic pause before thank you"
+   "who": "a",
+   "say": "पर ये हुआ कैसे?",
+   "cap": "Par ye hua kaise?",
+   "tone": "demanding, leaning in"
   },
   {
-   "say": "घबराइए मत। उपाय है।",
-   "cap": "Ghabraiye mat. Upaay hai.",
-   "tone": "reassuring, leaning in"
+   "who": "b",
+   "say": "सूत्रों के मुताबिक़, उसने बस एक शब्द लिखा था।",
+   "cap": "Sutron ke mutabik, usne bas ek shabd likha tha.",
+   "tone": "secretive, serious"
   },
   {
-   "say": "कूलेक्स से, अपने नाम का स्टोर बनवाइए।",
-   "cap": "Koolex se, apne naam ka store banwaiye.",
-   "tone": "clear, warm"
+   "who": "a",
+   "say": "कौन सा शब्द?",
+   "cap": "Kaunsa shabd?",
+   "tone": "barely able to wait"
   },
   {
-   "say": "आपका शुभ साथी, कूलहग।",
-   "cap": "Aapka shubh saathi, Koolhug.",
-   "tone": "fond"
+   "who": "b",
+   "say": "स्टोर। बाकी सब, कूलेक्स ने किया।",
+   "cap": "STORE. Baaki sab, Koolex ne kiya.",
+   "tone": "big reveal, then relaxed"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट के ग्रह, कूलेक्स सँभालेगा।",
-   "cap": "Payment, delivery, support ke grah, Koolex sambhaalega.",
-   "tone": "authoritative, amused"
+   "who": "b",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स देखता है।",
+   "cap": "Payment, delivery, support, sab Koolex dekhta hai.",
+   "tone": "reporting facts, friendly"
   },
   {
-   "say": "और हर सेल पर कमाई का योग... सिर्फ़ आपका।",
-   "cap": "Aur har sale par kamai ka yog… sirf aapka.",
-   "tone": "joyful prophecy"
+   "who": "a",
+   "say": "और हर सेल पर कमाई?",
+   "cap": "Aur har sale par kamai?",
+   "tone": "very interested now"
   },
   {
-   "say": "आपके शुभ अक्षर, पाँच हैं। कमेंट कीजिए, स्टोर।",
-   "cap": "Aapke shubh akshar, paanch hain. Comment kijiye, STORE.",
-   "tone": "grand finale, smiling"
+   "who": "b",
+   "say": "क्रिएटर की!",
+   "cap": "Creator ki!",
+   "tone": "joyful"
+  },
+  {
+   "who": "a",
+   "say": "माफ़ कीजिए। मुझे भी एक कमेंट करना है।",
+   "cap": "Maaf kijiye. Mujhe bhi ek comment karna hai.",
+   "tone": "suddenly in a hurry, comic"
+  },
+  {
+   "who": "b",
+   "say": "हेलो? स्टूडियो? ...आप ही लिख दीजिए। कमेंट में, स्टोर।",
+   "cap": "Hello? Studio? …Aap hi likh dijiye. Comment mein, STORE.",
+   "tone": "confused, then smiling to the viewer"
   }
  ],
  "shots": [
@@ -108,110 +105,166 @@
    "lines": [
     0
    ],
-   "set": "hook",
-   "icon": "1f52e"
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "card",
-   "icon": "1f4f1",
-   "title": "Reel Yog",
-   "sub": "Phone sambhaal kar"
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "flip@1.0"
+   ],
+   "head": "CREATOR NE KHOLA STORE"
   },
   {
    "lines": [
     2
    ],
-   "set": "card",
-   "icon": "1f4ac",
-   "title": "Sawaal Yog",
-   "sub": "Kahan se liya?"
+   "set": "news",
+   "cam": "left",
+   "do": [
+    "talk@0"
+   ],
+   "head": "CREATOR NE KHOLA STORE"
   },
   {
    "lines": [
     3
    ],
-   "set": "card",
-   "icon": "1f6cd-fe0f",
-   "title": "Sale Yog",
-   "sub": "Kisi aur ki dukaan par"
+   "set": "report",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "party@1.4"
+   ],
+   "tag": "GROUND REPORT",
+   "head": "GHAR PAR JASHN"
   },
   {
    "lines": [
     4
    ],
-   "set": "card",
-   "icon": "1f64f",
-   "title": "Dhan Yog",
-   "sub": "Sirf: Thank You"
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "shock@0"
+   ]
   },
   {
    "lines": [
     5
    ],
-   "set": "card",
-   "icon": "2728",
-   "title": "Upaay",
-   "sub": "Bahut aasaan"
+   "set": "report",
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SUTRA",
+   "head": "SIRF EK SHABD!"
   },
   {
    "lines": [
     6
    ],
-   "set": "card",
-   "icon": "1f3ea",
-   "title": "Aapka Store",
-   "sub": "Koolex Creators",
-   "shop": 1
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "shock@0"
+   ]
   },
   {
    "lines": [
     7
    ],
-   "set": "card",
-   "icon": "",
-   "title": "Koolhug",
-   "sub": "Shubh saathi",
-   "photo": "pink"
+   "set": "report",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "party@0.1"
+   ],
+   "tag": "EXCLUSIVE",
+   "head": "WO SHABD: STORE"
   },
   {
    "lines": [
     8
    ],
-   "set": "planets"
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
   },
   {
    "lines": [
     9
    ],
-   "set": "card",
-   "icon": "1f31f",
-   "title": "Kamai Yog",
-   "sub": "Sirf aapka"
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "BADA SAWAAL",
+   "head": "KAMAI KISKI?"
   },
   {
    "lines": [
     10
    ],
-   "set": "cta"
+   "set": "report",
+   "cam": "low",
+   "do": [
+    "talk@0",
+    "party@0"
+   ],
+   "tag": "JAWAB",
+   "head": "CREATOR KI!"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "leave@1.9"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.4"
+   ]
   }
  ],
- "caption": "Creator raashi waalon, aaj ka raashifal 🔮\n\nAaj phone kitni baar gira? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rashifal\n\nUpaay: Comment STORE",
+ "caption": "BREAKING: ek creator ne kamaal kar diya 📺\n\nKis creator dost ko ye khabar bhejni hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #breakingnews\n\nWo ek shabd: Comment STORE",
  "voice": {
-  "name": "g:Charon",
-  "score": 9.0,
-  "match": 0.857,
+  "name": "Gacrux+Achird",
+  "score": 9.35,
+  "match": 0.914,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 10,
    "wrong": [],
-   "note": "Excellent delivery with a perfect 'astrologer' persona; the pauses and comedic timing are spot on for a reel.",
-   "score": 9.0
+   "note": "Excellent delivery with natural pacing and great character distinction between the anchor and reporter roles.",
+   "score": 9.35
   },
-  "tempo": 1.14
+  "tempo": 1.0
  }
 }
