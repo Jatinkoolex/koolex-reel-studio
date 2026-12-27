@@ -1,18 +1,15 @@
 {
  "name": "P14-Tarazu",
- "voice": "g:Achird",
+ "voice": "g:Iapetus",
  "voice_score": 9.2,
- "note": "Excellent natural conversational flow and tone, sounding convincingly like a real creator talking directly to their audience.",
- "match": 0.854,
+ "note": "Exceptional delivery with natural pauses, warm tone, and perfect Hinglish articulation ideal for a reel.",
+ "match": 0.911,
  "look": {
-  "score": 8,
+  "score": 7,
   "defects": [
-   "Frame 6: Text on the scale label is cut off by the left screen edge.",
-   "Frame 7: Scale object is cut off by the left screen edge.",
-   "Frame 10: Character is cut off by the left screen edge.",
-   "Frame 12: Phone object is cut off by the left screen edge."
+   "Small text on scale plates and phone interface is borderline unreadable"
   ]
  },
- "seconds": 36.5,
- "delivered": false
+ "seconds": 37.9,
+ "delivered": true
 }
