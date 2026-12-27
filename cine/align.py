@@ -5,18 +5,45 @@ import numpy as np
 norm = lambda s: re.sub(r'[^\u0900-\u097fa-z0-9]', '', s.lower().replace('\u093c', '').replace('़', '').replace('ँ', 'ं'))
 
 
-def words(wav):
+_M = []
+HINT = 'कूलेक्स, कूलहग, स्टोर, रील, सेल, ऑर्डर, पार्सल, पेमेंट, डिलीवरी, सपोर्ट, कमेंट, लिंक, इंस्टाग्राम'
+
+
+def words(wav, mode):
+    """mode 'phrases': every phrase between pauses is heard on its own (repeated phrases never get swallowed); 'whole': one pass"""
     from faster_whisper import WhisperModel
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     pcm = np.frombuffer(raw, np.float32).copy()
-    m = WhisperModel(os.environ.get('WHISPER_MODEL', 'medium'), device='cpu', compute_type='int8', cpu_threads=os.cpu_count() or 2)
-    segs, _ = m.transcribe(pcm, language='hi', word_timestamps=True, beam_size=5, condition_on_previous_text=False,
-                           initial_prompt='कूलेक्स, कूलहग, स्टोर, रील, सेल, ऑर्डर, पार्सल, पेमेंट, डिलीवरी, सपोर्ट, कमेंट, लिंक, इंस्टाग्राम')
-    return [(w.start, w.end, w.word.strip()) for s in segs for w in (s.words or []) if w.word.strip()], pcm
+    if not _M: _M.append(WhisperModel(os.environ.get('WHISPER_MODEL', 'medium'), device='cpu', compute_type='int8', cpu_threads=os.cpu_count() or 2))
+    go = lambda x: [(w.start, w.end, w.word.strip()) for s in _M[0].transcribe(x, language='hi', word_timestamps=True, beam_size=5, condition_on_previous_text=False, initial_prompt=HINT)[0] for w in (s.words or []) if w.word.strip()]
+    if mode == 'whole': return go(pcm), pcm
+    h = 320; e = np.sqrt((pcm[:len(pcm) // h * h].reshape(-1, h) ** 2).mean(1)); loud = e > max(.004, .05 * np.percentile(e, 95)); seg, a, last = [], None, 0
+    for i, v in enumerate(loud):
+        if v:
+            if a is None: a = i
+            elif i - last > 17: seg.append([a, last]); a = i
+            last = i
+    if a is not None: seg.append([a, last])
+    grp = []
+    for a, b in seg:                                # very short bits join the phrase before
+        if grp and (b - grp[-1][0]) * .02 < 6: grp[-1][1] = b
+        else: grp.append([a, b])
+    out = []
+    for a, b in grp:
+        o = max(0, a * h - 2400); pad = np.zeros(4800, np.float32); x = np.concatenate([pad, pcm[o:(b + 1) * h + 2400], pad])
+        out += [(max(0, s + o / 16000 - .3), max(0, t + o / 16000 - .3), w) for s, t, w in go(x)]
+    return out, pcm
 
 
 def align(wav, lines):
-    ws, pcm = words(wav)
+    a = _align(wav, lines, 'phrases')
+    if a[1] > .84 and min(a[2]) >= .5: return a
+    b = _align(wav, lines, 'whole')
+    return max((a, b), key=lambda r: r[1] + .3 * min(r[2]))
+
+
+def _align(wav, lines, mode):
+    ws, pcm = words(wav, mode)
     H, T = '', []                                   # heard characters + time of each
     for a, b, w in ws:
         n = norm(w)

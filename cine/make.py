@@ -32,10 +32,13 @@ def prep(path=None):
             w = v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
             f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 6.5) - .06 * max(0, dur(f) - 52), f, n, j
         except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
-    with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, enumerate(cast)) if t], key=lambda t: -t[0])
-    for sc, f, n, j in got:                                       # best-sounding first; it must also have read every line
-        tab, ratio, per, heard = align.align(f, spec['lines']); print(n, round(sc, 2), 'match', ratio, per, flush=True)
-        if sc >= 7 and ratio >= .76 and min(per) >= .4: takes = [(sc, f, tab, ratio, per, n, j)]; break
+    for r in range(3):                                            # up to three rounds of takes
+        with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, [(i + 10 * r, n) for i, n in enumerate(cast)]) if t], key=lambda t: -t[0])
+        for sc, f, n, j in got:                                   # best-sounding first; it must also have read every line
+            if sc < 7: continue
+            tab, ratio, per, heard = align.align(f, spec['lines']); print(n, round(sc, 2), 'match', ratio, per, '' if ratio > .84 else heard, flush=True)
+            if ratio >= .76 and min(per) >= .4: takes = [(sc, f, tab, ratio, per, n, j)]; break
+        if takes: break
     if not takes: raise SystemExit('no voice take is good enough, stopping')
     sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.14, max(1.0, tab[-1]['end'] / 44))       # whole take gently tightened, never cut
     run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
