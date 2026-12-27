@@ -1,10 +1,10 @@
 {
- "id": "P14",
- "name": "P14-Tarazu",
- "theme": "night",
- "mood": "night",
- "style": "thoughtful, cinematic, quietly powerful; ends with lightness",
- "hold": 2.8,
+ "id": "P08",
+ "name": "P08-Dukaan-Dukaan",
+ "theme": "peach",
+ "mood": "warm",
+ "style": "nostalgic and tender, remembering childhood, then delighted",
+ "hold": 2.6,
  "cast": [
   "g:Iapetus",
   "g:Achird",
@@ -12,49 +12,49 @@
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आज एक हिसाब करते हैं।",
-   "cap": "Creators, aaj ek hisaab karte hain.",
-   "tone": "calm, intriguing"
+   "say": "बचपन में आपने भी खेला होगा... दुकान दुकान।",
+   "cap": "Bachpan mein aapne bhi khela hoga… dukaan dukaan.",
+   "tone": "nostalgic, smiling"
   },
   {
-   "say": "इस तरफ़ रखिए, आपकी मेहनत। स्क्रिप्ट, शूटिंग, रात की एडिटिंग।",
-   "cap": "Is taraf rakhiye, aapki mehnat. Script, shooting, raat ki editing.",
-   "tone": "respectful, measured"
+   "say": "एक चादर की छत। दो डिब्बे। नकली पैसे।",
+   "cap": "Ek chaadar ki chhat. Do dabbe. Nakli paise.",
+   "tone": "remembering fondly"
   },
   {
-   "say": "और उस तरफ़... एक थैंक यू।",
-   "cap": "Aur us taraf… ek thank you.",
-   "tone": "light, pause before the last words"
+   "say": "और पूरा मोहल्ला, आपका कस्टमर।",
+   "cap": "Aur poora mohalla, aapka customer.",
+   "tone": "amused, proud"
   },
   {
-   "say": "बराबर लगा?",
-   "cap": "Barabar laga?",
-   "tone": "gentle question"
+   "say": "फिर हम बड़े हो गए।",
+   "cap": "Phir hum bade ho gaye.",
+   "tone": "soft, wistful"
   },
   {
-   "say": "तो थैंक यू हटाते हैं... और रखते हैं, आपका अपना स्टोर।",
-   "cap": "To thank you hataate hain… aur rakhte hain, aapka apna store.",
-   "tone": "hope rising"
+   "say": "पर लोग आज भी पूछते हैं, ये कहाँ से लिया?",
+   "cap": "Par log aaj bhi poochte hain, ye kahan se liya?",
+   "tone": "curious, brighter"
   },
   {
-   "say": "अब हुआ ना हिसाब बराबर?",
-   "cap": "Ab hua na hisaab barabar?",
-   "tone": "satisfied smile"
+   "say": "तो चलिए, वो खेल फिर से खेलते हैं। इस बार, सच में।",
+   "cap": "To chaliye, wo khel phir se khelte hain. Is baar, sach mein.",
+   "tone": "excited reveal, smiling"
   },
   {
-   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
-   "tone": "bright, friendly"
+   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर आपकी कमाई।",
+   "cap": "Koolex creators ke naam ka store banata hai. Har sale par aapki kamai.",
+   "tone": "bright and friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़।",
-   "cap": "Payment, delivery, support, hamari taraf.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, बड़ों वाला काम हमारा।",
+   "cap": "Payment, delivery, support, badon wala kaam hamara.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "अपना हिसाब बराबर करना है? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna hisaab barabar karna hai? Comment mein likhiye, STORE.",
-   "tone": "kind invitation"
+   "say": "खेलेंगे? कमेंट में लिखिए, स्टोर।",
+   "cap": "Khelenge? Comment mein likhiye, STORE.",
+   "tone": "playful invitation"
   }
  ],
  "shots": [
@@ -62,62 +62,83 @@
    "lines": [
     0
    ],
-   "set": "scale",
+   "set": "shop",
    "cam": "front",
-   "do": []
+   "do": [],
+   "o": {
+    "open": 1
+   },
+   "sign": "MERI DUKAAN",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
     1
    ],
-   "set": "scale",
-   "cam": "left",
+   "set": "parcel",
+   "cam": "front",
    "do": [
-    "weigh@0.5"
-   ]
+    "open@0.9"
+   ],
+   "o": {
+    "closed": 1
+   },
+   "label": "DUKAAN",
+   "color": "grey"
   },
   {
    "lines": [
     2
    ],
-   "set": "scale",
-   "cam": "right",
+   "set": "shop",
+   "cam": "wide",
    "do": [
-    "thanks@1.2"
+    "crowd"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "scale",
-   "cam": "front",
-   "do": []
+   "set": "shop",
+   "cam": "side",
+   "do": [
+    "leave@0.1"
+   ]
   },
   {
    "lines": [
     4
    ],
-   "set": "scale",
-   "cam": "low",
+   "set": "bubbles",
+   "cam": "wide",
    "do": [
-    "balance@2.2"
+    "many@0.9"
+   ],
+   "texts": [
+    "Ye kahan se?",
+    "Link?",
+    "Mujhe bhi!",
+    "Naam batao",
+    "Kitna cute!"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "scale",
-   "cam": "front",
-   "do": []
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@1.9"
+   ]
   },
   {
    "lines": [
     6
    ],
    "set": "phone",
-   "cam": "front",
+   "cam": "left",
    "do": [
     "store"
    ],
@@ -128,7 +149,7 @@
     7
    ],
    "set": "trio",
-   "cam": "front",
+   "cam": "left",
    "do": [
     "show"
    ]
@@ -140,22 +161,22 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.8"
+    "type@0.7"
    ]
   }
  ],
- "caption": "Ek taraf aapki mehnat. Doosri taraf? ⚖️\n\nAapka tarazu kaisa dikhta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #hardwork\n\nHisaab barabar karna hai? Comment STORE",
+ "caption": "Bachpan mein kis kis ne khela hai, dukaan dukaan? 🙋\n\nAapki dukaan mein kya milta tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nIs baar sach mein? Comment STORE",
  "voice": {
   "name": "g:Iapetus",
   "score": 9.2,
-  "match": 0.911,
+  "match": 0.936,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional delivery with natural pauses, warm tone, and perfect Hinglish articulation ideal for a reel.",
+   "note": "Extremely natural and engaging voice-over with great nostalgic warmth, realistic pauses, and flawless clarity.",
    "score": 9.2
   },
   "tempo": 1.0
