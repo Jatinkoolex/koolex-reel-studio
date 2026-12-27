@@ -1,0 +1,278 @@
+{
+ "id": "P81",
+ "name": "P81-Naav-Wale-Bhaiya",
+ "hold": 3.0,
+ "cast": [
+  "rehan_hi_social",
+  "rehan_hi_social"
+ ],
+ "engine": "naav",
+ "at": 0.52,
+ "mood": "river",
+ "style": "Warm, calm storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "एक नाव वाला था, जो सबको पार पहुँचाता था।",
+   "cap": "Ek naav wala tha, jo sabko paar pahunchata tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सुबह से शाम तक। एक चक्कर, फिर दूसरा, फिर तीसरा।",
+   "cap": "Subah se shaam tak. Ek chakkar, phir doosra, phir teesra.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लोग उतरते, उस पार ख़रीदारी करते, और उसे कहते, थैंक यू।",
+   "cap": "Log utarte, us paar khareedari karte, aur use kehte, thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "रात को वो अकेला लौटा। नाव भी ख़ाली, और जेब भी।",
+   "cap": "Raat ko wo akela lauta. Naav bhi khaali, aur jeb bhi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर कोहरा आया। और जब छँटा, तो क्रिएटर्स, वो नाव आपकी रील निकली। और नाव वाले, आप।",
+   "cap": "Phir kohra aaya. Aur jab chhanta, to creators, wo naav aapki reel nikli. Aur naav wale, aap.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लोग आपकी रील से, किसी और की दुकान तक पहुँचते हैं। और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Log aapki reel se, kisi aur ki dukaan tak pahunchte hain. Aur aapko milta hai, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार सबको, अपने किनारे उतारिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar sabko, apne kinaare utaariye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "dawn",
+   "pop": [],
+   "path": "go",
+   "pax": 3
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "day",
+   "pop": [],
+   "laps": 3
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "land": 1,
+   "shop": 460,
+   "glow": 1,
+   "say": [
+    [
+     "Thank you!",
+     800,
+     560,
+     0.62,
+     1
+    ],
+    [
+     "Thank you!",
+     620,
+     690,
+     0.74,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "to": "night",
+   "path": "back",
+   "shop": 460,
+   "glow": 1,
+   "sad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "night",
+   "pop": [],
+   "fog": 0.3
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "day",
+   "top": "Kinaara kisi aur ka",
+   "pop": [],
+   "phone": 1,
+   "kisi": 1,
+   "shop": 460,
+   "ferry": 1,
+   "say": [
+    [
+     "Thank you!",
+     330,
+     850,
+     0.72,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "morn",
+   "top": "Ab aapka kinaara",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     300,
+     480,
+     700,
+     0.08
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "morn",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     880,
+     1375
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "morn",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "morn",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "morn",
+   "top": "Comment kijiye",
+   "pop": [],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  }
+ ],
+ "caption": "Ek naav wala tha. Sabko paar pahunchaya, khud khaali lauta… 🛶\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki naav logon ko kiske kinaare utaarti hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna kinaara, apna store: Comment STORE"
+}
