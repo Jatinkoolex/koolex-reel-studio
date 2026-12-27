@@ -3,8 +3,7 @@
  "name": "P50-Reel-Ka-Hisaab",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus",
+  "sunny_hi_reels",
   "sunny_hi_reels"
  ],
  "engine": "bill",

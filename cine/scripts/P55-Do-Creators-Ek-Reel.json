@@ -1,0 +1,123 @@
+{
+ "id": "P55",
+ "name": "P55-Do-Creators-Ek-Reel",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "split",
+ "mood": "funk",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f4f1",
+  "1f6d2",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
+ "lines": [
+  {
+   "say": "दो क्रिएटर्स। एक ही रील। पर कमाई, सिर्फ़ एक की।",
+   "cap": "Do creators. Ek hi reel. Par kamai, sirf ek ki.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दोनों ने एक प्रोडक्ट दिखाया। लोगों ने देखा, और ख़रीद भी लिया।",
+   "cap": "Dono ne ek product dikhaya. Logon ne dekha, aur khareed bhi liya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पहले क्रिएटर ने, किसी और की दुकान का लिंक दिया था। तो कमाई, दुकान की हुई।",
+   "cap": "Pehle creator ne, kisi aur ki dukaan ka link diya tha. To kamai, dukaan ki hui.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दूसरे क्रिएटर के पास, अपने नाम का ऑनलाइन स्टोर था। तो हर सेल पर, कमाई उसकी हुई।",
+   "cap": "Doosre creator ke paas, apne naam ka online store tha. To har sale par, kamai uski hui.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Ye store, Koolex banata hai. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब हम करते हैं। आप बस रील में, अपना स्टोर शेयर कीजिए।",
+   "cap": "Payment, delivery, support, sab hum karte hain. Aap bas reel mein, apna store share kijiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दूसरा क्रिएटर बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Doosra creator banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "buy",
+   "lines": [
+    1
+   ]
+  },
+  {
+   "set": "a",
+   "lines": [
+    2
+   ]
+  },
+  {
+   "set": "b",
+   "lines": [
+    3
+   ]
+  },
+  {
+   "set": "koolex",
+   "lines": [
+    4
+   ]
+  },
+  {
+   "set": "toy",
+   "lines": [
+    5
+   ]
+  },
+  {
+   "set": "work",
+   "lines": [
+    6
+   ]
+  },
+  {
+   "set": "who",
+   "lines": [
+    7
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ]
+  }
+ ],
+ "caption": "Do creators. Ek hi reel. Kamai sirf ek ki. Kyun? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatortips\n\nDoosra creator banna hai? Comment STORE"
+}
