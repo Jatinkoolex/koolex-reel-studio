@@ -1,0 +1,292 @@
+{
+ "id": "P74",
+ "name": "P74-Mela-Aapka",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "mela",
+ "at": 0.45,
+ "mood": "baraat",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, मेला आपका, तो टिकट के पैसे किसी और के क्यों?",
+   "cap": "Creators, mela aapka, to ticket ke paise kisi aur ke kyun?",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील एक मेला है। लोग आते हैं, देखते हैं, और सामान ख़रीदते हैं।",
+   "cap": "Aapki reel ek mela hai. Log aate hain, dekhte hain, aur saamaan khareedte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर दुकान किसी और की होती है। और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Par dukaan kisi aur ki hoti hai. Aur aapko milta hai, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस मेले में, अपनी दुकान लगाइए। आपके नाम का, ऑनलाइन स्टोर।",
+   "cap": "Is mele mein, apni dukaan lagaiye. Aapke naam ka, online store.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ये स्टोर लगाता है कूलेक्स, जो एक इंडियन ब्रांड है।",
+   "cap": "Ye store lagata hai Koolex, jo ek Indian brand hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
+   "cap": "Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery, support, sab Koolex sambhalta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "मेले में अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Mele mein apna store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "shop:TICKET",
+     540,
+     470,
+     630
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "top": "Reel = mela",
+   "sky": "blue",
+   "pop": [
+    [
+     "phone:khali",
+     165,
+     560,
+     625
+    ],
+    [
+     "girl:up",
+     320,
+     390,
+     645
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     490,
+     340,
+     630,
+     0.35
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     610,
+     340,
+     645,
+     0.42
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     725,
+     340,
+     630,
+     0.49
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "top": "Dukaan kisi aur ki",
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     550,
+     470,
+     630
+    ],
+    [
+     "girl:sad",
+     175,
+     410,
+     640
+    ],
+    [
+     "card:Thank you//#e0245e",
+     205,
+     360,
+     270,
+     0.6,
+     -4
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "top": "Apni dukaan lagaiye",
+   "sky": "gold",
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     400,
+     760,
+     645,
+     0.25
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "top": "Kaun banata hai?",
+   "sky": "lilac",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     400,
+     720,
+     510
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "top": "Koolhug",
+   "sky": "pink",
+   "pop": [
+    [
+     "toy:pink",
+     400,
+     660,
+     655
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "top": "Har sale par kamai",
+   "sky": "mint",
+   "pop": [
+    [
+     "phone:x",
+     190,
+     600,
+     630
+    ],
+    [
+     "coins:x",
+     555,
+     540,
+     630,
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "top": "Koolex sambhalta hai",
+   "sky": "blue",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     400,
+     400,
+     268,
+     0.06
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     400,
+     400,
+     462,
+     0.22
+    ],
+    [
+     "card:Support//#4f6bff",
+     400,
+     400,
+     656,
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "top": "Kaun aa sakta hai?",
+   "sky": "lilac",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     400,
+     530,
+     350,
+     0.06
+    ],
+    [
+     "card:Account/public/#e0245e",
+     400,
+     530,
+     630,
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "top": "Comment kijiye",
+   "sky": "gold",
+   "pop": []
+  }
+ ],
+ "caption": "Mela aapka, ticket ke paise kisi aur ke? 🎡\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke mele mein kitne log aate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mela\n\nApna store chahiye? Comment STORE"
+}
