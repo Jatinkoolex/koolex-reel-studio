@@ -1,0 +1,15 @@
+{
+ "name": "P08-Dukaan-Dukaan",
+ "voice": "g:Iapetus",
+ "voice_score": 9.2,
+ "note": "Extremely natural and engaging voice-over with great nostalgic warmth, realistic pauses, and flawless clarity.",
+ "match": 0.936,
+ "look": {
+  "score": 7,
+  "defects": [
+   "text cut off by screen edge in frame 17"
+  ]
+ },
+ "seconds": 35.7,
+ "delivered": true
+}
