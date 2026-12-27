@@ -1,13 +1,10 @@
 {
  "name": "P34-Paanch-Akshar",
  "voice": "g:Iapetus",
- "voice_score": 8.2,
- "note": "Excellent delivery with natural pacing and clear articulation; the Hinglish flow feels authentic for a social media reel.",
- "match": 0.907,
- "look": {
-  "score": 7,
-  "defects": []
- },
- "seconds": 44.6,
+ "voice_score": 9.0,
+ "note": "Excellent delivery with natural pauses and clear Hinglish diction, perfectly suited for a social media call-to-action.",
+ "match": 0.891,
+ "look": null,
+ "seconds": 41.6,
  "delivered": true
 }
