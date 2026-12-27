@@ -1,65 +1,80 @@
 {
- "id": "P04",
- "name": "P04-Hidden-Talent",
- "theme": "mint",
- "mood": "bright",
- "style": "warm and encouraging, like a friend noticing something good about you",
- "hold": 2.6,
+ "id": "P31",
+ "name": "P31-Mera-Sapna",
+ "engine": "paper",
+ "mood": "indie",
+ "style": "reading an old school essay aloud, fond and nostalgic, gently funny, then honest and hopeful",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "g:Leda"
+ ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आपमें एक टैलेंट है, जो रिज़्यूमे में नहीं है।",
-   "cap": "Creators, aapme ek talent hai, jo resume mein nahi hai.",
-   "tone": "curious, warm, a small smile"
+   "say": "क्रिएटर्स, अपना पुराना निबंध याद है?",
+   "cap": "Creators, apna purana nibandh yaad hai?",
+   "tone": "fond, curious"
   },
   {
-   "say": "आप बस कहते हैं, अच्छा है।",
-   "cap": "Aap bas kehte hain, “achha hai”.",
-   "tone": "soft, simple"
+   "say": "मेरा सपना है, कि मेरी अपनी दुकान हो।",
+   "cap": "Mera sapna hai, ki meri apni dukaan ho.",
+   "tone": "reading like a sweet nine year old"
   },
   {
-   "say": "और लोग... मान जाते हैं।",
-   "cap": "Aur log… maan jaate hain.",
-   "tone": "amazed, gentle pause"
+   "say": "उस पर मेरा नाम हो।",
+   "cap": "Us par mera naam ho.",
+   "tone": "childlike pride"
   },
   {
-   "say": "यही भरोसा पाने के लिए, बड़े ब्रांड्स दिन रात ऐड चलाते हैं।",
-   "cap": "Yahi bharosa paane ke liye, bade brands din raat ad chalaate hain.",
-   "tone": "sharing an inside secret"
+   "say": "लोग दूर दूर से आएँ।",
+   "cap": "Log door door se aayein.",
+   "tone": "childlike wonder"
   },
   {
-   "say": "आप वही काम, एक स्टोरी में कर देते हैं।",
-   "cap": "Aap wahi kaam, ek story mein kar dete hain.",
-   "tone": "impressed, smiling"
+   "say": "और हिसाब, मम्मी रखें।",
+   "cap": "Aur hisaab, mummy rakhein.",
+   "tone": "cute, very serious"
   },
   {
-   "say": "तो सवाल ये है। इस टैलेंट का अपना पता क्यों नहीं है?",
-   "cap": "To sawaal ye hai. Is talent ka apna pata kyun nahi hai?",
-   "tone": "thoughtful question"
+   "say": "टीचर ने लिखा था, सपना अच्छा है। दस में से सात।",
+   "cap": "Teacher ne likha tha, sapna achha hai. Das mein se saat.",
+   "tone": "adult voice, amused"
   },
   {
-   "say": "कूलेक्स वो पता बनाता है। आपके नाम का ऑनलाइन स्टोर।",
-   "cap": "Koolex wo pata banata hai. Aapke naam ka online store.",
-   "tone": "bright reveal"
+   "say": "आज पंद्रह साल बाद...",
+   "cap": "Aaj pandrah saal baad…",
+   "tone": "quiet, a breath"
   },
   {
-   "say": "इसमें मिलता है कूलहग। नरम सा, गरम पानी की बॉटल के साथ।",
-   "cap": "Isme milta hai Koolhug. Naram sa, garam paani ki bottle ke saath.",
-   "tone": "tender, cosy"
+   "say": "लोग सच में दूर दूर से आते हैं। आपकी रील पर।",
+   "cap": "Log sach mein door door se aate hain. Aapki reel par.",
+   "tone": "soft surprise"
   },
   {
-   "say": "हर सेल पर, आप कमाते हैं।",
-   "cap": "Har sale par, aap kamaate hain.",
-   "tone": "simple and warm"
+   "say": "बस दुकान, किसी और की है।",
+   "cap": "Bas dukaan, kisi aur ki hai.",
+   "tone": "tender, honest"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
-   "cap": "Payment, delivery, support, hamare zimme.",
-   "tone": "relaxed, reassuring"
+   "say": "तो सपना पूरा करते हैं? कूलेक्स पर, आपके नाम का स्टोर।",
+   "cap": "To sapna poora karte hain? Koolex par, aapke naam ka store.",
+   "tone": "hope, smiling"
   },
   {
-   "say": "अपने टैलेंट का पता चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apne talent ka pata chahiye? Comment mein likhiye, STORE.",
-   "tone": "friendly invitation"
+   "say": "उसमें मिलता है कूलहग, और हर सेल पर आपकी कमाई।",
+   "cap": "Usme milta hai Koolhug, aur har sale par aapki kamai.",
+   "tone": "warm, clear"
+  },
+  {
+   "say": "और हिसाब? मम्मी की जगह, कूलेक्स रखेगा।",
+   "cap": "Aur hisaab? Mummy ki jagah, Koolex rakhega.",
+   "tone": "playful callback"
+  },
+  {
+   "say": "इस बार दस में से दस। कमेंट में लिखिए, स्टोर।",
+   "cap": "Is baar das mein se das. Comment mein likhiye, STORE.",
+   "tone": "smiling, proud"
   }
  ],
  "shots": [
@@ -67,144 +82,97 @@
    "lines": [
     0
    ],
-   "set": "studio",
-   "cam": "front",
-   "do": [
-    "rec@0",
-    "talk@0"
-   ]
+   "set": "essay"
   },
   {
    "lines": [
     1
    ],
-   "set": "bubbles",
-   "cam": "close",
-   "do": [
-    "one"
-   ],
-   "text": "Achha hai!"
+   "set": "dream"
   },
   {
    "lines": [
     2
    ],
-   "set": "bubbles",
-   "cam": "wide",
-   "do": [
-    "many@0.3"
-   ],
-   "texts": [
-    "Le liya!",
-    "Mujhe bhi chahiye",
-    "Link?",
-    "Done!",
-    "Order kar diya"
-   ]
+   "set": "named"
   },
   {
    "lines": [
     3
    ],
-   "set": "road",
-   "cam": "track",
-   "do": [
-    "drive"
-   ]
+   "set": "people"
   },
   {
    "lines": [
     4
    ],
-   "set": "phone",
-   "cam": "front",
-   "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "purple",
-   "handle": "aapki story"
+   "set": "mummy"
   },
   {
    "lines": [
     5
    ],
-   "set": "shop",
-   "cam": "front",
-   "do": [],
-   "sign": "...",
-   "sign2": "AAPKA STORE",
-   "move": "push"
+   "set": "grade"
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
-   "cam": "sign",
-   "do": [
-    "open",
-    "flip@1.7"
-   ]
+   "set": "later",
+   "text": "15 saal baad…"
   },
   {
    "lines": [
     7
    ],
-   "set": "hero",
-   "cam": "left",
-   "do": [
-    "drop"
-   ],
-   "color": "blue"
+   "set": "phone"
   },
   {
    "lines": [
     8
    ],
-   "set": "phone",
-   "cam": "close",
-   "do": [
-    "order"
-   ],
-   "count": 3,
-   "clock": "10:20"
+   "set": "other"
   },
   {
    "lines": [
     9
    ],
-   "set": "trio",
-   "cam": "left",
-   "do": [
-    "show"
-   ]
+   "set": "fresh"
   },
   {
    "lines": [
     10
    ],
-   "set": "store",
-   "cam": "front",
-   "do": [
-    "type@1.4"
-   ]
+   "set": "photo",
+   "color": "pink"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "book"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "cta"
   }
  ],
- "caption": "Aapke resume mein ye talent likha hai? 🙂\n\nAapke kehne par sabse zyada log kya khareedte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #talent\n\nIs talent ka pata chahiye? Comment STORE",
+ "caption": "“Mera sapna hai ki meri apni dukaan ho.” 📒\n\nBachpan mein aapne kya likha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nSapna poora karna hai? Comment STORE",
  "voice": {
-  "name": "g:Achird",
+  "name": "g:Iapetus",
   "score": 9.2,
-  "match": 0.881,
+  "match": 0.905,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational delivery with natural pauses and perfect Hinglish diction; sounds like a genuine creator-to-creator talk.",
+   "note": "Excellent delivery with natural pauses and a nostalgic yet motivating tone; perfectly suited for an Instagram reel.",
    "score": 9.2
   },
-  "tempo": 1.0
+  "tempo": 1.102
  }
 }
