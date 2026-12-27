@@ -221,6 +221,8 @@ def check(d):
         bad.append('last scene needs a comment item with word STORE')
     if re.search(r'global|international|worldwide|24 ?/ ?7|24x7|guarantee', alltxt, re.I):
         bad.append('do not invent features (global shipping, 24/7, guarantees)')
+    if re.search(r'india ka pehla|india.s first|भारत का पहला|इंडिया का पहला', alltxt, re.I):
+        bad.append('no unprovable claims (India ka pehla)')
     if not any(it.get('k') == 'prod' for sc in S for it in sc.get('items', [])):
         bad.append('show the real product (prod item) at least once')
     return bad
@@ -249,10 +251,11 @@ def clean(d):
                 it['word'] = 'STORE'
             if k == 'board':
                 nm = re.sub(r"'s.*$", '', re.sub(r'<[^>]+>', ' ', it.get('html', '')).strip()).split()
+                nm = [w for w in nm if re.search(r'[A-Za-z]', w)]      # an emoji is not a name
                 nm = (nm[-1] if nm else 'Your')[:9]
                 fs = 60 if len(nm) <= 6 else 50
                 it['html'] = (f"<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:{fs}px;background:#ff5c93;"
-                              f"color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>{nm}'s Store 🛍️</div>")
+                              f"color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>{'Aapka' if nm == 'Your' else nm + chr(39) + 's'} Store 🛍️</div>")
             if False:
                 it['html'] = ("<div style='margin:26px auto 0;width:560px;text-align:center;font-weight:900;font-size:58px;background:#ff5c93;"
                               "color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Your Store 🛍️</div>")
@@ -369,6 +372,9 @@ def write(n=None):
         raise SystemExit('Add GEMINI_API_KEY in the repo secrets.')
     st = load_state()
     num = int(n or st['next'])
+    if num % 2:                            # every second reel: Jatin talks straight to the viewer
+        import founder_writer
+        return founder_writer.write(st, num, key)
     fams = st.setdefault('families', [])
     fam = fams[-1] if fams and len(fams[-1]['variants']) < fams[-1].get('want', 3) else new_family(st, key)
     k = len(fam['variants']) + 1

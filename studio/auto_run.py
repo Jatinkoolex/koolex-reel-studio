@@ -59,7 +59,7 @@ def main():
         mp4 = os.path.join(ROOT, 'out', name + '.mp4')
         if r.returncode == 0 and os.path.exists(mp4):
             ok, why = visual_ok(mp4)
-            if ok or attempt == 2:
+            if ok:                              # a reel that fails the check is never delivered
                 print(mp4)
                 open('/tmp/last_mp4', 'w').write(mp4)
                 return

@@ -69,6 +69,9 @@ def main(path):
     if s.get('engine') == 'pop':
         import pop
         src, reel = pop.make(tab, wav, work, name, seed, s)
+    elif s.get('engine') == 'founder':
+        import founder
+        src, reel = founder.make(tab, wav, work, name, seed, s)
     else:
         import premium
         src, reel = premium.make(tab, wav, work, name, seed, s.get('style', ''))
