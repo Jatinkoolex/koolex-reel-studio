@@ -1,49 +1,44 @@
 {
- "id": "P85",
- "name": "P85-Gullak-Mein-Kya-Tha",
+ "id": "P86",
+ "name": "P86-Race-Usne-Jeeti",
  "hold": 3.0,
  "cast": [
-  "manan_hi_conversational",
-  "manan_hi_conversational"
+  "ishita_hi_social",
+  "ishita_hi_social"
  ],
- "engine": "gullak",
+ "engine": "daud",
  "at": 0.52,
- "mood": "maa",
- "style": "Warm, gentle storyteller, natural and unhurried",
+ "mood": "daud",
+ "style": "Warm, lively storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "एक गुल्लक थी, जो पाँच साल में भर गई।",
-   "cap": "Ek gullak thi, jo paanch saal mein bhar gayi.",
+   "say": "रेस उसने जीती। पर ट्रॉफ़ी, किसी और को मिली।",
+   "cap": "Race usne jeeti. Par trophy, kisi aur ko mili.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हर रात एक लड़की, अपनी मेहनत उसमें डाल देती। बारिश में भी, और सर्दी में भी।",
-   "cap": "Har raat ek ladki, apni mehnat usme daal deti. Baarish mein bhi, aur sardi mein bhi.",
+   "say": "वो सबसे तेज़ दौड़ी। सबको पीछे छोड़ा, और फ़िनिश लाइन, सबसे पहले पार की।",
+   "cap": "Wo sabse tez daudi. Sabko peeche chhoda, aur finish line, sabse pehle paar ki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फिर एक दिन माँ ने कहा, चलो, आज इसे तोड़कर देखते हैं।",
-   "cap": "Phir ek din maa ne kaha, chalo, aaj ise todkar dekhte hain.",
+   "say": "भीड़ ने ज़ोर से नाम पुकारा। पर वो नाम, उसका था ही नहीं।",
+   "cap": "Bheed ne zor se naam pukaara. Par wo naam, uska tha hi nahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "गुल्लक टूटी। और उसमें से, एक भी सिक्का नहीं निकला।",
-   "cap": "Gullak tooti. Aur usme se, ek bhi sikka nahi nikla.",
+   "say": "फिर वो पलटी। और सबने देखा, उसकी जर्सी पर, किसी और का नाम लिखा था।",
+   "cap": "Phir wo palti. Aur sabne dekha, uski jersey par, kisi aur ka naam likha tha.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सिर्फ़ पर्चियाँ निकलीं। और हर पर्ची पर लिखा था, थैंक यू।",
-   "cap": "Sirf parchiyan nikli. Aur har parchi par likha tha, thank you.",
+   "say": "क्रिएटर्स, दौड़ती आपकी रील है। पर जर्सी हर बार, किसी और के ब्रांड की होती है।",
+   "cap": "Creators, daudti aapki reel hai. Par jersey har baar, kisi aur ke brand ki hoti hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, ये गुल्लक आपकी रील्स की है। सामान बिकता है, पर कमाई किसी और के पास जाती है।",
-   "cap": "Creators, ye gullak aapki reels ki hai. Saamaan bikta hai, par kamai kisi aur ke paas jaati hai.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको नई गुल्लक देते हैं। आपके नाम का, ऑनलाइन स्टोर।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapko nayi gullak dete hain. Aapke naam ka, online store.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको देते हैं, आपके नाम की जर्सी। यानी आपका अपना, ऑनलाइन स्टोर।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapko dete hain, aapke naam ki jersey. Yaani aapka apna, online store.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -52,8 +47,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
-   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट के लिए, हमारी टीम दौड़ेगी।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support ke liye, hamari team daudegi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -62,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार गुल्लक में, सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar gullak mein, sikke aane dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "अगली रेस, अपने नाम से दौड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Agli race, apne naam se daudiye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -73,189 +68,135 @@
    "lines": [
     0
    ],
-   "sky": "g",
+   "sky": "r",
    "pop": [],
-   "old": 1,
-   "night": 1,
-   "drop": 1,
-   "girl": "x"
+   "run": "hook"
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "g",
+   "sky": "r",
    "pop": [],
-   "old": 1,
-   "night": 1,
-   "drop": 1,
-   "years": 1,
-   "girl": "x"
+   "run": 1,
+   "tape": 0.72
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "g",
+   "sky": "r",
    "pop": [],
-   "old": 1,
-   "girl": "up",
-   "maa": 1,
-   "say": [
-    [
-     "Aaj ise todte hain!",
-     715,
-     770,
-     0.4,
-     1
-    ]
-   ]
+   "shout": 1,
+   "jump": 1
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "g",
+   "sky": "r",
    "pop": [],
-   "old": 1,
-   "girl": "sad",
-   "maa": 2,
-   "smash": 0.16,
-   "big": [
-    "Ek bhi sikka nahi!",
-    0.6
-   ]
+   "turnr": 0.12
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "g",
+   "sky": "r",
    "pop": [],
-   "girl": "sad",
-   "maa": 2,
-   "slips": 1,
-   "zoom": 0.08
+   "lose": 1,
+   "big": [
+    "Reel aapki, jeet unki",
+    0.04
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "g",
-   "pop": [],
-   "girl": "sad",
-   "gx": 230,
-   "pile": 1,
-   "other": 1,
-   "big": [
-    "Creators ki gullak",
-    0.03
-   ]
+   "sky": "r",
+   "top": "Ab naam aapka",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.05
+    ]
+   ],
+   "jersey": 0.4,
+   "rise": 0.72
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "g",
-   "top": "Aapka online store",
+   "sky": "r",
+   "top": "Koolhug",
    "pop": [
     [
-     "card:KOOLEX/Indian brand/#e0245e",
+     "toy:pink",
      540,
-     470,
-     690,
-     0.05
+     900,
+     1375
     ]
    ],
-   "girl": "x",
-   "gx": 165,
-   "neu": 1,
-   "fresh": 0.42
+   "dim": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "g",
-   "top": "Koolhug",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1375
-    ]
-   ],
-   "neu": 1,
-   "dim": 1
+   "sky": "r",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "run": 1,
+   "flow": 1,
+   "team": [
+    0.5,
+    0.6,
+    0.69
+   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "g",
-   "top": "Har sale par kamai",
-   "pop": [],
-   "girl": "up",
-   "gx": 165,
-   "neu": 1,
-   "fill": [
-    0.06,
-    0.8
-   ],
-   "turn": 0.5,
-   "c1": 1080,
-   "pots": [
-    0.57,
-    0.67,
-    0.78
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "g",
+   "sky": "r",
    "top": "Koi bhi creator",
    "pop": [],
-   "cx": 2160,
+   "run": 1,
    "pub": [
-    0.1,
+    0.05,
     0.5
    ]
   },
   {
    "set": "cta",
    "lines": [
-    10
+    9
    ],
-   "sky": "g",
+   "sky": "r",
    "top": "Comment kijiye",
    "pop": [],
-   "girl": "up",
-   "gx": 165,
-   "maa": 2,
-   "neu": 1,
-   "fill": [
-    0.8,
-    1
-   ]
+   "win": 1,
+   "jump": 1
   }
  ],
- "caption": "5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki gullak mein kya nikalta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nNayi gullak: Comment STORE",
+ "caption": "Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki jersey par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam se daudiye: Comment STORE",
  "voice": {
-  "name": "manan_hi_conversational",
+  "name": "ishita_hi_social",
   "score": 7.49,
-  "match": 0.819,
+  "match": 0.902,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
