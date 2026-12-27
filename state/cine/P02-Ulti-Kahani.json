@@ -1,7 +1,13 @@
 {
  "name": "P02-Ulti-Kahani",
  "voice": "g:Achird",
- "voice_score": 8.65,
- "match": 0.94,
+ "voice_score": 8.85,
+ "note": "Excellent natural pacing and warm storytelling tone that feels like a real creator talking directly to a friend.",
+ "match": 0.945,
+ "look": {
+  "score": 8,
+  "defects": []
+ },
+ "seconds": 41.9,
  "delivered": true
 }
