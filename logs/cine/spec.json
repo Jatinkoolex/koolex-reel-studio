@@ -1,9 +1,9 @@
 {
- "id": "P13",
- "name": "P13-Name-Plate",
- "theme": "mint",
- "mood": "warm",
- "style": "tender storyteller describing a house, a soft surprise",
+ "id": "P14",
+ "name": "P14-Tarazu",
+ "theme": "night",
+ "mood": "night",
+ "style": "thoughtful, cinematic, quietly powerful; ends with lightness",
  "hold": 2.8,
  "cast": [
   "g:Iapetus",
@@ -12,54 +12,49 @@
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, एक घर दिखाता हूँ आपको।",
-   "cap": "Creators, ek ghar dikhaata hoon aapko.",
-   "tone": "inviting"
+   "say": "क्रिएटर्स, आज एक हिसाब करते हैं।",
+   "cap": "Creators, aaj ek hisaab karte hain.",
+   "tone": "calm, intriguing"
   },
   {
-   "say": "रंग आपने किया। फूल आपने लगाए।",
-   "cap": "Rang aapne kiya. Phool aapne lagaye.",
-   "tone": "fond"
+   "say": "इस तरफ़ रखिए, आपकी मेहनत। स्क्रिप्ट, शूटिंग, रात की एडिटिंग।",
+   "cap": "Is taraf rakhiye, aapki mehnat. Script, shooting, raat ki editing.",
+   "tone": "respectful, measured"
   },
   {
-   "say": "रोज़ मेहमान भी, आप ही लाते हैं।",
-   "cap": "Roz mehmaan bhi, aap hi laate hain.",
-   "tone": "fond, light"
+   "say": "और उस तरफ़... एक थैंक यू।",
+   "cap": "Aur us taraf… ek thank you.",
+   "tone": "light, pause before the last words"
   },
   {
-   "say": "बस, नेमप्लेट किसी और की है।",
-   "cap": "Bas, nameplate kisi aur ki hai.",
-   "tone": "quiet pause, tender"
+   "say": "बराबर लगा?",
+   "cap": "Barabar laga?",
+   "tone": "gentle question"
   },
   {
-   "say": "आपकी हर रील, ऐसा ही एक घर है।",
-   "cap": "Aapki har reel, aisa hi ek ghar hai.",
-   "tone": "sincere"
+   "say": "तो थैंक यू हटाते हैं... और रखते हैं, आपका अपना स्टोर।",
+   "cap": "To thank you hataate hain… aur rakhte hain, aapka apna store.",
+   "tone": "hope rising"
   },
   {
-   "say": "तो चलिए, नेमप्लेट बदलते हैं।",
-   "cap": "To chaliye, nameplate badalte hain.",
-   "tone": "smiling, hopeful"
+   "say": "अब हुआ ना हिसाब बराबर?",
+   "cap": "Ab hua na hisaab barabar?",
+   "tone": "satisfied smile"
   },
   {
-   "say": "आइए। अब ये स्टोर, आपका है।",
-   "cap": "Aaiye. Ab ye store, aapka hai.",
-   "tone": "welcoming, warm"
-  },
-  {
-   "say": "कूलेक्स क्रिएटर्स के लिए यही करता है। हर सेल पर, आपकी कमाई।",
-   "cap": "Koolex creators ke liye yahi karta hai. Har sale par, aapki kamai.",
+   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
    "tone": "bright, friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, घर के काम हमारे।",
-   "cap": "Payment, delivery, support, ghar ke kaam hamare.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़।",
+   "cap": "Payment, delivery, support, hamari taraf.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "अपनी नेमप्लेट चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apni nameplate chahiye? Comment mein likhiye, STORE.",
-   "tone": "warm invitation"
+   "say": "अपना हिसाब बराबर करना है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna hisaab barabar karna hai? Comment mein likhiye, STORE.",
+   "tone": "kind invitation"
   }
  ],
  "shots": [
@@ -67,114 +62,101 @@
    "lines": [
     0
    ],
-   "set": "door",
+   "set": "scale",
    "cam": "front",
-   "do": [],
-   "sign": "KISI AUR KA GHAR"
+   "do": []
   },
   {
    "lines": [
     1
    ],
-   "set": "door",
-   "cam": "low",
-   "do": []
+   "set": "scale",
+   "cam": "left",
+   "do": [
+    "weigh@0.5"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "door",
-   "cam": "left",
+   "set": "scale",
+   "cam": "right",
    "do": [
-    "knock@0.6"
+    "thanks@1.2"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "door",
-   "cam": "plate",
+   "set": "scale",
+   "cam": "front",
    "do": []
   },
   {
    "lines": [
     4
    ],
-   "set": "phone",
-   "cam": "front",
+   "set": "scale",
+   "cam": "low",
    "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "grey"
+    "balance@2.2"
+   ]
   },
   {
    "lines": [
     5
    ],
-   "set": "door",
-   "cam": "plate",
-   "do": [
-    "plate@0.6"
-   ]
+   "set": "scale",
+   "cam": "front",
+   "do": []
   },
   {
    "lines": [
     6
    ],
-   "set": "door",
+   "set": "phone",
    "cam": "front",
    "do": [
-    "open@0.1"
-   ]
+    "store"
+   ],
+   "name": "Aapka Naam"
   },
   {
    "lines": [
     7
    ],
-   "set": "hero",
-   "cam": "front",
-   "do": [
-    "drop"
-   ],
-   "color": "pink"
-  },
-  {
-   "lines": [
-    8
-   ],
    "set": "trio",
-   "cam": "left",
+   "cam": "front",
    "do": [
     "show"
    ]
   },
   {
    "lines": [
-    9
+    8
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.4"
+    "type@1.8"
    ]
   }
  ],
- "caption": "Rang aapka, phool aapke… nameplate kisi aur ki? 🏡\n\nAapki nameplate par kya likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nApni nameplate? Comment STORE",
+ "caption": "Ek taraf aapki mehnat. Doosri taraf? ⚖️\n\nAapka tarazu kaisa dikhta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #hardwork\n\nHisaab barabar karna hai? Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.05,
-  "match": 0.907,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.911,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational flow with natural pauses and clear Hinglish diction, perfectly suited for an Instagram audience.",
-   "score": 9.05
+   "note": "Exceptional delivery with natural pauses, warm tone, and perfect Hinglish articulation ideal for a reel.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
