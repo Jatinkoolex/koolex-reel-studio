@@ -1,60 +1,60 @@
 {
- "id": "P25",
- "name": "P25-Aapka-Naam",
- "theme": "dusk",
- "mood": "night",
- "style": "poetic, warm and personal, unhurried, a lump-in-the-throat feeling that ends in a smile",
+ "id": "P23",
+ "name": "P23-Quiz-Time",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "an energetic stadium quiz host, quick, cheerful, clear",
  "hold": 2.8,
  "cast": [
+  "sunny_hi_reels",
   "g:Iapetus",
-  "g:Achird",
-  "sunny_hi_reels"
+  "g:Achird"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, सोचिए, आपका नाम कहाँ-कहाँ लिखा है?",
-   "cap": "Creators, sochiye, aapka naam kahan kahan likha hai?",
-   "tone": "inviting, soft"
+   "say": "क्रिएटर्स, तीन सवाल। देखते हैं, कितने सही।",
+   "cap": "Creators, teen sawaal. Dekhte hain, kitne sahi.",
+   "tone": "energetic host"
   },
   {
-   "say": "घर की नेमप्लेट पर।",
-   "cap": "Ghar ki nameplate par.",
-   "tone": "fond"
+   "say": "पहला। कूलेक्स स्टोर बनाएगा, तो उस पर नाम किसका होगा?",
+   "cap": "Pehla. Koolex store banayega, to us par naam kiska hoga?",
+   "tone": "asking"
   },
   {
-   "say": "किसी के भेजे हुए, तोहफ़े पर।",
-   "cap": "Kisi ke bheje hue, tohfe par.",
-   "tone": "tender"
+   "say": "आपका। हर क्रिएटर का, अपना स्टोर।",
+   "cap": "Aapka. Har creator ka, apna store.",
+   "tone": "happy reveal"
   },
   {
-   "say": "और उस रील के नीचे, जो आपने दिल से बनाई।",
-   "cap": "Aur us reel ke neeche, jo aapne dil se banayi.",
-   "tone": "proud, quiet"
+   "say": "दूसरा। पैकिंग और डिलीवरी, कौन करेगा?",
+   "cap": "Doosra. Packing aur delivery, kaun karega?",
+   "tone": "asking"
   },
   {
-   "say": "पर जिस दुकान को आपने मशहूर किया... वहाँ?",
-   "cap": "Par jis dukaan ko aapne mashhoor kiya… wahan?",
-   "tone": "pause, honest"
+   "say": "कूलेक्स। पेमेंट और सपोर्ट भी।",
+   "cap": "Koolex. Payment aur support bhi.",
+   "tone": "proud"
   },
   {
-   "say": "वहाँ भी होना चाहिए।",
-   "cap": "Wahan bhi hona chahiye.",
-   "tone": "gentle certainty"
+   "say": "और आख़िरी। हर सेल पर, कमाई किसकी?",
+   "cap": "Aur aakhri. Har sale par, kamai kiski?",
+   "tone": "suspense"
   },
   {
-   "say": "कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex, creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
-   "tone": "warm, clear"
+   "say": "आपकी!",
+   "cap": "Aapki!",
+   "tone": "big cheer"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
-   "cap": "Payment, delivery, support, hamare zimme.",
-   "tone": "relaxed, reassuring"
+   "say": "नाम आपका, स्टोर आपका। और उसमें मिलता है, कूलहग।",
+   "cap": "Naam aapka, store aapka. Aur usme milta hai, Koolhug.",
+   "tone": "warm"
   },
   {
-   "say": "आपका नाम लिखें? कमेंट कीजिए, स्टोर।",
-   "cap": "Aapka naam likhein? Comment kijiye, STORE.",
-   "tone": "smiling invitation"
+   "say": "तीनों सही? तो कमेंट में लिखिए, स्टोर।",
+   "cap": "Teeno sahi? To comment mein likhiye, STORE.",
+   "tone": "smiling"
   }
  ],
  "shots": [
@@ -62,90 +62,112 @@
    "lines": [
     0
    ],
-   "set": "studio",
+   "set": "pitch",
    "cam": "front",
-   "do": [
-    "talk@0"
-   ]
+   "do": [],
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
   },
   {
    "lines": [
     1
    ],
-   "set": "door",
-   "cam": "plate",
+   "set": "pitch",
+   "cam": "board",
    "do": [],
-   "sign": "AAPKA GHAR",
-   "sign2": "AAPKA GHAR"
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
   },
   {
    "lines": [
     2
    ],
-   "set": "parcel",
+   "set": "pitch",
    "cam": "front",
    "do": [
-    "open@0.9"
+    "score@0.1"
    ],
-   "color": "purple",
-   "label": "AAPKE LIYE"
+   "id": "q1",
+   "top": "SAWAAL 1",
+   "sign": "NAAM KISKA?",
+   "sign2": "AAPKA!",
+   "long": false
   },
   {
    "lines": [
     3
    ],
-   "set": "phone",
-   "cam": "front",
-   "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "pink",
-   "handle": "aapka_naam"
+   "set": "pitch",
+   "cam": "board",
+   "do": [],
+   "id": "q2",
+   "top": "SAWAAL 2",
+   "sign": "DELIVERY?",
+   "sign2": "KOOLEX",
+   "long": false
   },
   {
    "lines": [
     4
    ],
-   "set": "shop",
-   "cam": "low",
+   "set": "pitch",
+   "cam": "front",
    "do": [
-    "open@0",
-    "crowd@0.3"
+    "score@0.1"
    ],
-   "sign": "KISI AUR KA",
-   "sign2": "AAPKA NAAM"
+   "id": "q2",
+   "top": "SAWAAL 2",
+   "sign": "DELIVERY?",
+   "sign2": "KOOLEX",
+   "long": false
   },
   {
    "lines": [
     5
    ],
-   "set": "shop",
-   "cam": "sign",
-   "do": [
-    "flip@0.5"
-   ]
+   "set": "pitch",
+   "cam": "board",
+   "do": [],
+   "id": "q3",
+   "top": "SAWAAL 3",
+   "sign": "KAMAI KISKI?",
+   "sign2": "AAPKI!",
+   "long": false
   },
   {
    "lines": [
     6
    ],
-   "set": "hero",
+   "set": "pitch",
    "cam": "front",
    "do": [
-    "drop"
+    "score@0",
+    "cheer@0.2"
    ],
-   "color": "pink"
+   "id": "q3",
+   "top": "SAWAAL 3",
+   "sign": "KAMAI KISKI?",
+   "sign2": "AAPKI!",
+   "long": false
   },
   {
    "lines": [
     7
    ],
-   "set": "trio",
+   "set": "shop",
    "cam": "front",
    "do": [
-    "show"
-   ]
+    "open@0.1",
+    "flip@0.5"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
@@ -154,23 +176,23 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.5"
+    "type@1.2"
    ]
   }
  ],
- "caption": "Aapka naam kahan kahan likha hai? ✨\n\nApne store ka naam kya rakhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nAapka naam likhein? Comment STORE",
+ "caption": "3 sawaal, creators ke liye 🏟️\n\nAapke kitne sahi hue? Score comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #quiztime\n\nTeeno sahi? Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 8.6,
-  "match": 0.915,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.903,
   "judge": {
-   "human": 8,
+   "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent clarity and professional tone, though a bit more conversational 'breathiness' would make it indistinguishable from a human.",
-   "score": 8.6
+   "note": "Excellent delivery with natural conversational flow and perfect clarity; sounds like a professional creator.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
