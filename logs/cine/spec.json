@@ -1,75 +1,80 @@
 {
- "id": "P30",
- "name": "P30-Cheat-Code",
- "engine": "pixel",
- "mood": "chip",
- "style": "excited video game narrator with real warmth, playful, quick but clear",
+ "id": "P33",
+ "name": "P33-Aapka-Bill",
+ "engine": "bill",
+ "mood": "play",
+ "style": "a friendly shopkeeper reading a bill aloud, deadpan comedy, then genuinely kind",
  "hold": 2.8,
  "cast": [
-  "g:Puck",
   "g:Achird",
-  "sunny_hi_reels"
+  "g:Iapetus",
+  "g:Algenib"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, ये गेम आप रोज़ खेलते हैं।",
-   "cap": "Creators, ye game aap roz khelte hain.",
-   "tone": "mischievous, inviting"
+   "say": "क्रिएटर्स, आपकी पिछली रील का बिल आ गया है।",
+   "cap": "Creators, aapki pichhli reel ka bill aa gaya hai.",
+   "tone": "matter of fact, amused"
   },
   {
-   "say": "रील बनाई... और जंप!",
-   "cap": "Reel banayi… aur jump!",
-   "tone": "energetic, bouncy"
+   "say": "आइडिया सोचा, पूरी रात।",
+   "cap": "Idea socha, poori raat.",
+   "tone": "reading out an item"
   },
   {
-   "say": "व्यूज़ आए। लाइक्स आए। सबने पूछा, कहाँ से लिया?",
-   "cap": "Views aaye. Likes aaye. Sabne poocha, kahan se liya?",
-   "tone": "rising excitement"
+   "say": "शूटिंग, बारह टेक।",
+   "cap": "Shooting, baarah take.",
+   "tone": "reading out an item"
   },
   {
-   "say": "फिर सेल हुई। और सारे कॉइन... किसी और के पास!",
-   "cap": "Phir sale hui. Aur saare coins… kisi aur ke paas!",
-   "tone": "excited, then comic shock"
+   "say": "एडिटिंग, सुबह चार बजे तक।",
+   "cap": "Editing, subah chaar baje tak.",
+   "tone": "slightly concerned"
   },
   {
-   "say": "आपको मिला, थैंक यू।",
-   "cap": "Aapko mila, thank you.",
-   "tone": "flat, deadpan"
+   "say": "और लोगों ने ख़रीदा, आपके कहने पर।",
+   "cap": "Aur logon ne khareeda, aapke kehne par.",
+   "tone": "impressed"
   },
   {
-   "say": "गेम ओवर? अरे नहीं। इस गेम का एक चीट कोड है।",
-   "cap": "Game over? Arre nahi. Is game ka ek cheat code hai.",
-   "tone": "dramatic, then a secret whisper"
+   "say": "कुल मिला कर, आपको मिला...",
+   "cap": "Kul mila kar, aapko mila…",
+   "tone": "building suspense"
   },
   {
-   "say": "ध्यान से देखिए। एस, टी, ओ, आर, ई।",
-   "cap": "Dhyaan se dekhiye. S, T, O, R, E.",
-   "tone": "slow, spelling each letter clearly"
+   "say": "थैंक यू।",
+   "cap": "Thank you.",
+   "tone": "flat, comic"
   },
   {
-   "say": "लेवल अप! आपके नाम का, अपना स्टोर।",
-   "cap": "Level up! Aapke naam ka, apna store.",
-   "tone": "triumphant"
+   "say": "ये बिल ही ग़लत है। फाड़ दीजिए।",
+   "cap": "Ye bill hi galat hai. Phaad dijiye.",
+   "tone": "firm, on your side"
   },
   {
-   "say": "अब हर सेल के कॉइन, आपके।",
-   "cap": "Ab har sale ke coins, aapke.",
-   "tone": "delighted"
+   "say": "नया बिल बनाते हैं। स्टोर, आपके नाम का।",
+   "cap": "Naya bill banate hain. Store, aapke naam ka.",
+   "tone": "bright, fresh start"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट? वो लेवल कूलेक्स खेलता है।",
-   "cap": "Payment, delivery, support? Wo level Koolex khelta hai.",
-   "tone": "relaxed, confident"
+   "say": "उसमें मिलता है, कूलहग।",
+   "cap": "Usme milta hai, Koolhug.",
+   "tone": "fond"
   },
   {
-   "say": "और स्टोर में मिलता है, कूलहग।",
-   "cap": "Aur store mein milta hai, Koolhug.",
-   "tone": "warm reveal"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स के ज़िम्मे।",
+   "cap": "Payment, delivery, support, Koolex ke zimme.",
+   "tone": "relaxed"
   },
   {
-   "say": "अब आपकी बारी। चीट कोड, कमेंट में लिखिए।",
-   "cap": "Ab aapki baari. Cheat code, comment mein likhiye.",
-   "tone": "smiling challenge"
+   "say": "और हर सेल पर कमाई, आपके नाम।",
+   "cap": "Aur har sale par kamai, aapke naam.",
+   "tone": "warm, proud"
+  },
+  {
+   "say": "ये बिल सही लगा? कमेंट में लिखिए, स्टोर।",
+   "cap": "Ye bill sahi laga? Comment mein likhiye, STORE.",
+   "tone": "smiling"
   }
  ],
  "shots": [
@@ -77,89 +82,206 @@
    "lines": [
     0
    ],
-   "set": "hook"
+   "set": "row",
+   "rows": [
+    {
+     "l": "* BILL *",
+     "big": 1,
+     "h": 150
+    }
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "reel"
+   "set": "row",
+   "rows": [
+    {
+     "l": "Idea",
+     "r": "poori raat"
+    }
+   ],
+   "top": "POORI RAAT!"
   },
   {
    "lines": [
     2
    ],
-   "set": "hearts"
+   "set": "row",
+   "rows": [
+    {
+     "l": "Shooting",
+     "r": "12 take"
+    }
+   ],
+   "top": "12 TAKE!"
   },
   {
    "lines": [
     3
    ],
-   "set": "steal"
+   "set": "row",
+   "rows": [
+    {
+     "l": "Editing",
+     "r": "4 AM tak"
+    }
+   ],
+   "top": "4 AM!"
   },
   {
    "lines": [
     4
    ],
-   "set": "thanks"
+   "set": "row",
+   "rows": [
+    {
+     "l": "Logon ne",
+     "r": "khareeda!"
+    },
+    {
+     "rule": 1
+    }
+   ],
+   "top": "KHAREEDA!"
   },
   {
    "lines": [
     5
    ],
-   "set": "over"
+   "set": "row",
+   "rows": [
+    {
+     "l": "TOTAL",
+     "r": "..."
+    }
+   ]
   },
   {
    "lines": [
     6
    ],
-   "set": "code"
+   "set": "row",
+   "rows": [
+    {
+     "l": "THANK YOU",
+     "big": 1,
+     "mark": "BAS?",
+     "at": 0.0
+    }
+   ]
   },
   {
    "lines": [
     7
    ],
-   "set": "store"
+   "set": "tear"
   },
   {
    "lines": [
     8
    ],
-   "set": "earn"
+   "set": "row",
+   "rows": [
+    {
+     "l": "NAYA BILL",
+     "big": 1,
+     "h": 140
+    },
+    {
+     "l": "Store",
+     "r": "aapke naam ka",
+     "at": 0.5
+    }
+   ],
+   "top": "AAPKE NAAM KA"
   },
   {
    "lines": [
     9
    ],
-   "set": "powers"
+   "set": "row",
+   "rows": [
+    {
+     "img": "pink",
+     "at": 0.35
+    }
+   ]
   },
   {
    "lines": [
     10
    ],
-   "set": "prize",
-   "color": "pink"
+   "set": "row",
+   "rows": [
+    {
+     "l": "Payment",
+     "r": "Koolex",
+     "at": 0.02
+    },
+    {
+     "l": "Delivery",
+     "r": "Koolex",
+     "at": 0.2
+    },
+    {
+     "l": "Support",
+     "r": "Koolex",
+     "at": 0.4
+    }
+   ]
   },
   {
    "lines": [
     11
    ],
-   "set": "cta"
+   "set": "row",
+   "rows": [
+    {
+     "rule": 1,
+     "at": 0
+    },
+    {
+     "l": "HAR SALE KI KAMAI",
+     "at": 0.15,
+     "h": 96
+    },
+    {
+     "l": "AAPKI",
+     "big": 1,
+     "mark": "PAKKA",
+     "mc": "#12a77f",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "row",
+   "rows": [
+    {
+     "code": "COMMENT: STORE",
+     "at": 0.45
+    }
+   ]
   }
  ],
- "caption": "Is game ka ek cheat code hai 🎮\n\nAap kaunse level par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #gaming\n\nCheat code: Comment STORE",
+ "caption": "Aapki pichhli reel ka bill 🧾\n\nAapke bill mein sabse mehnga kya tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nNaya bill chahiye? Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 8.65,
-  "match": 0.853,
+  "score": 9.0,
+  "match": 0.904,
   "judge": {
    "human": 9,
    "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with a natural conversational flow; perfectly captures the upbeat energy required for an Instagram reel.",
-   "score": 8.65
+   "note": "Excellent delivery with natural pauses and great energy, perfectly suited for an Instagram reel.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
