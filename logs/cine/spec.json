@@ -1,44 +1,44 @@
 {
- "id": "P83",
- "name": "P83-Raat-Ki-Train",
+ "id": "P84",
+ "name": "P84-Suraj-Ki-Chhutti",
  "hold": 3.0,
  "cast": [
-  "aditya_hi_conversational",
-  "aditya_hi_conversational"
+  "sunny_hi_reels",
+  "sunny_hi_reels"
  ],
- "engine": "rail",
+ "engine": "suraj",
  "at": 0.52,
- "mood": "rail",
- "style": "Warm, curious storyteller, natural and unhurried",
+ "mood": "play",
+ "style": "Warm, lightly amused storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "इस ट्रेन में एक पैसेंजर है, जो सालों से उतरी ही नहीं।",
-   "cap": "Is train mein ek passenger hai, jo saalon se utri hi nahi.",
+   "say": "एक दिन सूरज ने, अचानक छुट्टी ले ली।",
+   "cap": "Ek din suraj ne, achanak chhutti le li.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हर स्टेशन पर लोग उतरते, और अपनी मंज़िल पर पहुँच जाते। वो बस, बैठी रहती।",
-   "cap": "Har station par log utarte, aur apni manzil par pahunch jaate. Wo bas, baithi rehti.",
+   "say": "गाँव में कोई उठा ही नहीं। मुर्गा सोता रहा, दूध वाला सोता रहा, और दुकान भी बंद रही।",
+   "cap": "Gaon mein koi utha hi nahi. Murga sota raha, doodh wala sota raha, aur dukaan bhi band rahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "एक रात टी टी ने पूछा, आपका स्टेशन कौन सा है? वो बोली, पता नहीं।",
-   "cap": "Ek raat TT ne poocha, aapka station kaun sa hai? Wo boli, pata nahi.",
+   "say": "सेठ जी भागे भागे आए। बोले, सूरज जी, आप चमकते हैं, तभी तो मेरी दुकान चलती है!",
+   "cap": "Seth ji bhaage bhaage aaye. Bole, suraj ji, aap chamakte hain, tabhi to meri dukaan chalti hai!",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "टी टी ने टिकट देखा। उस पर लिखा था, क्रिएटर। रील से, थैंक यू तक। और कमाई, ज़ीरो।",
-   "cap": "TT ne ticket dekha. Us par likha tha, creator. Reel se, thank you tak. Aur kamai, zero.",
+   "say": "सूरज ने पूछा, तो उसमें मेरा हिस्सा? सेठ जी बोले, थैंक यू!",
+   "cap": "Suraj ne poocha, to usme mera hissa? Seth ji bole, thank you!",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, रील आपकी चलती है, पर कमाई का स्टेशन आता ही नहीं।",
-   "cap": "Creators, reel aapki chalti hai, par kamai ka station aata hi nahi.",
+   "say": "क्रिएटर्स, वो सूरज आप हैं। चमकते आप हैं, और दुकान किसी और की चलती है।",
+   "cap": "Creators, wo suraj aap hain. Chamakte aap hain, aur dukaan kisi aur ki chalti hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अगला स्टेशन, कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का, ऑनलाइन स्टोर बनाता है।",
-   "cap": "Agla station, Koolex. Ek Indian brand, jo aapke naam ka, online store banata hai.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार, अपने स्टेशन पर उतरिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar, apne station par utariye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "इस बार, अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar, apne liye chamakiye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,43 +68,65 @@
    "lines": [
     0
    ],
-   "sky": "in",
-   "pop": []
+   "sky": "s",
+   "pop": [],
+   "r": 0,
+   "dy": 190,
+   "l": 0,
+   "sun": [
+    540,
+    890,
+    150,
+    "sleep"
+   ]
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "in",
+   "sky": "s",
+   "top": "Subah ke 11 baje…",
    "pop": [],
-   "stops": 1
+   "r": 20,
+   "r1": -12,
+   "l": 0,
+   "moon": 1,
+   "doodh": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "in",
+   "sky": "s",
    "pop": [],
-   "tt": 1,
-   "sad": 1,
-   "zoom": 0.12,
+   "r": 0,
+   "l": 0,
+   "l1": 0.12,
+   "sun": [
+    700,
+    620,
+    150,
+    "ask"
+   ],
+   "wake": 1,
+   "seth": 1,
+   "doodh": 1,
    "say": [
     [
-     "Aapka station?",
-     300,
+     "Suraj ji! Uthiye!",
+     330,
      850,
-     0.28,
-     0.68
+     0.24,
+     0.55
     ],
     [
-     "Pata nahi…",
-     650,
+     "Meri dukaan!",
+     330,
      850,
-     0.72,
-     1,
-     "#e0245e"
+     0.6,
+     1
     ]
    ]
   },
@@ -113,50 +135,92 @@
    "lines": [
     3
    ],
-   "sky": "in",
+   "sky": "s",
    "pop": [],
-   "ticket": 1
+   "r": 0,
+   "l": 0.12,
+   "l1": 0.2,
+   "sun": [
+    700,
+    620,
+    190,
+    "ask"
+   ],
+   "flat": 1,
+   "seth": 1,
+   "doodh": 1,
+   "say": [
+    [
+     "Mera hissa?",
+     330,
+     430,
+     0.16,
+     0.6
+    ],
+    [
+     "Thank you!",
+     330,
+     850,
+     0.66,
+     1,
+     "#e0245e"
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "in",
-   "top": "Kamai ka station?",
+   "sky": "s",
    "pop": [],
-   "sad": 1,
-   "zoom": 0.14
+   "r": 36,
+   "l": 0.2,
+   "ring": 0.14
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "out",
-   "pop": [],
-   "arrive": 1,
-   "sign": [
-    "KOOLEX",
-    "Indian brand",
-    0.12
-   ]
+   "sky": "s",
+   "top": "Ab aapki dukaan",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     300,
+     480,
+     700,
+     0.1
+    ]
+   ],
+   "r": -88,
+   "sun": [
+    850,
+    610,
+    105,
+    "happy"
+   ],
+   "own": 1,
+   "rise": 0.5
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "out",
+   "sky": "s",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:grey",
+     "toy:pink",
      540,
      900,
      1375
     ]
    ],
+   "r": -88,
+   "own": 1,
    "dim": 1
   },
   {
@@ -164,41 +228,24 @@
    "lines": [
     7
    ],
-   "sky": "out",
+   "sky": "s",
    "top": "Har sale par kamai",
    "pop": [],
+   "r": -88,
+   "r1": -171,
+   "turn": 0.5,
+   "own": 1,
+   "sun": [
+    540,
+    575,
+    105,
+    "happy"
+   ],
    "flow": 1,
-   "coach": [
-    [
-     "Store share",
-     "bas itna kijiye",
-     "#8a55ff",
-     0
-    ],
-    [
-     "Kamai aapki",
-     "har sale par",
-     "#e0245e",
-     0.27
-    ],
-    [
-     "Payment",
-     "hum karenge",
-     "#17a673",
-     0.56
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     "#f07a13",
-     0.67
-    ],
-    [
-     "Support",
-     "hum karenge",
-     "#3a57e8",
-     0.79
-    ]
+   "houses": [
+    0.58,
+    0.68,
+    0.78
    ]
   },
   {
@@ -206,22 +253,19 @@
    "lines": [
     8
    ],
-   "sky": "out",
+   "sky": "s",
    "top": "Koi bhi creator",
    "pop": [],
-   "coach": [
-    [
-     "Followers",
-     "kitne bhi",
-     "#8a55ff",
-     0
-    ],
-    [
-     "Account",
-     "public ho",
-     "#e0245e",
-     0.52
-    ]
+   "r": -252.5,
+   "sun": [
+    540,
+    600,
+    120,
+    "happy"
+   ],
+   "pub": [
+    0.12,
+    0.5
    ]
   },
   {
@@ -229,21 +273,23 @@
    "lines": [
     9
    ],
-   "sky": "out",
+   "sky": "s",
    "top": "Comment kijiye",
    "pop": [],
-   "flow": 1
+   "r": -450,
+   "own": 1,
+   "crowd": 1
   }
  ],
- "caption": "Is train mein ek passenger saalon se baithi hai… 🚂🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ticket par kaunsa station likha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna station: Comment STORE",
+ "caption": "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne liye chamakiye: Comment STORE",
  "voice": {
-  "name": "aditya_hi_conversational",
-  "score": 7.5,
-  "match": 0.935,
+  "name": "sunny_hi_reels",
+  "score": 8.5,
+  "match": 0.907,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.14
+  "tempo": 1.0
  }
 }
