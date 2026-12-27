@@ -1,54 +1,54 @@
 {
- "id": "P86",
- "name": "P86-Race-Usne-Jeeti",
+ "id": "P87",
+ "name": "P87-Khilone-Baat-Karte-Hain",
  "hold": 3.0,
  "cast": [
-  "ishita_hi_social",
-  "ishita_hi_social"
+  "ritu_hi_reels",
+  "ritu_hi_reels"
  ],
- "engine": "daud",
- "at": 0.52,
- "mood": "daud",
- "style": "Warm, lively storyteller, natural and unhurried",
+ "engine": "khilone",
+ "at": 0.62,
+ "mood": "khilone",
+ "style": "Warm, playful bedtime storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "रेस उसने जीती। पर ट्रॉफ़ी, किसी और को मिली।",
-   "cap": "Race usne jeeti. Par trophy, kisi aur ko mili.",
+   "say": "रात को दुकान बंद होते ही, खिलौने बातें करते हैं।",
+   "cap": "Raat ko dukaan band hote hi, khilone baatein karte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "वो सबसे तेज़ दौड़ी। सबको पीछे छोड़ा, और फ़िनिश लाइन, सबसे पहले पार की।",
-   "cap": "Wo sabse tez daudi. Sabko peeche chhoda, aur finish line, sabse pehle paar ki.",
+   "say": "पिंक बोला, आज मैं एक रील में आया था! सबने पूछा, ये कहाँ मिलेगा?",
+   "cap": "Pink bola, aaj main ek reel mein aaya tha! Sabne poocha, ye kahan milega?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "भीड़ ने ज़ोर से नाम पुकारा। पर वो नाम, उसका था ही नहीं।",
-   "cap": "Bheed ne zor se naam pukaara. Par wo naam, uska tha hi nahi.",
+   "say": "पर्पल ने पूछा, फिर? पिंक बोला, फिर कुछ नहीं। उस क्रिएटर की, अपनी दुकान ही नहीं थी।",
+   "cap": "Purple ne poocha, phir? Pink bola, phir kuch nahi. Us creator ki, apni dukaan hi nahi thi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फिर वो पलटी। और सबने देखा, उसकी जर्सी पर, किसी और का नाम लिखा था।",
-   "cap": "Phir wo palti. Aur sabne dekha, uski jersey par, kisi aur ka naam likha tha.",
+   "say": "तभी सब चुप हो गए। और धीरे से, आपकी तरफ़ देखा।",
+   "cap": "Tabhi sab chup ho gaye. Aur dheere se, aapki taraf dekha.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, दौड़ती आपकी रील है। पर जर्सी हर बार, किसी और के ब्रांड की होती है।",
-   "cap": "Creators, daudti aapki reel hai. Par jersey har baar, kisi aur ke brand ki hoti hai.",
+   "say": "क्रिएटर्स, फ़ॉलोअर्स आपसे रोज़ पूछते हैं, कहाँ से लिया? और आप उन्हें, किसी और की दुकान भेज देते हैं।",
+   "cap": "Creators, followers aapse roz poochte hain, kahan se liya? Aur aap unhe, kisi aur ki dukaan bhej dete hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको देते हैं, आपके नाम की जर्सी। यानी आपका अपना, ऑनलाइन स्टोर।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapko dete hain, aapke naam ki jersey. Yaani aapka apna, online store.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "और ये हैं हमारे कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Aur ye hain hamare Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट के लिए, हमारी टीम दौड़ेगी।",
-   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support ke liye, hamari team daudegi.",
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अगली रेस, अपने नाम से दौड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Agli race, apne naam se daudiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "अगली बार कोई पूछे, कहाँ मिलेगा? तो कहिए, मेरे स्टोर पर। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Agli baar koi pooche, kahan milega? To kahiye, mere store par. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,102 +68,133 @@
    "lines": [
     0
    ],
-   "sky": "r",
-   "pop": [],
-   "run": "hook"
+   "sky": "k",
+   "pop": []
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "run": 1,
-   "tape": 0.72
+   "talk": [
+    [
+     "pink",
+     "Main reel mein aaya!",
+     0.1,
+     0.56
+    ],
+    [
+     "pink",
+     "Sabne poocha:|kahan milega?",
+     0.58,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "shout": 1,
-   "jump": 1
+   "talk": [
+    [
+     "purple",
+     "Phir?",
+     0.1,
+     0.3
+    ],
+    [
+     "pink",
+     "Phir kuch nahi…",
+     0.33,
+     0.58
+    ],
+    [
+     "pink",
+     "Uski apni dukaan|hi nahi thi!",
+     0.6,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "turnr": 0.12
+   "look": 0.42
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "r",
+   "sky": "k",
+   "top": "Roz ka sawaal",
    "pop": [],
-   "lose": 1,
-   "big": [
-    "Reel aapki, jeet unki",
-    0.04
-   ]
+   "ask": 1,
+   "fnd": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "r",
-   "top": "Ab naam aapka",
+   "sky": "k",
+   "top": "Ab aapki dukaan",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
-     480,
+     470,
      690,
      0.05
     ]
    ],
-   "jersey": 0.4,
-   "rise": 0.72
+   "on": 0.46,
+   "store": 1
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:pink",
+     "card:Soft toy +/garam bottle/#7a45d8",
      540,
-     900,
-     1375
+     470,
+     720,
+     0.3
     ]
    ],
-   "dim": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Har sale par kamai",
    "pop": [],
-   "run": 1,
+   "lit": 1,
+   "store": 2,
    "flow": 1,
-   "team": [
-    0.5,
-    0.6,
-    0.69
+   "tags": [
+    0.57,
+    0.67,
+    0.78
    ]
   },
   {
@@ -171,11 +202,11 @@
    "lines": [
     8
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Koi bhi creator",
    "pop": [],
-   "run": 1,
-   "pub": [
+   "lit": 1,
+   "hang": [
     0.05,
     0.5
    ]
@@ -185,21 +216,27 @@
    "lines": [
     9
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Comment kijiye",
    "pop": [],
-   "win": 1,
-   "jump": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   }
  ],
- "caption": "Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki jersey par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam se daudiye: Comment STORE",
+ "caption": "Raat ko dukaan band hote hi, khilone baatein karte hain… 🌙🧸\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nFollowers aapse sabse zyada kya poochte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nMere store par milega: Comment STORE",
  "voice": {
-  "name": "ishita_hi_social",
-  "score": 7.49,
-  "match": 0.902,
+  "name": "ritu_hi_reels",
+  "score": 8.18,
+  "match": 0.877,
   "judge": {
-   "score": null,
-   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+   "human": 8,
+   "warmth": 7,
+   "clarity": 10,
+   "energy": 8,
+   "wrong": [],
+   "note": "The delivery is exceptionally clear and professional, but it sounds a bit too much like a polished advertisement; it needs more conversational 'thehraav' and casual warmth to feel like a real friend talking.",
+   "score": 8.2
   },
   "tempo": 1.14
  }
