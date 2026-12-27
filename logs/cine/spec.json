@@ -1,49 +1,49 @@
 {
- "id": "P78",
- "name": "P78-Chauraahe-Wale-Kaka",
+ "id": "P79",
+ "name": "P79-Diye-Wali-Amma",
  "hold": 3.0,
  "cast": [
-  "aditya_hi_conversational",
-  "aditya_hi_conversational"
+  "manan_hi_conversational",
+  "manan_hi_conversational"
  ],
- "engine": "chauraha",
- "at": 0.55,
- "mood": "indie",
- "style": "Warm village storyteller, natural and unhurried",
+ "engine": "diya",
+ "at": 0.52,
+ "mood": "night",
+ "style": "Warm, gentle storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "एक काका थे, जो पूरे गाँव को रास्ता बताते थे।",
-   "cap": "Ek kaka the, jo poore gaon ko raasta batate the.",
+   "say": "एक अम्मा थीं, जो पूरे शहर के लिए दीये बनाती थीं।",
+   "cap": "Ek amma thi, jo poore sheher ke liye diye banati thi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "लोग पूछते, अच्छी दुकान कहाँ है? काका इशारा करते, और सब वहीं चले जाते।",
-   "cap": "Log poochte, achhi dukaan kahan hai? Kaka ishaara karte, aur sab wahin chale jaate.",
+   "say": "उनका एक दीया पहुँचता, और एक घर रोशन हो जाता। फिर दूसरा, फिर तीसरा।",
+   "cap": "Unka ek diya pahunchta, aur ek ghar roshan ho jaata. Phir doosra, phir teesra.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दुकान रोज़ बड़ी होती गई। और काका को मिलता था, सिर्फ़ धन्यवाद।",
-   "cap": "Dukaan roz badi hoti gayi. Aur kaka ko milta tha, sirf dhanyavaad.",
+   "say": "धीरे धीरे, पूरा शहर जगमगा उठा। सबने कहा, शुक्रिया अम्मा।",
+   "cap": "Dheere dheere, poora sheher jagmaga utha. Sabne kaha, shukriya amma.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फिर एक दिन, एक बच्ची ने पूछा। काका, सब आपके कहने पर जाते हैं, तो आपकी दुकान कहाँ है?",
-   "cap": "Phir ek din, ek bachchi ne poocha. Kaka, sab aapke kehne par jaate hain, to aapki dukaan kahan hai?",
+   "say": "पर एक घर में, अब भी अँधेरा था। अम्मा के, अपने घर में।",
+   "cap": "Par ek ghar mein, ab bhi andhera tha. Amma ke, apne ghar mein.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, वो काका, आप हैं।",
-   "cap": "Creators, wo kaka, aap hain.",
+   "say": "क्रिएटर्स, वो अम्मा, आप हैं।",
+   "cap": "Creators, wo amma, aap hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील में जो दिखाते हैं, लोग ख़रीद लेते हैं। पर दुकान, किसी और की होती है।",
-   "cap": "Aap reel mein jo dikhate hain, log khareed lete hain. Par dukaan, kisi aur ki hoti hai.",
+   "say": "आपकी रील से, किसी और की दुकान रोशन होती है। लोग वहीं से ख़रीदते हैं, और आपको मिलता है, सिर्फ़ शुक्रिया।",
+   "cap": "Aapki reel se, kisi aur ki dukaan roshan hoti hai. Log wahin se khareedte hain, aur aapko milta hai, sirf shukriya.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इसलिए कूलेक्स, जो एक इंडियन ब्रांड है, आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Isliye Koolex, jo ek Indian brand hai, aapke naam ka online store banata hai.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप बस स्टोर शेयर कीजिए। हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
-   "cap": "Aap bas store share kijiye. Har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -62,8 +62,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार रास्ता, अपनी दुकान का बताइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar raasta, apni dukaan ka bataiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "इस बार, अपने घर का दीया जलाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar, apne ghar ka diya jalaiye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -73,34 +73,23 @@
    "lines": [
     0
    ],
-   "sky": "dawn",
+   "sky": "n",
    "pop": [],
-   "crowd": 2,
-   "coins": 0
+   "lit": [
+    0,
+    0.09
+   ]
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "day",
+   "sky": "n",
    "pop": [],
-   "crowd": 4,
-   "say": [
-    [
-     "Achhi dukaan?",
-     430,
-     1010,
-     0.08,
-     0.48
-    ],
-    [
-     "Us taraf!",
-     420,
-     860,
-     0.5,
-     0.95
-    ]
+   "lit": [
+    0.09,
+    0.45
    ]
   },
   {
@@ -108,31 +97,32 @@
    "lines": [
     2
    ],
-   "sky": "day",
+   "sky": "n",
    "pop": [],
-   "crowd": 5,
-   "fast": 1.6,
-   "lapse": 1,
+   "lit": [
+    0.45,
+    1.12
+   ],
    "say": [
     [
-     "Dhanyavaad!",
-     400,
-     900,
-     0.52,
+     "Shukriya amma!",
+     330,
+     820,
+     0.62,
      1
     ],
     [
-     "Dhanyavaad!",
-     470,
+     "Shukriya!",
      760,
-     0.64,
+     730,
+     0.72,
      1
     ],
     [
-     "Dhanyavaad!",
-     400,
-     620,
-     0.76,
+     "Shukriya!",
+     560,
+     930,
+     0.8,
      1
     ]
    ]
@@ -142,66 +132,72 @@
    "lines": [
     3
    ],
-   "sky": "dusk",
+   "sky": "n",
    "pop": [],
-   "ask": 1,
-   "shop": 550
+   "dark": 1
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "dusk",
+   "sky": "n",
    "pop": [],
-   "twist": 1
+   "out": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "day",
-   "top": "Raasta aapne dikhaya",
+   "sky": "n",
+   "top": "Roshni kisi aur ki",
    "pop": [],
    "you": 1,
-   "kisi": 1,
-   "shop": 540,
-   "crowd": 5
+   "shop": 1,
+   "say": [
+    [
+     "Shukriya!",
+     330,
+     960,
+     0.72,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "gold",
-   "top": "Ab aapki dukaan",
+   "sky": "n",
+   "top": "Ab aapka store",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
      520,
-     800,
-     0.12
+     720,
+     0.08
     ]
    ],
    "you": 1,
    "own": 1,
-   "rise": 0.55
+   "rise": 0.5
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "gold",
+   "sky": "n",
    "top": "Koolhug",
    "pop": [
     [
      "toy:pink",
      540,
      900,
-     1330
+     1370
     ]
    ],
    "you": 1,
@@ -213,83 +209,88 @@
    "lines": [
     8
    ],
-   "sky": "day",
+   "sky": "n",
    "top": "Har sale par kamai",
    "pop": [
     [
      "card:Payment//#17b083",
      215,
      310,
-     620,
+     610,
      0.62
     ],
     [
      "card:Delivery//#ff8a1f",
      540,
      310,
-     620,
+     610,
      0.7
     ],
     [
      "card:Support//#4f6bff",
      865,
      310,
-     620,
+     610,
      0.78
     ]
    ],
    "you": 1,
    "own": 1,
-   "crowd": 5
+   "flow": 1
   },
   {
    "set": "v",
    "lines": [
     9
    ],
-   "sky": "day",
+   "sky": "n",
    "top": "Koi bhi creator",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
      300,
      470,
-     680,
+     670,
      0.05
     ],
     [
      "card:Account/public/#e0245e",
      790,
      470,
-     680,
+     670,
      0.5
     ]
    ],
    "you": 1,
    "own": 1,
-   "crowd": 5
+   "flow": 1
   },
   {
    "set": "cta",
    "lines": [
     10
    ],
-   "sky": "dusk",
+   "sky": "n",
    "top": "Comment kijiye",
    "pop": [],
    "you": 1,
    "own": 1,
-   "crowd": 5
+   "flow": 1
   }
  ],
- "caption": "Ek kaka the, jo poore gaon ko raasta batate the… 🌳\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kiski dukaan ka raasta bata rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apni dukaan: Comment STORE",
+ "caption": "Poora sheher roshan. Bas ek ghar mein andhera… 🪔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki roshni kiske ghar jaa rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna diya jalaiye: Comment STORE",
  "voice": {
-  "name": "aditya_hi_conversational",
-  "score": 7.5,
-  "match": 0.885,
+  "name": "manan_hi_conversational",
+  "score": 7.65,
+  "match": 0.84,
   "judge": {
-   "score": null,
-   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+   "human": 7,
+   "warmth": 8,
+   "clarity": 10,
+   "energy": 6,
+   "wrong": [],
+   "note": "The pronunciation is flawless, but the rhythm is too uniform; it needs more conversational 'ups and downs' to feel like a real friend talking on a reel.",
+   "score": 7.65
   },
   "tempo": 1.14
  }
