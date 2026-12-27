@@ -1,10 +1,10 @@
 {
  "name": "P47-Viral-Recipe",
- "voice": "g:Sulafat",
- "voice_score": 7.7,
- "note": "Great energy and natural flow, but you missed the brand name 'Coolex' and replaced it with 'Coolhaug'—watch the script!",
- "match": 0.818,
+ "voice": "g:Iapetus",
+ "voice_score": 8.35,
+ "note": "The delivery is punchy and clear, but the 'Hinglish' transitions and scripted breaths betray its AI origins.",
+ "match": 0.851,
  "look": null,
- "seconds": 37.6,
+ "seconds": 45.0,
  "delivered": true
 }
