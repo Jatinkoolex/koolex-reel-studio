@@ -1,60 +1,50 @@
 {
- "id": "P23",
- "name": "P23-Quiz-Time",
+ "id": "P24",
+ "name": "P24-Pandrah-Second",
  "theme": "lilac",
- "mood": "play",
- "style": "an energetic stadium quiz host, quick, cheerful, clear",
+ "mood": "bright",
+ "style": "brisk, clear, smiling; a friend explaining quickly without rushing words",
  "hold": 2.8,
  "cast": [
-  "sunny_hi_reels",
+  "g:Achird",
   "g:Iapetus",
-  "g:Achird"
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, तीन सवाल। देखते हैं, कितने सही।",
-   "cap": "Creators, teen sawaal. Dekhte hain, kitne sahi.",
-   "tone": "energetic host"
+   "say": "क्रिएटर्स, पंद्रह सेकंड दीजिए।",
+   "cap": "Creators, pandrah second dijiye.",
+   "tone": "crisp, friendly"
   },
   {
-   "say": "पहला। कूलेक्स स्टोर बनाएगा, तो उस पर नाम किसका होगा?",
-   "cap": "Pehla. Koolex store banayega, to us par naam kiska hoga?",
-   "tone": "asking"
+   "say": "ये स्टोर, आपके नाम का।",
+   "cap": "Ye store, aapke naam ka.",
+   "tone": "clear"
   },
   {
-   "say": "आपका। हर क्रिएटर का, अपना स्टोर।",
-   "cap": "Aapka. Har creator ka, apna store.",
-   "tone": "happy reveal"
+   "say": "इसमें मिलता है, कूलहग।",
+   "cap": "Isme milta hai, Koolhug.",
+   "tone": "fond"
   },
   {
-   "say": "दूसरा। पैकिंग और डिलीवरी, कौन करेगा?",
-   "cap": "Doosra. Packing aur delivery, kaun karega?",
-   "tone": "asking"
+   "say": "आप रील बनाइए, जैसे रोज़ बनाते हैं।",
+   "cap": "Aap reel banaiye, jaise roz banate hain.",
+   "tone": "easy"
   },
   {
-   "say": "कूलेक्स। पेमेंट और सपोर्ट भी।",
-   "cap": "Koolex. Payment aur support bhi.",
-   "tone": "proud"
+   "say": "जो भी ख़रीदेगा, उसमें आपकी कमाई।",
+   "cap": "Jo bhi khareedega, usme aapki kamai.",
+   "tone": "happy"
   },
   {
-   "say": "और आख़िरी। हर सेल पर, कमाई किसकी?",
-   "cap": "Aur aakhri. Har sale par, kamai kiski?",
-   "tone": "suspense"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारा।",
+   "cap": "Payment, delivery, support, hamara.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "आपकी!",
-   "cap": "Aapki!",
-   "tone": "big cheer"
-  },
-  {
-   "say": "नाम आपका, स्टोर आपका। और उसमें मिलता है, कूलहग।",
-   "cap": "Naam aapka, store aapka. Aur usme milta hai, Koolhug.",
-   "tone": "warm"
-  },
-  {
-   "say": "तीनों सही? तो कमेंट में लिखिए, स्टोर।",
-   "cap": "Teeno sahi? To comment mein likhiye, STORE.",
-   "tone": "smiling"
+   "say": "बस। इतना ही। कमेंट में लिखिए, स्टोर।",
+   "cap": "Bas. Itna hi. Comment mein likhiye, STORE.",
+   "tone": "smiling finish"
   }
  ],
  "shots": [
@@ -62,108 +52,21 @@
    "lines": [
     0
    ],
-   "set": "pitch",
+   "set": "studio",
    "cam": "front",
-   "do": [],
-   "id": "q1",
-   "top": "SAWAAL 1",
-   "sign": "NAAM KISKA?",
-   "sign2": "AAPKA!",
-   "long": false
+   "do": [
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "pitch",
-   "cam": "board",
-   "do": [],
-   "id": "q1",
-   "top": "SAWAAL 1",
-   "sign": "NAAM KISKA?",
-   "sign2": "AAPKA!",
-   "long": false
-  },
-  {
-   "lines": [
-    2
-   ],
-   "set": "pitch",
-   "cam": "front",
-   "do": [
-    "score@0.1"
-   ],
-   "id": "q1",
-   "top": "SAWAAL 1",
-   "sign": "NAAM KISKA?",
-   "sign2": "AAPKA!",
-   "long": false
-  },
-  {
-   "lines": [
-    3
-   ],
-   "set": "pitch",
-   "cam": "board",
-   "do": [],
-   "id": "q2",
-   "top": "SAWAAL 2",
-   "sign": "DELIVERY?",
-   "sign2": "KOOLEX",
-   "long": false
-  },
-  {
-   "lines": [
-    4
-   ],
-   "set": "pitch",
-   "cam": "front",
-   "do": [
-    "score@0.1"
-   ],
-   "id": "q2",
-   "top": "SAWAAL 2",
-   "sign": "DELIVERY?",
-   "sign2": "KOOLEX",
-   "long": false
-  },
-  {
-   "lines": [
-    5
-   ],
-   "set": "pitch",
-   "cam": "board",
-   "do": [],
-   "id": "q3",
-   "top": "SAWAAL 3",
-   "sign": "KAMAI KISKI?",
-   "sign2": "AAPKI!",
-   "long": false
-  },
-  {
-   "lines": [
-    6
-   ],
-   "set": "pitch",
-   "cam": "front",
-   "do": [
-    "score@0",
-    "cheer@0.2"
-   ],
-   "id": "q3",
-   "top": "SAWAAL 3",
-   "sign": "KAMAI KISKI?",
-   "sign2": "AAPKI!",
-   "long": false
-  },
-  {
-   "lines": [
-    7
-   ],
    "set": "shop",
    "cam": "front",
    "do": [
-    "open@0.1",
+    "open@0",
     "flip@0.5"
    ],
    "sign": "STORE",
@@ -171,28 +74,72 @@
   },
   {
    "lines": [
-    8
+    2
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "blue"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    6
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.2"
+    "type@1.1"
    ]
   }
  ],
- "caption": "3 sawaal, creators ke liye 🏟️\n\nAapke kitne sahi hue? Score comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #quiztime\n\nTeeno sahi? Comment STORE",
+ "caption": "15 second mein poori baat ⏱️\n\nKoi sawaal? Comment mein poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorindia\n\nApna store chahiye? Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 9.2,
-  "match": 0.903,
+  "score": 9.35,
+  "match": 0.895,
   "judge": {
-   "human": 9,
+   "human": 9.5,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8.5,
    "wrong": [],
-   "note": "Excellent delivery with natural conversational flow and perfect clarity; sounds like a professional creator.",
-   "score": 9.2
+   "note": "Excellent conversational flow with natural pauses; sounds like a genuine creator-to-creator pitch.",
+   "score": 9.35
   },
   "tempo": 1.0
  }
