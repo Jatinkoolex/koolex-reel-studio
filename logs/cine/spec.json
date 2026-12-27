@@ -1,75 +1,128 @@
 {
- "id": "P34",
- "name": "P34-Paanch-Akshar",
- "engine": "type",
- "mood": "funk",
- "style": "confident, rhythmic, a presenter playing with letters; clear pauses, a smile in the voice",
+ "id": "P35",
+ "name": "P35-Group-Chat",
+ "engine": "chat",
+ "mood": "play",
+ "style": "two chatty little friends gossiping in voice notes; cute, quick, natural",
  "hold": 2.8,
  "cast": [
-  "g:Iapetus",
-  "g:Leda",
-  "sunny_hi_reels"
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Sadachbia"
+  }
  ],
+ "emoji": [
+  "1f375",
+  "1fab4",
+  "1f389",
+  "1f97a",
+  "1f60d"
+ ],
+ "chat": {
+  "name": "Creator ki Shelf",
+  "a": {
+   "name": "Chai Cup",
+   "icon": "1f375",
+   "bg": "#ffd28a"
+  },
+  "b": {
+   "name": "Gamla",
+   "icon": "1fab4",
+   "bg": "#b9efcf"
+  }
+ },
  "lines": [
   {
-   "say": "क्रिएटर्स, पाँच अक्षर। सब आपके बारे में।",
-   "cap": "Creators, paanch akshar. Sab aapke baare mein.",
-   "tone": "intriguing"
+   "who": "a",
+   "say": "क्रिएटर्स, आपके पीछे आपके प्रोडक्ट क्या बातें करते हैं?",
+   "cap": "Creators, aapke peeche aapke products kya baatein karte hain?",
+   "tone": "whispering a secret, amused"
   },
   {
-   "say": "एस, से सोच। आपकी।",
-   "cap": "S, se soch. Aapki.",
-   "tone": "rhythmic"
+   "who": "b",
+   "say": "भाई! आज मैं रील में आया!",
+   "cap": "Bhai! Aaj main reel mein aaya!",
+   "tone": "thrilled, bouncy"
   },
   {
-   "say": "टी, से टैलेंट। आपका।",
-   "cap": "T, se talent. Aapka.",
-   "tone": "rhythmic, proud"
+   "who": "a",
+   "say": "मैं भी! सुबह से सब पूछ रहे हैं, कहाँ से लिया?",
+   "cap": "Main bhi! Subah se sab pooch rahe hain, kahan se liya?",
+   "tone": "proud"
   },
   {
-   "say": "ओ, से ऑर्डर। आपकी वजह से।",
-   "cap": "O, se order. Aapki wajah se.",
-   "tone": "rhythmic"
+   "who": "b",
+   "say": "मेरे भाई तो, घर घर पहुँच गए!",
+   "cap": "Mere bhai to, ghar ghar pahunch gaye!",
+   "tone": "bragging, laughing"
   },
   {
-   "say": "आर, से रील। आपकी।",
-   "cap": "R, se reel. Aapki.",
-   "tone": "rhythmic"
+   "who": "a",
+   "say": "और हमारे क्रिएटर को, क्या मिला?",
+   "cap": "Aur hamare creator ko, kya mila?",
+   "tone": "curious, a little worried"
   },
   {
-   "say": "और ई, से अर्निंग। वो किसकी?",
-   "cap": "Aur E, se earning. Wo kiski?",
-   "tone": "slowing down, a pointed question"
+   "who": "b",
+   "say": "...थैंक यू।",
+   "cap": "…Thank you.",
+   "tone": "awkward pause, small voice"
   },
   {
-   "say": "आज तक, किसी और की।",
-   "cap": "Aaj tak, kisi aur ki.",
-   "tone": "quiet, honest"
+   "who": "a",
+   "say": "बस? उसने रात भर एडिटिंग की थी!",
+   "cap": "Bas? Usne raat bhar editing ki thi!",
+   "tone": "shocked, caring"
   },
   {
-   "say": "चलिए, पाँचों अक्षर जोड़ते हैं।",
-   "cap": "Chaliye, paancho akshar jodte hain.",
-   "tone": "hopeful, building"
+   "who": "b",
+   "say": "एक मिनट। ग्रुप का नाम बदल गया!",
+   "cap": "Ek minute. Group ka naam badal gaya!",
+   "tone": "sudden excitement"
   },
   {
-   "say": "स्टोर। आपके नाम का।",
-   "cap": "STORE. Aapke naam ka.",
-   "tone": "big, joyful reveal"
+   "who": "a",
+   "say": "मेरा स्टोर? उसने अपना स्टोर खोल लिया!",
+   "cap": "Mera Store? Usne apna store khol liya!",
+   "tone": "reading, then overjoyed"
   },
   {
-   "say": "कूलेक्स बनाता है, क्रिएटर्स के लिए। पेमेंट, डिलीवरी, सपोर्ट के साथ।",
-   "cap": "Koolex banata hai, creators ke liye. Payment, delivery, support ke saath.",
-   "tone": "clear, friendly"
+   "who": "b",
+   "say": "हाँ! कूलेक्स ने बनाया है। अब हर सेल पर, उसकी कमाई।",
+   "cap": "Haan! Koolex ne banaya hai. Ab har sale par, uski kamai.",
+   "tone": "happy, explaining"
   },
   {
-   "say": "आप कूलहग दिखाइए। हर सेल पर, अर्निंग आपकी।",
-   "cap": "Aap Koolhug dikhaiye. Har sale par, earning aapki.",
-   "tone": "warm"
+   "who": "a",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट भी, कूलेक्स देखेगा।",
+   "cap": "Payment, delivery, support bhi, Koolex dekhega.",
+   "tone": "relieved"
   },
   {
-   "say": "बस यही पाँच अक्षर, कमेंट में लिख दीजिए।",
-   "cap": "Bas yahi paanch akshar, comment mein likh dijiye.",
-   "tone": "smiling invitation"
+   "who": "b",
+   "say": "और ये नया कौन आया? इतना सॉफ़्ट!",
+   "cap": "Aur ye naya kaun aaya? Itna soft!",
+   "tone": "adoring"
+  },
+  {
+   "who": "a",
+   "say": "कूलहग है। अपने स्टोर का स्टार!",
+   "cap": "Koolhug hai. Apne store ka star!",
+   "tone": "proud"
+  },
+  {
+   "who": "a",
+   "say": "आपको भी अपना स्टोर चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Aapko bhi apna store chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm, to the viewer"
   }
  ],
  "shots": [
@@ -83,83 +136,102 @@
    "lines": [
     1
    ],
-   "set": "S"
+   "set": "msg"
   },
   {
    "lines": [
     2
    ],
-   "set": "T"
+   "set": "msg"
   },
   {
    "lines": [
     3
    ],
-   "set": "O"
+   "set": "msg",
+   "react": "1f389"
   },
   {
    "lines": [
     4
    ],
-   "set": "R"
+   "set": "msg"
   },
   {
    "lines": [
     5
    ],
-   "set": "E"
+   "set": "msg"
   },
   {
    "lines": [
     6
    ],
-   "set": "taken"
+   "set": "msg",
+   "react": "1f97a"
   },
   {
    "lines": [
     7
    ],
-   "set": "join"
+   "set": "msg",
+   "sys": "Creator ne group ka naam badla",
+   "rename": "Mera Store",
+   "sysAt": 0
   },
   {
    "lines": [
     8
    ],
-   "set": "store"
+   "set": "msg",
+   "react": "1f389"
   },
   {
    "lines": [
     9
    ],
-   "set": "help"
+   "set": "msg"
   },
   {
    "lines": [
     10
    ],
-   "set": "toy",
-   "color": "blue"
+   "set": "msg"
   },
   {
    "lines": [
     11
    ],
+   "set": "msg",
+   "img": "pink"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "msg",
+   "react": "1f60d"
+  },
+  {
+   "lines": [
+    13
+   ],
    "set": "cta"
   }
  ],
- "caption": "5 akshar. Sab aapke baare mein. 🔠\n\nInme se sabse strong kaunsa hai aapka? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #motiondesign\n\nPaancho likhiye: Comment STORE",
+ "caption": "Aapke products ka group chat leak ho gaya 🤫\n\nAapki shelf par kaun sabse zyada bolta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #groupchat\n\nApna store chahiye? Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 8.2,
-  "match": 0.907,
+  "name": "Achird+Puck",
+  "score": 9.2,
+  "match": 0.914,
   "judge": {
-   "human": 8,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "human": 9,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with natural pacing and clear articulation; the Hinglish flow feels authentic for a social media reel.",
-   "score": 8.2
+   "note": "Excellent delivery with natural pacing and distinct character shifts that make the reel highly engaging.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
