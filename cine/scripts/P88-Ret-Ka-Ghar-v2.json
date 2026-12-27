@@ -1,0 +1,297 @@
+{
+ "id": "P88",
+ "name": "P88-Ret-Ka-Ghar",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "ret",
+ "at": 0.55,
+ "mood": "lehar",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "वो रोज़ रेत का घर बनाती थी। और रोज़ लहर उसे मिटा देती।",
+   "cap": "Wo roz ret ka ghar banati thi. Aur roz lehar use mita deti.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "कभी महल, कभी क़िला। लोग आते, और तारीफ़ करते।",
+   "cap": "Kabhi mahal, kabhi qila. Log aate, aur taareef karte.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "शाम को एक लहर आती। और सब ख़ाली।",
+   "cap": "Shaam ko ek lehar aati. Aur sab khaali.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "एक दिन लहर लौटी, तो रेत पर लिखा था। क्रिएटर्स, ये कहानी आपकी है।",
+   "cap": "Ek din lehar lauti, to ret par likha tha. Creators, ye kahani aapki hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "डील आती है, डील ख़त्म। अगले महीने फिर शुरू से।",
+   "cap": "Deal aati hai, deal khatam. Agle mahine phir shuru se.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "इस बार रेत का नहीं, अपना स्टोर। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar ret ka nahi, apna store. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "girl": "up",
+   "wave": [
+    [
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     1,
+     0.02
+    ],
+    [
+     2,
+     0.26
+    ]
+   ],
+   "girl": "up",
+   "fans": 1,
+   "cx": 500,
+   "cs": 0.92,
+   "say": [
+    [
+     "Wah!",
+     850,
+     960,
+     0.5,
+     0.8
+    ],
+    [
+     "Kya baat hai!",
+     640,
+     790,
+     0.7,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     2,
+     0
+    ]
+   ],
+   "girl": "sad",
+   "dusk": 1,
+   "cx": 560,
+   "cs": 0.92,
+   "wave": [
+    [
+     0.14,
+     0.82
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "r",
+   "pop": [],
+   "wave": [
+    [
+     -0.12,
+     0.5
+    ]
+   ],
+   "write": 0.12
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     0,
+     0.02,
+     "DEAL 1"
+    ],
+    [
+     1,
+     0.62,
+     "DEAL 2"
+    ]
+   ],
+   "girl": "sad",
+   "cx": 520,
+   "cs": 0.9,
+   "wave": [
+    [
+     0.22,
+     0.62
+    ],
+    [
+     0.74,
+     1.12
+    ]
+   ],
+   "big": [
+    "Deal khatam, phir zero",
+    0.36
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "r",
+   "top": "Ab apna store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.04
+    ]
+   ],
+   "rise": 0.36,
+   "own": 1,
+   "girl": "x",
+   "gx": 170,
+   "wave": [
+    [
+     0.62,
+     1.02,
+     700
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "r",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "own": 1,
+   "dim": 1,
+   "surf": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "r",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "own": 1,
+   "flow": 1,
+   "girl": "up",
+   "gx": 170,
+   "boards": [
+    0.57,
+    0.67,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "r",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "fol": 1,
+   "boards": [
+    0.05,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "r",
+   "top": "Comment kijiye",
+   "pop": [],
+   "own": 1,
+   "surf": 1,
+   "joy": 1,
+   "girl": "up",
+   "gx": 170
+  }
+ ],
+ "caption": "Wo roz ghar banati thi. Roz lehar use mita deti… 🌊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli brand deal kitne din chali? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apna store: Comment STORE",
+ "ver": "-v2"
+}

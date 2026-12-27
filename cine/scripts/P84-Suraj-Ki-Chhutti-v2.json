@@ -1,0 +1,286 @@
+{
+ "id": "P84",
+ "name": "P84-Suraj-Ki-Chhutti",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "suraj",
+ "at": 0.52,
+ "mood": "play",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक दिन सूरज ने अचानक छुट्टी ले ली।",
+   "cap": "Ek din suraj ne achanak chhutti le li.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "गाँव में कोई उठा ही नहीं। मुर्गा सोता रहा, और दुकान बंद रही।",
+   "cap": "Gaon mein koi utha hi nahi. Murga sota raha, aur dukaan band rahi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "सेठ जी भागे आए। सूरज जी, आप चमकते हैं, तभी तो मेरी दुकान चलती है!",
+   "cap": "Seth ji bhaage aaye. Suraj ji, aap chamakte hain, tabhi to meri dukaan chalti hai!",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "सूरज ने पूछा, और मेरा हिस्सा? सेठ जी बोले, थैंक यू!",
+   "cap": "Suraj ne poocha, aur mera hissa? Seth ji bole, thank you!",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, वो सूरज आप हैं। चमकते आप हैं, दुकान किसी और की चलती है।",
+   "cap": "Creators, wo suraj aap hain. Chamakte aap hain, dukaan kisi aur ki chalti hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab apne liye chamakiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "r": 0,
+   "dy": 190,
+   "l": 0,
+   "sun": [
+    540,
+    890,
+    150,
+    "sleep"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "top": "Subah ke 11 baje…",
+   "pop": [],
+   "r": 20,
+   "r1": -12,
+   "l": 0,
+   "moon": 1,
+   "doodh": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "r": 0,
+   "l": 0,
+   "l1": 0.12,
+   "sun": [
+    700,
+    620,
+    150,
+    "ask"
+   ],
+   "wake": 1,
+   "seth": 1,
+   "doodh": 1,
+   "say": [
+    [
+     "Suraj ji! Uthiye!",
+     330,
+     850,
+     0.24,
+     0.55
+    ],
+    [
+     "Meri dukaan!",
+     330,
+     850,
+     0.6,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "r": 0,
+   "l": 0.12,
+   "l1": 0.2,
+   "sun": [
+    700,
+    620,
+    190,
+    "ask"
+   ],
+   "flat": 1,
+   "seth": 1,
+   "doodh": 1,
+   "say": [
+    [
+     "Mera hissa?",
+     330,
+     430,
+     0.16,
+     0.6
+    ],
+    [
+     "Thank you!",
+     330,
+     850,
+     0.66,
+     1,
+     "#e0245e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "r": 36,
+   "l": 0.2,
+   "ring": 0.14
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "top": "Ab aapki dukaan",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     300,
+     480,
+     700,
+     0.1
+    ]
+   ],
+   "r": -88,
+   "sun": [
+    850,
+    610,
+    105,
+    "happy"
+   ],
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "r": -88,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "r": -88,
+   "r1": -171,
+   "turn": 0.5,
+   "own": 1,
+   "sun": [
+    540,
+    575,
+    105,
+    "happy"
+   ],
+   "flow": 1,
+   "houses": [
+    0.58,
+    0.68,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "r": -252.5,
+   "sun": [
+    540,
+    600,
+    120,
+    "happy"
+   ],
+   "pub": [
+    0.12,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "top": "Comment kijiye",
+   "pop": [],
+   "r": -450,
+   "own": 1,
+   "crowd": 1
+  }
+ ],
+ "caption": "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne liye chamakiye: Comment STORE",
+ "ver": "-v2"
+}

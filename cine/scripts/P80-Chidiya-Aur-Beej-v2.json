@@ -1,0 +1,283 @@
+{
+ "id": "P80",
+ "name": "P80-Chidiya-Aur-Beej",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "beej",
+ "at": 0.52,
+ "mood": "safari",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक चिड़िया थी, जो रोज़ एक बीज गिराती थी।",
+   "cap": "Ek chidiya thi, jo roz ek beej giraati thi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "पहले एक पेड़ उगा, फिर दूसरा। और एक दिन पूरा जंगल बन गया।",
+   "cap": "Pehle ek ped uga, phir doosra. Aur ek din poora jungle ban gaya.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "सबने उन पेड़ों पर घर बनाए, और कहा थैंक यू।",
+   "cap": "Sabne un pedon par ghar banaye, aur kaha thank you.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "फिर बारिश आई। घर सबके पास था, बस उसके पास नहीं।",
+   "cap": "Phir baarish aayi. Ghar sabke paas tha, bas uske paas nahi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "उसने पानी में झाँका। क्रिएटर्स, उसमें आप दिखे।",
+   "cap": "Usne paani mein jhaanka. Creators, usme aap dikhe.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "आपकी रील से दुकान किसी और की बढ़ती है।",
+   "cap": "Aapki reel se dukaan kisi aur ki badhti hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "इस बार बीज अपनी ज़मीन में। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar beej apni zameen mein. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "b",
+   "pop": [],
+   "g": [
+    -1.2,
+    0.9
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "b",
+   "pop": [],
+   "g": [
+    0.9,
+    15.2
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "b",
+   "pop": [],
+   "nests": 1,
+   "hero": "fly",
+   "say": [
+    [
+     "Thank you!",
+     250,
+     480,
+     0.62,
+     1
+    ],
+    [
+     "Thank you!",
+     800,
+     440,
+     0.72,
+     1
+    ],
+    [
+     "Thank you!",
+     540,
+     350,
+     0.82,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "b",
+   "pop": [],
+   "nests": 2,
+   "rain": 1,
+   "hero": "wet"
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "b",
+   "pop": [],
+   "pud": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "b",
+   "top": "Beej aapka, ghar unka",
+   "pop": [],
+   "you": 1,
+   "shop": 1,
+   "say": [
+    [
+     "Thank you!",
+     330,
+     900,
+     0.74,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "b",
+   "top": "Ab aapka store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     500,
+     700,
+     0.08
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "b",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "b",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "b",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "b",
+   "top": "Comment kijiye",
+   "pop": [],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  }
+ ],
+ "caption": "Ek chidiya thi. Usne poora jungle ugaya… 🐦🌱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke beej kiski zameen mein ug rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApni zameen, apna store: Comment STORE",
+ "ver": "-v2"
+}

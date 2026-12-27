@@ -1,0 +1,256 @@
+{
+ "id": "P85",
+ "name": "P85-Gullak-Mein-Kya-Tha",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "gullak",
+ "at": 0.52,
+ "mood": "maa",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक गुल्लक थी, जो पाँच साल में भर गई।",
+   "cap": "Ek gullak thi, jo paanch saal mein bhar gayi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "हर रात एक लड़की अपनी मेहनत उसमें डाल देती।",
+   "cap": "Har raat ek ladki apni mehnat usme daal deti.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "एक दिन माँ ने कहा, चलो, इसे तोड़कर देखते हैं।",
+   "cap": "Ek din maa ne kaha, chalo, ise todkar dekhte hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "गुल्लक टूटी। और एक भी सिक्का नहीं निकला।",
+   "cap": "Gullak tooti. Aur ek bhi sikka nahi nikla.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "सिर्फ़ पर्चियाँ थीं। सब पर लिखा था, थैंक यू।",
+   "cap": "Sirf parchiyan thi. Sab par likha tha, thank you.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, ये गुल्लक आपकी रील्स की है।",
+   "cap": "Creators, ye gullak aapki reels ki hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको नई गुल्लक देते हैं, आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex ek Indian brand hai. Hum aapko nayi gullak dete hain, aapke naam ka online store.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "इस बार सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar sikke aane dijiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "girl": "x"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "years": 1,
+   "girl": "x"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "girl": "up",
+   "maa": 1,
+   "say": [
+    [
+     "Aaj ise todte hain!",
+     715,
+     770,
+     0.4,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "girl": "sad",
+   "maa": 2,
+   "smash": 0.16,
+   "big": [
+    "Ek bhi sikka nahi!",
+    0.6
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "g",
+   "pop": [],
+   "girl": "sad",
+   "maa": 2,
+   "slips": 1,
+   "zoom": 0.08
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "g",
+   "pop": [],
+   "girl": "sad",
+   "gx": 230,
+   "pile": 1,
+   "other": 1,
+   "big": [
+    "Creators ki gullak",
+    0.03
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "g",
+   "top": "Aapka online store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     470,
+     690,
+     0.05
+    ]
+   ],
+   "girl": "x",
+   "gx": 165,
+   "neu": 1,
+   "fresh": 0.42
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "g",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "neu": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "g",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "girl": "up",
+   "gx": 165,
+   "neu": 1,
+   "fill": [
+    0.06,
+    0.8
+   ],
+   "turn": 0.5,
+   "c1": 1080,
+   "pots": [
+    0.57,
+    0.67,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "g",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "cx": 2160,
+   "pub": [
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "g",
+   "top": "Comment kijiye",
+   "pop": [],
+   "girl": "up",
+   "gx": 165,
+   "maa": 2,
+   "neu": 1,
+   "fill": [
+    0.8,
+    1
+   ]
+  }
+ ],
+ "caption": "5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki gullak mein kya nikalta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nNayi gullak: Comment STORE",
+ "ver": "-v2"
+}

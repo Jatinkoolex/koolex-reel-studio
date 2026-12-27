@@ -1,0 +1,279 @@
+{
+ "id": "P81",
+ "name": "P81-Naav-Wale-Bhaiya",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "naav",
+ "at": 0.52,
+ "mood": "river",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक नाव वाला था, जो सबको पार पहुँचाता था।",
+   "cap": "Ek naav wala tha, jo sabko paar pahunchata tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "सुबह से शाम तक, एक के बाद एक चक्कर।",
+   "cap": "Subah se shaam tak, ek ke baad ek chakkar.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "लोग उस पार ख़रीदारी करते, और उसे कहते थैंक यू।",
+   "cap": "Log us paar khareedari karte, aur use kehte thank you.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "रात को वो अकेला लौटा। नाव भी ख़ाली, जेब भी।",
+   "cap": "Raat ko wo akela lauta. Naav bhi khaali, jeb bhi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "फिर कोहरा छँटा। क्रिएटर्स, वो नाव आपकी रील थी। और नाव वाले आप।",
+   "cap": "Phir kohra chhanta. Creators, wo naav aapki reel thi. Aur naav wale aap.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "लोग आपकी रील से किसी और की दुकान पहुँचते हैं।",
+   "cap": "Log aapki reel se kisi aur ki dukaan pahunchte hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब सबको अपने किनारे उतारिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab sabko apne kinaare utaariye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "dawn",
+   "pop": [],
+   "path": "go",
+   "pax": 3
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "day",
+   "pop": [],
+   "laps": 3
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "land": 1,
+   "shop": 460,
+   "glow": 1,
+   "say": [
+    [
+     "Thank you!",
+     800,
+     560,
+     0.62,
+     1
+    ],
+    [
+     "Thank you!",
+     620,
+     690,
+     0.74,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "to": "night",
+   "path": "back",
+   "shop": 460,
+   "glow": 1,
+   "sad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "night",
+   "pop": [],
+   "fog": 0.3
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "day",
+   "top": "Kinaara kisi aur ka",
+   "pop": [],
+   "phone": 1,
+   "kisi": 1,
+   "shop": 460,
+   "ferry": 1,
+   "say": [
+    [
+     "Thank you!",
+     330,
+     850,
+     0.72,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "morn",
+   "top": "Ab aapka kinaara",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     300,
+     480,
+     700,
+     0.08
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "morn",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     880,
+     1375
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "morn",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "morn",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "morn",
+   "top": "Comment kijiye",
+   "pop": [],
+   "phone": 1,
+   "own": 1,
+   "flow": 1,
+   "ferry": 1
+  }
+ ],
+ "caption": "Ek naav wala tha. Sabko paar pahunchaya, khud khaali lauta… 🛶\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki naav logon ko kiske kinaare utaarti hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna kinaara, apna store: Comment STORE",
+ "ver": "-v2"
+}

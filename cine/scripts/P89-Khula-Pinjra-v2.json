@@ -1,0 +1,189 @@
+{
+ "id": "P89",
+ "name": "P89-Khula-Pinjra",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "pinjra",
+ "at": 0.5,
+ "mood": "pinjra",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "पिंजरे का दरवाज़ा खुला था। फिर भी चिड़िया उड़ी नहीं।",
+   "cap": "Pinjre ka darwaza khula tha. Phir bhi chidiya udi nahi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "रोज़ पंख खोलती, और फिर रुक जाती।",
+   "cap": "Roz pankh kholti, aur phir ruk jaati.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "पास जाकर देखा, तो सलाखें लोहे की नहीं थीं। शब्दों की थीं।",
+   "cap": "Paas jaakar dekha, to salaakhein lohe ki nahi thi. Shabdon ki thi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "मेरे फ़ॉलोअर्स कम हैं। मुझे बिज़नेस नहीं आता। सामान कौन भेजेगा?",
+   "cap": "Mere followers kam hain. Mujhe business nahi aata. Saamaan kaun bhejega?",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, क्या आप भी यहीं रुके हैं?",
+   "cap": "Creators, kya aap bhi yahin ruke hain?",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं। हर सेल पर कमाई आपकी।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain. Har sale par kamai aapki.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो। बिज़नेस हम देखेंगे, आप बस शेयर कीजिए। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Followers kitne bhi hon, account public ho. Business hum dekhenge, aap bas share kijiye. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "स्टोर में मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "इस बार उड़िए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar udiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "p",
+   "pop": [],
+   "cage": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "p",
+   "pop": [],
+   "cage": 1,
+   "try": [
+    0.3
+   ],
+   "sad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "p",
+   "pop": [],
+   "cage": 1,
+   "words": 0.56,
+   "sad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "p",
+   "pop": [],
+   "bars": 1,
+   "read": [
+    0,
+    0.36,
+    0.68
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "p",
+   "pop": [],
+   "bars": 1,
+   "big": [
+    "Kya AAP bhi?",
+    0.2
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "p",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.04
+    ]
+   ],
+   "store": 1,
+   "rise": 0.34,
+   "tape": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "p",
+   "top": "Har doubt ka jawaab",
+   "pop": [],
+   "store": 1,
+   "tape": 1,
+   "tear": [
+    0.05,
+    0.38,
+    0.72
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "p",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "store": 1,
+   "dim": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": "p",
+   "top": "Is baar udiye",
+   "pop": [],
+   "store": 1,
+   "free": 1
+  }
+ ],
+ "caption": "Pinjre ka darwaza khula tha. Phir bhi chidiya udi nahi. Kyun? 🕊️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko kaunsi baat rok rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar udiye: Comment STORE",
+ "ver": "-v2"
+}

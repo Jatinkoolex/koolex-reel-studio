@@ -24,13 +24,13 @@ def prep(path=None):
         if bank: path = bank[0]
         else:
             import writer; path = writer.write(st)
-    spec = json.load(open(path)); text = ' '.join(l['say'] for l in spec['lines']); base = spec.get('style', '')
+    spec = json.load(open(path)); text = ' '.join(l['say'] for l in spec['lines']); assert len(text.split()) <= 122 or not spec.get('ver'), 'script too long: the voice would rush'; base = spec.get('style', '')
     cast = spec.get('cast') or [CAST[(len(st['done']) + i) % len(CAST)] for i in range(3)]; takes = []
     def take(a):
         i, n = a
         try:
             w = v.gemini([(l['say'], l.get('tone') or base) for l in spec['lines']], n, [l['who'] for l in spec['lines']]) if isinstance(n, dict) else v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
-            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); n = n if isinstance(n, str) else '+'.join(n.values()); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 8.5 if n in ('g:Achird', 'g:Iapetus', 'sunny_hi_reels') or '+' in n else j.get('score') or 7.5) -    .06 * max(0, dur(f) - 52), f, n, j
+            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); n = n if isinstance(n, str) else '+'.join(n.values()); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 8.5 if n in ('g:Achird', 'g:Iapetus', 'sunny_hi_reels') or '+' in n else j.get('score') or 0) -    .06 * max(0, dur(f) - 52), f, n, j
         except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
     for r in range(3):                                            # up to three rounds of takes
         with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, [(i + 10 * r, n) for i, n in enumerate(cast)]) if t], key=lambda t: -t[0])
@@ -41,7 +41,7 @@ def prep(path=None):
         takes.sort(key=lambda t: -t[0])
         if takes and takes[0][0] >= 8.5: break                    # good is not enough while a better take is possible
     if not takes: raise SystemExit('no voice take is good enough, stopping')
-    sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.14, max(1.0, tab[-1]['end'] / 44))       # whole take gently tightened, never cut
+    sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.03, max(1.0, tab[-1]['end'] / 50))       # whole take gently tightened, never cut
     run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
     for r in tab: r['start'] = round(r['start'] / k, 3); r['end'] = round(r['end'] / k, 3)
     spec['voice'] = dict(name=n, score=round(sc, 2), match=ratio, judge=j, tempo=round(k, 3)); json.dump(spec, open(W + '/spec.json', 'w'), ensure_ascii=False, indent=1); json.dump(tab, open(W + '/tab.json', 'w'), ensure_ascii=False)

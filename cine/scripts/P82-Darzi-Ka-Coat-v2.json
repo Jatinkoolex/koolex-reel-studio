@@ -1,0 +1,229 @@
+{
+ "id": "P82",
+ "name": "P82-Darzi-Ka-Coat",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "darzi",
+ "at": 0.52,
+ "mood": "swing",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।",
+   "cap": "Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "सेठ जी आए। वो बोला, आपका नहीं है। हीरो आया, उसे भी मना।",
+   "cap": "Seth ji aaye. Wo bola, aapka nahi hai. Hero aaya, use bhi mana.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "सब पूछते, आख़िर ये कोट है किसका?",
+   "cap": "Sab poochte, aakhir ye coat hai kiska?",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "फिर एक दिन आप आए। उसने कोट खोला, और अंदर आपका नाम लिखा था।",
+   "cap": "Phir ek din aap aaye. Usne coat khola, aur andar aapka naam likha tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, अब तक आपने दूसरों का कोट पहना। रील आपकी, कमाई उनकी।",
+   "cap": "Creators, ab tak aapne doosron ka coat pehna. Reel aapki, kamai unki.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आपका कोट तैयार है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Aapka coat taiyaar hai. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "d",
+   "pop": []
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "d",
+   "pop": [],
+   "visit": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "d",
+   "pop": [],
+   "crowd": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "d",
+   "pop": [],
+   "enter": 1,
+   "open": 0.4
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "d",
+   "top": "Coat kisi aur ka",
+   "pop": [],
+   "dressed": 1,
+   "sad": 1,
+   "shop": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "d",
+   "top": "Ab aapke naam ka",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     270,
+     480,
+     680,
+     0.08
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "d",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "d",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "d",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "d",
+   "top": "Comment kijiye",
+   "pop": [],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  }
+ ],
+ "caption": "Ek coat, jo darzi kisi ko nahi bechta tha… 🧵\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke coat ke andar kya naam likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam ka store: Comment STORE",
+ "ver": "-v2"
+}
