@@ -1,0 +1,344 @@
+{
+ "concept": "Girl Math: The CEO Edition. Turning the logic of 'spending is saving' into 'content is earning'. If you're already on your phone and already love cute things, not having a store is actually losing money. This variant focuses on the 'Mogul Era' aesthetic for young creators.",
+ "lines": [
+  {
+   "say": "अगर शॉपिंग पर ५ हजार खर्च करना फ्री है, तो अपनी दुकान खोलना क्या हुआ?",
+   "cap": "Agar shopping par 5 hazar kharch karna free hai, toh apni dukaan kholna kya hua?"
+  },
+  {
+   "say": "इसे कहते हैं गर्ल मैथ, लेकिन बिज़नेस वाला वर्ज़न।",
+   "cap": "Isse kehte hain Girl Math, lekin business wala version."
+  },
+  {
+   "say": "सोचो, आप रोज़ फ़ोन पर रील्स देख रहे हो। वो नुकसान है।",
+   "cap": "Socho, aap roz phone par reels dekh rahe ho. Wo nuksaan hai."
+  },
+  {
+   "say": "लेकिन अगर आप वही रील अपने खुद के स्टोर के लिए बनाओ, तो वो प्रॉफिट है।",
+   "cap": "Lekin agar aap wahi reel apne khud ke store ke liye banao, toh wo profit hai."
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के साथ आपको मिलता है आपका अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Koolex Creators ke saath aapko milta hai aapka apna online store, aapke naam se."
+  },
+  {
+   "say": "स्टोर में है कूलहग। वो सॉफ्ट हग बडी जो पीरियड क्रैम्प्स और स्ट्रेस का बेस्ट फ्रेंड है।",
+   "cap": "Store mein hai Koolhug. Wo soft hug buddy jo period cramps aur stress ka best friend hai."
+  },
+  {
+   "say": "आप खुद डिसाइड करो कि फॉलोअर्स को कितना डिस्काउंट देना है और आपकी अर्निंग कितनी होगी।",
+   "cap": "Aap khud decide karo ki followers ko kitna discount dena hai aur aapki earning kitni hogi."
+  },
+  {
+   "say": "हर सेल पर आपकी अर्निंग। और सबसे अच्छी बात?",
+   "cap": "Har sale par aapki earning. Aur sabse achhi baat?"
+  },
+  {
+   "say": "पेमेंट, शिपिंग और कस्टमर सपोर्ट... सब कूलेक्स संभालेगा।",
+   "cap": "Payment, shipping aur customer support... sab Koolex sambhaalega."
+  },
+  {
+   "say": "आपको बस कंटेंट बनाना है और अपनी मोगुल वाइब्स एन्जॉय करनी हैं।",
+   "cap": "Aapko bas content banana hai aur apni mogul vibes enjoy karni hain."
+  },
+  {
+   "say": "ये बैच लिमिटेड है, तो हमारी टीम सिर्फ बेस्ट प्रोफाइल्स ही चुन रही है।",
+   "cap": "Ye batch limited hai, toh humari team sirf best profiles hi chun rahi hai."
+  },
+  {
+   "say": "अपना स्टोर शुरू करना है? कमेंट में लिखो STORE.",
+   "cap": "Apna store shuru karna hai? Comment mein STORE."
+  },
+  {
+   "say": "बस इंस्टाग्राम पब्लिक रखना, टीम खुद आपको DM करेगी।",
+   "cap": "Bas Instagram public rakhna, team khud aapko DM karegi."
+  }
+ ],
+ "scenes": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "bg": "pink",
+   "items": [
+    {
+     "k": "tag",
+     "text": "💅 GIRL MATH 101",
+     "size": 60,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -3,
+     "at": -1,
+     "y": 315
+    },
+    {
+     "k": "title",
+     "text": "SPENDING IS FREE?\\nOWNING IS PROFIT! ✨",
+     "size": 90,
+     "at": -1,
+     "y": 466
+    },
+    {
+     "k": "emoji",
+     "e": "🛍️",
+     "size": 280,
+     "at": -1,
+     "y": 884,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "bg": "dark",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "poll",
+     "q": "Reels dekhna is:",
+     "opts": [
+      "Time Pass ❌",
+      "Profit 📈"
+     ],
+     "pcts": [
+      82,
+      18
+     ],
+     "at": -1,
+     "vote_at": "p2+0.5",
+     "y": 403
+    },
+    {
+     "k": "stk",
+     "text": "CEO logic only 🧠",
+     "size": 54,
+     "bg": "#ff5c93",
+     "rot": 4,
+     "at": "p2+1.2",
+     "x": 255,
+     "y": 973
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "bg": "purple",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "tag",
+     "text": "KOOLEX CREATORS ✨",
+     "size": 58,
+     "bg": "#111",
+     "fg": "#fff",
+     "rot": -2,
+     "at": -1,
+     "y": 289
+    },
+    {
+     "k": "board",
+     "h": 620,
+     "handle": "koolex.in/priya",
+     "html": "<div style='margin:26px auto 0;width:580px;text-align:center;font-weight:900;font-size:60px;background:#ff5c93;color:#fff;border:6px solid #111;border-radius:22px;padding:10px'>Priya's Store 🛍️</div>",
+     "at": 0.2,
+     "y": 437
+    },
+    {
+     "k": "prod",
+     "c": "pink",
+     "w": 341,
+     "at": "p2",
+     "x": 540,
+     "y": 652
+    },
+    {
+     "k": "stk",
+     "text": "Period Friend 🧸",
+     "size": 48,
+     "bg": "#fff",
+     "rot": -4,
+     "at": "p2+1.0",
+     "x": 299,
+     "y": 1097
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "bg": "yellow",
+   "enter": "up",
+   "items": [
+    {
+     "k": "title",
+     "text": "YOU ARE THE BOSS 👑",
+     "size": 94,
+     "at": -1,
+     "y": 386
+    },
+    {
+     "k": "slider",
+     "left": "🎁 Discount",
+     "right": "💰 Your Earning",
+     "note": "Aap decide karo ✅",
+     "at": 0.5,
+     "move_at": 2.0,
+     "y": 623
+    },
+    {
+     "k": "notif",
+     "e": "💰",
+     "text": "Earning added to wallet",
+     "sub": "just now",
+     "at": "p2+1.5",
+     "y": 963
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "bg": "mint",
+   "enter": "zoom",
+   "items": [
+    {
+     "k": "compare",
+     "left": {
+      "title": "Koolex 🧸",
+      "rows": [
+       "📦 Shipping",
+       "💳 Payments",
+       "🎧 Support"
+      ]
+     },
+     "right": {
+      "title": "Aap 💅",
+      "rows": [
+       "📸 Content",
+       "✨ Mogul Vibes",
+       "💸 Earning"
+      ]
+     },
+     "at": -1,
+     "right_at": "p2",
+     "y": 432
+    },
+    {
+     "k": "emoji",
+     "e": "💅",
+     "size": 240,
+     "at": "p2+2.0",
+     "y": 808,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "bg": "blue",
+   "enter": "slide",
+   "items": [
+    {
+     "k": "tag",
+     "text": "LIMITED BATCH 🎟️",
+     "size": 66,
+     "bg": "#fff",
+     "fg": "#111",
+     "rot": -2,
+     "at": -1,
+     "y": 280
+    },
+    {
+     "k": "title",
+     "text": "SELECTING BEST\\nCREATORS ONLY",
+     "size": 100,
+     "color": "#fff",
+     "at": 0.3,
+     "y": 439
+    },
+    {
+     "k": "emoji",
+     "e": "✨",
+     "size": 300,
+     "at": 0.2,
+     "y": 899,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "bg": "pink",
+   "enter": "pop",
+   "items": [
+    {
+     "k": "title",
+     "text": "START YOUR\\nMOGUL ERA 👇",
+     "size": 84,
+     "at": -1,
+     "y": 275
+    },
+    {
+     "k": "comment",
+     "word": "STORE",
+     "at": 0.3,
+     "y": 579
+    },
+    {
+     "k": "steps",
+     "gap": 110,
+     "list": [
+      "Comment *STORE*",
+      "Team will *DM*",
+      "Public Profile ✓"
+     ],
+     "ats": [
+      1.0,
+      "p2+0.8",
+      "p2+2.2"
+     ],
+     "y": 784
+    },
+    {
+     "k": "confetti",
+     "at": "p2+0.5",
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "caption": "Girl Math says not having your own store is basically losing money. 💅\nEnter your Mogul Era with Koolex Creators. Apne naam ka online store, you choose your earnings, and we handle the hard work.\n#koolex #koolhug #girlmath #mogulera #sidehustle\nReady to turn your scrolls into goals? Comment STORE",
+ "id": "C50",
+ "name": "C50-GirlMathThe",
+ "engine": "pop",
+ "seed": 5050,
+ "end_hold": 2.6,
+ "family": "F006",
+ "variant": 1,
+ "music": [
+  "synth",
+  100
+ ],
+ "voice": {
+  "speaker": "kabir",
+  "pace": 1.2,
+  "pitch": 0,
+  "models": "bulbul:v3"
+ }
+}

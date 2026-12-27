@@ -1,5 +1,5 @@
 {
- "next": 50,
+ "next": 51,
  "concepts": [
   "Doctor's Prescription & Creator Health Checkup: diagnosing the pain of waiting for brand deals and prescribing your own store.",
   "Tech Unboxing Parody: Unboxing your brand new Creator Store feature by feature.",
@@ -20,7 +20,8 @@
   "The 'Admin Reveal' Power Move. Instead of a face reveal, a meme page admin reveals their own online store, shifting from being a content creator to a brand CEO with Koolex.",
   "Admin Reveal Parody: Instead of doing a standard face reveal for an anonymous meme page, the admin announces a 'Store Reveal'—turning page traffic into their own e-commerce store with Koolex Creators.",
   "Admin Reveal Power Move (Variant 3): Anonymous admins cut the over-explaining and deliver a fast 30-second flex showing their page name live on their own custom Koolex store.",
-  "Founder Jatin invites Home Aesthetic, Late-night Student, and Self-care creators to launch their own named stores with Koolhug."
+  "Founder Jatin invites Home Aesthetic, Late-night Student, and Self-care creators to launch their own named stores with Koolhug.",
+  "Girl Math: The CEO Edition. Turning the logic of 'spending is saving' into 'content is earning'. If you're already on your phone and already love cute things, not having a store is actually losing money. This variant focuses on the 'Mogul Era' aesthetic for young creators."
  ],
  "done": [],
  "pending": [
@@ -176,6 +177,22 @@
      "hook": "Admin face reveal ka wait kar rahe the?",
      "cta": "Admin se CEO banna hai? Abhi comment karo STORE!",
      "story": "Admin Reveal Power Move (Variant 3): Anonymous admins cut the over-explaining and deliver a fast 30-second flex showing their page name live on their own custom Koolex store."
+    }
+   ]
+  },
+  {
+   "id": "F006",
+   "title": "Girl Math: The CEO Edition",
+   "audience": "College students / Young professionals",
+   "idea": "Fast-paced, high-energy 'Girl Math' logic explaining why having a Koolhug store is basically free profit because 'if I’m already cuddling it 24/7, I’m technically marketing it, and since the store is in my name, I’m basically a mogul'.",
+   "why_viral": "Girl Math is a massive trend; the logic is relatable and funny, making it highly shareable in group chats.",
+   "want": 4,
+   "variants": [
+    {
+     "reel": "C50-GirlMathThe",
+     "hook": "Agar shopping par 5 hazar kharch karna free hai, toh apni dukaan kholna kya hua?",
+     "cta": "Bas Instagram public rakhna, team khud aapko DM karegi.",
+     "story": "Girl Math: The CEO Edition. Turning the logic of 'spending is saving' into 'content is earning'. If you're already on your phone and already love cute things, not having a store is actually losing mon"
     }
    ]
   }
