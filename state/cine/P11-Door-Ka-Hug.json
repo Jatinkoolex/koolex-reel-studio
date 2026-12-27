@@ -1,0 +1,15 @@
+{
+ "name": "P11-Door-Ka-Hug",
+ "voice": "g:Achird",
+ "voice_score": 9.05,
+ "note": "Excellent clarity and professional warmth; it sounds like a high-quality studio recording, though a bit more conversational 'grit' would make it feel less like an ad and more like a friend.",
+ "match": 0.912,
+ "look": {
+  "score": 6,
+  "defects": [
+   "text unreadable"
+  ]
+ },
+ "seconds": 38.5,
+ "delivered": false
+}
