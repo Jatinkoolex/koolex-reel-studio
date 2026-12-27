@@ -1,0 +1,241 @@
+{
+ "id": "P52",
+ "name": "P52-Creators-Ki-Khabar",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Kore",
+   "b": "Achird"
+  },
+  {
+   "a": "Gacrux",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Iapetus"
+  }
+ ],
+ "look": "news",
+ "theme": "lilac",
+ "mood": "news",
+ "style": "a clear, natural news conversation; friendly, never shouting",
+ "lines": [
+  {
+   "say": "बड़ी ख़बर, इंस्टाग्राम क्रिएटर्स के लिए।",
+   "cap": "Badi khabar, Instagram creators ke liye.",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "अब क्रिएटर्स को मिल रहा है, अपने नाम का ऑनलाइन स्टोर।",
+   "cap": "Ab creators ko mil raha hai, apne naam ka online store.",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "ये स्टोर, कौन बना रहा है?",
+   "cap": "Ye store, kaun bana raha hai?",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "कूलेक्स। ये एक इंडियन ब्रांड है, और इनका प्रोडक्ट है, कूलहग।",
+   "cap": "Koolex. Ye ek Indian brand hai, aur inka product hai, Koolhug.",
+   "tone": "friendly field reporter, natural, clear",
+   "who": "b"
+  },
+  {
+   "say": "एक सॉफ़्ट टॉय, जिसके साथ गरम पानी की बोतल आती है।",
+   "cap": "Ek soft toy, jiske saath garam paani ki bottle aati hai.",
+   "tone": "friendly field reporter, natural, clear",
+   "who": "b"
+  },
+  {
+   "say": "और इससे, क्रिएटर को क्या मिलेगा?",
+   "cap": "Aur isse, creator ko kya milega?",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "क्रिएटर अपनी रील में, स्टोर शेयर करता है। और हर सेल पर, वो कमाता है।",
+   "cap": "Creator apni reel mein, store share karta hai. Aur har sale par, wo kamata hai.",
+   "tone": "friendly field reporter, natural, clear",
+   "who": "b"
+  },
+  {
+   "say": "और सामान कौन भेजेगा?",
+   "cap": "Aur saamaan kaun bhejega?",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Payment, delivery aur support, sab Koolex karta hai.",
+   "tone": "friendly field reporter, natural, clear",
+   "who": "b"
+  },
+  {
+   "say": "क्या इसके लिए, बहुत सारे फ़ॉलोअर्स चाहिए?",
+   "cap": "Kya iske liye, bahut saare followers chahiye?",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  },
+  {
+   "say": "नहीं। फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक होना चाहिए।",
+   "cap": "Nahi. Followers kitne bhi hon. Bas account public hona chahiye.",
+   "tone": "friendly field reporter, natural, clear",
+   "who": "b"
+  },
+  {
+   "say": "तो क्रिएटर्स, कमेंट में स्टोर लिखिए। पूरी जानकारी, आपको डी एम में मिल जाएगी।",
+   "cap": "To creators, comment mein STORE likhiye. Poori jaankari, aapko DM mein mil jaayegi.",
+   "tone": "confident, friendly news anchor speaking naturally, not shouting",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "news",
+   "lines": [
+    0
+   ],
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "sign": "BADI KHABAR",
+   "sign2": "APNA STORE"
+  },
+  {
+   "set": "news",
+   "lines": [
+    1
+   ],
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "flip@1.2"
+   ],
+   "head": "CREATORS KO APNA STORE"
+  },
+  {
+   "set": "news",
+   "lines": [
+    2
+   ],
+   "cam": "left",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SAWAAL",
+   "head": "KAUN BANA RAHA HAI?"
+  },
+  {
+   "set": "report",
+   "lines": [
+    3
+   ],
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "house": "KOOLEX",
+   "tag": "JAWAB",
+   "head": "KOOLEX, INDIAN BRAND"
+  },
+  {
+   "set": "hero",
+   "lines": [
+    4
+   ],
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "set": "news",
+   "lines": [
+    5
+   ],
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SAWAAL",
+   "head": "CREATOR KO KYA MILEGA?"
+  },
+  {
+   "set": "phone",
+   "lines": [
+    6
+   ],
+   "cam": "front",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "tag": "JAWAB",
+   "head": "HAR SALE PAR KAMAI"
+  },
+  {
+   "set": "news",
+   "lines": [
+    7
+   ],
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SAWAAL",
+   "head": "DELIVERY KAUN KAREGA?"
+  },
+  {
+   "set": "trio",
+   "lines": [
+    8
+   ],
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "set": "news",
+   "lines": [
+    9
+   ],
+   "cam": "left",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SAWAAL",
+   "head": "KITNE FOLLOWERS?"
+  },
+  {
+   "set": "report",
+   "lines": [
+    10
+   ],
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "JAWAB",
+   "head": "KITNE BHI CHALENGE"
+  },
+  {
+   "set": "store",
+   "lines": [
+    11
+   ],
+   "cam": "front",
+   "do": [
+    "type@1.0"
+   ]
+  }
+ ],
+ "caption": "Aaj ki badi khabar, Instagram creators ke liye 📺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #breakingnews\n\nApna store chahiye? Comment STORE"
+}

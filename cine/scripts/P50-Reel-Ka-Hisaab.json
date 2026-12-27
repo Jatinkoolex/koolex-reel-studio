@@ -1,0 +1,268 @@
+{
+ "id": "P50",
+ "name": "P50-Reel-Ka-Hisaab",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "engine": "bill",
+ "mood": "play",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ये है आपकी पिछली रील का पूरा हिसाब।",
+   "cap": "Creators, ye hai aapki pichhli reel ka poora hisaab.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपने आइडिया सोचा, शूट किया, और रात भर एडिट किया।",
+   "cap": "Aapne idea socha, shoot kiya, aur raat bhar edit kiya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील देखकर, लोगों ने वो प्रोडक्ट ख़रीद लिया।",
+   "cap": "Aapki reel dekhkar, logon ne wo product khareed liya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लेकिन उस सेल का सारा पैसा, ब्रांड के पास गया। आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Lekin us sale ka saara paisa, brand ke paas gaya. Aapko mila, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "चलिए, इस बिल को बदलते हैं।",
+   "cap": "Chaliye, is bill ko badalte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। और ये है हमारा प्रोडक्ट, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex, ek Indian brand hai. Aur ye hai hamara product, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हम क्रिएटर्स के लिए, उनके नाम का ऑनलाइन स्टोर बनाते हैं। जहाँ उनके फ़ॉलोअर्स, कूलहग ख़रीद सकते हैं।",
+   "cap": "Hum creators ke liye, unke naam ka online store banate hain. Jahan unke followers, Koolhug khareed sakte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप अपनी रील में स्टोर शेयर कीजिए। जब भी कोई ख़रीदेगा, उस सेल से आप कमाएँगे।",
+   "cap": "Aap apni reel mein store share kijiye. Jab bhi koi khareedega, us sale se aap kamayenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, सब कूलेक्स करेगा।",
+   "cap": "Payment, delivery aur customer support, sab Koolex karega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, चलेगा। बस आपका इंस्टाग्राम अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, chalega. Bas aapka Instagram account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपना स्टोर चाहिए? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम कर देंगे।",
+   "cap": "Apna store chahiye? To comment mein STORE likhiye. Poori jaankari, hum aapko DM kar denge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "row",
+   "lines": [
+    0
+   ],
+   "rows": [
+    {
+     "l": "REEL KA HISAAB",
+     "big": 1,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    1
+   ],
+   "rows": [
+    {
+     "l": "Idea",
+     "r": "aapka",
+     "at": 0.1
+    },
+    {
+     "l": "Shoot",
+     "r": "aapka",
+     "at": 0.38
+    },
+    {
+     "l": "Editing",
+     "r": "aapki",
+     "at": 0.68
+    }
+   ],
+   "top": "MEHNAT AAPKI"
+  },
+  {
+   "set": "row",
+   "lines": [
+    2
+   ],
+   "rows": [
+    {
+     "l": "Logon ne",
+     "r": "khareeda",
+     "at": 0.4
+    }
+   ],
+   "top": "LOGON NE KHAREEDA"
+  },
+  {
+   "set": "row",
+   "lines": [
+    3
+   ],
+   "rows": [
+    {
+     "l": "Sale ka paisa",
+     "r": "brand ko",
+     "at": 0.2
+    },
+    {
+     "rule": 1,
+     "at": 0.5
+    },
+    {
+     "l": "AAPKO: THANK YOU",
+     "big": 1,
+     "mark": "BAS ITNA?",
+     "at": 0.68
+    }
+   ]
+  },
+  {
+   "set": "tear",
+   "lines": [
+    4
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    5
+   ],
+   "rows": [
+    {
+     "l": "Brand",
+     "r": "Koolex",
+     "at": 0.02
+    },
+    {
+     "img": "pink",
+     "at": 0.4
+    },
+    {
+     "l": "Product",
+     "r": "Koolhug",
+     "at": 0.62
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    6
+   ],
+   "rows": [
+    {
+     "rule": 1,
+     "at": 0
+    },
+    {
+     "l": "Online store",
+     "r": "aapke naam ka",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    7
+   ],
+   "rows": [
+    {
+     "l": "Reel par share",
+     "r": "aap",
+     "at": 0.1
+    },
+    {
+     "l": "HAR SALE PAR",
+     "at": 0.5,
+     "h": 90
+    },
+    {
+     "l": "KAMAI AAPKI",
+     "big": 1,
+     "at": 0.75
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    8
+   ],
+   "rows": [
+    {
+     "l": "Payment",
+     "r": "Koolex",
+     "at": 0.02
+    },
+    {
+     "l": "Delivery",
+     "r": "Koolex",
+     "at": 0.22
+    },
+    {
+     "l": "Support",
+     "r": "Koolex",
+     "at": 0.42
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    9
+   ],
+   "rows": [
+    {
+     "l": "Followers",
+     "r": "kitne bhi",
+     "at": 0.05
+    },
+    {
+     "l": "Account",
+     "r": "public",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    10
+   ],
+   "rows": [
+    {
+     "code": "COMMENT: STORE",
+     "at": 0.35
+    }
+   ]
+  }
+ ],
+ "caption": "Aapki reel se sale hui. Aapko kya mila? 🧾\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorearning\n\nApna store chahiye? Comment STORE"
+}

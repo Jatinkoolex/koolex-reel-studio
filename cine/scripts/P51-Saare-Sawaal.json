@@ -1,0 +1,212 @@
+{
+ "id": "P51",
+ "name": "P51-Saare-Sawaal",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Leda",
+   "b": "Iapetus"
+  },
+  {
+   "a": "Despina",
+   "b": "Achird"
+  }
+ ],
+ "engine": "chat",
+ "mood": "indie",
+ "style": "two real people texting by voice notes; relaxed, natural, unhurried",
+ "emoji": [
+  "1f60a",
+  "1f49c",
+  "1f389",
+  "1f97a",
+  "1f60d"
+ ],
+ "chat": {
+  "name": "Koolex Creators",
+  "sub": "online",
+  "a": {
+   "name": "Creator",
+   "icon": "1f60a",
+   "bg": "#ffd28a"
+  },
+  "b": {
+   "name": "Koolex",
+   "icon": "1f49c",
+   "bg": "#d9ccff"
+  }
+ },
+ "lines": [
+  {
+   "say": "क्रिएटर्स, अपना ऑनलाइन स्टोर चाहिए? पहले ये चैट पढ़ लीजिए।",
+   "cap": "Creators, apna online store chahiye? Pehle ye chat padh lijiye.",
+   "tone": "friendly, inviting",
+   "who": "b"
+  },
+  {
+   "say": "हाय! ये कूलेक्स क्या है?",
+   "cap": "Hi! Ye Koolex kya hai?",
+   "tone": "curious, casual",
+   "who": "a"
+  },
+  {
+   "say": "हम एक इंडियन ब्रांड हैं। हमारा प्रोडक्ट है, कूलहग।",
+   "cap": "Hum ek Indian brand hain. Hamara product hai, Koolhug.",
+   "tone": "friendly, helpful",
+   "who": "b"
+  },
+  {
+   "say": "अरे, कितना प्यारा है! तो मुझे क्या करना होगा?",
+   "cap": "Arre, kitna pyaara hai! To mujhe kya karna hoga?",
+   "tone": "delighted, casual",
+   "who": "a"
+  },
+  {
+   "say": "हम आपके नाम का ऑनलाइन स्टोर बनाएँगे। आप उसे अपनी रील में शेयर कीजिए।",
+   "cap": "Hum aapke naam ka online store banayenge. Aap use apni reel mein share kijiye.",
+   "tone": "clear, helpful",
+   "who": "b"
+  },
+  {
+   "say": "और मुझे क्या मिलेगा?",
+   "cap": "Aur mujhe kya milega?",
+   "tone": "curious, direct",
+   "who": "a"
+  },
+  {
+   "say": "जब भी कोई आपके स्टोर से ख़रीदेगा, आपकी कमाई होगी।",
+   "cap": "Jab bhi koi aapke store se khareedega, aapki kamai hogi.",
+   "tone": "happy to share",
+   "who": "b"
+  },
+  {
+   "say": "पर पैकिंग और डिलीवरी, मुझसे नहीं होगी।",
+   "cap": "Par packing aur delivery, mujhse nahi hogi.",
+   "tone": "honest worry",
+   "who": "a"
+  },
+  {
+   "say": "वो आपको करनी भी नहीं है। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।",
+   "cap": "Wo aapko karni bhi nahi hai. Payment, delivery, support, sab hum karenge.",
+   "tone": "reassuring",
+   "who": "b"
+  },
+  {
+   "say": "मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Mere followers to kam hain.",
+   "tone": "a little shy",
+   "who": "a"
+  },
+  {
+   "say": "कोई बात नहीं। बस आपका अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Koi baat nahi. Bas aapka account, public hona chahiye.",
+   "tone": "kind",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा! तो शुरू कैसे करूँ?",
+   "cap": "Achha! To shuru kaise karoon?",
+   "tone": "excited",
+   "who": "a"
+  },
+  {
+   "say": "बस कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Bas comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "warm, smiling",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    1
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    2
+   ],
+   "img": "pink"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    3
+   ],
+   "react": "1f60d"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    4
+   ],
+   "sys": "Store ka naam: Aapka Store",
+   "sysAt": 0.2,
+   "rename": "Aapka Store"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    5
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    6
+   ],
+   "react": "1f389"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    7
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    8
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    9
+   ],
+   "react": "1f97a"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    10
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    11
+   ],
+   "react": "1f389"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ]
+  }
+ ],
+ "caption": "Apne store ke baare mein har sawaal ka jawaab 💬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAur koi sawaal? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nShuru karna hai? Comment STORE"
+}
