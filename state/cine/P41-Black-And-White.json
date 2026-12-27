@@ -1,0 +1,15 @@
+{
+ "name": "P41-Black-And-White",
+ "voice": "g:Iapetus",
+ "voice_score": 9.2,
+ "note": "Excellent storytelling pace with natural breaths; the transition from narrative to call-to-action is seamless and professional.",
+ "match": 0.896,
+ "look": {
+  "score": 7,
+  "defects": [
+   "text elements clipping through phone model in transition frames"
+  ]
+ },
+ "seconds": 39.1,
+ "delivered": true
+}
