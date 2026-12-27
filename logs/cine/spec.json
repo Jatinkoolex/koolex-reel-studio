@@ -1,93 +1,110 @@
 {
- "id": "P66",
- "name": "P66-Aapka-Hi-Call",
+ "id": "P65",
+ "name": "P65-Raja-Aur-Creator",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "call",
- "at": 0.5,
- "mood": "indie",
- "style": "Natural, warm phone-call voice, like calling a close friend with good news, clear and unhurried",
- "emoji": [
-  "1f446"
- ],
+ "engine": "kathputli",
+ "at": 0.45,
+ "mood": "warm",
+ "style": "Warm, lively storyteller telling a short folk tale to a friend, natural and clear",
  "lines": [
   {
-   "say": "क्रिएटर्स, आपको आपका ही कॉल आया है। एक साल बाद से।",
-   "cap": "Creators, aapko aapka hi call aaya hai. Ek saal baad se.",
+   "say": "क्रिएटर्स, ये कहानी आपकी है। एक राजा, और एक क्रिएटर।",
+   "cap": "Creators, ye kahani aapki hai. Ek raja, aur ek creator.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हैलो। याद है, लोग आपकी रील देखकर सामान ख़रीदते थे, और आपको कुछ नहीं मिलता था?",
-   "cap": "Hello. Yaad hai, log aapki reel dekhkar saamaan khareedte the, aur aapko kuch nahi milta tha?",
+   "say": "राजा ने कहा, मेरी दुकान के लिए, एक रील बना दो।",
+   "cap": "Raja ne kaha, meri dukaan ke liye, ek reel bana do.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फिर एक रील पर, मैंने स्टोर कमेंट किया। वो रील कूलेक्स की थी, एक इंडियन ब्रांड।",
-   "cap": "Phir ek reel par, maine STORE comment kiya. Wo reel Koolex ki thi, ek Indian brand.",
+   "say": "क्रिएटर ने रील बनाई, और पूरा गाँव ख़रीदने आ गया।",
+   "cap": "Creator ne reel banayi, aur poora gaon khareedne aa gaya.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स ने, मेरे नाम का ऑनलाइन स्टोर बना दिया।",
-   "cap": "Koolex ne, mere naam ka online store bana diya.",
+   "say": "राजा का ख़ज़ाना भर गया। और क्रिएटर को मिला, सिर्फ़ थैंक यू।",
+   "cap": "Raja ka khazana bhar gaya. Aur creator ko mila, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें उनका कूलहग मिलता है। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme unka Koolhug milta hai. Soft toy, garam paani ki bottle ke saath.",
+   "say": "फिर आया कूलेक्स, एक इंडियन ब्रांड। और कहा, इस बार, स्टोर आपके नाम का होगा।",
+   "cap": "Phir aaya Koolex, ek Indian brand. Aur kaha, is baar, store aapke naam ka hoga.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अब मेरी रील से लोग, मेरे ही स्टोर से ख़रीदते हैं। और हर सेल पर, मेरी कमाई होती है।",
-   "cap": "Ab meri reel se log, mere hi store se khareedte hain. Aur har sale par, meri kamai hoti hai.",
+   "say": "उसमें मिलेगा हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milega hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स देखता है।",
-   "cap": "Payment, delivery, support, sab Koolex dekhta hai.",
+   "say": "आप अपनी रील में स्टोर शेयर कीजिए। और अब हर सेल पर, कमाई आपकी।",
+   "cap": "Aap apni reel mein store share kijiye. Aur ab har sale par, kamai aapki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "और फ़ॉलोअर्स कितने भी हों, चलता है। बस अकाउंट, पब्लिक रखिए।",
-   "cap": "Aur followers kitne bhi hon, chalta hai. Bas account, public rakhiye.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करेगा।",
+   "cap": "Payment, delivery, support, sab Koolex karega.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "तो ये कॉल काटिए, और कमेंट में स्टोर लिखिए। कूलेक्स आपको डी एम करेगा।",
-   "cap": "To ye call kaatiye, aur comment mein STORE likhiye. Koolex aapko DM karega.",
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपनी कहानी बदलनी है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Apni kahani badalni hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "ring",
+   "set": "pg",
    "lines": [
     0
    ],
    "sky": "day",
-   "pop": []
+   "pop": [
+    [
+     "raja",
+     310,
+     560,
+     1370
+    ],
+    [
+     "girl:up",
+     770,
+     520,
+     1370
+    ]
+   ]
   },
   {
    "set": "pg",
    "lines": [
     1
    ],
-   "top": "Pehle: kamai zero",
-   "sky": "sad",
+   "top": "Raja ki dukaan",
+   "sky": "gold",
    "pop": [
     [
-     "shop:KISI AUR KI",
-     640,
-     560,
-     1
+     "shop:RAJA KI DUKAAN",
+     700,
+     600,
+     1330,
+     0,
+     0
     ],
     [
-     "girl:sad",
-     300,
-     430,
-     2
+     "raja",
+     270,
+     560,
+     1380
     ]
    ]
   },
@@ -96,23 +113,41 @@
    "lines": [
     2
    ],
-   "top": "Phir ek comment",
-   "sky": "lilac",
+   "top": "Reel chal gayi",
+   "sky": "day",
    "pop": [
     [
-     "card:Comment/STORE/#5b3df5",
-     540,
+     "phone:khali",
+     250,
      640,
-     0,
-     0.12,
-     330
+     1290
     ],
     [
-     "card:KOOLEX/Indian brand/#e0245e",
-     540,
-     640,
-     1,
-     0.55
+     "girl:up",
+     420,
+     440,
+     1390
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     590,
+     400,
+     1360,
+     0.4
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     750,
+     400,
+     1390,
+     0.47
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     910,
+     400,
+     1360,
+     0.54
     ]
    ]
   },
@@ -121,14 +156,35 @@
    "lines": [
     3
    ],
-   "top": "Mere naam ka store",
-   "sky": "gold",
+   "top": "Khazana raja ka",
+   "sky": "sad",
    "pop": [
     [
-     "shop:MERA STORE/1",
-     540,
+     "chest",
+     300,
+     480,
+     1330,
+     0,
+     0
+    ],
+    [
+     "raja",
+     470,
+     460,
+     1385
+    ],
+    [
+     "girl:sad",
+     820,
+     480,
+     1370
+    ],
+    [
+     "card:Thank you//#e0245e",
      760,
-     1
+     440,
+     830,
+     0.6
     ]
    ]
   },
@@ -137,14 +193,28 @@
    "lines": [
     4
    ],
-   "top": "Koolhug",
-   "sky": "pink",
+   "top": "Kahani badal gayi",
+   "sky": "blue",
    "pop": [
     [
-     "toy:pink",
+     "card:KOOLEX/Indian brand/#e0245e",
      540,
-     720,
-     1
+     560,
+     740
+    ],
+    [
+     "shop:AAPKA STORE/1",
+     680,
+     600,
+     1330,
+     0.5,
+     0
+    ],
+    [
+     "girl:up",
+     270,
+     440,
+     1385
     ]
    ]
   },
@@ -153,27 +223,28 @@
    "lines": [
     5
    ],
-   "top": "Har sale par kamai",
-   "sky": "mint",
+   "top": "Koolhug",
+   "sky": "pink",
    "pop": [
     [
-     "shop:MERA STORE/1",
-     360,
-     500,
-     0
+     "toy:blue",
+     260,
+     340,
+     1000,
+     0.45
     ],
     [
-     "coins:x",
-     740,
-     520,
-     1,
+     "toy:purple",
+     830,
+     340,
+     1000,
      0.5
     ],
     [
-     "girl:up",
-     330,
-     400,
-     2
+     "toy:pink",
+     540,
+     700,
+     1385
     ]
    ]
   },
@@ -182,32 +253,30 @@
    "lines": [
     6
    ],
-   "top": "Koolex karta hai",
-   "sky": "blue",
+   "top": "Ab kamai aapki",
+   "sky": "gold",
    "pop": [
     [
-     "card:Payment//#17b083",
+     "shop:AAPKA STORE/1",
+     310,
      540,
-     440,
+     1310,
      0,
-     0.04,
-     440
+     0
     ],
     [
-     "card:Delivery//#ff8a1f",
-     540,
-     440,
-     0,
-     0.22,
-     225
+     "chest",
+     770,
+     560,
+     1350,
+     0.5,
+     0
     ],
     [
-     "card:Support//#4f6bff",
-     540,
-     440,
-     0,
-     0.4,
-     10
+     "girl:up",
+     430,
+     480,
+     1390
     ]
    ]
   },
@@ -216,41 +285,86 @@
    "lines": [
     7
    ],
-   "top": "Kaun kar sakta hai?",
-   "sky": "lilac",
+   "top": "Baaki kaam Koolex ka",
+   "sky": "mint",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     540,
+     520,
+     760,
+     0.04
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     520,
+     1030,
+     0.24
+    ],
+    [
+     "card:Support//#4f6bff",
+     540,
+     520,
+     1300,
+     0.44
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "top": "Aap bhi aaiye",
+   "sky": "blue",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     540,
-     640,
-     0,
-     0.04,
-     330
+     300,
+     470,
+     790,
+     0.04
     ],
     [
      "card:Account/public/#e0245e",
-     540,
-     640,
-     1,
+     780,
+     470,
+     790,
      0.5
+    ],
+    [
+     "girl:up",
+     540,
+     580,
+     1380
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    9
    ],
-   "top": "Call ended",
+   "top": "Comment kijiye",
    "sky": "pink",
-   "pop": []
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     540,
+     620,
+     1130,
+     0,
+     1
+    ]
+   ]
   }
  ],
- "caption": "Aapko aapka hi call aaya hai. Ek saal baad se. 📞\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apne future se kya poochna chahenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #futureself\n\nCall kaatiye aur Comment STORE",
+ "caption": "Ek raja, ek creator, aur ek thank you… 👑\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki kahani mein raja kaun hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kathputli\n\nApni kahani badalni hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.878,
+  "match": 0.835,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
