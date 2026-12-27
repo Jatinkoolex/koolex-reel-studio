@@ -1,60 +1,60 @@
 {
- "id": "P10",
- "name": "P10-Chhakka",
- "theme": "mint",
- "mood": "play",
- "style": "thrilled cricket fan telling a friend about an unbelievable moment",
+ "id": "P25",
+ "name": "P25-Aapka-Naam",
+ "theme": "dusk",
+ "mood": "night",
+ "style": "poetic, warm and personal, unhurried, a lump-in-the-throat feeling that ends in a smile",
  "hold": 2.8,
  "cast": [
-  "sunny_hi_reels",
   "g:Iapetus",
-  "g:Achird"
+  "g:Achird",
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, ये शॉट देखिए।",
-   "cap": "Creators, ye shot dekhiye.",
-   "tone": "excited"
+   "say": "क्रिएटर्स, सोचिए, आपका नाम कहाँ-कहाँ लिखा है?",
+   "cap": "Creators, sochiye, aapka naam kahan kahan likha hai?",
+   "tone": "inviting, soft"
   },
   {
-   "say": "छक्का! पूरा स्टेडियम खड़ा हो गया।",
-   "cap": "Chhakka! Poora stadium khada ho gaya.",
-   "tone": "thrilled"
+   "say": "घर की नेमप्लेट पर।",
+   "cap": "Ghar ki nameplate par.",
+   "tone": "fond"
   },
   {
-   "say": "और स्कोरबोर्ड पर... रन किसी और के।",
-   "cap": "Aur scoreboard par… run kisi aur ke.",
-   "tone": "comic disbelief, pause"
+   "say": "किसी के भेजे हुए, तोहफ़े पर।",
+   "cap": "Kisi ke bheje hue, tohfe par.",
+   "tone": "tender"
   },
   {
-   "say": "अजीब मैच है ना?",
-   "cap": "Ajeeb match hai na?",
-   "tone": "chuckling"
+   "say": "और उस रील के नीचे, जो आपने दिल से बनाई।",
+   "cap": "Aur us reel ke neeche, jo aapne dil se banayi.",
+   "tone": "proud, quiet"
   },
   {
-   "say": "पर हर वायरल रील के साथ, यही होता है। तालियाँ आपकी, रन किसी और के।",
-   "cap": "Par har viral reel ke saath, yahi hota hai. Taaliyan aapki, run kisi aur ke.",
-   "tone": "honest"
+   "say": "पर जिस दुकान को आपने मशहूर किया... वहाँ?",
+   "cap": "Par jis dukaan ko aapne mashhoor kiya… wahan?",
+   "tone": "pause, honest"
   },
   {
-   "say": "तो चलिए, स्कोरबोर्ड ठीक करते हैं।",
-   "cap": "To chaliye, scoreboard theek karte hain.",
-   "tone": "triumphant"
+   "say": "वहाँ भी होना चाहिए।",
+   "cap": "Wahan bhi hona chahiye.",
+   "tone": "gentle certainty"
   },
   {
-   "say": "कूलेक्स पर, स्टोर आपके नाम का। हर सेल का रन, आपके खाते में।",
-   "cap": "Koolex par, store aapke naam ka. Har sale ka run, aapke khaate mein.",
-   "tone": "bright, friendly"
+   "say": "कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex, creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "warm, clear"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, फील्डिंग हमारी।",
-   "cap": "Payment, delivery, support, fielding hamari.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
+   "cap": "Payment, delivery, support, hamare zimme.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "अगला छक्का अपने लिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Agla chhakka apne liye? Comment mein likhiye, STORE.",
-   "tone": "energetic"
+   "say": "आपका नाम लिखें? कमेंट कीजिए, स्टोर।",
+   "cap": "Aapka naam likhein? Comment kijiye, STORE.",
+   "tone": "smiling invitation"
   }
  ],
  "shots": [
@@ -62,43 +62,37 @@
    "lines": [
     0
    ],
-   "set": "pitch",
+   "set": "studio",
    "cam": "front",
    "do": [
-    "hit@0.2"
-   ],
-   "sign": "KISI AUR KE RUN",
-   "sign2": "AAPKE RUN"
+    "talk@0"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "pitch",
-   "cam": "low",
-   "do": [
-    "cheer@0.1"
-   ]
+   "set": "door",
+   "cam": "plate",
+   "do": [],
+   "sign": "AAPKA GHAR",
+   "sign2": "AAPKA GHAR"
   },
   {
    "lines": [
     2
    ],
-   "set": "pitch",
-   "cam": "board",
-   "do": []
+   "set": "parcel",
+   "cam": "front",
+   "do": [
+    "open@0.9"
+   ],
+   "color": "purple",
+   "label": "AAPKE LIYE"
   },
   {
    "lines": [
     3
-   ],
-   "set": "pitch",
-   "cam": "close",
-   "do": []
-  },
-  {
-   "lines": [
-    4
    ],
    "set": "phone",
    "cam": "front",
@@ -106,39 +100,49 @@
     "reel",
     "likes"
    ],
-   "color": "blue",
-   "long": false
+   "color": "pink",
+   "handle": "aapka_naam"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "low",
+   "do": [
+    "open@0",
+    "crowd@0.3"
+   ],
+   "sign": "KISI AUR KA",
+   "sign2": "AAPKA NAAM"
   },
   {
    "lines": [
     5
    ],
-   "set": "pitch",
-   "cam": "board",
+   "set": "shop",
+   "cam": "sign",
    "do": [
-    "score@1.1"
+    "flip@0.5"
    ]
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
+   "set": "hero",
    "cam": "front",
    "do": [
-    "open@0.1",
-    "flip@1.4"
+    "drop"
    ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE",
-   "long": false
+   "color": "pink"
   },
   {
    "lines": [
     7
    ],
    "set": "trio",
-   "cam": "left",
+   "cam": "front",
    "do": [
     "show"
    ]
@@ -150,23 +154,23 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.4"
+    "type@1.5"
    ]
   }
  ],
- "caption": "Chhakka aapka, run kisi aur ke? 🏏\n\nKis creator dost ka scoreboard theek karna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka apne liye? Comment STORE",
+ "caption": "Aapka naam kahan kahan likha hai? ✨\n\nApne store ka naam kya rakhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nAapka naam likhein? Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.0,
-  "match": 0.876,
+  "name": "g:Achird",
+  "score": 8.6,
+  "match": 0.915,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 9,
-   "clarity": 9,
-   "energy": 9,
+   "clarity": 10,
+   "energy": 8,
    "wrong": [],
-   "note": "Exceptionally natural, expressive Hinglish voice-over with realistic pauses and chuckles perfectly suited for an Instagram reel.",
-   "score": 9.0
+   "note": "Excellent clarity and professional tone, though a bit more conversational 'breathiness' would make it indistinguishable from a human.",
+   "score": 8.6
   },
   "tempo": 1.0
  }
