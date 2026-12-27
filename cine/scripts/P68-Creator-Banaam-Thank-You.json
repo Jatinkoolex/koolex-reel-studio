@@ -1,0 +1,345 @@
+{
+ "id": "P68",
+ "name": "P68-Creator-Banaam-Thank-You",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "adaalat",
+ "at": 0.42,
+ "mood": "play",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "2696-fe0f"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आज आपका केस है। क्रिएटर बनाम थैंक यू।",
+   "cap": "Creators, aaj aapka case hai. Creator banaam Thank You.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "रील क्रिएटर ने बनाई। और लोगों ने, उसी के कहने पर ख़रीदा।",
+   "cap": "Reel creator ne banayi. Aur logon ne, usi ke kehne par khareeda.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर कमाई हुई किसी और की। क्रिएटर को मिला, सिर्फ़ थैंक यू।",
+   "cap": "Par kamai hui kisi aur ki. Creator ko mila, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ैसला ये है। अब क्रिएटर का, अपना ऑनलाइन स्टोर होगा।",
+   "cap": "Faisla ye hai. Ab creator ka, apna online store hoga.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ये स्टोर बनाएगा कूलेक्स, जो एक इंडियन ब्रांड है।",
+   "cap": "Ye store banayega Koolex, jo ek Indian brand hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलेगा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milega Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर रील में स्टोर शेयर करेगा। और हर सेल पर, कमाई उसकी होगी।",
+   "cap": "Creator reel mein store share karega. Aur har sale par, kamai uski hogi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, ये सब कूलेक्स करेगा।",
+   "cap": "Payment, delivery, support, ye sab Koolex karega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "केस जीतना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Case jeetna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "judge",
+     540,
+     680,
+     1330
+    ]
+   ],
+   "hit": [
+    0.3
+   ],
+   "gx": 800,
+   "gy": 1098
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "top": "Saboot",
+   "sky": "day",
+   "pop": [
+    [
+     "phone:khali",
+     240,
+     680,
+     1290
+    ],
+    [
+     "girl:up",
+     420,
+     470,
+     1340
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     620,
+     400,
+     1330,
+     0.45
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     770,
+     400,
+     1345,
+     0.52
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     920,
+     400,
+     1330,
+     0.59
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "top": "Ilzaam",
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     710,
+     600,
+     1310
+    ],
+    [
+     "girl:sad",
+     270,
+     520,
+     1340
+    ],
+    [
+     "card:Thank you//#e0245e",
+     310,
+     500,
+     800,
+     0.55,
+     -5
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "top": "Faisla",
+   "sky": "day",
+   "pop": [
+    [
+     "judge",
+     280,
+     480,
+     1330
+    ],
+    [
+     "shop:AAPKA STORE/1",
+     720,
+     620,
+     1330,
+     0.4
+    ]
+   ],
+   "hit": [
+    0.12
+   ],
+   "gx": 470,
+   "gy": 1166,
+   "gz": 0.72
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "top": "Store kaun banayega?",
+   "sky": "day",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     860,
+     1080
+    ],
+    [
+     "girl:up",
+     540,
+     380,
+     1340
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "top": "Store mein kya milega?",
+   "sky": "day",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     880,
+     1340
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "top": "Har sale par kamai",
+   "sky": "day",
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     310,
+     560,
+     1310
+    ],
+    [
+     "coins:x",
+     760,
+     620,
+     1330,
+     0.5
+    ],
+    [
+     "girl:up",
+     420,
+     470,
+     1345
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "top": "Koolex ki zimmedari",
+   "sky": "day",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     540,
+     600,
+     700,
+     0.02
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     600,
+     1005,
+     0.2
+    ],
+    [
+     "card:Support//#4f6bff",
+     540,
+     600,
+     1310,
+     0.38
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "top": "Kaun aa sakta hai?",
+   "sky": "day",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     500,
+     760,
+     0.02,
+     -3
+    ],
+    [
+     "card:Account/public/#e0245e",
+     780,
+     500,
+     760,
+     0.5,
+     3
+    ],
+    [
+     "girl:up",
+     540,
+     620,
+     1340
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "top": "Comment kijiye",
+   "sky": "day",
+   "pop": [
+    [
+     "judge",
+     540,
+     560,
+     1340
+    ]
+   ],
+   "hit": [
+    0.72
+   ],
+   "gx": 750,
+   "gy": 1148,
+   "gz": 0.85
+  }
+ ],
+ "caption": "Order, order! Creator banaam Thank You ⚖️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka faisla kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #faisla\n\nCase jeetna hai? Comment STORE"
+}

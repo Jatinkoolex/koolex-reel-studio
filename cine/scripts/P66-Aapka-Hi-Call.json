@@ -8,15 +8,15 @@
  ],
  "engine": "call",
  "at": 0.5,
- "mood": "lofi",
+ "mood": "indie",
  "style": "Natural, warm phone-call voice, like calling a close friend with good news, clear and unhurried",
  "emoji": [
   "1f446"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, ये कॉल उठाइए। फ़ोन पर आप ही हैं, एक साल बाद वाले।",
-   "cap": "Creators, ye call uthaiye. Phone par aap hi hain, ek saal baad wale.",
+   "say": "क्रिएटर्स, आपको आपका ही कॉल आया है। एक साल बाद से।",
+   "cap": "Creators, aapko aapka hi call aaya hai. Ek saal baad se.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -102,15 +102,15 @@
     [
      "card:Comment/STORE/#5b3df5",
      540,
-     520,
+     640,
      0,
      0.12,
-     300
+     330
     ],
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
-     520,
+     640,
      1,
      0.55
     ]
@@ -125,7 +125,7 @@
    "sky": "gold",
    "pop": [
     [
-     "shop:AAPKA STORE/1",
+     "shop:MERA STORE/1",
      540,
      760,
      1
@@ -157,7 +157,7 @@
    "sky": "mint",
    "pop": [
     [
-     "shop:AAPKA STORE/1",
+     "shop:MERA STORE/1",
      360,
      500,
      0
@@ -222,15 +222,15 @@
     [
      "card:Followers/kitne bhi/#5b3df5",
      540,
-     520,
+     640,
      0,
      0.04,
-     300
+     330
     ],
     [
      "card:Account/public/#e0245e",
      540,
-     520,
+     640,
      1,
      0.5
     ]
