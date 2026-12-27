@@ -1,138 +1,282 @@
 {
- "id": "P55",
- "name": "P55-Do-Creators-Ek-Reel",
+ "id": "P50",
+ "name": "P50-Reel-Ka-Hisaab",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "split",
- "mood": "funk",
+ "engine": "bill",
+ "mood": "play",
  "style": "natural, warm, clear, like explaining to a friend across the table",
- "emoji": [
-  "1f4f1",
-  "1f6d2",
-  "1f4b3",
-  "1f4e6",
-  "1f3a7"
- ],
  "lines": [
   {
-   "say": "दो क्रिएटर्स। एक ही रील। पर कमाई, सिर्फ़ एक की।",
-   "cap": "Do creators. Ek hi reel. Par kamai, sirf ek ki.",
+   "say": "क्रिएटर्स, ये है आपकी पिछली रील का पूरा हिसाब।",
+   "cap": "Creators, ye hai aapki pichhli reel ka poora hisaab.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दोनों ने एक प्रोडक्ट दिखाया। लोगों ने देखा, और ख़रीद भी लिया।",
-   "cap": "Dono ne ek product dikhaya. Logon ne dekha, aur khareed bhi liya.",
+   "say": "आपने आइडिया सोचा, शूट किया, और रात भर एडिट किया।",
+   "cap": "Aapne idea socha, shoot kiya, aur raat bhar edit kiya.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पहले क्रिएटर ने, किसी और की दुकान का लिंक दिया था। तो कमाई, दुकान की हुई।",
-   "cap": "Pehle creator ne, kisi aur ki dukaan ka link diya tha. To kamai, dukaan ki hui.",
+   "say": "आपकी रील देखकर, लोगों ने वो प्रोडक्ट ख़रीद लिया।",
+   "cap": "Aapki reel dekhkar, logon ne wo product khareed liya.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दूसरे क्रिएटर के पास, अपने नाम का ऑनलाइन स्टोर था। तो हर सेल पर, कमाई उसकी हुई।",
-   "cap": "Doosre creator ke paas, apne naam ka online store tha. To har sale par, kamai uski hui.",
+   "say": "लेकिन उस सेल का सारा पैसा, ब्रांड के पास गया। आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Lekin us sale ka saara paisa, brand ke paas gaya. Aapko mila, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं।",
-   "cap": "Ye store, Koolex banata hai. Hum ek Indian brand hain.",
+   "say": "चलिए, इस बिल को बदलते हैं।",
+   "cap": "Chaliye, is bill ko badalte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। और ये है हमारा प्रोडक्ट, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex, ek Indian brand hai. Aur ye hai hamara product, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब हम करते हैं। आप बस रील में, अपना स्टोर शेयर कीजिए।",
-   "cap": "Payment, delivery, support, sab hum karte hain. Aap bas reel mein, apna store share kijiye.",
+   "say": "हम क्रिएटर्स के लिए, उनके नाम का ऑनलाइन स्टोर बनाते हैं। जहाँ उनके फ़ॉलोअर्स, कूलहग ख़रीद सकते हैं।",
+   "cap": "Hum creators ke liye, unke naam ka online store banate hain. Jahan unke followers, Koolhug khareed sakte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
-   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "say": "आप अपनी रील में स्टोर शेयर कीजिए। जब भी कोई ख़रीदेगा, उस सेल से आप कमाएँगे।",
+   "cap": "Aap apni reel mein store share kijiye. Jab bhi koi khareedega, us sale se aap kamayenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दूसरा क्रिएटर बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Doosra creator banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, सब कूलेक्स करेगा।",
+   "cap": "Payment, delivery aur customer support, sab Koolex karega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, चलेगा। बस आपका इंस्टाग्राम अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, chalega. Bas aapka Instagram account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपना स्टोर चाहिए? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम कर देंगे।",
+   "cap": "Apna store chahiye? To comment mein STORE likhiye. Poori jaankari, hum aapko DM kar denge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "hook",
+   "set": "row",
    "lines": [
     0
+   ],
+   "rows": [
+    {
+     "l": "REEL KA HISAAB",
+     "big": 1,
+     "h": 150
+    }
    ]
   },
   {
-   "set": "buy",
+   "set": "row",
    "lines": [
     1
-   ]
+   ],
+   "rows": [
+    {
+     "l": "Idea",
+     "r": "aapka",
+     "at": 0.1
+    },
+    {
+     "l": "Shoot",
+     "r": "aapka",
+     "at": 0.38
+    },
+    {
+     "l": "Editing",
+     "r": "aapki",
+     "at": 0.68
+    }
+   ],
+   "top": "MEHNAT AAPKI"
   },
   {
-   "set": "a",
+   "set": "row",
    "lines": [
     2
-   ]
+   ],
+   "rows": [
+    {
+     "l": "Logon ne",
+     "r": "khareeda",
+     "at": 0.4
+    }
+   ],
+   "top": "LOGON NE KHAREEDA"
   },
   {
-   "set": "b",
+   "set": "row",
    "lines": [
     3
+   ],
+   "rows": [
+    {
+     "l": "Sale ka paisa",
+     "r": "brand ko",
+     "at": 0.2
+    },
+    {
+     "rule": 1,
+     "at": 0.5
+    },
+    {
+     "l": "AAPKO: THANK YOU",
+     "big": 1,
+     "mark": "BAS ITNA?",
+     "at": 0.68
+    }
    ]
   },
   {
-   "set": "koolex",
+   "set": "tear",
    "lines": [
     4
    ]
   },
   {
-   "set": "toy",
+   "set": "row",
    "lines": [
     5
+   ],
+   "rows": [
+    {
+     "l": "Brand",
+     "r": "Koolex",
+     "at": 0.02
+    },
+    {
+     "img": "pink",
+     "at": 0.4
+    },
+    {
+     "l": "Product",
+     "r": "Koolhug",
+     "at": 0.62
+    }
    ]
   },
   {
-   "set": "work",
+   "set": "row",
    "lines": [
     6
+   ],
+   "rows": [
+    {
+     "rule": 1,
+     "at": 0
+    },
+    {
+     "l": "Online store",
+     "r": "aapke naam ka",
+     "at": 0.3
+    }
    ]
   },
   {
-   "set": "who",
+   "set": "row",
    "lines": [
     7
+   ],
+   "rows": [
+    {
+     "l": "Reel par share",
+     "r": "aap",
+     "at": 0.1
+    },
+    {
+     "l": "HAR SALE PAR",
+     "at": 0.5,
+     "h": 90
+    },
+    {
+     "l": "KAMAI AAPKI",
+     "big": 1,
+     "at": 0.75
+    }
    ]
   },
   {
-   "set": "cta",
+   "set": "row",
    "lines": [
     8
+   ],
+   "rows": [
+    {
+     "l": "Payment",
+     "r": "Koolex",
+     "at": 0.02
+    },
+    {
+     "l": "Delivery",
+     "r": "Koolex",
+     "at": 0.22
+    },
+    {
+     "l": "Support",
+     "r": "Koolex",
+     "at": 0.42
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    9
+   ],
+   "rows": [
+    {
+     "l": "Followers",
+     "r": "kitne bhi",
+     "at": 0.05
+    },
+    {
+     "l": "Account",
+     "r": "public",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "set": "row",
+   "lines": [
+    10
+   ],
+   "rows": [
+    {
+     "code": "COMMENT: STORE",
+     "at": 0.35
+    }
    ]
   }
  ],
- "caption": "Do creators. Ek hi reel. Kamai sirf ek ki. Kyun? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatortips\n\nDoosra creator banna hai? Comment STORE",
+ "caption": "Aapki reel se sale hui. Aapko kya mila? 🧾\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorearning\n\nApna store chahiye? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
-  "score": 9.0,
-  "match": 0.93,
+  "score": 9.2,
+  "match": 0.843,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery; the pacing and conversational tone are perfect for an Instagram reel.",
-   "score": 9.0
+   "note": "Excellent delivery; the pacing and conversational tone make it feel authentic and professional for the target audience.",
+   "score": 9.2
   },
-  "tempo": 1.0
+  "tempo": 1.088
  }
 }
