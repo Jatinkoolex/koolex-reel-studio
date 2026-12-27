@@ -1,0 +1,151 @@
+{
+ "id": "P34",
+ "name": "P34-Paanch-Akshar",
+ "engine": "type",
+ "mood": "funk",
+ "style": "confident, rhythmic, a presenter playing with letters; clear pauses, a smile in the voice",
+ "hold": 2.8,
+ "cast": [
+  "g:Iapetus",
+  "g:Leda",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, पाँच अक्षर। सब आपके बारे में।",
+   "cap": "Creators, paanch akshar. Sab aapke baare mein.",
+   "tone": "intriguing"
+  },
+  {
+   "say": "एस, से सोच। आपकी।",
+   "cap": "S, se soch. Aapki.",
+   "tone": "rhythmic"
+  },
+  {
+   "say": "टी, से टैलेंट। आपका।",
+   "cap": "T, se talent. Aapka.",
+   "tone": "rhythmic, proud"
+  },
+  {
+   "say": "ओ, से ऑर्डर। आपकी वजह से।",
+   "cap": "O, se order. Aapki wajah se.",
+   "tone": "rhythmic"
+  },
+  {
+   "say": "आर, से रील। आपकी।",
+   "cap": "R, se reel. Aapki.",
+   "tone": "rhythmic"
+  },
+  {
+   "say": "और ई, से अर्निंग। वो किसकी?",
+   "cap": "Aur E, se earning. Wo kiski?",
+   "tone": "slowing down, a pointed question"
+  },
+  {
+   "say": "आज तक, किसी और की।",
+   "cap": "Aaj tak, kisi aur ki.",
+   "tone": "quiet, honest"
+  },
+  {
+   "say": "चलिए, पाँचों अक्षर जोड़ते हैं।",
+   "cap": "Chaliye, paancho akshar jodte hain.",
+   "tone": "hopeful, building"
+  },
+  {
+   "say": "स्टोर। आपके नाम का।",
+   "cap": "STORE. Aapke naam ka.",
+   "tone": "big, joyful reveal"
+  },
+  {
+   "say": "कूलेक्स बनाता है, क्रिएटर्स के लिए। पेमेंट, डिलीवरी, सपोर्ट के साथ।",
+   "cap": "Koolex banata hai, creators ke liye. Payment, delivery, support ke saath.",
+   "tone": "clear, friendly"
+  },
+  {
+   "say": "आप कूलहग दिखाइए। हर सेल पर, अर्निंग आपकी।",
+   "cap": "Aap Koolhug dikhaiye. Har sale par, earning aapki.",
+   "tone": "warm"
+  },
+  {
+   "say": "बस यही पाँच अक्षर, कमेंट में लिख दीजिए।",
+   "cap": "Bas yahi paanch akshar, comment mein likh dijiye.",
+   "tone": "smiling invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "hook"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "S"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "T"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "O"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "R"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "E"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "taken"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "join"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "help"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "toy",
+   "color": "blue"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "cta"
+  }
+ ],
+ "caption": "5 akshar. Sab aapke baare mein. 🔠\n\nInme se sabse strong kaunsa hai aapka? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #motiondesign\n\nPaancho likhiye: Comment STORE"
+}

@@ -1,0 +1,214 @@
+{
+ "id": "P32",
+ "name": "P32-Prajaati-Creator",
+ "theme": "jungle",
+ "look": "doc",
+ "mood": "safari",
+ "style": "a hushed, awestruck wildlife documentary narrator with dry comic timing",
+ "hold": 2.8,
+ "cast": [
+  "g:Charon",
+  "g:Gacrux",
+  "g:Iapetus"
+ ],
+ "lines": [
+  {
+   "say": "श्श्श... रात के दो बजे, एक क्रिएटर दिखा है।",
+   "cap": "Shhh… raat ke 2 baje, ek creator dikha hai.",
+   "tone": "whispering nature documentary narrator, thrilled"
+  },
+  {
+   "say": "ये प्रजाति, एक ही लाइन सत्रह बार बोलती है।",
+   "cap": "Ye prajaati, ek hi line satrah baar bolti hai.",
+   "tone": "fascinated, hushed, scholarly"
+  },
+  {
+   "say": "इसका मुख्य भोजन, ठंडी चाय है।",
+   "cap": "Iska mukhya bhojan, thandi chai hai.",
+   "tone": "deadpan scholarly"
+  },
+  {
+   "say": "रुकिए। एक ब्रांड, पास आ रहा है।",
+   "cap": "Rukiye. Ek brand, paas aa raha hai.",
+   "tone": "sudden whisper, tension"
+  },
+  {
+   "say": "एक फ़्री प्रोडक्ट रखा... और ग़ायब।",
+   "cap": "Ek free product rakha… aur gaayab.",
+   "tone": "comic timing"
+  },
+  {
+   "say": "सदियों से, यही होता आया है।",
+   "cap": "Sadiyon se, yahi hota aaya hai.",
+   "tone": "grave, amused"
+  },
+  {
+   "say": "पर प्रकृति बदल रही है। इस क्रिएटर ने, अपने नाम का स्टोर बना लिया है।",
+   "cap": "Par prakriti badal rahi hai. Is creator ne, apne naam ka store bana liya hai.",
+   "tone": "wonder growing, warm"
+  },
+  {
+   "say": "कूलेक्स की मदद से। अब हर सेल पर, ये ख़ुद कमाता है।",
+   "cap": "Koolex ki madad se. Ab har sale par, ye khud kamata hai.",
+   "tone": "proud narrator"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट? ये प्रजाति उसकी चिंता नहीं करती।",
+   "cap": "Payment, delivery, support? Ye prajaati uski chinta nahi karti.",
+   "tone": "relaxed, amused"
+  },
+  {
+   "say": "और ये है कूलहग। बेहद नर्म, बेहद दोस्ताना।",
+   "cap": "Aur ye hai Koolhug. Behad narm, behad dostana.",
+   "tone": "delighted discovery"
+  },
+  {
+   "say": "अगर आप भी इसी प्रजाति के हैं, तो धीरे से कमेंट कीजिए, स्टोर।",
+   "cap": "Agar aap bhi isi prajaati ke hain, to dheere se comment kijiye, STORE.",
+   "tone": "whispered invitation, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "bino": 1,
+   "long": false,
+   "zoom": 0.95,
+   "up": 0.35
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "wild",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "note@1.4"
+   ],
+   "text": "Take 17!",
+   "card": [
+    "Creator",
+    "Reelus Banaus"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "wild",
+   "cam": "left",
+   "do": [
+    "tea@0.2"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "brand@0.3"
+   ],
+   "bino": 1,
+   "long": false
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "gone@0.7"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "wild",
+   "cam": "close",
+   "do": [],
+   "card": [
+    "Thank You",
+    "Sirf Yahi Milta Hai"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@1.2",
+    "flip@2.6"
+   ],
+   "sign": "...",
+   "sign2": "AAPKA STORE",
+   "long": false
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "02:17",
+   "long": false
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink",
+   "card": [
+    "Koolhug",
+    "Softus Huggus"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.4"
+   ]
+  }
+ ],
+ "caption": "Raat ke 2 baje. Ek creator dikha. 🦉\n\nAap is prajaati ke hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #wildlife\n\nDheere se: Comment STORE"
+}

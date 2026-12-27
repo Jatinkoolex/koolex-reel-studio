@@ -7,13 +7,14 @@ const hash = n => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s 
 const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
 export async function loadFlat(base = '..') {
-  for (const [n, u, w] of [['P', 'poppins900.ttf', '800 900'], ['P', 'poppins700.ttf', '700'], ['Pix', 'pixel.woff2', '400'], ['Hand', 'hand.woff2', '700'], ['Brush', 'brush.woff2', '400']]) document.fonts.add(await new FontFace(n, `url(fonts/${u})`, { weight: w }).load());
+  for (const [n, u, w] of [['P', 'poppins900.ttf', '800 900'], ['P', 'poppins700.ttf', '700'], ['Pix', 'pixel.woff2', '400'], ['Hand', 'hand.woff2', '700'], ['Brush', 'brush.woff2', '400'], ['Mono', 'mono.woff2', '400']]) document.fonts.add(await new FontFace(n, `url(fonts/${u})`, { weight: w }).load());
   const img = u => new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = u; }), prod = {};
   for (const c of ['pink', 'blue', 'purple', 'grey']) { const a = await img(`${base}/assets/hd/${c}.png`), k = cv(1100, Math.round(1100 * a.height / a.width)), g = k.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(a, 0, 0, k.width, k.height); prod[c] = k; }
   return { prod };
 }
 
-class Base {
+export { clamp, pr, lerp, eO, eIO, back, hash, cv };
+export class Base {
   constructor(spec, tab, A) { this.spec = spec; this.tab = tab; this.A = A; this.sfx = []; this.total = tab[tab.length - 1].end + (spec.hold || 2.8); this.out = cv(W, H); this.g = this.out.getContext('2d'); }
   build() {
     const sh = this.spec.shots; this.keys = sh.map((s, i) => { const a = i ? Math.max(0, this.tab[s.lines[0]].start - .1) : 0, b = i + 1 < sh.length ? Math.max(0, this.tab[sh[i + 1].lines[0]].start - .1) : this.total; return { ...s, a, b, i }; });
@@ -23,6 +24,9 @@ class Base {
   }
   s2(t, k, g = .7) { this.sfx.push([+t.toFixed(3), k, g]); }
   at(t) { let i = 0; while (i < this.keys.length - 1 && t >= this.keys[i + 1].a) i++; return this.keys[i]; }
+  hook2(t, c = '#fff', e = '#121739', y0 = 368, tag = '#ffd84d') { // opening headline + creators tag
+    const g = this.g, L0 = this.tab[0]; if (t >= L0.end + .1) return false; g.save(); g.globalAlpha = 1 - pr(t, L0.end, .1); g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '900 40px P'; g.fillStyle = tag; g.beginPath(); g.roundRect(320, 236, 440, 68, 34); g.fill(); g.fillStyle = '#121739'; g.fillText('CREATORS KE LIYE', 540, 272); let z = 104, rows; const lay = () => { rows = [[]]; g.font = `900 ${z}px P`; L0.text.split(' ').forEach(w => { if (rows[rows.length - 1].length && g.measureText([...rows[rows.length - 1], w].join(' ')).width > 890) rows.push([w]); else rows[rows.length - 1].push(w); }); }; lay(); while (rows.length > 3 && z > 70) { z -= 6; lay(); } g.lineJoin = 'round'; let n = 0; const W1 = L0.text.split(' '), d = (L0.end - L0.start); rows.forEach((r, i) => { let x = 540 - g.measureText(r.join(' ')).width / 2; g.textAlign = 'left'; r.forEach(w => { const a = L0.start + d * n / W1.length, on = t >= a && t < a + d / W1.length; if (e) { g.lineWidth = 26; g.strokeStyle = e; g.strokeText(w, x, y0 + i * z * 1.13); } g.fillStyle = on ? tag : c; g.fillText(w, x, y0 + i * z * 1.13); x += g.measureText(w + ' ').width; n++; }); }); g.restore(); return true; }
+  pill(t, bg = '#121739', c = '#fff', hi = '#ffd84d', y = 1410) { const g = this.g, E = this.tab[this.tab.length - 1].end, w = t > E + .3 ? { a: E + .3, w: [{ x: 'Comment', a: 0, b: 0 }, { x: 'STORE', a: 0, b: 1e9 }] } : this.word(t); if (!w || t < this.tab[0].end + .1) return; let z = 72; const s = w.w.map(q => q.x.replace(/[.…]+$/, '')), f = () => g.font = `900 ${z}px P`; f(); const m = () => s.reduce((a, q) => a + g.measureText(q).width, 0) + (s.length - 1) * z * .28; while (m() > 780) { z -= 2; f(); } const tw = m(), q = back(pr(t, w.a - .04, .16)); g.save(); g.translate(540, y); g.scale(.88 + .12 * q, .88 + .12 * q); g.shadowColor = 'rgba(0,0,0,.25)'; g.shadowBlur = 24; g.shadowOffsetY = 8; g.fillStyle = bg; g.beginPath(); g.roundRect(-tw / 2 - 48, -62, tw + 96, 124, 62); g.fill(); g.shadowColor = 'transparent'; g.textAlign = 'left'; g.textBaseline = 'middle'; let x = -tw / 2; w.w.forEach((y, i) => { g.fillStyle = t >= y.a - .04 && t < y.b ? hi : c; g.fillText(s[i], x, 4); x += g.measureText(s[i]).width + z * .28; }); g.restore(); }
   word(t) { return this.words.find(w => t >= w.a - .04 && t < w.b - .04); }
 }
 
