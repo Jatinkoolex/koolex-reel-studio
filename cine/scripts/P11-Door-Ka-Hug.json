@@ -12,8 +12,8 @@
  ],
  "lines": [
   {
-   "say": "कुछ लोगों को गले लगाने का मन करता है... पर वो दूर होते हैं।",
-   "cap": "Kuch logon ko gale lagaane ka mann karta hai… par wo door hote hain.",
+   "say": "कुछ लोग... गले लगाने के लिए, बहुत दूर होते हैं।",
+   "cap": "Kuch log… gale lagaane ke liye, bahut door hote hain.",
    "tone": "tender, soft smile"
   },
   {
@@ -66,7 +66,9 @@
    "cam": "track",
    "do": [
     "drive"
-   ]
+   ],
+   "up": 3.2,
+   "zoom": 1.12
   },
   {
    "lines": [
