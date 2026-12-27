@@ -1,57 +1,54 @@
 {
- "id": "P68",
- "name": "P68-Creator-Banaam-Thank-You",
+ "id": "P67",
+ "name": "P67-Gumshuda-Kamai",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "adaalat",
+ "engine": "case",
  "at": 0.42,
- "mood": "play",
- "style": "natural, warm, clear, like explaining to a friend across the table",
- "emoji": [
-  "2696-fe0f"
- ],
+ "mood": "mystic",
+ "style": "Natural, warm and clear, like telling a friend an interesting case, light suspense in the first line only",
  "lines": [
   {
-   "say": "क्रिएटर्स, आज आपका केस है। क्रिएटर बनाम थैंक यू।",
-   "cap": "Creators, aaj aapka case hai. Creator banaam Thank You.",
+   "say": "गुमशुदा की तलाश! क्रिएटर्स की कमाई।",
+   "cap": "Gumshuda ki talaash! Creators ki kamai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "रील क्रिएटर ने बनाई। और लोगों ने, उसी के कहने पर ख़रीदा।",
-   "cap": "Reel creator ne banayi. Aur logon ne, usi ke kehne par khareeda.",
+   "say": "पहला सुराग। रील क्रिएटर ने बनाई, और ख़ूब चली।",
+   "cap": "Pehla suraag. Reel creator ne banayi, aur khoob chali.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर कमाई हुई किसी और की। क्रिएटर को मिला, सिर्फ़ थैंक यू।",
-   "cap": "Par kamai hui kisi aur ki. Creator ko mila, sirf thank you.",
+   "say": "दूसरा सुराग। रील देखकर, लोगों ने सामान ख़रीदा।",
+   "cap": "Doosra suraag. Reel dekhkar, logon ne saamaan khareeda.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फ़ैसला ये है। अब क्रिएटर का, अपना ऑनलाइन स्टोर होगा।",
-   "cap": "Faisla ye hai. Ab creator ka, apna online store hoga.",
+   "say": "तीसरा सुराग। दुकान किसी और की थी। कमाई वहीं चली गई।",
+   "cap": "Teesra suraag. Dukaan kisi aur ki thi. Kamai wahin chali gayi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ये स्टोर बनाएगा कूलेक्स, जो एक इंडियन ब्रांड है।",
-   "cap": "Ye store banayega Koolex, jo ek Indian brand hai.",
+   "say": "केस सुलझाया कूलेक्स ने, जो एक इंडियन ब्रांड है। अब स्टोर, आपके नाम का होगा।",
+   "cap": "Case suljhaya Koolex ne, jo ek Indian brand hai. Ab store, aapke naam ka hoga.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें मिलेगा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milega Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर रील में स्टोर शेयर करेगा। और हर सेल पर, कमाई उसकी होगी।",
-   "cap": "Creator reel mein store share karega. Aur har sale par, kamai uski hogi.",
+   "say": "आप रील में अपना स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
+   "cap": "Aap reel mein apna store share kijiye. Aur har sale par, kamai aapki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, ये सब कूलेक्स करेगा।",
-   "cap": "Payment, delivery, support, ye sab Koolex karega.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करेगा।",
+   "cap": "Payment, delivery, support, sab Koolex karega.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -60,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "केस जीतना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Case jeetna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "अपनी कमाई ढूँढनी है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Apni kamai dhoondhni hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -71,61 +68,36 @@
    "lines": [
     0
    ],
-   "sky": "day",
-   "pop": [
-    [
-     "judge",
-     540,
-     680,
-     1330
-    ]
-   ],
-   "hit": [
-    0.3
-   ],
-   "gx": 800,
-   "gy": 1098
+   "sky": "x",
+   "pop": []
   },
   {
    "set": "pg",
    "lines": [
     1
    ],
-   "top": "Saboot",
-   "sky": "day",
+   "top": "Suraag 1: Reel",
+   "sky": "x",
    "pop": [
     [
-     "phone:khali",
-     240,
-     680,
-     1290
-    ],
-    [
      "girl:up",
-     420,
-     470,
-     1340
+     330,
+     430,
+     -60,
+     0,
+     -5,
+     560,
+     "#cfe6ff"
     ],
     [
-     "kid:#ff6f91/#3a2016",
+     "phone:khali",
+     760,
+     400,
+     80,
+     0.35,
+     4,
      620,
-     400,
-     1330,
-     0.45
-    ],
-    [
-     "kid:#4f8bff/#1d1410",
-     770,
-     400,
-     1345,
-     0.52
-    ],
-    [
-     "kid:#17b083/#2b1a14",
-     920,
-     400,
-     1330,
-     0.59
+     "#ffd9e8"
     ]
    ]
   },
@@ -134,28 +106,38 @@
    "lines": [
     2
    ],
-   "top": "Ilzaam",
-   "sky": "sad",
+   "top": "Suraag 2: Log khareede",
+   "sky": "x",
    "pop": [
     [
-     "shop:KISI AUR KI",
-     710,
-     600,
-     1310
-    ],
-    [
-     "girl:sad",
+     "kid:#ff6f91/#3a2016",
      270,
-     520,
-     1340
+     370,
+     -120,
+     0,
+     -6,
+     470,
+     "#fff0b3"
     ],
     [
-     "card:Thank you//#e0245e",
-     310,
-     500,
-     800,
-     0.55,
-     -5
+     "kid:#4f8bff/#1d1410",
+     770,
+     370,
+     -60,
+     0.3,
+     5,
+     470,
+     "#d4f5e4"
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     520,
+     370,
+     235,
+     0.45,
+     -2,
+     410,
+     "#ffd9e8"
     ]
    ]
   },
@@ -164,49 +146,49 @@
    "lines": [
     3
    ],
-   "top": "Faisla",
-   "sky": "day",
+   "top": "Suraag 3: Dukaan",
+   "sky": "x",
    "pop": [
     [
-     "judge",
-     280,
-     480,
-     1330
-    ],
-    [
-     "shop:AAPKA STORE/1",
+     "shop:KISI AUR KI",
+     540,
+     760,
+     60,
+     0,
+     -2,
      720,
-     620,
-     1330,
-     0.4
+     "#d9deea"
     ]
    ],
-   "hit": [
-    0.12
-   ],
-   "gx": 470,
-   "gy": 1166,
-   "gz": 0.72
+   "x": 0.6
   },
   {
    "set": "pg",
    "lines": [
     4
    ],
-   "top": "Store kaun banayega?",
-   "sky": "day",
+   "top": "Case solved!",
+   "sky": "win",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     540,
-     860,
-     1080
+     400,
+     560,
+     -225,
+     0.03,
+     -4,
+     320,
+     "#ffe3b0"
     ],
     [
-     "girl:up",
-     540,
-     380,
-     1340
+     "shop:AAPKA STORE/1",
+     610,
+     680,
+     205,
+     0.55,
+     3,
+     520,
+     "#fff0b3"
     ]
    ]
   },
@@ -215,14 +197,18 @@
    "lines": [
     5
    ],
-   "top": "Store mein kya milega?",
-   "sky": "day",
+   "top": "Store mein: Koolhug",
+   "sky": "win",
    "pop": [
     [
      "toy:pink",
      540,
-     880,
-     1340
+     780,
+     60,
+     0,
+     -2,
+     800,
+     "#ffd9e8"
     ]
    ]
   },
@@ -231,27 +217,28 @@
    "lines": [
     6
    ],
-   "top": "Har sale par kamai",
-   "sky": "day",
+   "top": "Kamai mil gayi!",
+   "sky": "win",
    "pop": [
     [
-     "shop:AAPKA STORE/1",
-     310,
-     560,
-     1310
+     "phone:x",
+     290,
+     430,
+     -60,
+     0,
+     -5,
+     620,
+     "#cfe6ff"
     ],
     [
      "coins:x",
-     760,
-     620,
-     1330,
-     0.5
-    ],
-    [
-     "girl:up",
-     420,
-     470,
-     1345
+     740,
+     520,
+     100,
+     0.5,
+     4,
+     600,
+     "#d4f5e4"
     ]
    ]
   },
@@ -260,29 +247,38 @@
    "lines": [
     7
    ],
-   "top": "Koolex ki zimmedari",
-   "sky": "day",
+   "top": "Koolex ka kaam",
+   "sky": "win",
    "pop": [
     [
      "card:Payment//#17b083",
-     540,
-     600,
-     700,
-     0.02
+     360,
+     480,
+     -235,
+     0.02,
+     -4,
+     290,
+     "#d4f5e4"
     ],
     [
      "card:Delivery//#ff8a1f",
-     540,
-     600,
-     1005,
-     0.2
+     710,
+     480,
+     20,
+     0.2,
+     4,
+     290,
+     "#ffe3b0"
     ],
     [
      "card:Support//#4f6bff",
-     540,
-     600,
-     1310,
-     0.38
+     380,
+     480,
+     275,
+     0.38,
+     -3,
+     290,
+     "#cfe6ff"
     ]
    ]
   },
@@ -291,30 +287,28 @@
    "lines": [
     8
    ],
-   "top": "Kaun aa sakta hai?",
-   "sky": "day",
+   "top": "Kaun kar sakta hai?",
+   "sky": "win",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     300,
-     500,
-     760,
+     420,
+     580,
+     -130,
      0.02,
-     -3
+     -4,
+     360,
+     "#e8dcff"
     ],
     [
      "card:Account/public/#e0245e",
-     780,
-     500,
-     760,
+     660,
+     580,
+     260,
      0.5,
-     3
-    ],
-    [
-     "girl:up",
-     540,
-     620,
-     1340
+     4,
+     360,
+     "#ffd9e8"
     ]
    ]
   },
@@ -324,28 +318,15 @@
     9
    ],
    "top": "Comment kijiye",
-   "sky": "day",
-   "pop": [
-    [
-     "judge",
-     540,
-     560,
-     1340
-    ]
-   ],
-   "hit": [
-    0.72
-   ],
-   "gx": 750,
-   "gy": 1148,
-   "gz": 0.85
+   "sky": "win",
+   "pop": []
   }
  ],
- "caption": "Order, order! Creator banaam Thank You ⚖️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka faisla kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #faisla\n\nCase jeetna hai? Comment STORE",
+ "caption": "GUMSHUDA: creators ki kamai 🔍\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki kamai aakhri baar kahan dekhi gayi thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #gumshuda\n\nKamai dhoondhni hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.878,
+  "match": 0.889,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
