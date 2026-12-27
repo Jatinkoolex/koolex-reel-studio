@@ -1,54 +1,54 @@
 {
- "id": "P75",
- "name": "P75-Hero-Aap-Hain",
+ "id": "P77",
+ "name": "P77-Kamai-Ki-Chitthi",
  "hold": 3.0,
  "cast": [
-  "sunny_hi_reels",
-  "sunny_hi_reels"
+  "ritu_hi_reels",
+  "ritu_hi_reels"
  ],
- "engine": "cinema",
- "at": 0.4,
- "mood": "funk",
- "style": "natural, warm, clear, like explaining to a friend across the table",
+ "engine": "chitthi",
+ "at": 0.32,
+ "mood": "indie",
+ "style": "Warm and natural, gently reading a heartfelt letter aloud to a friend, clear and unhurried",
  "lines": [
   {
-   "say": "क्रिएटर्स, हीरो आप हैं। तो कमाई किसी और की क्यों?",
-   "cap": "Creators, hero aap hain. To kamai kisi aur ki kyun?",
+   "say": "क्रिएटर्स, आपके नाम एक चिट्ठी आई है। आपकी कमाई की तरफ़ से।",
+   "cap": "Creators, aapke naam ek chitthi aayi hai. Aapki kamai ki taraf se.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपकी रील हिट होती है। लोग देखते हैं, और सामान ख़रीदते हैं।",
-   "cap": "Aapki reel hit hoti hai. Log dekhte hain, aur saamaan khareedte hain.",
+   "say": "लिखा है। लोग आपकी रील देखकर ख़रीदते हैं, और मैं आपके पास आने निकलती हूँ।",
+   "cap": "Likha hai. Log aapki reel dekhkar khareedte hain, aur main aapke paas aane nikalti hoon.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर कमाई जाती है, किसी और की दुकान में। हीरो को मिलता है, सिर्फ़ थैंक यू।",
-   "cap": "Par kamai jaati hai, kisi aur ki dukaan mein. Hero ko milta hai, sirf thank you.",
+   "say": "पर हर बार, किसी और की दुकान में पहुँच जाती हूँ। आपके पास पहुँचता है, सिर्फ़ थैंक यू।",
+   "cap": "Par har baar, kisi aur ki dukaan mein pahunch jaati hoon. Aapke paas pahunchta hai, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इंटरवल के बाद, कहानी बदलती है। हीरो का, अपना ऑनलाइन स्टोर खुलता है।",
-   "cap": "Interval ke baad, kahani badalti hai. Hero ka, apna online store khulta hai.",
+   "say": "मुझे घर चाहिए। आपके नाम का, एक ऑनलाइन स्टोर।",
+   "cap": "Mujhe ghar chahiye. Aapke naam ka, ek online store.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ये स्टोर बनाता है कूलेक्स, जो एक इंडियन ब्रांड है।",
-   "cap": "Ye store banata hai Koolex, jo ek Indian brand hai.",
+   "say": "वो स्टोर कूलेक्स बनाता है, जो एक इंडियन ब्रांड है।",
+   "cap": "Wo store Koolex banata hai, jo ek Indian brand hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "स्टोर में मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Store mein milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
-   "cap": "Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",
+   "say": "आप बस रील में स्टोर शेयर कीजिए। फिर हर सेल पर, मैं आपके पास आऊँगी।",
+   "cap": "Aap bas reel mein store share kijiye. Phir har sale par, main aapke paas aaungi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
-   "cap": "Payment, delivery, support, sab Koolex karta hai.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभाल लेगा।",
+   "cap": "Payment, delivery, support, sab Koolex sambhaal lega.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,25 +57,16 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हीरो बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Hero banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "जवाब में बस एक शब्द लिखिए, स्टोर। कूलेक्स आपको डी एम करेगा। आपकी, कमाई।",
+   "cap": "Jawaab mein bas ek shabd likhiye, STORE. Koolex aapko DM karega. Aapki, kamai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "pg",
+   "set": "env",
    "lines": [
     0
-   ],
-   "sky": "gold",
-   "pop": [
-    [
-     "girl:up",
-     455,
-     480,
-     668
-    ]
    ]
   },
   {
@@ -83,41 +74,30 @@
    "lines": [
     1
    ],
-   "top": "Reel superhit",
+   "ink": [
+    "Priya Creator,",
+    "log aapki reel dekhkar",
+    "khareedte hain."
+   ],
    "sky": "blue",
    "pop": [
     [
      "phone:khali",
-     185,
-     600,
-     655
-    ],
-    [
-     "girl:up",
-     365,
-     420,
-     670
+     300,
+     380,
+     985,
+     0.2,
+     -5,
+     560
     ],
     [
      "kid:#ff6f91/#3a2016",
-     560,
-     370,
-     655,
-     0.35
-    ],
-    [
-     "kid:#4f8bff/#1d1410",
-     695,
-     370,
-     670,
-     0.42
-    ],
-    [
-     "kid:#17b083/#2b1a14",
-     825,
-     370,
-     655,
-     0.49
+     760,
+     380,
+     985,
+     0.5,
+     4,
+     480
     ]
    ]
   },
@@ -126,67 +106,75 @@
    "lines": [
     2
    ],
-   "top": "Kamai kisi aur ki",
+   "ink": [
+    "Par main pahunchti hoon",
+    "kisi aur ki dukaan mein."
+   ],
    "sky": "sad",
    "pop": [
     [
      "shop:KISI AUR KI",
-     630,
-     540,
-     650
-    ],
-    [
-     "girl:sad",
-     200,
-     460,
-     660
+     380,
+     520,
+     900,
+     0.15,
+     -4,
+     520
     ],
     [
      "card:Thank you//#e0245e",
-     225,
-     410,
-     255,
+     720,
+     440,
+     1120,
      0.62,
-     -4
+     6,
+     300
     ]
-   ]
+   ],
+   "red": 1
   },
   {
    "set": "pg",
    "lines": [
     3
    ],
-   "top": "INTERVAL",
+   "ink": [
+    "Mujhe ghar chahiye:",
+    "aapke naam ka store!"
+   ],
    "sky": "gold",
    "pop": [
     [
      "shop:AAPKA STORE/1",
-     570,
-     660,
-     660,
-     0.4
-    ],
-    [
-     "girl:up",
-     160,
-     430,
-     672
+     540,
+     720,
+     950,
+     0.35,
+     -2,
+     640
     ]
-   ]
+   ],
+   "red": 1
   },
   {
    "set": "pg",
    "lines": [
     4
    ],
-   "top": "Store kaun banata hai?",
+   "ink": [
+    "Wo store Koolex",
+    "banata hai."
+   ],
    "sky": "lilac",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     455,
-     800,
-     540
+     540,
+     780,
+     930,
+     0.2,
+     3,
+     520
     ]
    ]
   },
@@ -195,14 +183,20 @@
    "lines": [
     5
    ],
-   "top": "Koolhug",
+   "ink": [
+    "Usme milta hai",
+    "unka Koolhug."
+   ],
    "sky": "pink",
    "pop": [
     [
      "toy:pink",
-     455,
-     700,
-     680
+     540,
+     730,
+     960,
+     0,
+     -2,
+     740
     ]
    ]
   },
@@ -211,52 +205,70 @@
    "lines": [
     6
    ],
-   "top": "Kamai hero ki",
+   "ink": [
+    "Aap store share kijiye.",
+    "Har sale par main aaungi!"
+   ],
    "sky": "mint",
    "pop": [
     [
      "phone:x",
-     215,
-     630,
-     655
+     290,
+     390,
+     945,
+     0.15,
+     -5,
+     600
     ],
     [
      "coins:x",
-     630,
-     600,
-     655,
-     0.5
+     745,
+     480,
+     975,
+     0.55,
+     4,
+     560
     ]
-   ]
+   ],
+   "red": 1
   },
   {
    "set": "pg",
    "lines": [
     7
    ],
-   "top": "Koolex karta hai",
+   "ink": [
+    "Baaki sab Koolex",
+    "sambhaal lega."
+   ],
    "sky": "blue",
    "pop": [
     [
      "card:Payment//#17b083",
-     455,
-     450,
-     235,
-     0.08
+     320,
+     440,
+     770,
+     0.05,
+     -5,
+     290
     ],
     [
      "card:Delivery//#ff8a1f",
-     455,
-     450,
-     450,
-     0.24
+     745,
+     440,
+     890,
+     0.25,
+     4,
+     290
     ],
     [
      "card:Support//#4f6bff",
-     455,
-     450,
-     665,
-     0.4
+     340,
+     440,
+     1110,
+     0.42,
+     -3,
+     290
     ]
    ]
   },
@@ -265,22 +277,29 @@
    "lines": [
     8
    ],
-   "top": "Kaun hero ban sakta hai?",
+   "ink": [
+    "Followers kitne bhi hon,",
+    "account public ho."
+   ],
    "sky": "lilac",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     455,
-     580,
-     330,
-     0.08
+     350,
+     520,
+     830,
+     0.05,
+     -4,
+     330
     ],
     [
      "card:Account/public/#e0245e",
-     455,
-     580,
-     650,
-     0.5
+     700,
+     520,
+     1090,
+     0.5,
+     4,
+     330
     ]
    ]
   },
@@ -289,20 +308,23 @@
    "lines": [
     9
    ],
-   "top": "Comment kijiye",
+   "ink": [
+    "Jawaab mein bas",
+    "comment kijiye:"
+   ],
    "sky": "gold",
    "pop": []
   }
  ],
- "caption": "Hero aap hain. To kamai kisi aur ki kyun? 🎬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki film ka naam kya hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #filmy\n\nHero banna hai? Comment STORE",
+ "caption": "Aapki kamai ne aapko chitthi likhi hai 💌\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apni kamai ko kya jawaab denge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #chitthi\n\nJawaab: Comment STORE",
  "voice": {
-  "name": "sunny_hi_reels",
-  "score": 8.5,
-  "match": 0.873,
+  "name": "ritu_hi_reels",
+  "score": 7.5,
+  "match": 0.918,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.0
+  "tempo": 1.036
  }
 }
