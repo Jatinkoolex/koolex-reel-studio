@@ -1,90 +1,60 @@
 {
- "id": "P09",
- "name": "P09-Ek-Sawaal",
+ "id": "P10",
+ "name": "P10-Chhakka",
  "theme": "mint",
- "mood": "bright",
- "style": "a sharp, funny business chat; the creator is calm and polite, the brand person over-sweet",
+ "mood": "play",
+ "style": "thrilled cricket fan telling a friend about an unbelievable moment",
  "hold": 2.8,
  "cast": [
-  {
-   "a": "Leda",
-   "b": "Puck"
-  },
-  {
-   "a": "Callirrhoe",
-   "b": "Sadachbia"
-  },
-  {
-   "a": "Despina",
-   "b": "Puck"
-  }
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
  ],
  "lines": [
   {
-   "say": "हाय! आपकी रील्स कमाल की हैं। कोलैब करेंगे?",
-   "cap": "Hi! Aapki reels kamaal ki hain. Collab karenge?",
-   "tone": "over-sweet, salesy",
-   "who": "b"
+   "say": "क्रिएटर्स, ये शॉट देखिए।",
+   "cap": "Creators, ye shot dekhiye.",
+   "tone": "excited"
   },
   {
-   "say": "जी ज़रूर। क्या करना होगा?",
-   "cap": "Ji zaroor. Kya karna hoga?",
-   "tone": "pleasant, calm woman",
-   "who": "a"
+   "say": "छक्का! पूरा स्टेडियम खड़ा हो गया।",
+   "cap": "Chhakka! Poora stadium khada ho gaya.",
+   "tone": "thrilled"
   },
   {
-   "say": "बस तीन रील, दो स्टोरी। बदले में, हमारा प्रोडक्ट।",
-   "cap": "Bas teen reel, do story. Badle mein, hamara product.",
-   "tone": "breezy, as if it is nothing",
-   "who": "b"
+   "say": "और स्कोरबोर्ड पर... रन किसी और के।",
+   "cap": "Aur scoreboard par… run kisi aur ke.",
+   "tone": "comic disbelief, pause"
   },
   {
-   "say": "ठीक है। बस एक छोटा सा सवाल।",
-   "cap": "Theek hai. Bas ek chhota sa sawaal.",
-   "tone": "sweet, unhurried",
-   "who": "a"
+   "say": "अजीब मैच है ना?",
+   "cap": "Ajeeb match hai na?",
+   "tone": "chuckling"
   },
   {
-   "say": "जी, पूछिए?",
-   "cap": "Ji, poochiye?",
-   "tone": "still smiling",
-   "who": "b"
+   "say": "पर हर वायरल रील के साथ, यही होता है। तालियाँ आपकी, रन किसी और के।",
+   "cap": "Par har viral reel ke saath, yahi hota hai. Taaliyan aapki, run kisi aur ke.",
+   "tone": "honest"
   },
   {
-   "say": "मेरी रील से सेल हुई, तो मेरा हिस्सा?",
-   "cap": "Meri reel se sale hui, to mera hissa?",
-   "tone": "clear, calm, confident",
-   "who": "a"
+   "say": "तो चलिए, स्कोरबोर्ड ठीक करते हैं।",
+   "cap": "To chaliye, scoreboard theek karte hain.",
+   "tone": "triumphant"
   },
   {
-   "say": "हेलो? हेलो? आवाज़ कट रही है...",
-   "cap": "Hello? Hello? Awaaz kat rahi hai…",
-   "tone": "pretending a bad line, comic panic",
-   "who": "b"
+   "say": "कूलेक्स पर, स्टोर आपके नाम का। हर सेल का रन, आपके खाते में।",
+   "cap": "Koolex par, store aapke naam ka. Har sale ka run, aapke khaate mein.",
+   "tone": "bright, friendly"
   },
   {
-   "say": "क्रिएटर्स, ये सवाल ज़रूर पूछिएगा।",
-   "cap": "Creators, ye sawaal zaroor poochiyega.",
-   "tone": "amused, to the viewer",
-   "who": "a"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, फील्डिंग हमारी।",
+   "cap": "Payment, delivery, support, fielding hamari.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "और हिस्सा हर सेल पर चाहिए, तो कूलेक्स पर, स्टोर आपके नाम का।",
-   "cap": "Aur hissa har sale par chahiye, to Koolex par, store aapke naam ka.",
-   "tone": "bright, friendly",
-   "who": "a"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
-   "cap": "Payment, delivery, support, hamare zimme.",
-   "tone": "relaxed",
-   "who": "a"
-  },
-  {
-   "say": "यहाँ आवाज़ नहीं कटेगी। कमेंट कीजिए, स्टोर।",
-   "cap": "Yahan awaaz nahi kategi. Comment kijiye, STORE.",
-   "tone": "witty, smiling",
-   "who": "a"
+   "say": "अगला छक्का अपने लिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Agla chhakka apne liye? Comment mein likhiye, STORE.",
+   "tone": "energetic"
   }
  ],
  "shots": [
@@ -92,125 +62,80 @@
    "lines": [
     0
    ],
-   "set": "two",
+   "set": "pitch",
    "cam": "front",
    "do": [
-    "b"
+    "hit@0.2"
    ],
-   "text": "Collab?",
-   "o": {
-    "a": {
-     "top": "#ff5c93",
-     "long": true,
-     "skin": "#e0a878"
-    },
-    "b": {
-     "top": "#2b3368",
-     "look": "suit",
-     "long": false,
-     "skin": "#a96b43"
-    }
-   }
+   "sign": "KISI AUR KE RUN",
+   "sign2": "AAPKE RUN"
   },
   {
    "lines": [
     1
    ],
-   "set": "two",
-   "cam": "a",
+   "set": "pitch",
+   "cam": "low",
    "do": [
-    "a"
-   ],
-   "text": "Ji zaroor!"
+    "cheer@0.1"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "two",
-   "cam": "b",
-   "do": [
-    "b"
-   ],
-   "text": "3 reel, 2 story"
+   "set": "pitch",
+   "cam": "board",
+   "do": []
   },
   {
    "lines": [
     3
    ],
-   "set": "two",
-   "cam": "a",
-   "do": [
-    "a"
-   ],
-   "text": "Ek sawaal…"
+   "set": "pitch",
+   "cam": "close",
+   "do": []
   },
   {
    "lines": [
     4
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "phone",
+   "cam": "front",
    "do": [
-    "b"
+    "reel",
+    "likes"
    ],
-   "text": "Ji?"
+   "color": "blue",
+   "long": false
   },
   {
    "lines": [
     5
    ],
-   "set": "two",
-   "cam": "front",
+   "set": "pitch",
+   "cam": "board",
    "do": [
-    "a"
-   ],
-   "text": "Mera hissa?"
+    "score@1.1"
+   ]
   },
   {
    "lines": [
     6
    ],
-   "set": "two",
-   "cam": "b",
-   "do": [
-    "b"
-   ],
-   "text": "Hello?? Hello??"
-  },
-  {
-   "lines": [
-    7
-   ],
-   "set": "studio",
-   "cam": "close",
-   "do": [
-    "talk@0",
-    "rec@0.1"
-   ],
-   "long": true,
-   "skin": "#e0a878",
-   "top": "#ff5c93"
-  },
-  {
-   "lines": [
-    8
-   ],
    "set": "shop",
    "cam": "front",
    "do": [
     "open@0.1",
-    "flip@2.4"
+    "flip@1.4"
    ],
    "sign": "STORE",
    "sign2": "AAPKA STORE",
-   "top": "#ff5c93",
-   "long": true,
-   "skin": "#e0a878"
+   "long": false
   },
   {
    "lines": [
-    9
+    7
    ],
    "set": "trio",
    "cam": "left",
@@ -220,7 +145,7 @@
   },
   {
    "lines": [
-    10
+    8
    ],
    "set": "store",
    "cam": "front",
@@ -229,18 +154,18 @@
    ]
   }
  ],
- "caption": "“Mera hissa?” … “Hello? Awaaz kat rahi hai” 📞😅\n\nYe sawaal kisne poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #brandcollab\n\nHar sale par hissa? Comment STORE",
+ "caption": "Chhakka aapka, run kisi aur ke? 🏏\n\nKis creator dost ka scoreboard theek karna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka apne liye? Comment STORE",
  "voice": {
-  "name": "Leda+Puck",
+  "name": "g:Iapetus",
   "score": 9.0,
-  "match": 0.901,
+  "match": 0.876,
   "judge": {
    "human": 9,
-   "warmth": 8,
-   "clarity": 10,
+   "warmth": 9,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational flow and realistic acting on the 'call drop' part; very professional delivery.",
+   "note": "Exceptionally natural, expressive Hinglish voice-over with realistic pauses and chuckles perfectly suited for an Instagram reel.",
    "score": 9.0
   },
   "tempo": 1.0
