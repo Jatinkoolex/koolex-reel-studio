@@ -1,0 +1,152 @@
+{
+ "id": "P60",
+ "name": "P60-Store-Aisa-Dikhega",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "demo",
+ "mood": "bright",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f446",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आपका अपना ऑनलाइन स्टोर, कुछ ऐसा दिखेगा।",
+   "cap": "Creators, aapka apna online store, kuch aisa dikhega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "स्टोर का नाम, आपका नाम। मान लीजिए, आपका नाम रिया है।",
+   "cap": "Store ka naam, aapka naam. Maan lijiye, aapka naam Riya hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "तो ये रहा, रिया का स्टोर। इसे कूलेक्स बनाता है।",
+   "cap": "To ye raha, Riya ka store. Ise Koolex banata hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इसमें मिलता है, कूलहग। कूलेक्स एक इंडियन ब्रांड है, और ये है हमारा सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Isme milta hai, Koolhug. Koolex ek Indian brand hai, aur ye hai hamara soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप अपनी रील में, ये स्टोर शेयर करते हैं।",
+   "cap": "Aap apni reel mein, ye store share karte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपके फ़ॉलोअर को पसंद आया, तो वो यहीं से ऑर्डर करता है।",
+   "cap": "Aapke follower ko pasand aaya, to wo yahin se order karta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "और हर ऑर्डर पर, आपकी कमाई होती है।",
+   "cap": "Aur har order par, aapki kamai hoti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स को कितना डिस्काउंट देना है, और आपको कितना कमाना है, ये भी आप तय करते हैं।",
+   "cap": "Followers ko kitna discount dena hai, aur aapko kitna kamana hai, ye bhi aap tay karte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Payment, delivery aur support, sab Koolex karta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपने नाम का स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Apne naam ka store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "name",
+   "lines": [
+    1
+   ],
+   "top": "Naam aapka"
+  },
+  {
+   "set": "shop",
+   "lines": [
+    2
+   ],
+   "top": "Store taiyaar"
+  },
+  {
+   "set": "item",
+   "lines": [
+    3
+   ],
+   "top": "Product: Koolhug"
+  },
+  {
+   "set": "share",
+   "lines": [
+    4
+   ],
+   "top": "Reel mein share"
+  },
+  {
+   "set": "order",
+   "lines": [
+    5
+   ],
+   "top": "Follower ka order"
+  },
+  {
+   "set": "earn",
+   "lines": [
+    6
+   ],
+   "top": "Kamai aapki"
+  },
+  {
+   "set": "split",
+   "lines": [
+    7
+   ],
+   "top": "Faisla aapka"
+  },
+  {
+   "set": "help",
+   "lines": [
+    8
+   ],
+   "top": "Kaam hamara"
+  },
+  {
+   "set": "who",
+   "lines": [
+    9
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ]
+  }
+ ],
+ "caption": "Aapke naam ka online store kuch aisa dikhega 👀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apne store ka kya naam rakhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nApna store chahiye? Comment STORE"
+}
