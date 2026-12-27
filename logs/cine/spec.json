@@ -1,164 +1,215 @@
 {
- "id": "P45",
- "name": "P45-Mausam-Report",
- "engine": "mausam",
- "mood": "bright",
- "style": "a cheerful TV weather presenter; breezy, charming, plays it completely straight",
+ "id": "P47",
+ "name": "P47-Viral-Recipe",
+ "engine": "rasoi",
+ "mood": "play",
+ "emoji": [
+  "1f4aa",
+  "1f602",
+  "1f4a1",
+  "1f3ac",
+  "1f525"
+ ],
+ "style": "a warm, witty Indian cooking show host",
  "hold": 2.8,
  "cast": [
-  "g:Leda",
-  "g:Laomedeia",
-  "g:Achird"
+  "g:Sulafat",
+  "g:Achird",
+  "g:Leda"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आज के मौसम का हाल।",
-   "cap": "Creators, aaj ke mausam ka haal.",
-   "tone": "bright presenter opening"
+   "say": "क्रिएटर्स, आज बनाएँगे... वायरल रील!",
+   "cap": "Creators, aaj banayenge… viral reel!",
+   "tone": "cheerful cooking show host"
   },
   {
-   "say": "सुबह से, लिंक भेजो की भारी बारिश।",
-   "cap": "Subah se, link bhejo ki bhaari baarish.",
-   "tone": "weather presenter, amused"
+   "say": "सबसे पहले, एक किलो मेहनत।",
+   "cap": "Sabse pehle, ek kilo mehnat.",
+   "tone": "cooking instruction, relishing"
   },
   {
-   "say": "दोपहर में, थैंक यू की तेज़ धूप।",
-   "cap": "Dopahar mein, Thank You ki tez dhoop.",
-   "tone": "cheerful"
+   "say": "दो चम्मच ह्यूमर। और हुक, स्वाद अनुसार।",
+   "cap": "Do chammach humour. Aur hook, swaad anusaar.",
+   "tone": "playful"
   },
   {
-   "say": "और कमाई का... वही पुराना सूखा।",
-   "cap": "Aur kamai ka… wahi purana sookha.",
-   "tone": "sympathetic pause"
+   "say": "अब धीमी आँच पर, रात भर एडिटिंग।",
+   "cap": "Ab dheemi aanch par, raat bhar editing.",
+   "tone": "slow, sleepy, funny"
   },
   {
-   "say": "पर रुकिए! कूलेक्स के बादल आ रहे हैं।",
-   "cap": "Par rukiye! Koolex ke baadal aa rahe hain.",
-   "tone": "excited weather alert"
+   "say": "तैयार! और सब चट कर गए।",
+   "cap": "Taiyaar! Aur sab chat kar gaye.",
+   "tone": "proud, then startled"
   },
   {
-   "say": "कल से, आपके नाम का स्टोर खिलेगा।",
-   "cap": "Kal se, aapke naam ka store khilega.",
-   "tone": "sunny optimism"
+   "say": "आपके लिए बचा... थैंक यू।",
+   "cap": "Aapke liye bacha… thank you.",
+   "tone": "looking into an empty pan"
   },
   {
-   "say": "जगह जगह, कूलहग की फुहार।",
-   "cap": "Jagah jagah, Koolhug ki phuhaar.",
-   "tone": "delighted"
+   "say": "इस बार डालिए, सीक्रेट इंग्रीडिएंट। अपना स्टोर।",
+   "cap": "Is baar daaliye, secret ingredient. Apna store.",
+   "tone": "chef leaning in with a secret"
   },
   {
-   "say": "और हर सेल पर, कमाई की बौछार। सिर्फ़ आपकी।",
-   "cap": "Aur har sale par, kamai ki bauchhaar. Sirf aapki.",
-   "tone": "joyful"
+   "say": "परोसिए, कूलहग के साथ।",
+   "cap": "Parosiye, Koolhug ke saath.",
+   "tone": "warm, serving"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट? छाता कूलेक्स पकड़ेगा।",
-   "cap": "Payment, delivery, support? Chhaata Koolex pakdega.",
-   "tone": "reassuring, playful"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के बर्तन, कूलेक्स धोएगा।",
+   "cap": "Payment, delivery, support ke bartan, Koolex dhoyega.",
+   "tone": "comic relief"
   },
   {
-   "say": "अपना मौसम बदलिए। कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna mausam badaliye. Comment mein likhiye, STORE.",
-   "tone": "warm sign-off"
+   "say": "और हर सेल पर, पहला निवाला आपका।",
+   "cap": "Aur har sale par, pehla nivaala aapka.",
+   "tone": "loving, satisfied"
+  },
+  {
+   "say": "पूरी रेसिपी चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Poori recipe chahiye? Comment mein likhiye, STORE.",
+   "tone": "smiling sign-off"
   }
  ],
  "shots": [
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     0
-   ],
-   "w": "map"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     1
    ],
-   "w": "rain",
-   "top": "LINK KI BAARISH",
-   "temp": "Reelpur: 100% DM"
+   "add": [
+    "1f4aa",
+    "1f4aa"
+   ],
+   "card": [
+    "1 kilo mehnat",
+    "taazi"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     2
    ],
-   "w": "sun",
-   "top": "THANK YOU KI DHOOP",
-   "tc": "#ffe14d",
-   "temp": "Editnagar: bahut garam"
+   "add": [
+    "1f602",
+    "1f602",
+    "1f4a1"
+   ],
+   "card": [
+    "2 chammach humour",
+    "hook swaad anusaar"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     3
    ],
-   "w": "dry",
-   "top": "KAMAI KA SOOKHA",
-   "temp": "Linkabad: 0 boond"
+   "stir": 1,
+   "add": [
+    "1f3ac"
+   ],
+   "card": [
+    "Raat bhar editing",
+    "dheemi aanch par"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     4
    ],
-   "w": "storm",
-   "top": "MAUSAM ALERT!",
-   "tc": "#ffe14d"
+   "eat": 1,
+   "card": [
+    "Taiyaar!",
+    "garma garam"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     5
    ],
-   "w": "store",
-   "top": "SAAF AASMAAN"
+   "empty": 1,
+   "card": [
+    "Aapke liye bacha"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     6
    ],
-   "w": "hug",
-   "top": "KOOLHUG KI PHUHAAR"
+   "gold": 1,
+   "card": [
+    "Secret ingredient",
+    "Koolex se"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     7
    ],
-   "w": "rainbow",
-   "top": "KAMAI AAPKI!",
-   "tc": "#ffe14d"
+   "photo": "pink",
+   "card": [
+    "Koolhug",
+    "garam bhi, naram bhi"
+   ]
   },
   {
-   "set": "w",
+   "set": "s",
    "lines": [
     8
    ],
-   "w": "help"
+   "list": 1,
+   "card": [
+    "Bartan: Koolex"
+   ]
+  },
+  {
+   "set": "s",
+   "lines": [
+    9
+   ],
+   "gold2": 1,
+   "card": [
+    "Har sale par",
+    "kamai aapki"
+   ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    10
    ]
   }
  ],
- "caption": "Aaj Creator Pradesh ka mausam ⛈️\n\nAapke yahan aaj kaunsa mausam hai: baarish, dhoop ya sookha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mausam\n\nMausam badaliye: Comment STORE",
+ "caption": "Viral reel ki asli recipe 🍲\n\nAapki reel ka secret ingredient kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #recipe\n\nPoori recipe: Comment STORE",
  "voice": {
-  "name": "g:Laomedeia",
-  "score": 9.0,
-  "match": 0.895,
+  "name": "g:Sulafat",
+  "score": 7.7,
+  "match": 0.818,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 8,
-   "clarity": 10,
-   "energy": 9,
-   "wrong": [],
-   "note": "Excellent delivery with a natural weather-reporter vibe that transitions perfectly into a persuasive call to action.",
-   "score": 9.0
+   "clarity": 9,
+   "energy": 8,
+   "wrong": [
+    "कूलेक्स"
+   ],
+   "note": "Great energy and natural flow, but you missed the brand name 'Coolex' and replaced it with 'Coolhaug'—watch the script!",
+   "score": 7.7
   },
   "tempo": 1.0
  }
