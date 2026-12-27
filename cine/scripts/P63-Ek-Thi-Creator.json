@@ -1,0 +1,500 @@
+{
+ "id": "P63",
+ "name": "P63-Ek-Thi-Creator",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "kitaab",
+ "at": 0.3,
+ "mood": "warm",
+ "style": "Warm, gentle storyteller telling a short bedtime-style story to a friend, natural and clear, unhurried",
+ "emoji": [
+  "1f3e1",
+  "1f333",
+  "1f4e9"
+ ],
+ "lines": [
+  {
+   "say": "एक समय की बात है। एक क्रिएटर थी, रिया।",
+   "cap": "Ek samay ki baat hai. Ek creator thi, Riya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "रिया जो भी रील में दिखाती, लोग ख़रीद लेते।",
+   "cap": "Riya jo bhi reel mein dikhati, log khareed lete.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर दुकान हमेशा किसी और की होती। और रिया को मिलता, सिर्फ़ थैंक यू।",
+   "cap": "Par dukaan hamesha kisi aur ki hoti. Aur Riya ko milta, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर एक दिन, उसे एक चिट्ठी मिली। कूलेक्स से, जो एक इंडियन ब्रांड है।",
+   "cap": "Phir ek din, use ek chitthi mili. Koolex se, jo ek Indian brand hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लिखा था, हम आपके नाम का ऑनलाइन स्टोर बनाएँगे।",
+   "cap": "Likha tha, hum aapke naam ka online store banayenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें होगा हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme hoga hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस अपनी रील में, स्टोर शेयर कीजिए। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।",
+   "cap": "Aap bas apni reel mein, store share kijiye. Payment, delivery, support, sab hum karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अब हर सेल पर, रिया की भी कमाई होती है।",
+   "cap": "Ab har sale par, Riya ki bhi kamai hoti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "और अगली कहानी, आपकी हो सकती है। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Aur agli kahani, aapki ho sakti hai. Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "hill:#8fcf7a",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#6fbd6b",
+     860,
+     620,
+     0
+    ],
+    [
+     "e:1f3e1",
+     210,
+     300,
+     1
+    ],
+    [
+     "e:1f333",
+     900,
+     320,
+     1
+    ],
+    [
+     "girl:up",
+     540,
+     560,
+     2
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "top": "Log khareed lete",
+   "sky": "day",
+   "pop": [
+    [
+     "hill:#8fcf7a",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#6fbd6b",
+     860,
+     620,
+     0
+    ],
+    [
+     "phone:reel",
+     215,
+     680,
+     0
+    ],
+    [
+     "girl:up",
+     400,
+     440,
+     1
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     600,
+     400,
+     2,
+     0.35
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     770,
+     400,
+     2,
+     0.42
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     940,
+     400,
+     2,
+     0.49
+    ],
+    [
+     "card:Mujhe bhi!//#e0245e",
+     760,
+     440,
+     0,
+     0.6,
+     430
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "top": "Dukaan kisi aur ki",
+   "sky": "sad",
+   "pop": [
+    [
+     "hill:#98a3bd",
+     240,
+     560,
+     0
+    ],
+    [
+     "hill:#8390af",
+     860,
+     620,
+     0
+    ],
+    [
+     "shop:KISI AUR KI",
+     720,
+     600,
+     1
+    ],
+    [
+     "girl:sad",
+     240,
+     480,
+     2
+    ],
+    [
+     "card:Thank you//#e0245e",
+     290,
+     470,
+     0,
+     0.6,
+     400
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "top": "Ek chitthi aayi",
+   "sky": "lilac",
+   "pop": [
+    [
+     "hill:#a58be0",
+     240,
+     560,
+     0
+    ],
+    [
+     "hill:#8f72d6",
+     860,
+     620,
+     0
+    ],
+    [
+     "girl:up",
+     230,
+     460,
+     2
+    ],
+    [
+     "e:1f4e9",
+     640,
+     560,
+     1
+    ],
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     600,
+     640,
+     0,
+     0.45,
+     440
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "top": "Riya ka apna store",
+   "sky": "gold",
+   "pop": [
+    [
+     "hill:#8fcf7a",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#6fbd6b",
+     860,
+     620,
+     0
+    ],
+    [
+     "shop:RIYA KA STORE/1",
+     620,
+     700,
+     1,
+     0.25
+    ],
+    [
+     "girl:up",
+     190,
+     410,
+     2
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "top": "Koolhug",
+   "sky": "pink",
+   "pop": [
+    [
+     "hill:#f58ab4",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#ee74a5",
+     860,
+     620,
+     0
+    ],
+    [
+     "toy:blue",
+     210,
+     330,
+     0,
+     0.45
+    ],
+    [
+     "toy:purple",
+     880,
+     330,
+     0,
+     0.5
+    ],
+    [
+     "toy:pink",
+     540,
+     660,
+     2
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "top": "Baaki kaam Koolex ka",
+   "sky": "blue",
+   "pop": [
+    [
+     "hill:#7fb0ee",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#6b9fe6",
+     860,
+     620,
+     0
+    ],
+    [
+     "phone:x",
+     250,
+     620,
+     2
+    ],
+    [
+     "card:Payment//#17b083",
+     720,
+     480,
+     0,
+     0.42,
+     470
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     720,
+     480,
+     1,
+     0.52,
+     290
+    ],
+    [
+     "card:Support//#4f6bff",
+     720,
+     480,
+     2,
+     0.62,
+     110
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "top": "Har sale par kamai",
+   "sky": "gold",
+   "pop": [
+    [
+     "hill:#8fcf7a",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#6fbd6b",
+     860,
+     620,
+     0
+    ],
+    [
+     "shop:RIYA KA STORE/1",
+     310,
+     620,
+     0
+    ],
+    [
+     "coins:x",
+     760,
+     600,
+     1
+    ],
+    [
+     "girl:up",
+     330,
+     470,
+     2
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "top": "Agli kahani aapki",
+   "sky": "mint",
+   "pop": [
+    [
+     "hill:#6cc7a4",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#56b892",
+     860,
+     620,
+     0
+    ],
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     290,
+     480,
+     1,
+     0.42,
+     390
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     480,
+     1,
+     0.65,
+     390
+    ],
+    [
+     "girl:up",
+     540,
+     560,
+     2
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "top": "Comment kijiye",
+   "sky": "pink",
+   "pop": [
+    [
+     "hill:#f58ab4",
+     230,
+     560,
+     0
+    ],
+    [
+     "hill:#ee74a5",
+     860,
+     620,
+     0
+    ],
+    [
+     "shop:AAPKA STORE/1",
+     540,
+     680,
+     0
+    ]
+   ]
+  }
+ ],
+ "caption": "Ek samay ki baat hai, ek creator thi… 📖\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki kahani mein aage kya hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nAgli kahani aapki? Comment STORE"
+}

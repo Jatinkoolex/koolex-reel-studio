@@ -1,0 +1,208 @@
+import json
+H='#koolex #contentcreatorindia #creatorsofindia #ugccreator '
+T='natural, warm, clear, like explaining to a friend across the table'
+CAP="\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n"
+CAST=['sunny_hi_reels','sunny_hi_reels']
+def w(n,slug,rows,cap,**x):
+    L=[]; S=[]
+    for i,r in enumerate(rows):
+        l=dict(say=r[0],cap=r[1],tone=r[3] if len(r)>3 else T)
+        if len(r)>4: l['who']=r[4]
+        L.append(l); S.append(dict(dict(set='row' if x.get('engine')=='bill' else 'msg',lines=[i]),**r[2]))
+    d=dict(id=f'P{n:02d}',name=f'P{n:02d}-{slug}',hold=3.0,cast=x.pop('cast',CAST),**x,lines=L,shots=S,caption=cap); json.dump(d,open(f'cine/scripts/P{n:02d}-{slug}.json','w'),ensure_ascii=False,indent=1); print(slug,sum(len(r[0].split()) for r in rows),'words')
+R=lambda *r,**k: dict(rows=list(r),**k)
+# ---------------------------------------------------------------- the bill, fully explained
+w(50,'Reel-Ka-Hisaab',[
+("क्रिएटर्स, ये है आपकी पिछली रील का पूरा हिसाब।","Creators, ye hai aapki pichhli reel ka poora hisaab.",R(dict(l='REEL KA HISAAB',big=1,h=150))),
+("आपने आइडिया सोचा, शूट किया, और रात भर एडिट किया।","Aapne idea socha, shoot kiya, aur raat bhar edit kiya.",R(dict(l='Idea',r='aapka',at=.1),dict(l='Shoot',r='aapka',at=.38),dict(l='Editing',r='aapki',at=.68),top='MEHNAT AAPKI')),
+("आपकी रील देखकर, लोगों ने वो प्रोडक्ट ख़रीद लिया।","Aapki reel dekhkar, logon ne wo product khareed liya.",R(dict(l='Logon ne',r='khareeda',at=.4),top='LOGON NE KHAREEDA')),
+("लेकिन उस सेल का सारा पैसा, ब्रांड के पास गया। आपको मिला, सिर्फ़ थैंक यू।","Lekin us sale ka saara paisa, brand ke paas gaya. Aapko mila, sirf thank you.",R(dict(l='Sale ka paisa',r='brand ko',at=.2),dict(rule=1,at=.5),dict(l='AAPKO: THANK YOU',big=1,mark='BAS ITNA?',at=.68))),
+("चलिए, इस बिल को बदलते हैं।","Chaliye, is bill ko badalte hain.",dict(set='tear')),
+("कूलेक्स, एक इंडियन ब्रांड है। और ये है हमारा प्रोडक्ट, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Koolex, ek Indian brand hai. Aur ye hai hamara product, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",R(dict(l='Brand',r='Koolex',at=.02),dict(img='pink',at=.4),dict(l='Product',r='Koolhug',at=.62))),
+("हम क्रिएटर्स के लिए, उनके नाम का ऑनलाइन स्टोर बनाते हैं। जहाँ उनके फ़ॉलोअर्स, कूलहग ख़रीद सकते हैं।","Hum creators ke liye, unke naam ka online store banate hain. Jahan unke followers, Koolhug khareed sakte hain.",R(dict(rule=1,at=0),dict(l='Online store',r='aapke naam ka',at=.3))),
+("आप अपनी रील में स्टोर शेयर कीजिए। जब भी कोई ख़रीदेगा, उस सेल से आप कमाएँगे।","Aap apni reel mein store share kijiye. Jab bhi koi khareedega, us sale se aap kamayenge.",R(dict(l='Reel par share',r='aap',at=.1),dict(l='HAR SALE PAR',at=.5,h=90),dict(l='KAMAI AAPKI',big=1,at=.75))),
+("पेमेंट, डिलीवरी और कस्टमर सपोर्ट, सब कूलेक्स करेगा।","Payment, delivery aur customer support, sab Koolex karega.",R(dict(l='Payment',r='Koolex',at=.02),dict(l='Delivery',r='Koolex',at=.22),dict(l='Support',r='Koolex',at=.42))),
+("फ़ॉलोअर्स कितने भी हों, चलेगा। बस आपका इंस्टाग्राम अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon, chalega. Bas aapka Instagram account, public hona chahiye.",R(dict(l='Followers',r='kitne bhi',at=.05),dict(l='Account',r='public',at=.6))),
+("अपना स्टोर चाहिए? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको DM कर देंगे।".replace('DM','डी एम'),"Apna store chahiye? To comment mein STORE likhiye. Poori jaankari, hum aapko DM kar denge.",R(dict(code='COMMENT: STORE',at=.35)))],
+"Aapki reel se sale hui. Aapko kya mila? 🧾"+CAP+H+"#creatorearning\n\nApna store chahiye? Comment STORE",engine='bill',mood='play',style=T)
+# ---------------------------------------------------------------- the chat, fully explained: a creator asks everything you would ask
+c=lambda set='msg',**k: dict(set=set,**k)
+def chat(cast):
+  w(51,'Saare-Sawaal',[
+("क्रिएटर्स, अपना ऑनलाइन स्टोर चाहिए? पहले ये चैट पढ़ लीजिए।","Creators, apna online store chahiye? Pehle ye chat padh lijiye.",c('hook'),'friendly, inviting','b'),
+("हाय! ये कूलेक्स क्या है?","Hi! Ye Koolex kya hai?",c(),'curious, casual','a'),
+("हम एक इंडियन ब्रांड हैं। हमारा प्रोडक्ट है, कूलहग।","Hum ek Indian brand hain. Hamara product hai, Koolhug.",c(img='pink'),'friendly, helpful','b'),
+("अरे, कितना प्यारा है! तो मुझे क्या करना होगा?","Arre, kitna pyaara hai! To mujhe kya karna hoga?",c(react='1f60d'),'delighted, casual','a'),
+("हम आपके नाम का ऑनलाइन स्टोर बनाएँगे। आप उसे अपनी रील में शेयर कीजिए।","Hum aapke naam ka online store banayenge. Aap use apni reel mein share kijiye.",c(sys='Store ka naam: Aapka Store',sysAt=.2,rename='Aapka Store'),'clear, helpful','b'),
+("और मुझे क्या मिलेगा?","Aur mujhe kya milega?",c(),'curious, direct','a'),
+("जब भी कोई आपके स्टोर से ख़रीदेगा, आपकी कमाई होगी।","Jab bhi koi aapke store se khareedega, aapki kamai hogi.",c(react='1f389'),'happy to share','b'),
+("पर पैकिंग और डिलीवरी, मुझसे नहीं होगी।","Par packing aur delivery, mujhse nahi hogi.",c(),'honest worry','a'),
+("वो आपको करनी भी नहीं है। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।","Wo aapko karni bhi nahi hai. Payment, delivery, support, sab hum karenge.",c(),'reassuring','b'),
+("मेरे फ़ॉलोअर्स तो कम हैं।","Mere followers to kam hain.",c(react='1f97a'),'a little shy','a'),
+("कोई बात नहीं। बस आपका अकाउंट, पब्लिक होना चाहिए।","Koi baat nahi. Bas aapka account, public hona chahiye.",c(),'kind','b'),
+("अच्छा! तो शुरू कैसे करूँ?","Achha! To shuru kaise karoon?",c(react='1f389'),'excited','a'),
+("बस कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Bas comment mein STORE likhiye. Hum aapko DM karenge.",c('cta'),'warm, smiling','b')],
+"Apne store ke baare mein har sawaal ka jawaab 💬"+CAP+"Aur koi sawaal? Yahin poochiye 👇\n\n"+H+"#onlinestore\n\nShuru karna hai? Comment STORE",engine='chat',mood='indie',style='two real people texting by voice notes; relaxed, natural, unhurried',cast=cast,emoji=['1f60a','1f49c','1f389','1f97a','1f60d'],chat=dict(name='Koolex Creators',sub='online',a=dict(name='Creator',icon='1f60a',bg='#ffd28a'),b=dict(name='Koolex',icon='1f49c',bg='#d9ccff')))
+chat([dict(a='Leda',b='Achird'),dict(a='Leda',b='Iapetus'),dict(a='Despina',b='Achird')])
+
+PAP='mood'
+w(53,'Bachpan-Ki-Dukaan',[
+("क्रिएटर्स, बचपन में अपनी दुकान का सपना था?","Creators, bachpan mein apni dukaan ka sapna tha?",dict(set='essay'),'fond, curious, like a friend'),
+("ऐसी दुकान, जिस पर आपका नाम लिखा हो।","Aisi dukaan, jis par aapka naam likha ho.",dict(set='named'),'fond'),
+("आज आपकी रील देखकर, लोग रोज़ चीज़ें ख़रीदते हैं।","Aaj aapki reel dekhkar, log roz cheezein khareedte hain.",dict(set='phone')),
+("पर दुकान किसी और की होती है। और कमाई भी, उसी की।","Par dukaan kisi aur ki hoti hai. Aur kamai bhi, usi ki.",dict(set='other'),'honest, a little sad'),
+("हम कूलेक्स हैं, एक इंडियन ब्रांड। और ये है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Hum Koolex hain, ek Indian brand. Aur ye hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",dict(set='photo',color='pink',t='Koolex ka Koolhug')),
+("हम आपके नाम का ऑनलाइन स्टोर बनाते हैं, जहाँ लोग कूलहग ख़रीद सकते हैं।","Hum aapke naam ka online store banate hain, jahan log Koolhug khareed sakte hain.",dict(set='fresh')),
+("आप अपनी रील में स्टोर शेयर कीजिए। हर सेल पर, आप कमाएँगे।","Aap apni reel mein store share kijiye. Har sale par, aap kamayenge.",dict(set='people',t='Har sale par kamai',s='AAPKA')),
+("पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स सँभालेगा।","Payment, delivery aur customer support, Koolex sambhaalega.",dict(set='book',t='Koolex karega')),
+("फ़ॉलोअर्स कम हैं, तो भी चलेगा। बस आपका अकाउंट, पब्लिक होना चाहिए।","Followers kam hain, to bhi chalega. Bas aapka account, public hona chahiye.",dict(set='book',t='Kaun kar sakta hai?',list=['Koi bhi creator','Followers kitne bhi','Account public'],z=78)),
+("अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम करेंगे।","Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, hum aapko DM karenge.",dict(set='cta'),'warm invitation')],
+"Bachpan mein aapne bhi apni dukaan socha tha? 📒"+CAP+H+"#bachpan\n\nApna store chahiye? Comment STORE",engine='paper',mood='indie',style=T)
+s2=lambda set,cam,*do,**k: dict(set=set,cam=cam,do=list(do),**k)
+AN='confident, friendly news anchor speaking naturally, not shouting'; RP='friendly field reporter, natural, clear'
+w(52,'Creators-Ki-Khabar',[
+("बड़ी ख़बर, इंस्टाग्राम क्रिएटर्स के लिए।","Badi khabar, Instagram creators ke liye.",s2('news','front','talk@0',sign='BADI KHABAR',sign2='APNA STORE'),AN,'a'),
+("अब क्रिएटर्स को मिल रहा है, अपने नाम का ऑनलाइन स्टोर।","Ab creators ko mil raha hai, apne naam ka online store.",s2('news','close','talk@0','flip@1.2',head='CREATORS KO APNA STORE'),AN,'a'),
+("ये स्टोर, कौन बना रहा है?","Ye store, kaun bana raha hai?",s2('news','left','talk@0',tag='SAWAAL',head='KAUN BANA RAHA HAI?'),AN,'a'),
+("कूलेक्स। ये एक इंडियन ब्रांड है, और इनका प्रोडक्ट है, कूलहग।","Koolex. Ye ek Indian brand hai, aur inka product hai, Koolhug.",s2('report','front','talk@0',house='KOOLEX',tag='JAWAB',head='KOOLEX, INDIAN BRAND'),RP,'b'),
+("एक सॉफ़्ट टॉय, जिसके साथ गरम पानी की बोतल आती है।","Ek soft toy, jiske saath garam paani ki bottle aati hai.",s2('hero','front','drop',color='pink'),RP,'b'),
+("और इससे, क्रिएटर को क्या मिलेगा?","Aur isse, creator ko kya milega?",s2('news','close','talk@0',tag='SAWAAL',head='CREATOR KO KYA MILEGA?'),AN,'a'),
+("क्रिएटर अपनी रील में, स्टोर शेयर करता है। और हर सेल पर, वो कमाता है।","Creator apni reel mein, store share karta hai. Aur har sale par, wo kamata hai.",s2('phone','front','order',count=3,tag='JAWAB',head='HAR SALE PAR KAMAI'),RP,'b'),
+("और सामान कौन भेजेगा?","Aur saamaan kaun bhejega?",s2('news','front','talk@0',tag='SAWAAL',head='DELIVERY KAUN KAREGA?'),AN,'a'),
+("पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।","Payment, delivery aur support, sab Koolex karta hai.",s2('trio','front','show'),RP,'b'),
+("क्या इसके लिए, बहुत सारे फ़ॉलोअर्स चाहिए?","Kya iske liye, bahut saare followers chahiye?",s2('news','left','talk@0',tag='SAWAAL',head='KITNE FOLLOWERS?'),AN,'a'),
+("नहीं। फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक होना चाहिए।","Nahi. Followers kitne bhi hon. Bas account public hona chahiye.",s2('report','close','talk@0',tag='JAWAB',head='KITNE BHI CHALENGE'),RP,'b'),
+("तो क्रिएटर्स, कमेंट में स्टोर लिखिए। पूरी जानकारी, आपको डी एम में मिल जाएगी।","To creators, comment mein STORE likhiye. Poori jaankari, aapko DM mein mil jaayegi.",s2('store','front','type@1.0'),AN,'a')],
+"Aaj ki badi khabar, Instagram creators ke liye 📺"+CAP+H+"#breakingnews\n\nApna store chahiye? Comment STORE",look='news',theme='lilac',mood='news',style='a clear, natural news conversation; friendly, never shouting',cast=[dict(a='Kore',b='Achird'),dict(a='Gacrux',b='Achird'),dict(a='Kore',b='Iapetus')])
+
+s2=lambda set,cam,*do,**k: dict(set=set,cam=cam,do=list(do),**k)
+G=dict(top='#ffc24b',long=True)
+w(54,'Ek-Order-Ka-Safar',[
+("क्रिएटर्स, देखिए, एक रील से कमाई कैसे होती है।","Creators, dekhiye, ek reel se kamai kaise hoti hai.",s2('studio','front','rec@0','talk@0',**G)),
+("कूलेक्स एक इंडियन ब्रांड है। ये है हमारा प्रोडक्ट, कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Koolex ek Indian brand hai. Ye hai hamara product, Koolhug. Soft toy, garam paani ki bottle ke saath.",s2('hero','front','drop',color='pink')),
+("सबसे पहले, हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।","Sabse pehle, hum aapke naam ka online store banate hain.",s2('shop','front','open@0.3','flip@1.2',sign='STORE',sign2='AAPKA STORE',**G)),
+("फिर आप एक रील बनाते हैं, और उसमें अपना स्टोर शेयर करते हैं।","Phir aap ek reel banate hain, aur usme apna store share karte hain.",s2('phone','front','reel','likes',color='pink',**G)),
+("आपके फ़ॉलोअर को कूलहग पसंद आता है। और वो आपके स्टोर से, ऑर्डर कर देता है।","Aapke follower ko Koolhug pasand aata hai. Aur wo aapke store se, order kar deta hai.",s2('shop','low','crowd@0.4',sign='STORE',sign2='AAPKA STORE')),
+("पैकिंग और डिलीवरी, कूलेक्स करता है। पेमेंट और कस्टमर सपोर्ट भी।","Packing aur delivery, Koolex karta hai. Payment aur customer support bhi.",s2('road','front','drive')),
+("कूलहग उनके घर पहुँचता है।","Koolhug unke ghar pahunchta hai.",s2('parcel','front','open@0.4',color='pink',label='KOOLHUG')),
+("और उस सेल की कमाई, आपको मिलती है। हर ऑर्डर पर, यही होता है।","Aur us sale ki kamai, aapko milti hai. Har order par, yahi hota hai.",s2('phone','left','order',count=3,**G)),
+("फ़ॉलोअर्स कितने भी हों, चलेगा। बस अकाउंट पब्लिक होना चाहिए।","Followers kitne bhi hon, chalega. Bas account public hona chahiye.",s2('studio','left','happy@0.3',**G)),
+("शुरू करना है? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम करेंगे।","Shuru karna hai? Comment mein STORE likhiye. Poori jaankari, hum aapko DM karenge.",s2('store','front','type@1.6'))],
+"Ek reel se kamai kaise hoti hai? Poora safar dekhiye 🚚"+CAP+H+"#creatorearning\n\nShuru karna hai? Comment STORE",theme='mint',mood='warm',style=T)
+w(55,'Do-Creators-Ek-Reel',[
+("दो क्रिएटर्स। एक ही रील। पर कमाई, सिर्फ़ एक की।","Do creators. Ek hi reel. Par kamai, sirf ek ki.",dict(set='hook')),
+("दोनों ने एक प्रोडक्ट दिखाया। लोगों ने देखा, और ख़रीद भी लिया।","Dono ne ek product dikhaya. Logon ne dekha, aur khareed bhi liya.",dict(set='buy')),
+("पहले क्रिएटर ने, किसी और की दुकान का लिंक दिया था। तो कमाई, दुकान की हुई।","Pehle creator ne, kisi aur ki dukaan ka link diya tha. To kamai, dukaan ki hui.",dict(set='a')),
+("दूसरे क्रिएटर के पास, अपने नाम का ऑनलाइन स्टोर था। तो हर सेल पर, कमाई उसकी हुई।","Doosre creator ke paas, apne naam ka online store tha. To har sale par, kamai uski hui.",dict(set='b')),
+("ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं।","Ye store, Koolex banata hai. Hum ek Indian brand hain.",dict(set='koolex')),
+("स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",dict(set='toy')),
+("पेमेंट, डिलीवरी, सपोर्ट, सब हम करते हैं। आप बस रील में, अपना स्टोर शेयर कीजिए।","Payment, delivery, support, sab hum karte hain. Aap bas reel mein, apna store share kijiye.",dict(set='work')),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",dict(set='who')),
+("दूसरा क्रिएटर बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Doosra creator banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",dict(set='cta'))],
+"Do creators. Ek hi reel. Kamai sirf ek ki. Kyun? 🤔"+CAP+H+"#creatortips\n\nDoosra creator banna hai? Comment STORE",engine='split',mood='funk',style=T,emoji=['1f4f1','1f6d2','1f4b3','1f4e6','1f3a7'])
+
+Y,Rr,Gn,Wt='#ffd21f','#ff5a5a','#5dff9b','#ffffff'
+w(56,'Zaroori-Soochna',[
+("यात्रीगण ध्यान दें। ये सूचना, इंस्टाग्राम क्रिएटर्स के लिए है।","Yatrigan dhyaan dein. Ye soochna, Instagram creators ke liye hai.",dict(set='hook',rows=['',['INSTAGRAM',Y],['CREATORS',Y],['DHYAAN DEIN',Y],''])),
+("आपकी रील देखकर लोग ख़रीदते हैं। पर उस सेल की कमाई, आपको नहीं मिलती।","Aapki reel dekhkar log khareedte hain. Par us sale ki kamai, aapko nahi milti.",dict(rows=[['LOG KHAREEDTE',Wt],['AAPKI REEL SE',Wt],'',['AAPKI KAMAI:',Y],['ZERO',Rr]])),
+("कूलेक्स इसे बदल रहा है। ये एक इंडियन ब्रांड है।","Koolex ise badal raha hai. Ye ek Indian brand hai.",dict(train=1,rows=['',['KOOLEX',Y],'',['INDIAN BRAND',Wt],''])),
+("कूलेक्स का प्रोडक्ट है, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Koolex ka product hai, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",dict(photo='pink',rows=['','','','',''])),
+("कूलेक्स, आपके नाम का ऑनलाइन स्टोर बनाता है, जहाँ लोग कूलहग ख़रीद सकते हैं।","Koolex, aapke naam ka online store banata hai, jahan log Koolhug khareed sakte hain.",dict(rows=[['ONLINE STORE',Y],'',['STORE PAR:',Wt],['AAPKA NAAM',Gn],''])),
+("आपका काम, बस अपनी रील में स्टोर शेयर करना। हर सेल पर, आपकी कमाई।","Aapka kaam, bas apni reel mein store share karna. Har sale par, aapki kamai.",dict(rows=[['AAPKA KAAM:',Wt],['REEL + SHARE',Y],'',['HAR SALE PAR',Wt],['KAMAI AAPKI',Gn]])),
+("पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स की ज़िम्मेदारी।","Payment, delivery aur customer support, Koolex ki zimmedari.",dict(rows=[['KOOLEX KAREGA',Y],['PAYMENT    OK',Gn],['DELIVERY   OK',Gn],['SUPPORT    OK',Gn],''])),
+("फ़ॉलोअर्स कितने भी हों, आ सकते हैं। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon, aa sakte hain. Bas account, public hona chahiye.",dict(rows=[['FOLLOWERS:',Wt],['KITNE BHI',Gn],'',['ACCOUNT:',Wt],['PUBLIC',Gn]])),
+("अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, आपको डी एम में मिलेगी।","Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, aapko DM mein milegi.",dict(set='cta',rows=[['COMMENT MEIN',Wt],'',['S T O R E',Gn],'',['LIKHIYE',Wt]]))],
+"Zaroori soochna, Instagram creators ke liye 🚉"+CAP+H+"#indianrailways\n\nApna store chahiye? Comment STORE",engine='flap',mood='indie',style='a warm, clear announcement spoken by a real person, relaxed and friendly')
+w(57,'Shubh-Nimantran',[
+("क्रिएटर्स, ये निमंत्रण आपके लिए है।","Creators, ye nimantran aapke liye hai.",dict(set='hook')),
+("आपके अपने, ऑनलाइन स्टोर का उद्घाटन है।","Aapke apne, online store ka udghatan hai.",dict(set='open',l=['Udghatan samaroh','Aapka Store','online'])),
+("ये स्टोर बना रहा है, कूलेक्स। एक इंडियन ब्रांड।","Ye store bana raha hai, Koolex. Ek Indian brand.",dict(l=['Aayojak','Koolex','ek Indian brand'])),
+("स्टोर पर नाम, आपका होगा।","Store par naam, aapka hoga.",dict(shop=1,l=['Naam aapka'])),
+("और उसमें मिलेगा, हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Aur usme milega, hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",dict(photo='pink',l=['Koolhug: soft toy + bottle'])),
+("आप अपनी रील में, इस स्टोर को शेयर कीजिए। जब भी कोई ख़रीदेगा, आप कमाएँगे।","Aap apni reel mein, is store ko share kijiye. Jab bhi koi khareedega, aap kamayenge.",dict(l=['Har sale par','Kamai','aapki'])),
+("पेमेंट, डिलीवरी और सपोर्ट का इंतज़ाम, हमारा है।","Payment, delivery aur support ka intezaam, hamara hai.",dict(list=['Payment','Delivery','Support'],l=['Intezaam: Koolex'])),
+("फ़ॉलोअर्स कम हों, तो भी आप आमंत्रित हैं। बस अकाउंट पब्लिक रखिए।","Followers kam hon, to bhi aap aamantrit hain. Bas account public rakhiye.",dict(l=['Followers: kitne bhi','Aap aamantrit','Account: public'])),
+("आना है? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।","Aana hai? To comment mein STORE likhiye. Poori jaankari, hum DM karenge.",dict(set='cta'))],
+"Aapke apne online store ka udghatan 💌"+CAP+"Kis creator dost ko ye card bhejna hai? 👇\n\n"+H+"#invitation\n\nAana hai? Comment STORE",engine='shaadi',mood='baraat',style='warm and happy, like a cousin inviting you home; natural')
+
+w(58,'Creator-Ka-Ek-Din',[
+("क्रिएटर्स, अपना ऑनलाइन स्टोर हो, तो दिन कैसा होगा?","Creators, apna online store ho, to din kaisa hoga?",s2('shop','front','open@0.4','flip@1.6',sign='STORE',sign2='AAPKA STORE',**G)),
+("सुबह, आपने एक रील बनाई, और उसमें अपना स्टोर शेयर किया।","Subah, aapne ek reel banayi, aur usme apna store share kiya.",s2('studio','front','rec@0','talk@0',**G)),
+("दोपहर में, लोगों ने रील देखी, और पूछा, ये कहाँ मिलेगा?","Dopahar mein, logon ne reel dekhi, aur poocha, ye kahan milega?",s2('bubbles','front','many',texts=['Kahan milega?','Link?','Mujhe chahiye'],**G)),
+("आपने कहा, मेरे स्टोर पर। और उन्होंने वहीं से ऑर्डर कर दिया।","Aapne kaha, mere store par. Aur unhone wahin se order kar diya.",s2('shop','low','crowd@0.2',sign='STORE',sign2='AAPKA STORE')),
+("शाम को आप आराम कर रहे थे, और कूलेक्स, सामान पैक करके भेज रहा था।","Shaam ko aap aaraam kar rahe the, aur Koolex, saamaan pack karke bhej raha tha.",s2('road','front','drive')),
+("और रात को, हर सेल की कमाई, आपके नाम।","Aur raat ko, har sale ki kamai, aapke naam.",s2('phone','front','order',count=3,**G)),
+("ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं, और इसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Ye store, Koolex banata hai. Hum ek Indian brand hain, aur isme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",s2('hero','front','drop',color='purple')),
+("पेमेंट, डिलीवरी, सपोर्ट, सब हमारी तरफ़ से।","Payment, delivery, support, sab hamari taraf se.",s2('trio','front','show')),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",s2('studio','left','happy@0.3',**G)),
+("ऐसा दिन चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Aisa din chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",s2('store','front','type@1.4'))],
+"Apna online store ho, to creator ka din kaisa hoga? ☀️🌙"+CAP+H+"#dayinmylife\n\nAisa din chahiye? Comment STORE",theme='peach',mood='warm',style=T)
+Bk=lambda t,l,z=78: dict(set='book',t=t,list=l,z=z)
+c2=lambda icon,title,sub=None,**k: dict(set='card',icon=icon,title=title,**({'sub':sub} if sub else {}),**k)
+w(59,'Paanch-Sawaal-Jawaab',[
+("क्रिएटर्स, अपने नाम का ऑनलाइन स्टोर। सारे जवाब, एक मिनट में।","Creators, apne naam ka online store. Saare jawaab, ek minute mein.",dict(set='hook',icon='1f6cd-fe0f')),
+("पहला सवाल। स्टोर कौन बनाएगा? कूलेक्स। हम एक इंडियन ब्रांड हैं।","Pehla sawaal. Store kaun banayega? Koolex. Hum ek Indian brand hain.",c2('','Koolex banayega','Indian brand',shop=1)),
+("दूसरा। स्टोर में क्या मिलेगा? कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Doosra. Store mein kya milega? Koolhug. Soft toy, garam paani ki bottle ke saath.",c2('','Koolhug milega','Soft toy + hot water bottle',photo='pink')),
+("तीसरा। मुझे क्या करना होगा? बस अपनी रील में, स्टोर शेयर करना है।","Teesra. Mujhe kya karna hoga? Bas apni reel mein, store share karna hai.",c2('1f4f1','Aap share kijiye','apni reel mein')),
+("चौथा। मेरी कमाई कैसे होगी? जब भी कोई आपके स्टोर से ख़रीदेगा, उस सेल पर आप कमाएँगे।","Chautha. Meri kamai kaise hogi? Jab bhi koi aapke store se khareedega, us sale par aap kamayenge.",c2('1f31f','Har sale par kamai','aapki')),
+("पाँचवाँ। डिलीवरी कौन करेगा? पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करेगा।","Paanchva. Delivery kaun karega? Payment, delivery aur support, sab Koolex karega.",dict(set='planets')),
+("और फ़ॉलोअर्स? कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Aur followers? Kitne bhi hon. Bas account, public hona chahiye.",c2('1f44d','Followers: kitne bhi','Account: public')),
+("शुरू करने के लिए, कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।","Shuru karne ke liye, comment mein STORE likhiye. Poori jaankari, hum DM karenge.",dict(set='cta'))],
+"5 sawaal, 5 jawaab: apne naam ka online store 🛍️"+CAP+"Aur koi sawaal? Yahin poochiye 👇\n\n"+H+"#onlinestore\n\nShuru karna hai? Comment STORE",engine='rashi',plain=1,mood='mystic',style=T,emoji=['1f4f1','1f6cd-fe0f','1f31f','1f44d','1f3a4','1f3a5','1f4a1','1f4f8','1f3ac','1f3a7','1f3a8','1f3b5','1f485','1f373','1f525','1f496'],wheel=['1f3a4','1f3a5','1f4a1','1f4f8','1f3ac','1f3a7','1f3a8','1f3b5','1f485','1f373','1f525','1f496'])
+
+D=lambda set,top=None,**k: dict(set=set,**({'top':top} if top else {}),**k)
+w(60,'Store-Aisa-Dikhega',[
+("क्रिएटर्स, आपका अपना ऑनलाइन स्टोर, कुछ ऐसा दिखेगा।","Creators, aapka apna online store, kuch aisa dikhega.",D('hook')),
+("स्टोर का नाम, आपका नाम। मान लीजिए, आपका नाम रिया है।","Store ka naam, aapka naam. Maan lijiye, aapka naam Riya hai.",D('name','Naam aapka')),
+("तो ये रहा, रिया का स्टोर। इसे कूलेक्स बनाता है।","To ye raha, Riya ka store. Ise Koolex banata hai.",D('shop','Store taiyaar')),
+("इसमें मिलता है, कूलहग। कूलेक्स एक इंडियन ब्रांड है, और ये है हमारा सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Isme milta hai, Koolhug. Koolex ek Indian brand hai, aur ye hai hamara soft toy, garam paani ki bottle ke saath.",D('item','Product: Koolhug')),
+("आप अपनी रील में, ये स्टोर शेयर करते हैं।","Aap apni reel mein, ye store share karte hain.",D('share','Reel mein share')),
+("आपके फ़ॉलोअर को पसंद आया, तो वो यहीं से ऑर्डर करता है।","Aapke follower ko pasand aaya, to wo yahin se order karta hai.",D('order','Follower ka order')),
+("और हर ऑर्डर पर, आपकी कमाई होती है।","Aur har order par, aapki kamai hoti hai.",D('earn','Kamai aapki')),
+("फ़ॉलोअर्स को कितना डिस्काउंट देना है, और आपको कितना कमाना है, ये भी आप तय करते हैं।","Followers ko kitna discount dena hai, aur aapko kitna kamana hai, ye bhi aap tay karte hain.",D('split','Faisla aapka')),
+("पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।","Payment, delivery aur support, sab Koolex karta hai.",D('help','Kaam hamara')),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",D('who')),
+("अपने नाम का स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Apne naam ka store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",D('cta'))],
+"Aapke naam ka online store kuch aisa dikhega 👀"+CAP+"Aap apne store ka kya naam rakhenge? 👇\n\n"+H+"#onlinestore\n\nApna store chahiye? Comment STORE",engine='demo',mood='bright',style=T,emoji=['1f446','1f4b3','1f4e6','1f3a7'])
+
+N=lambda set,sign=None,**k: dict(set=set,**({'sign':sign} if sign else {}),**k)
+w(61,'Kamai-Ka-Naksha',[
+("क्रिएटर्स, ये रहा, आपकी रील से कमाई तक का नक्शा।","Creators, ye raha, aapki reel se kamai tak ka naksha.",N('start')),
+("अभी आप रील बनाते हैं, लोग देखकर सामान ख़रीदते हैं, पर उसमें आपका हिस्सा नहीं होता।","Abhi aap reel banate hain, log dekhkar saamaan khareedte hain, par usme aapka hissa nahi hota.",N('gone','Abhi')),
+("यहाँ मिलता है कूलेक्स। हम एक इंडियन ब्रांड हैं।","Yahan milta hai Koolex. Hum ek Indian brand hain.",N('brand','Pehla padaav')),
+("हम आपके नाम से, एक ऑनलाइन स्टोर बनाते हैं।","Hum aapke naam se, ek online store banate hain.",N('shop')),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",N('toy','Koolhug')),
+("आप अपनी रील में, ये स्टोर शेयर करते हैं।","Aap apni reel mein, ye store share karte hain.",N('share','Aapka kaam')),
+("कोई वहाँ से ख़रीदता है, तो उस सेल पर, आपकी कमाई होती है।","Koi wahan se khareedta hai, to us sale par, aapki kamai hoti hai.",N('coins','Har sale par kamai')),
+("पेमेंट, डिलीवरी और सपोर्ट, ये सब कूलेक्स सँभालता है।","Payment, delivery aur support, ye sab Koolex sambhalta hai.",N('help','Koolex ka kaam')),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",N('who')),
+("सफ़र शुरू करना है? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।","Safar shuru karna hai? Comment mein STORE likhiye. Poori jaankari, hum DM karenge.",N('cta','Yahan se shuru'))],
+"Reel se kamai tak ka poora naksha 🗺️"+CAP+"Aap abhi kis padaav par hain? 👇\n\n"+H+"#creatorjourney\n\nSafar shuru karna hai? Comment STORE",engine='naksha',mood='warm',style=T,emoji=['26f5','1f334','1f9ed','1f4b3','1f4e6','1f3a7'])
+
+w(62,'Lift-Mein-Creator',[
+("क्रिएटर्स, लिफ़्ट में आइए। ऊपर आपकी कमाई है।","Creators, lift mein aaiye. Upar aapki kamai hai.",N('start')),
+("पहली मंज़िल। आप रील बनाते हैं, लोग सामान ख़रीदते हैं, और आपकी कमाई, ज़ीरो।","Pehli manzil. Aap reel banate hain, log saamaan khareedte hain, aur aapki kamai, zero.",N('gone','Abhi',fl='1')),
+("दूसरी मंज़िल, कूलेक्स। हम एक इंडियन ब्रांड हैं।","Doosri manzil, Koolex. Hum ek Indian brand hain.",N('brand','Hum kaun?',fl='2')),
+("तीसरी मंज़िल। यहाँ हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।","Teesri manzil. Yahan hum aapke naam ka, online store banate hain.",N('shop','Online store',fl='3')),
+("चौथी मंज़िल, हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। यही आपके स्टोर में मिलता है।","Chauthi manzil, hamara Koolhug. Soft toy, garam paani ki bottle ke saath. Yahi aapke store mein milta hai.",N('toy','Koolhug',fl='4')),
+("पाँचवीं मंज़िल। आप बस अपनी रील में, स्टोर शेयर करते हैं।","Paanchvi manzil. Aap bas apni reel mein, store share karte hain.",N('share','Aapka kaam',fl='5')),
+("छठी मंज़िल। पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।","Chhathi manzil. Payment, delivery aur support, sab Koolex karta hai.",N('help','Hamara kaam',fl='6')),
+("सातवीं मंज़िल, आपकी कमाई। आपके स्टोर की, हर सेल पर।","Saatvi manzil, aapki kamai. Aapke store ki, har sale par.",N('coins','Aapki kamai',fl='7')),
+("फ़ॉलोअर्स कितने भी हों, लिफ़्ट सबके लिए है। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon, lift sabke liye hai. Bas account, public hona chahiye.",N('who','Kaun aa sakta hai?',fl='8')),
+("ऊपर चलना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Upar chalna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",N('cta','Comment kijiye',fl='9'))],
+"Lift mein aaiye, upar aapki kamai hai 🛗"+CAP+"Aap abhi kaunsi manzil par hain? 👇\n\n"+H+"#creatorlife\n\nUpar chalna hai? Comment STORE",engine='lift',mood='bright',style=T,emoji=['1f9ed','1f4b3','1f4e6','1f3a7'])
+
+K=lambda top,sky,*pop,**k: dict(set=k.pop('set','pg'),**({'top':top} if top else {}),sky=sky,pop=[list(p) for p in pop],**k)
+HL=[('hill:#8fcf7a',230,560,0),('hill:#6fbd6b',860,620,0)]
+w(63,'Ek-Thi-Creator',[
+("एक समय की बात है। एक क्रिएटर थी, रिया।","Ek samay ki baat hai. Ek creator thi, Riya.",K(None,'day',*HL,('e:1f3e1',210,300,1),('e:1f333',900,320,1),('girl:up',540,560,2))),
+("रिया जो भी रील में दिखाती, लोग ख़रीद लेते।","Riya jo bhi reel mein dikhati, log khareed lete.",K('Log khareed lete','day',*HL,('phone:reel',215,680,0),('girl:up',400,440,1),('kid:#ff6f91/#3a2016',600,400,2,.35),('kid:#4f8bff/#1d1410',770,400,2,.42),('kid:#17b083/#2b1a14',940,400,2,.49),('card:Mujhe bhi!//#e0245e',760,440,0,.6,430))),
+("पर दुकान हमेशा किसी और की होती। और रिया को मिलता, सिर्फ़ थैंक यू।","Par dukaan hamesha kisi aur ki hoti. Aur Riya ko milta, sirf thank you.",K('Dukaan kisi aur ki','sad',('hill:#98a3bd',240,560,0),('hill:#8390af',860,620,0),('shop:KISI AUR KI',720,600,1),('girl:sad',240,480,2),('card:Thank you//#e0245e',290,470,0,.6,400))),
+("फिर एक दिन, उसे एक चिट्ठी मिली। कूलेक्स से, जो एक इंडियन ब्रांड है।","Phir ek din, use ek chitthi mili. Koolex se, jo ek Indian brand hai.",K('Ek chitthi aayi','lilac',('hill:#a58be0',240,560,0),('hill:#8f72d6',860,620,0),('girl:up',230,460,2),('e:1f4e9',640,560,1),('card:KOOLEX/Indian brand/#e0245e',600,640,0,.45,440))),
+("लिखा था, हम आपके नाम का ऑनलाइन स्टोर बनाएँगे।","Likha tha, hum aapke naam ka online store banayenge.",K('Riya ka apna store','gold',*HL,('shop:RIYA KA STORE/1',620,700,1,.25),('girl:up',190,410,2))),
+("उसमें होगा हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme hoga hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",K('Koolhug','pink',('hill:#f58ab4',230,560,0),('hill:#ee74a5',860,620,0),('toy:blue',210,330,0,.45),('toy:purple',880,330,0,.5),('toy:pink',540,660,2))),
+("आप बस अपनी रील में, स्टोर शेयर कीजिए। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।","Aap bas apni reel mein, store share kijiye. Payment, delivery, support, sab hum karenge.",K('Baaki kaam Koolex ka','blue',('hill:#7fb0ee',230,560,0),('hill:#6b9fe6',860,620,0),('phone:x',250,620,2),('card:Payment//#17b083',720,480,0,.42,470),('card:Delivery//#ff8a1f',720,480,1,.52,290),('card:Support//#4f6bff',720,480,2,.62,110))),
+("अब हर सेल पर, रिया की भी कमाई होती है।","Ab har sale par, Riya ki bhi kamai hoti hai.",K('Har sale par kamai','gold',*HL,('shop:RIYA KA STORE/1',310,620,0),('coins:x',760,600,1),('girl:up',330,470,2))),
+("और अगली कहानी, आपकी हो सकती है। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Aur agli kahani, aapki ho sakti hai. Followers kitne bhi hon, bas account public ho.",K('Agli kahani aapki','mint',('hill:#6cc7a4',230,560,0),('hill:#56b892',860,620,0),('card:Followers/kitne bhi/#5b3df5',290,480,1,.42,390),('card:Account/public/#e0245e',790,480,1,.65,390),('girl:up',540,560,2))),
+("कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Comment mein STORE likhiye. Hum aapko DM karenge.",K('Comment kijiye','pink',('hill:#f58ab4',230,560,0),('hill:#ee74a5',860,620,0),('shop:AAPKA STORE/1',540,680,0),set='cta'))],
+"Ek samay ki baat hai, ek creator thi… 📖"+CAP+"Aapki kahani mein aage kya hoga? 👇\n\n"+H+"#storytelling\n\nAgli kahani aapki? Comment STORE",engine='kitaab',at=.3,mood='warm',style="Warm, gentle storyteller telling a short bedtime-style story to a friend, natural and clear, unhurried",emoji=['1f3e1','1f333','1f4e9'])
