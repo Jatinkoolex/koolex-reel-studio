@@ -40,3 +40,8 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 ## Auto reels to Drive (no chat needed)
 - Workflow `auto.yml` runs every 3 h: `studio/auto_run.py` -> `autowriter.py` (Gemini writes a new Version B Pop script, rule checker, `autolayout.py` places items) -> `creator.py` render -> Gemini visual check (retry up to 3) -> upload to Drive folder "Buffer Upload - Version B Reels" through the Apps Script in `tools/drive-uploader.gs` -> script + `state/auto_reels.json` committed, mp4 backup on `media`.
 - Secrets: GEMINI_API_KEY, DRIVE_UPLOAD_URL (Apps Script web app URL), SARVAM_API_KEY1. Stops at `until` (default C122) in state/auto_reels.json.
+
+## Founder reels ("Hi, main Jatin...")
+- `studio/founder.py` + `founder.css` (clean big type, large real product photos), `studio/founder_writer.py` (Gemini script, own checker, 7 rotating angles). Reference: `creators/J01_hi_main_jatin.json`.
+- Every odd-numbered auto reel is a founder reel, every even one is a Pop reel. A reel that fails the visual check is no longer delivered.
+- GitHub skips many scheduled runs, so expect fewer than 7 reels a day.

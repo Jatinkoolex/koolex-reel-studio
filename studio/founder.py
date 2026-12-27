@@ -241,5 +241,5 @@ def make(tab, wav, work, name, seed, spec):
     if r.returncode != 0 or not os.path.exists(silent):
         raise RuntimeError('founder render failed: ' + (r.stdout + r.stderr)[-1500:])
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', mixwav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast',
-                    '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-shortest', out], check=True)
+                    '-crf', '19', '-pix_fmt', 'yuv420p', '-af', 'volume=-1.5dB', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-shortest', out], check=True)
     return out, reel
