@@ -281,16 +281,11 @@
  "caption": "Poora sheher roshan. Bas ek ghar mein andhera… 🪔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki roshni kiske ghar jaa rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna diya jalaiye: Comment STORE",
  "voice": {
   "name": "manan_hi_conversational",
-  "score": 7.65,
-  "match": 0.84,
+  "score": 7.5,
+  "match": 0.906,
   "judge": {
-   "human": 7,
-   "warmth": 8,
-   "clarity": 10,
-   "energy": 6,
-   "wrong": [],
-   "note": "The pronunciation is flawless, but the rhythm is too uniform; it needs more conversational 'ups and downs' to feel like a real friend talking on a reel.",
-   "score": 7.65
+   "score": null,
+   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
   "tempo": 1.14
  }
