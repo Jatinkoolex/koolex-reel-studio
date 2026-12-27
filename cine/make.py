@@ -79,6 +79,9 @@ def finish():
     run('ffmpeg', '-v', 'error', '-y', '-i', W + '/video.mp4', '-i', W + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', 19, '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', 48000, '-movflags', '+faststart', '-shortest', out)
     run('ffmpeg', '-v', 'error', '-y', '-i', out, '-vf', f'fps=18/{T},scale=300:-1,tile=6x3', '-frames:v', 1, W + '/final.jpg')
     q = vision(W + '/final.jpg'); print('quality', q); ai = spec.get('ai'); bad = q and (q.get('score', 10) < (8 if ai else 6.5) or len(q.get('defects') or []) > (0 if ai else 3))
+    log = subprocess.run(['ffmpeg', '-hide_banner', '-i', out, '-vf', 'scale=270:-1,blackdetect=d=0.01:pic_th=0.35:pix_th=0.05', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    flash = [x for x in re.findall(r'black_start:([\d.]+) black_end:[\d.]+ black_duration:([\d.]+)', log) if float(x[1]) < .5]   # short black flashes = a broken frame, never wanted
+    if flash: print('BLACK FLASH at', flash); q = dict(score=0, defects=['black flash at ' + ', '.join(x[0] for x in flash)]); bad = True
     os.makedirs(STATE, exist_ok=True); json.dump(dict(name=spec['name'], voice=spec['voice']['name'], voice_score=spec['voice']['score'], note=spec['voice']['judge'].get('note'), match=spec['voice']['match'], look=q, seconds=round(T, 1), delivered=not (bad or (ai and not q))), open(f"{STATE}/{spec['name']}.json", 'w'), ensure_ascii=False, indent=1)
     if bad or (ai and not q): os.rename(out, out + '.rejected'); print('REJECTED by the quality gate')
     else: open(W + '/ok.txt', 'w').write(out); print('OK', out, round(dur(out), 1))
