@@ -1,0 +1,153 @@
+{
+ "id": "P43",
+ "name": "P43-Nimantran",
+ "engine": "shaadi",
+ "mood": "baraat",
+ "style": "reading a wedding invitation card with great love and pride, festive, a little cheeky",
+ "hold": 2.8,
+ "cast": [
+  "g:Sulafat",
+  "g:Vindemiatrix",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आपके लिए एक निमंत्रण आया है।",
+   "cap": "Creators, aapke liye ek nimantran aaya hai.",
+   "tone": "festive, curious"
+  },
+  {
+   "say": "बड़े हर्ष के साथ, सूचित किया जाता है...",
+   "cap": "Bade harsh ke saath, soochit kiya jaata hai…",
+   "tone": "reading a formal wedding card"
+  },
+  {
+   "say": "कि आपकी मेहनत का रिश्ता... पक्का हो गया है।",
+   "cap": "Ki aapki mehnat ka rishta… pakka ho gaya hai.",
+   "tone": "proud, teasing pause"
+  },
+  {
+   "say": "आपके अपने स्टोर के साथ!",
+   "cap": "Aapke apne store ke saath!",
+   "tone": "joyful announcement"
+  },
+  {
+   "say": "जिस पर नाम, सिर्फ़ आपका होगा।",
+   "cap": "Jis par naam, sirf aapka hoga.",
+   "tone": "tender"
+  },
+  {
+   "say": "कमाई, हर सेल पर, आपके घर आएगी।",
+   "cap": "Kamai, har sale par, aapke ghar aayegi.",
+   "tone": "delighted"
+  },
+  {
+   "say": "मुख्य अतिथि, कूलहग।",
+   "cap": "Mukhya atithi, Koolhug.",
+   "tone": "announcing the chief guest"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट का इंतज़ाम, कूलेक्स परिवार देखेगा।",
+   "cap": "Payment, delivery, support ka intezaam, Koolex parivaar dekhega.",
+   "tone": "assured, hospitable"
+  },
+  {
+   "say": "आने की ख़बर, कमेंट में ज़रूर दें। लिखिए, स्टोर।",
+   "cap": "Aane ki khabar, comment mein zaroor dein. Likhiye, STORE.",
+   "tone": "warm insistence, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "open",
+   "lines": [
+    1
+   ],
+   "l": [
+    "Bade harsh ke saath",
+    "Shubh Aarambh",
+    "soochit kiya jaata hai"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    2
+   ],
+   "l": [
+    "Aapki",
+    "Mehnat",
+    "ka rishta pakka!"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    3
+   ],
+   "shop": 1,
+   "l": [
+    "ke saath"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    4
+   ],
+   "l": [
+    "Store par naam",
+    "Aapka",
+    "sirf aapka"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    5
+   ],
+   "l": [
+    "Har sale par",
+    "Kamai",
+    "aapke ghar"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    6
+   ],
+   "photo": "pink",
+   "l": [
+    "Mukhya Atithi: Koolhug"
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    7
+   ],
+   "list": [
+    "Payment",
+    "Delivery",
+    "Support"
+   ],
+   "l": [
+    "Intezaam: Koolex"
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ]
+  }
+ ],
+ "caption": "Bade harsh ke saath soochit kiya jaata hai… 💌\n\nKis creator dost ko ye card bhejna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #invitation\n\nAane ki khabar: Comment STORE"
+}

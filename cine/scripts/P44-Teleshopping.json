@@ -1,0 +1,238 @@
+{
+ "id": "P44",
+ "name": "P44-Teleshopping",
+ "theme": "lilac",
+ "look": "vhs",
+ "mood": "bright",
+ "style": "a parody of 1990s late-night Hindi teleshopping; hammy, warm, very funny",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Sadachbia"
+  },
+  {
+   "a": "Zubenelgenubi",
+   "b": "Fenrir"
+  }
+ ],
+ "lines": [
+  {
+   "who": "b",
+   "say": "क्या आप भी, सिर्फ़ थैंक यू से परेशान हैं?",
+   "cap": "Kya aap bhi, sirf Thank You se pareshan hain?",
+   "tone": "over-the-top 1990s Hindi teleshopping host, dramatic"
+  },
+  {
+   "who": "a",
+   "say": "हाँ! मैंने सब ट्राई किया। बार्टर। एक्सपोज़र। कुछ काम नहीं आया।",
+   "cap": "Haan! Maine sab try kiya. Barter. Exposure. Kuch kaam nahi aaya.",
+   "tone": "badly dubbed testimonial actor, exaggerated sadness"
+  },
+  {
+   "who": "b",
+   "say": "तो पेश है... अपने नाम का स्टोर!",
+   "cap": "To pesh hai… apne naam ka store!",
+   "tone": "huge excited reveal"
+  },
+  {
+   "who": "a",
+   "say": "वाह! और ये इस्तेमाल कैसे करते हैं?",
+   "cap": "Waah! Aur ye istemaal kaise karte hain?",
+   "tone": "fake amazement"
+  },
+  {
+   "who": "b",
+   "say": "बहुत आसान! बस रील बनाइए, जैसे रोज़ बनाते हैं।",
+   "cap": "Bahut aasaan! Bas reel banaiye, jaise roz banate hain.",
+   "tone": "energetic demonstration"
+  },
+  {
+   "who": "b",
+   "say": "लोग ख़रीदेंगे, कूलहग। और हर सेल पर, आपकी कमाई!",
+   "cap": "Log khareedenge, Koolhug. Aur har sale par, aapki kamai!",
+   "tone": "selling with joy"
+  },
+  {
+   "who": "a",
+   "say": "पर पैकिंग? डिलीवरी? पेमेंट?",
+   "cap": "Par packing? Delivery? Payment?",
+   "tone": "fake worry"
+  },
+  {
+   "who": "b",
+   "say": "रुकिए! सब कूलेक्स करेगा।",
+   "cap": "Rukiye! Sab Koolex karega.",
+   "tone": "but-wait-there-is-more energy"
+  },
+  {
+   "who": "a",
+   "say": "मेरी तो ज़िंदगी बदल गई! ...मतलब, बदलने वाली है।",
+   "cap": "Meri to zindagi badal gayi! …Matlab, badalne waali hai.",
+   "tone": "overacting, then honest and sheepish"
+  },
+  {
+   "who": "b",
+   "say": "तो देर किस बात की? अभी कमेंट कीजिए, स्टोर!",
+   "cap": "To der kis baat ki? Abhi comment kijiye, STORE!",
+   "tone": "grand teleshopping finish, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "b"
+   ],
+   "text": "Pareshan hain?",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
+    },
+    "b": {
+     "top": "#ff4fa0",
+     "look": "suit",
+     "long": false,
+     "skin": "#a96b43"
+    }
+   }
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Kuch nahi hua!",
+   "burst": "PEHLE",
+   "bx": 205,
+   "by": 1190,
+   "bs": 0.72
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@1.0"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "burst": "NAYA!|NAYA!",
+   "bat": 1.2,
+   "by": 1180,
+   "bx": 850,
+   "bs": 0.8
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "Waah!"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "blue",
+   "burst": "BAHUT|AASAAN",
+   "by": 1130,
+   "bx": 840,
+   "bs": 0.85
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink",
+   "burst": "AAPKI|KAMAI!",
+   "bat": 1.9,
+   "bx": 830,
+   "by": 430
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Delivery kaun?"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ],
+   "burst": "RUKIYE!",
+   "bx": 880,
+   "by": 270,
+   "bat": 0.05,
+   "bs": 0.72
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "…matlab, badlegi!",
+   "burst": "BAAD|MEIN",
+   "bx": 205,
+   "by": 1190,
+   "bs": 0.72
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.5"
+   ]
+  }
+ ],
+ "caption": "Kya aap bhi sirf Thank You se pareshan hain? 📼\n\n90s ka kaunsa ad aapko aaj bhi yaad hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #90skids\n\nDer kis baat ki? Comment STORE"
+}

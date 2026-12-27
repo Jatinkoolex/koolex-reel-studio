@@ -1,0 +1,175 @@
+{
+ "id": "P42",
+ "name": "P42-Saanp-Seedhi",
+ "engine": "saanp",
+ "mood": "play",
+ "style": "playing a childhood board game out loud; excited commentary, comic despair, then triumph",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Puck",
+  "g:Iapetus"
+ ],
+ "snake": [
+  23,
+  5
+ ],
+ "gold": [
+  5,
+  36
+ ],
+ "cells": {
+  "1": "START",
+  "5": "Phir se",
+  "17": "VIRAL",
+  "23": "Thank|You",
+  "36": "JEET"
+ },
+ "lines": [
+  {
+   "say": "क्रिएटर्स, साँप सीढ़ी खेलते हैं। आप, लाल वाले।",
+   "cap": "Creators, saanp seedhi khelte hain. Aap, laal waale.",
+   "tone": "playful, inviting"
+  },
+  {
+   "say": "रील बनाई। चार आया!",
+   "cap": "Reel banayi. Chaar aaya!",
+   "tone": "excited"
+  },
+  {
+   "say": "वायरल हुई। सीधे ऊपर!",
+   "cap": "Viral hui. Seedhe upar!",
+   "tone": "thrilled"
+  },
+  {
+   "say": "सबने पूछा, कहाँ से लिया? छह आया!",
+   "cap": "Sabne poocha, kahan se liya? Chhah aaya!",
+   "tone": "rising excitement"
+  },
+  {
+   "say": "और तभी... थैंक यू वाले साँप ने काट लिया।",
+   "cap": "Aur tabhi… Thank You waale saanp ne kaat liya.",
+   "tone": "suspense, comic horror"
+  },
+  {
+   "say": "वापस, शुरू से।",
+   "cap": "Waapas, shuru se.",
+   "tone": "deflated, funny"
+  },
+  {
+   "say": "पर इस बार, एक सुनहरी सीढ़ी है। आपके नाम का स्टोर।",
+   "cap": "Par is baar, ek sunehri seedhi hai. Aapke naam ka store.",
+   "tone": "wonder, hope"
+  },
+  {
+   "say": "कूलेक्स की सीढ़ी, सीधे ऊपर। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex ki seedhi, seedhe upar. Har sale par, aapki kamai.",
+   "tone": "triumphant"
+  },
+  {
+   "say": "ऊपर मिलता है, कूलहग।",
+   "cap": "Upar milta hai, Koolhug.",
+   "tone": "warm reveal"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स के पासे।",
+   "cap": "Payment, delivery, support, Koolex ke paase.",
+   "tone": "relaxed"
+  },
+  {
+   "say": "अब आपकी चाल। कमेंट में लिखिए, स्टोर।",
+   "cap": "Ab aapki chaal. Comment mein likhiye, STORE.",
+   "tone": "smiling challenge"
+  }
+ ],
+ "shots": [
+  {
+   "set": "play",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "play",
+   "lines": [
+    1
+   ],
+   "dice": 4,
+   "top": "REEL!"
+  },
+  {
+   "set": "play",
+   "lines": [
+    2
+   ],
+   "slide": 17,
+   "sat": 0.35,
+   "top": "VIRAL!"
+  },
+  {
+   "set": "play",
+   "lines": [
+    3
+   ],
+   "dice": 6,
+   "top": "SALE HI SALE!"
+  },
+  {
+   "set": "play",
+   "lines": [
+    4
+   ],
+   "slide": 5,
+   "sat": 0.62,
+   "top": "THANK YOU!",
+   "tat": 0.9
+  },
+  {
+   "set": "play",
+   "lines": [
+    5
+   ],
+   "zoom": 1.5,
+   "top": "Phir se…"
+  },
+  {
+   "set": "play",
+   "lines": [
+    6
+   ],
+   "gold": 1,
+   "top": "AAPKA STORE"
+  },
+  {
+   "set": "play",
+   "lines": [
+    7
+   ],
+   "slide": 36,
+   "sat": 0.2,
+   "top": "AAPKI KAMAI!",
+   "tat": 1.2
+  },
+  {
+   "set": "play",
+   "lines": [
+    8
+   ],
+   "photo": "pink",
+   "top": "KOOLHUG"
+  },
+  {
+   "set": "help",
+   "lines": [
+    9
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ]
+  }
+ ],
+ "caption": "Thank You waale saanp ne kis kis ko kaata hai? 🐍🎲\n\nAap abhi kaunse number par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpankeyaadein\n\nSunehri seedhi: Comment STORE"
+}
