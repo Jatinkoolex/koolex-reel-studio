@@ -1,0 +1,10 @@
+{
+ "name": "P66-Aapka-Hi-Call",
+ "voice": "sunny_hi_reels",
+ "voice_score": 8.5,
+ "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
+ "match": 0.878,
+ "look": null,
+ "seconds": 40.8,
+ "delivered": true
+}
