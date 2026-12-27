@@ -410,3 +410,17 @@ w(79,'Diye-Wali-Amma',[
 ("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('n','Koi bhi creator',('card:Followers/kitne bhi/#5b3df5',300,470,670,.05),('card:Account/public/#e0245e',790,470,670,.5),you=1,own=1,flow=1)),
 ("इस बार, अपने घर का दीया जलाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar, apne ghar ka diya jalaiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('n','Comment kijiye',you=1,own=1,flow=1,set='cta'))],
 "Poora sheher roshan. Bas ek ghar mein andhera… 🪔"+CAP+"Aapki roshni kiske ghar jaa rahi hai? 👇\n\n"+H+"#kahani\n\nApna diya jalaiye: Comment STORE",engine='diya',cast=['manan_hi_conversational','manan_hi_conversational'],at=.52,mood='night',style="Warm, gentle storyteller, natural and unhurried")
+
+w(80,'Chidiya-Aur-Beej',[
+("एक चिड़िया थी, जो रोज़ एक बीज गिराती थी।","Ek chidiya thi, jo roz ek beej giraati thi.",V('b',g=[-1.2,.9])),
+("पहले एक पेड़ उगा। फिर दूसरा। और सूखी ज़मीन, धीरे धीरे जंगल बन गई।","Pehle ek ped uga. Phir doosra. Aur sookhi zameen, dheere dheere jungle ban gayi.",V('b',g=[.9,15.2])),
+("सबने उन पेड़ों पर घर बना लिए। और चिड़िया से कहा, थैंक यू।","Sabne un pedon par ghar bana liye. Aur chidiya se kaha, thank you.",V('b',nests=1,hero='fly',say=[['Thank you!',250,480,.62,1],['Thank you!',800,440,.72,1],['Thank you!',540,350,.82,1]])),
+("फिर बारिश आई। सबके पास घर था। बस, उसी के पास नहीं था।","Phir baarish aayi. Sabke paas ghar tha. Bas, usi ke paas nahi tha.",V('b',nests=2,rain=1,hero='wet')),
+("उसने पानी में झाँका। क्रिएटर्स, उसमें आप दिखे।","Usne paani mein jhaanka. Creators, usme aap dikhe.",V('b',pud=1)),
+("आपकी रील से, किसी और की दुकान बढ़ती है। लोग वहीं से ख़रीदते हैं, और आपको मिलता है, सिर्फ़ थैंक यू।","Aapki reel se, kisi aur ki dukaan badhti hai. Log wahin se khareedte hain, aur aapko milta hai, sirf thank you.",V('b','Beej aapka, ghar unka',you=1,shop=1,say=[['Thank you!',330,900,.74,1]])),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।","Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",V('b','Ab aapka store',('card:KOOLEX/Indian brand/#e0245e',540,500,700,.08),you=1,own=1,rise=.5)),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('b','Koolhug',('toy:pink',540,900,1375),you=1,own=1,dim=1)),
+("आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।","Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",V('b','Har sale par kamai',('card:Payment//#17b083',215,310,610,.62),('card:Delivery//#ff8a1f',540,310,610,.7),('card:Support//#4f6bff',865,310,610,.78),you=1,own=1,flow=1)),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('b','Koi bhi creator',('card:Followers/kitne bhi/#5b3df5',300,470,670,.05),('card:Account/public/#e0245e',790,470,670,.5),you=1,own=1,flow=1)),
+("इस बार बीज, अपनी ज़मीन में डालिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar beej, apni zameen mein daaliye. Comment mein STORE likhiye, hum aapko DM karenge.",V('b','Comment kijiye',you=1,own=1,flow=1,set='cta'))],
+"Ek chidiya thi. Usne poora jungle ugaya… 🐦🌱"+CAP+"Aapke beej kiski zameen mein ug rahe hain? 👇\n\n"+H+"#kahani\n\nApni zameen, apna store: Comment STORE",engine='beej',cast=['ishita_hi_social','ishita_hi_social'],at=.52,mood='safari',style="Warm, gentle storyteller, natural and unhurried")

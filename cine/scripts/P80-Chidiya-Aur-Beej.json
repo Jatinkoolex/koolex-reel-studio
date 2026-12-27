@@ -1,0 +1,282 @@
+{
+ "id": "P80",
+ "name": "P80-Chidiya-Aur-Beej",
+ "hold": 3.0,
+ "cast": [
+  "ishita_hi_social",
+  "ishita_hi_social"
+ ],
+ "engine": "beej",
+ "at": 0.52,
+ "mood": "safari",
+ "style": "Warm, gentle storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "एक चिड़िया थी, जो रोज़ एक बीज गिराती थी।",
+   "cap": "Ek chidiya thi, jo roz ek beej giraati thi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पहले एक पेड़ उगा। फिर दूसरा। और सूखी ज़मीन, धीरे धीरे जंगल बन गई।",
+   "cap": "Pehle ek ped uga. Phir doosra. Aur sookhi zameen, dheere dheere jungle ban gayi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सबने उन पेड़ों पर घर बना लिए। और चिड़िया से कहा, थैंक यू।",
+   "cap": "Sabne un pedon par ghar bana liye. Aur chidiya se kaha, thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर बारिश आई। सबके पास घर था। बस, उसी के पास नहीं था।",
+   "cap": "Phir baarish aayi. Sabke paas ghar tha. Bas, usi ke paas nahi tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसने पानी में झाँका। क्रिएटर्स, उसमें आप दिखे।",
+   "cap": "Usne paani mein jhaanka. Creators, usme aap dikhe.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील से, किसी और की दुकान बढ़ती है। लोग वहीं से ख़रीदते हैं, और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Aapki reel se, kisi aur ki dukaan badhti hai. Log wahin se khareedte hain, aur aapko milta hai, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार बीज, अपनी ज़मीन में डालिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar beej, apni zameen mein daaliye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "b",
+   "pop": [],
+   "g": [
+    -1.2,
+    0.9
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "b",
+   "pop": [],
+   "g": [
+    0.9,
+    15.2
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "b",
+   "pop": [],
+   "nests": 1,
+   "hero": "fly",
+   "say": [
+    [
+     "Thank you!",
+     250,
+     480,
+     0.62,
+     1
+    ],
+    [
+     "Thank you!",
+     800,
+     440,
+     0.72,
+     1
+    ],
+    [
+     "Thank you!",
+     540,
+     350,
+     0.82,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "b",
+   "pop": [],
+   "nests": 2,
+   "rain": 1,
+   "hero": "wet"
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "b",
+   "pop": [],
+   "pud": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "b",
+   "top": "Beej aapka, ghar unka",
+   "pop": [],
+   "you": 1,
+   "shop": 1,
+   "say": [
+    [
+     "Thank you!",
+     330,
+     900,
+     0.74,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "b",
+   "top": "Ab aapka store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     500,
+     700,
+     0.08
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "b",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "b",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "b",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "b",
+   "top": "Comment kijiye",
+   "pop": [],
+   "you": 1,
+   "own": 1,
+   "flow": 1
+  }
+ ],
+ "caption": "Ek chidiya thi. Usne poora jungle ugaya… 🐦🌱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke beej kiski zameen mein ug rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApni zameen, apna store: Comment STORE"
+}
