@@ -1,0 +1,286 @@
+{
+ "id": "P78",
+ "name": "P78-Chauraahe-Wale-Kaka",
+ "hold": 3.0,
+ "cast": [
+  "aditya_hi_conversational",
+  "aditya_hi_conversational"
+ ],
+ "engine": "chauraha",
+ "at": 0.55,
+ "mood": "indie",
+ "style": "Warm village storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "एक काका थे, जो पूरे गाँव को रास्ता बताते थे।",
+   "cap": "Ek kaka the, jo poore gaon ko raasta batate the.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लोग पूछते, अच्छी दुकान कहाँ है? काका इशारा करते, और सब वहीं चले जाते।",
+   "cap": "Log poochte, achhi dukaan kahan hai? Kaka ishaara karte, aur sab wahin chale jaate.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दुकान रोज़ बड़ी होती गई। और काका को मिलता था, सिर्फ़ धन्यवाद।",
+   "cap": "Dukaan roz badi hoti gayi. Aur kaka ko milta tha, sirf dhanyavaad.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर एक दिन, एक बच्ची ने पूछा। काका, सब आपके कहने पर जाते हैं, तो आपकी दुकान कहाँ है?",
+   "cap": "Phir ek din, ek bachchi ne poocha. Kaka, sab aapke kehne par jaate hain, to aapki dukaan kahan hai?",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, वो काका, आप हैं।",
+   "cap": "Creators, wo kaka, aap hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप रील में जो दिखाते हैं, लोग ख़रीद लेते हैं। पर दुकान, किसी और की होती है।",
+   "cap": "Aap reel mein jo dikhate hain, log khareed lete hain. Par dukaan, kisi aur ki hoti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इसलिए कूलेक्स, जो एक इंडियन ब्रांड है, आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Isliye Koolex, jo ek Indian brand hai, aapke naam ka online store banata hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार रास्ता, अपनी दुकान का बताइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar raasta, apni dukaan ka bataiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "dawn",
+   "pop": [],
+   "crowd": 2,
+   "coins": 0
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "day",
+   "pop": [],
+   "crowd": 4,
+   "say": [
+    [
+     "Achhi dukaan?",
+     430,
+     1010,
+     0.08,
+     0.48
+    ],
+    [
+     "Us taraf!",
+     420,
+     860,
+     0.5,
+     0.95
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "day",
+   "pop": [],
+   "crowd": 5,
+   "fast": 1.6,
+   "lapse": 1,
+   "say": [
+    [
+     "Dhanyavaad!",
+     400,
+     900,
+     0.52,
+     1
+    ],
+    [
+     "Dhanyavaad!",
+     470,
+     760,
+     0.64,
+     1
+    ],
+    [
+     "Dhanyavaad!",
+     400,
+     620,
+     0.76,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "ask": 1,
+   "shop": 550
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "dusk",
+   "pop": [],
+   "twist": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "day",
+   "top": "Raasta aapne dikhaya",
+   "pop": [],
+   "you": 1,
+   "kisi": 1,
+   "shop": 540,
+   "crowd": 5
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "gold",
+   "top": "Ab aapki dukaan",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     520,
+     800,
+     0.12
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "rise": 0.55
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "gold",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1330
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "day",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     620,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     620,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     620,
+     0.78
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "crowd": 5
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "day",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     680,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     680,
+     0.5
+    ]
+   ],
+   "you": 1,
+   "own": 1,
+   "crowd": 5
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "dusk",
+   "top": "Comment kijiye",
+   "pop": [],
+   "you": 1,
+   "own": 1,
+   "crowd": 5
+  }
+ ],
+ "caption": "Ek kaka the, jo poore gaon ko raasta batate the… 🌳\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kiski dukaan ka raasta bata rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apni dukaan: Comment STORE"
+}
