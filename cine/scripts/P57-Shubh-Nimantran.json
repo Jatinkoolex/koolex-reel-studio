@@ -1,0 +1,152 @@
+{
+ "id": "P57",
+ "name": "P57-Shubh-Nimantran",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "shaadi",
+ "mood": "baraat",
+ "style": "warm and happy, like a cousin inviting you home; natural",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ये निमंत्रण आपके लिए है।",
+   "cap": "Creators, ye nimantran aapke liye hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपके अपने, ऑनलाइन स्टोर का उद्घाटन है।",
+   "cap": "Aapke apne, online store ka udghatan hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ये स्टोर बना रहा है, कूलेक्स। एक इंडियन ब्रांड।",
+   "cap": "Ye store bana raha hai, Koolex. Ek Indian brand.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "स्टोर पर नाम, आपका होगा।",
+   "cap": "Store par naam, aapka hoga.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "और उसमें मिलेगा, हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Aur usme milega, hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप अपनी रील में, इस स्टोर को शेयर कीजिए। जब भी कोई ख़रीदेगा, आप कमाएँगे।",
+   "cap": "Aap apni reel mein, is store ko share kijiye. Jab bhi koi khareedega, aap kamayenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट का इंतज़ाम, हमारा है।",
+   "cap": "Payment, delivery aur support ka intezaam, hamara hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कम हों, तो भी आप आमंत्रित हैं। बस अकाउंट पब्लिक रखिए।",
+   "cap": "Followers kam hon, to bhi aap aamantrit hain. Bas account public rakhiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आना है? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।",
+   "cap": "Aana hai? To comment mein STORE likhiye. Poori jaankari, hum DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "open",
+   "lines": [
+    1
+   ],
+   "l": [
+    "Udghatan samaroh",
+    "Aapka Store",
+    "online"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    2
+   ],
+   "l": [
+    "Aayojak",
+    "Koolex",
+    "ek Indian brand"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    3
+   ],
+   "shop": 1,
+   "l": [
+    "Naam aapka"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    4
+   ],
+   "photo": "pink",
+   "l": [
+    "Koolhug: soft toy + bottle"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    5
+   ],
+   "l": [
+    "Har sale par",
+    "Kamai",
+    "aapki"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    6
+   ],
+   "list": [
+    "Payment",
+    "Delivery",
+    "Support"
+   ],
+   "l": [
+    "Intezaam: Koolex"
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    7
+   ],
+   "l": [
+    "Followers: kitne bhi",
+    "Aap aamantrit",
+    "Account: public"
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ]
+  }
+ ],
+ "caption": "Aapke apne online store ka udghatan 💌\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nKis creator dost ko ye card bhejna hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #invitation\n\nAana hai? Comment STORE"
+}

@@ -1,0 +1,262 @@
+{
+ "id": "P56",
+ "name": "P56-Zaroori-Soochna",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "flap",
+ "mood": "indie",
+ "style": "a warm, clear announcement spoken by a real person, relaxed and friendly",
+ "lines": [
+  {
+   "say": "यात्रीगण ध्यान दें। ये सूचना, इंस्टाग्राम क्रिएटर्स के लिए है।",
+   "cap": "Yatrigan dhyaan dein. Ye soochna, Instagram creators ke liye hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील देखकर लोग ख़रीदते हैं। पर उस सेल की कमाई, आपको नहीं मिलती।",
+   "cap": "Aapki reel dekhkar log khareedte hain. Par us sale ki kamai, aapko nahi milti.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स इसे बदल रहा है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex ise badal raha hai. Ye ek Indian brand hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स का प्रोडक्ट है, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex ka product hai, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, आपके नाम का ऑनलाइन स्टोर बनाता है, जहाँ लोग कूलहग ख़रीद सकते हैं।",
+   "cap": "Koolex, aapke naam ka online store banata hai, jahan log Koolhug khareed sakte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपका काम, बस अपनी रील में स्टोर शेयर करना। हर सेल पर, आपकी कमाई।",
+   "cap": "Aapka kaam, bas apni reel mein store share karna. Har sale par, aapki kamai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स की ज़िम्मेदारी।",
+   "cap": "Payment, delivery aur customer support, Koolex ki zimmedari.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, आ सकते हैं। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, aa sakte hain. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, आपको डी एम में मिलेगी।",
+   "cap": "Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, aapko DM mein milegi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ],
+   "rows": [
+    "",
+    [
+     "INSTAGRAM",
+     "#ffd21f"
+    ],
+    [
+     "CREATORS",
+     "#ffd21f"
+    ],
+    [
+     "DHYAAN DEIN",
+     "#ffd21f"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    1
+   ],
+   "rows": [
+    [
+     "LOG KHAREEDTE",
+     "#ffffff"
+    ],
+    [
+     "AAPKI REEL SE",
+     "#ffffff"
+    ],
+    "",
+    [
+     "AAPKI KAMAI:",
+     "#ffd21f"
+    ],
+    [
+     "ZERO",
+     "#ff5a5a"
+    ]
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    2
+   ],
+   "train": 1,
+   "rows": [
+    "",
+    [
+     "KOOLEX",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "INDIAN BRAND",
+     "#ffffff"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    3
+   ],
+   "photo": "pink",
+   "rows": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    4
+   ],
+   "rows": [
+    [
+     "ONLINE STORE",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "STORE PAR:",
+     "#ffffff"
+    ],
+    [
+     "AAPKA NAAM",
+     "#5dff9b"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    5
+   ],
+   "rows": [
+    [
+     "AAPKA KAAM:",
+     "#ffffff"
+    ],
+    [
+     "REEL + SHARE",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "HAR SALE PAR",
+     "#ffffff"
+    ],
+    [
+     "KAMAI AAPKI",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    6
+   ],
+   "rows": [
+    [
+     "KOOLEX KAREGA",
+     "#ffd21f"
+    ],
+    [
+     "PAYMENT    OK",
+     "#5dff9b"
+    ],
+    [
+     "DELIVERY   OK",
+     "#5dff9b"
+    ],
+    [
+     "SUPPORT    OK",
+     "#5dff9b"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "msg",
+   "lines": [
+    7
+   ],
+   "rows": [
+    [
+     "FOLLOWERS:",
+     "#ffffff"
+    ],
+    [
+     "KITNE BHI",
+     "#5dff9b"
+    ],
+    "",
+    [
+     "ACCOUNT:",
+     "#ffffff"
+    ],
+    [
+     "PUBLIC",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "rows": [
+    [
+     "COMMENT MEIN",
+     "#ffffff"
+    ],
+    "",
+    [
+     "S T O R E",
+     "#5dff9b"
+    ],
+    "",
+    [
+     "LIKHIYE",
+     "#ffffff"
+    ]
+   ]
+  }
+ ],
+ "caption": "Zaroori soochna, Instagram creators ke liye 🚉\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #indianrailways\n\nApna store chahiye? Comment STORE"
+}
