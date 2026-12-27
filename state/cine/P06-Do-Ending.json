@@ -1,0 +1,13 @@
+{
+ "name": "P06-Do-Ending",
+ "voice": "g:Achird",
+ "voice_score": 9.0,
+ "note": "Excellent conversational delivery with natural pauses and realistic Hinglish cadence suitable for a promo reel.",
+ "match": 0.914,
+ "look": {
+  "score": 9,
+  "defects": []
+ },
+ "seconds": 39.4,
+ "delivered": true
+}
