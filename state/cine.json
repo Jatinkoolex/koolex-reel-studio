@@ -1,8 +1,7 @@
 {
  "done": [
   "P01-Dukaan",
-  "P01-Dukaan",
-  "P03-Link-Bhejna",
+  "P02-Ulti-Kahani",
   "P03-Link-Bhejna"
  ],
  "log": [
@@ -48,6 +47,13 @@
     "score": 9,
     "defects": []
    },
+   "delivered": true
+  },
+  {
+   "name": "P02-Ulti-Kahani",
+   "voice": "g:Achird",
+   "voice_score": 8.65,
+   "match": 0.94,
    "delivered": true
   }
  ]
