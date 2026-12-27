@@ -1,54 +1,54 @@
 {
- "id": "P73",
- "name": "P73-Naya-Saal-Naya-Panna",
+ "id": "P74",
+ "name": "P74-Mela-Aapka",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "calendar",
- "at": 0.4,
- "mood": "bright",
+ "engine": "mela",
+ "at": 0.45,
+ "mood": "baraat",
  "style": "natural, warm, clear, like explaining to a friend across the table",
  "lines": [
   {
-   "say": "क्रिएटर्स, इस साल रील्स बहुत बनाईं। पर कमाई?",
-   "cap": "Creators, is saal reels bahut banayi. Par kamai?",
+   "say": "क्रिएटर्स, मेला आपका, तो टिकट के पैसे किसी और के क्यों?",
+   "cap": "Creators, mela aapka, to ticket ke paise kisi aur ke kyun?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपकी रील देखकर, लोगों ने साल भर सामान ख़रीदा।",
-   "cap": "Aapki reel dekhkar, logon ne saal bhar saamaan khareeda.",
+   "say": "आपकी रील एक मेला है। लोग आते हैं, देखते हैं, और सामान ख़रीदते हैं।",
+   "cap": "Aapki reel ek mela hai. Log aate hain, dekhte hain, aur saamaan khareedte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर वो पैसे गए, किसी और की दुकान में। आपको मिला, सिर्फ़ थैंक यू।",
-   "cap": "Par wo paise gaye, kisi aur ki dukaan mein. Aapko mila, sirf thank you.",
+   "say": "पर दुकान किसी और की होती है। और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Par dukaan kisi aur ki hoti hai. Aur aapko milta hai, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "नए साल में, ये पन्ना पलट दीजिए। अपने नाम का, ऑनलाइन स्टोर खोलिए।",
-   "cap": "Naye saal mein, ye panna palat dijiye. Apne naam ka, online store kholiye.",
+   "say": "इस मेले में, अपनी दुकान लगाइए। आपके नाम का, ऑनलाइन स्टोर।",
+   "cap": "Is mele mein, apni dukaan lagaiye. Aapke naam ka, online store.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ये स्टोर, कूलेक्स बनाकर देता है। हम एक इंडियन ब्रांड हैं।",
-   "cap": "Ye store, Koolex banakar deta hai. Hum ek Indian brand hain.",
+   "say": "ये स्टोर लगाता है कूलेक्स, जो एक इंडियन ब्रांड है।",
+   "cap": "Ye store lagata hai Koolex, jo ek Indian brand hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील में स्टोर शेयर कीजिए। और नए साल की हर सेल पर, कमाई आपकी।",
-   "cap": "Aap reel mein store share kijiye. Aur naye saal ki har sale par, kamai aapki.",
+   "say": "आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
+   "cap": "Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
-   "cap": "Payment, delivery, support, sab Koolex karta hai.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery, support, sab Koolex sambhalta hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "नया साल, अपना स्टोर। कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Naya saal, apna store. Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "मेले में अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Mele mein apna store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,122 +68,105 @@
    "lines": [
     0
    ],
-   "sky": "gold",
+   "sky": "day",
    "pop": [
     [
-     "card:31 DEC/2026/#e0245e",
-     426,
-     480,
-     330
-    ],
-    [
-     "girl:up",
-     426,
-     390,
-     635
+     "shop:TICKET",
+     540,
+     470,
+     630
     ]
-   ],
-   "day": "31 DEC"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     1
    ],
-   "top": "Reel aapki",
+   "top": "Reel = mela",
    "sky": "blue",
    "pop": [
     [
      "phone:khali",
-     170,
+     165,
      560,
-     600
-    ],
-    [
-     "girl:up",
-     330,
-     400,
      625
     ],
     [
+     "girl:up",
+     320,
+     390,
+     645
+    ],
+    [
      "kid:#ff6f91/#3a2016",
-     520,
-     350,
-     610,
+     490,
+     340,
+     630,
      0.35
     ],
     [
      "kid:#4f8bff/#1d1410",
-     650,
-     350,
-     625,
+     610,
+     340,
+     645,
      0.42
     ],
     [
      "kid:#17b083/#2b1a14",
-     775,
-     350,
-     610,
+     725,
+     340,
+     630,
      0.49
     ]
-   ],
-   "day": "2026"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     2
    ],
-   "top": "Kamai kisi aur ki",
+   "top": "Dukaan kisi aur ki",
    "sky": "sad",
    "pop": [
     [
      "shop:KISI AUR KI",
-     585,
-     500,
-     610
+     550,
+     470,
+     630
     ],
     [
      "girl:sad",
-     190,
-     430,
-     620
+     175,
+     410,
+     640
     ],
     [
      "card:Thank you//#e0245e",
-     215,
-     380,
-     240,
-     0.62,
+     205,
+     360,
+     270,
+     0.6,
      -4
     ]
-   ],
-   "day": "2026"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     3
    ],
-   "top": "Naya panna",
+   "top": "Apni dukaan lagaiye",
    "sky": "gold",
    "pop": [
     [
      "shop:AAPKA STORE/1",
-     540,
-     620,
-     615,
-     0.3
-    ],
-    [
-     "girl:up",
-     150,
      400,
-     630
+     760,
+     645,
+     0.25
     ]
-   ],
-   "day": "2027",
-   "boom": 1
+   ]
   },
   {
    "set": "pg",
@@ -195,12 +178,11 @@
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     426,
-     760,
-     490
+     400,
+     720,
+     510
     ]
-   ],
-   "day": "2027"
+   ]
   },
   {
    "set": "pg",
@@ -212,93 +194,89 @@
    "pop": [
     [
      "toy:pink",
-     426,
-     640,
-     635
+     400,
+     660,
+     655
     ]
-   ],
-   "day": "2027"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     6
    ],
-   "top": "Kamai aapki",
+   "top": "Har sale par kamai",
    "sky": "mint",
    "pop": [
     [
      "phone:x",
-     200,
+     190,
      600,
-     610
+     630
     ],
     [
      "coins:x",
-     590,
-     560,
-     610,
+     555,
+     540,
+     630,
      0.5
     ]
-   ],
-   "day": "2027"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     7
    ],
-   "top": "Koolex karega",
+   "top": "Koolex sambhalta hai",
    "sky": "blue",
    "pop": [
     [
      "card:Payment//#17b083",
-     426,
-     430,
-     215,
-     0.02
+     400,
+     400,
+     268,
+     0.06
     ],
     [
      "card:Delivery//#ff8a1f",
-     426,
-     430,
-     420,
-     0.2
+     400,
+     400,
+     462,
+     0.22
     ],
     [
      "card:Support//#4f6bff",
-     426,
-     430,
-     625,
-     0.38
+     400,
+     400,
+     656,
+     0.4
     ]
-   ],
-   "day": "2027"
+   ]
   },
   {
    "set": "pg",
    "lines": [
     8
    ],
-   "top": "Kaun kar sakta hai?",
+   "top": "Kaun aa sakta hai?",
    "sky": "lilac",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     426,
-     560,
-     310,
-     0.02
+     400,
+     530,
+     350,
+     0.06
     ],
     [
      "card:Account/public/#e0245e",
-     426,
-     560,
-     605,
+     400,
+     530,
+     630,
      0.5
     ]
-   ],
-   "day": "2027"
+   ]
   },
   {
    "set": "cta",
@@ -307,16 +285,14 @@
    ],
    "top": "Comment kijiye",
    "sky": "gold",
-   "pop": [],
-   "day": "2027",
-   "boom": 1
+   "pop": []
   }
  ],
- "caption": "Naya saal, naya panna, apna store 🎆\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n2027 mein aap kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store: Comment STORE",
+ "caption": "Mela aapka, ticket ke paise kisi aur ke? 🎡\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke mele mein kitne log aate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mela\n\nApna store chahiye? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.913,
+  "match": 0.829,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
