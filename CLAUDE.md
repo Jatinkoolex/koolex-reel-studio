@@ -56,3 +56,10 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Each concept should be an Indian everyday format people already love, with STORE as the payoff inside the story, not after it.
 - Render waves: `gh workflow run auto.yml -f script=scripts/X.json`; push to main first (scripts/push may need a pull --rebase retry).
 - Ideas not made yet: court case (Creator vs Thank You), lift/elevator pitch in a real lift, cooking show recipe, exam paper, auto-rickshaw meter, treasure map, puppet show, origami, metro map, KBC-like quiz must stay generic.
+
+## Self-explaining rule (27 Dec, strongest rule)
+- A viewer sees ONE reel. Every film must say: who it is for (creators), the problem, what Koolex is (Indian brand), what Koolhug is (soft toy + hot water bottle), the store in their own name, that they earn on every sale, that Koolex does payment/delivery/support, any follower count + public account, comment STORE -> DM. Scripts P50+ follow it. P30-P47 mostly do not.
+- Voice tone: natural, full conversational sentences. Acting tones ("comic horror", "thrilled") ruined C142.
+- Voice limits: `gemini-3.8-flash-tts` = 10 requests/day per key (4 keys, ~40 takes/day, resets about 1:30 pm IST). Never fall back to the lite model. Sarvam persona `sunny_hi_reels` has a separate quota (single narrator only; dialogue needs Gemini).
+- A take score of exactly 8.5 can mean "not scored"; read `note`.
+- More flat engines: `rasoi` (cooking), `split` (two creators), `demo` (store on a phone), `naksha` (treasure map).

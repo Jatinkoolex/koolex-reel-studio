@@ -1,0 +1,142 @@
+{
+ "id": "P61",
+ "name": "P61-Kamai-Ka-Naksha",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "naksha",
+ "mood": "warm",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "26f5",
+  "1f334",
+  "1f9ed",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ये रहा, आपकी रील से कमाई तक का नक्शा।",
+   "cap": "Creators, ye raha, aapki reel se kamai tak ka naksha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अभी आप रील बनाते हैं, लोग देखकर सामान ख़रीदते हैं, पर उसमें आपका हिस्सा नहीं होता।",
+   "cap": "Abhi aap reel banate hain, log dekhkar saamaan khareedte hain, par usme aapka hissa nahi hota.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "यहाँ मिलता है कूलेक्स। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Yahan milta hai Koolex. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हम आपके नाम से, एक ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Hum aapke naam se, ek online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप अपनी रील में, ये स्टोर शेयर करते हैं।",
+   "cap": "Aap apni reel mein, ye store share karte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कोई वहाँ से ख़रीदता है, तो उस सेल पर, आपकी कमाई होती है।",
+   "cap": "Koi wahan se khareedta hai, to us sale par, aapki kamai hoti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट, ये सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery aur support, ye sab Koolex sambhalta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सफ़र शुरू करना है? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।",
+   "cap": "Safar shuru karna hai? Comment mein STORE likhiye. Poori jaankari, hum DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "start",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "gone",
+   "lines": [
+    1
+   ],
+   "sign": "Abhi"
+  },
+  {
+   "set": "brand",
+   "lines": [
+    2
+   ],
+   "sign": "Pehla padaav"
+  },
+  {
+   "set": "shop",
+   "lines": [
+    3
+   ]
+  },
+  {
+   "set": "toy",
+   "lines": [
+    4
+   ],
+   "sign": "Koolhug"
+  },
+  {
+   "set": "share",
+   "lines": [
+    5
+   ],
+   "sign": "Aapka kaam"
+  },
+  {
+   "set": "coins",
+   "lines": [
+    6
+   ],
+   "sign": "Har sale par kamai"
+  },
+  {
+   "set": "help",
+   "lines": [
+    7
+   ],
+   "sign": "Koolex ka kaam"
+  },
+  {
+   "set": "who",
+   "lines": [
+    8
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sign": "Yahan se shuru"
+  }
+ ],
+ "caption": "Reel se kamai tak ka poora naksha 🗺️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap abhi kis padaav par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorjourney\n\nSafar shuru karna hai? Comment STORE"
+}
