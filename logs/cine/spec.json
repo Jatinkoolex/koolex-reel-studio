@@ -1,80 +1,75 @@
 {
- "id": "P33",
- "name": "P33-Aapka-Bill",
- "engine": "bill",
- "mood": "play",
- "style": "a friendly shopkeeper reading a bill aloud, deadpan comedy, then genuinely kind",
+ "id": "P34",
+ "name": "P34-Paanch-Akshar",
+ "engine": "type",
+ "mood": "funk",
+ "style": "confident, rhythmic, a presenter playing with letters; clear pauses, a smile in the voice",
  "hold": 2.8,
  "cast": [
-  "g:Achird",
   "g:Iapetus",
-  "g:Algenib"
+  "g:Leda",
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आपकी पिछली रील का बिल आ गया है।",
-   "cap": "Creators, aapki pichhli reel ka bill aa gaya hai.",
-   "tone": "matter of fact, amused"
+   "say": "क्रिएटर्स, पाँच अक्षर। सब आपके बारे में।",
+   "cap": "Creators, paanch akshar. Sab aapke baare mein.",
+   "tone": "intriguing"
   },
   {
-   "say": "आइडिया सोचा, पूरी रात।",
-   "cap": "Idea socha, poori raat.",
-   "tone": "reading out an item"
+   "say": "एस, से सोच। आपकी।",
+   "cap": "S, se soch. Aapki.",
+   "tone": "rhythmic"
   },
   {
-   "say": "शूटिंग, बारह टेक।",
-   "cap": "Shooting, baarah take.",
-   "tone": "reading out an item"
+   "say": "टी, से टैलेंट। आपका।",
+   "cap": "T, se talent. Aapka.",
+   "tone": "rhythmic, proud"
   },
   {
-   "say": "एडिटिंग, सुबह चार बजे तक।",
-   "cap": "Editing, subah chaar baje tak.",
-   "tone": "slightly concerned"
+   "say": "ओ, से ऑर्डर। आपकी वजह से।",
+   "cap": "O, se order. Aapki wajah se.",
+   "tone": "rhythmic"
   },
   {
-   "say": "और लोगों ने ख़रीदा, आपके कहने पर।",
-   "cap": "Aur logon ne khareeda, aapke kehne par.",
-   "tone": "impressed"
+   "say": "आर, से रील। आपकी।",
+   "cap": "R, se reel. Aapki.",
+   "tone": "rhythmic"
   },
   {
-   "say": "कुल मिला कर, आपको मिला...",
-   "cap": "Kul mila kar, aapko mila…",
-   "tone": "building suspense"
+   "say": "और ई, से अर्निंग। वो किसकी?",
+   "cap": "Aur E, se earning. Wo kiski?",
+   "tone": "slowing down, a pointed question"
   },
   {
-   "say": "थैंक यू।",
-   "cap": "Thank you.",
-   "tone": "flat, comic"
+   "say": "आज तक, किसी और की।",
+   "cap": "Aaj tak, kisi aur ki.",
+   "tone": "quiet, honest"
   },
   {
-   "say": "ये बिल ही ग़लत है। फाड़ दीजिए।",
-   "cap": "Ye bill hi galat hai. Phaad dijiye.",
-   "tone": "firm, on your side"
+   "say": "चलिए, पाँचों अक्षर जोड़ते हैं।",
+   "cap": "Chaliye, paancho akshar jodte hain.",
+   "tone": "hopeful, building"
   },
   {
-   "say": "नया बिल बनाते हैं। स्टोर, आपके नाम का।",
-   "cap": "Naya bill banate hain. Store, aapke naam ka.",
-   "tone": "bright, fresh start"
+   "say": "स्टोर। आपके नाम का।",
+   "cap": "STORE. Aapke naam ka.",
+   "tone": "big, joyful reveal"
   },
   {
-   "say": "उसमें मिलता है, कूलहग।",
-   "cap": "Usme milta hai, Koolhug.",
-   "tone": "fond"
+   "say": "कूलेक्स बनाता है, क्रिएटर्स के लिए। पेमेंट, डिलीवरी, सपोर्ट के साथ।",
+   "cap": "Koolex banata hai, creators ke liye. Payment, delivery, support ke saath.",
+   "tone": "clear, friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स के ज़िम्मे।",
-   "cap": "Payment, delivery, support, Koolex ke zimme.",
-   "tone": "relaxed"
+   "say": "आप कूलहग दिखाइए। हर सेल पर, अर्निंग आपकी।",
+   "cap": "Aap Koolhug dikhaiye. Har sale par, earning aapki.",
+   "tone": "warm"
   },
   {
-   "say": "और हर सेल पर कमाई, आपके नाम।",
-   "cap": "Aur har sale par kamai, aapke naam.",
-   "tone": "warm, proud"
-  },
-  {
-   "say": "ये बिल सही लगा? कमेंट में लिखिए, स्टोर।",
-   "cap": "Ye bill sahi laga? Comment mein likhiye, STORE.",
-   "tone": "smiling"
+   "say": "बस यही पाँच अक्षर, कमेंट में लिख दीजिए।",
+   "cap": "Bas yahi paanch akshar, comment mein likh dijiye.",
+   "tone": "smiling invitation"
   }
  ],
  "shots": [
@@ -82,206 +77,89 @@
    "lines": [
     0
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "* BILL *",
-     "big": 1,
-     "h": 150
-    }
-   ]
+   "set": "hook"
   },
   {
    "lines": [
     1
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "Idea",
-     "r": "poori raat"
-    }
-   ],
-   "top": "POORI RAAT!"
+   "set": "S"
   },
   {
    "lines": [
     2
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "Shooting",
-     "r": "12 take"
-    }
-   ],
-   "top": "12 TAKE!"
+   "set": "T"
   },
   {
    "lines": [
     3
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "Editing",
-     "r": "4 AM tak"
-    }
-   ],
-   "top": "4 AM!"
+   "set": "O"
   },
   {
    "lines": [
     4
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "Logon ne",
-     "r": "khareeda!"
-    },
-    {
-     "rule": 1
-    }
-   ],
-   "top": "KHAREEDA!"
+   "set": "R"
   },
   {
    "lines": [
     5
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "TOTAL",
-     "r": "..."
-    }
-   ]
+   "set": "E"
   },
   {
    "lines": [
     6
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "THANK YOU",
-     "big": 1,
-     "mark": "BAS?",
-     "at": 0.0
-    }
-   ]
+   "set": "taken"
   },
   {
    "lines": [
     7
    ],
-   "set": "tear"
+   "set": "join"
   },
   {
    "lines": [
     8
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "NAYA BILL",
-     "big": 1,
-     "h": 140
-    },
-    {
-     "l": "Store",
-     "r": "aapke naam ka",
-     "at": 0.5
-    }
-   ],
-   "top": "AAPKE NAAM KA"
+   "set": "store"
   },
   {
    "lines": [
     9
    ],
-   "set": "row",
-   "rows": [
-    {
-     "img": "pink",
-     "at": 0.35
-    }
-   ]
+   "set": "help"
   },
   {
    "lines": [
     10
    ],
-   "set": "row",
-   "rows": [
-    {
-     "l": "Payment",
-     "r": "Koolex",
-     "at": 0.02
-    },
-    {
-     "l": "Delivery",
-     "r": "Koolex",
-     "at": 0.2
-    },
-    {
-     "l": "Support",
-     "r": "Koolex",
-     "at": 0.4
-    }
-   ]
+   "set": "toy",
+   "color": "blue"
   },
   {
    "lines": [
     11
    ],
-   "set": "row",
-   "rows": [
-    {
-     "rule": 1,
-     "at": 0
-    },
-    {
-     "l": "HAR SALE KI KAMAI",
-     "at": 0.15,
-     "h": 96
-    },
-    {
-     "l": "AAPKI",
-     "big": 1,
-     "mark": "PAKKA",
-     "mc": "#12a77f",
-     "at": 0.6
-    }
-   ]
-  },
-  {
-   "lines": [
-    12
-   ],
-   "set": "row",
-   "rows": [
-    {
-     "code": "COMMENT: STORE",
-     "at": 0.45
-    }
-   ]
+   "set": "cta"
   }
  ],
- "caption": "Aapki pichhli reel ka bill 🧾\n\nAapke bill mein sabse mehnga kya tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nNaya bill chahiye? Comment STORE",
+ "caption": "5 akshar. Sab aapke baare mein. 🔠\n\nInme se sabse strong kaunsa hai aapka? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #motiondesign\n\nPaancho likhiye: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.0,
-  "match": 0.904,
+  "name": "g:Iapetus",
+  "score": 8.2,
+  "match": 0.907,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 8,
-   "clarity": 10,
-   "energy": 9,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural pauses and great energy, perfectly suited for an Instagram reel.",
-   "score": 9.0
+   "note": "Excellent delivery with natural pacing and clear articulation; the Hinglish flow feels authentic for a social media reel.",
+   "score": 8.2
   },
   "tempo": 1.0
  }
