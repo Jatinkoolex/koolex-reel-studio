@@ -1,128 +1,71 @@
 {
- "id": "P35",
- "name": "P35-Group-Chat",
- "engine": "chat",
- "mood": "play",
- "style": "two chatty little friends gossiping in voice notes; cute, quick, natural",
+ "id": "P32",
+ "name": "P32-Prajaati-Creator",
+ "theme": "jungle",
+ "look": "doc",
+ "mood": "safari",
+ "style": "a hushed, awestruck wildlife documentary narrator with dry comic timing",
  "hold": 2.8,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Puck"
-  },
-  {
-   "a": "Leda",
-   "b": "Puck"
-  },
-  {
-   "a": "Iapetus",
-   "b": "Sadachbia"
-  }
+  "g:Charon",
+  "g:Gacrux",
+  "g:Iapetus"
  ],
- "emoji": [
-  "1f375",
-  "1fab4",
-  "1f389",
-  "1f97a",
-  "1f60d"
- ],
- "chat": {
-  "name": "Creator ki Shelf",
-  "a": {
-   "name": "Chai Cup",
-   "icon": "1f375",
-   "bg": "#ffd28a"
-  },
-  "b": {
-   "name": "Gamla",
-   "icon": "1fab4",
-   "bg": "#b9efcf"
-  }
- },
  "lines": [
   {
-   "who": "a",
-   "say": "क्रिएटर्स, आपके पीछे आपके प्रोडक्ट क्या बातें करते हैं?",
-   "cap": "Creators, aapke peeche aapke products kya baatein karte hain?",
-   "tone": "whispering a secret, amused"
+   "say": "श्श्श... रात के दो बजे, एक क्रिएटर दिखा है।",
+   "cap": "Shhh… raat ke 2 baje, ek creator dikha hai.",
+   "tone": "whispering nature documentary narrator, thrilled"
   },
   {
-   "who": "b",
-   "say": "भाई! आज मैं रील में आया!",
-   "cap": "Bhai! Aaj main reel mein aaya!",
-   "tone": "thrilled, bouncy"
+   "say": "ये प्रजाति, एक ही लाइन सत्रह बार बोलती है।",
+   "cap": "Ye prajaati, ek hi line satrah baar bolti hai.",
+   "tone": "fascinated, hushed, scholarly"
   },
   {
-   "who": "a",
-   "say": "मैं भी! सुबह से सब पूछ रहे हैं, कहाँ से लिया?",
-   "cap": "Main bhi! Subah se sab pooch rahe hain, kahan se liya?",
-   "tone": "proud"
+   "say": "इसका मुख्य भोजन, ठंडी चाय है।",
+   "cap": "Iska mukhya bhojan, thandi chai hai.",
+   "tone": "deadpan scholarly"
   },
   {
-   "who": "b",
-   "say": "मेरे भाई तो, घर घर पहुँच गए!",
-   "cap": "Mere bhai to, ghar ghar pahunch gaye!",
-   "tone": "bragging, laughing"
+   "say": "रुकिए। एक ब्रांड, पास आ रहा है।",
+   "cap": "Rukiye. Ek brand, paas aa raha hai.",
+   "tone": "sudden whisper, tension"
   },
   {
-   "who": "a",
-   "say": "और हमारे क्रिएटर को, क्या मिला?",
-   "cap": "Aur hamare creator ko, kya mila?",
-   "tone": "curious, a little worried"
+   "say": "एक फ़्री प्रोडक्ट रखा... और ग़ायब।",
+   "cap": "Ek free product rakha… aur gaayab.",
+   "tone": "comic timing"
   },
   {
-   "who": "b",
-   "say": "...थैंक यू।",
-   "cap": "…Thank you.",
-   "tone": "awkward pause, small voice"
+   "say": "सदियों से, यही होता आया है।",
+   "cap": "Sadiyon se, yahi hota aaya hai.",
+   "tone": "grave, amused"
   },
   {
-   "who": "a",
-   "say": "बस? उसने रात भर एडिटिंग की थी!",
-   "cap": "Bas? Usne raat bhar editing ki thi!",
-   "tone": "shocked, caring"
+   "say": "पर प्रकृति बदल रही है। इस क्रिएटर ने, अपने नाम का स्टोर बना लिया है।",
+   "cap": "Par prakriti badal rahi hai. Is creator ne, apne naam ka store bana liya hai.",
+   "tone": "wonder growing, warm"
   },
   {
-   "who": "b",
-   "say": "एक मिनट। ग्रुप का नाम बदल गया!",
-   "cap": "Ek minute. Group ka naam badal gaya!",
-   "tone": "sudden excitement"
+   "say": "कूलेक्स की मदद से। अब हर सेल पर, ये ख़ुद कमाता है।",
+   "cap": "Koolex ki madad se. Ab har sale par, ye khud kamata hai.",
+   "tone": "proud narrator"
   },
   {
-   "who": "a",
-   "say": "मेरा स्टोर? उसने अपना स्टोर खोल लिया!",
-   "cap": "Mera Store? Usne apna store khol liya!",
-   "tone": "reading, then overjoyed"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट? ये प्रजाति उसकी चिंता नहीं करती।",
+   "cap": "Payment, delivery, support? Ye prajaati uski chinta nahi karti.",
+   "tone": "relaxed, amused"
   },
   {
-   "who": "b",
-   "say": "हाँ! कूलेक्स ने बनाया है। अब हर सेल पर, उसकी कमाई।",
-   "cap": "Haan! Koolex ne banaya hai. Ab har sale par, uski kamai.",
-   "tone": "happy, explaining"
+   "say": "और ये है कूलहग। बेहद नर्म, बेहद दोस्ताना।",
+   "cap": "Aur ye hai Koolhug. Behad narm, behad dostana.",
+   "tone": "delighted discovery"
   },
   {
-   "who": "a",
-   "say": "पेमेंट, डिलीवरी, सपोर्ट भी, कूलेक्स देखेगा।",
-   "cap": "Payment, delivery, support bhi, Koolex dekhega.",
-   "tone": "relieved"
-  },
-  {
-   "who": "b",
-   "say": "और ये नया कौन आया? इतना सॉफ़्ट!",
-   "cap": "Aur ye naya kaun aaya? Itna soft!",
-   "tone": "adoring"
-  },
-  {
-   "who": "a",
-   "say": "कूलहग है। अपने स्टोर का स्टार!",
-   "cap": "Koolhug hai. Apne store ka star!",
-   "tone": "proud"
-  },
-  {
-   "who": "a",
-   "say": "आपको भी अपना स्टोर चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Aapko bhi apna store chahiye? Comment mein likhiye, STORE.",
-   "tone": "warm, to the viewer"
+   "say": "अगर आप भी इसी प्रजाति के हैं, तो धीरे से कमेंट कीजिए, स्टोर।",
+   "cap": "Agar aap bhi isi prajaati ke hain, to dheere se comment kijiye, STORE.",
+   "tone": "whispered invitation, smiling"
   }
  ],
  "shots": [
@@ -130,109 +73,157 @@
    "lines": [
     0
    ],
-   "set": "hook"
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "bino": 1,
+   "long": false,
+   "zoom": 0.95,
+   "up": 0.35
   },
   {
    "lines": [
     1
    ],
-   "set": "msg"
+   "set": "wild",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "note@1.4"
+   ],
+   "text": "Take 17!",
+   "card": [
+    "Creator",
+    "Reelus Banaus"
+   ],
+   "long": false
   },
   {
    "lines": [
     2
    ],
-   "set": "msg"
+   "set": "wild",
+   "cam": "left",
+   "do": [
+    "tea@0.2"
+   ],
+   "long": false
   },
   {
    "lines": [
     3
    ],
-   "set": "msg",
-   "react": "1f389"
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "brand@0.3"
+   ],
+   "bino": 1,
+   "long": false
   },
   {
    "lines": [
     4
    ],
-   "set": "msg"
+   "set": "wild",
+   "cam": "front",
+   "do": [
+    "gone@0.7"
+   ],
+   "long": false
   },
   {
    "lines": [
     5
    ],
-   "set": "msg"
+   "set": "wild",
+   "cam": "close",
+   "do": [],
+   "card": [
+    "Thank You",
+    "Sirf Yahi Milta Hai"
+   ],
+   "long": false
   },
   {
    "lines": [
     6
    ],
-   "set": "msg",
-   "react": "1f97a"
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@1.2",
+    "flip@2.6"
+   ],
+   "sign": "...",
+   "sign2": "AAPKA STORE",
+   "long": false
   },
   {
    "lines": [
     7
    ],
-   "set": "msg",
-   "sys": "Creator ne group ka naam badla",
-   "rename": "Mera Store",
-   "sysAt": 0
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "02:17",
+   "long": false
   },
   {
    "lines": [
     8
    ],
-   "set": "msg",
-   "react": "1f389"
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
   },
   {
    "lines": [
     9
    ],
-   "set": "msg"
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink",
+   "card": [
+    "Koolhug",
+    "Softus Huggus"
+   ]
   },
   {
    "lines": [
     10
    ],
-   "set": "msg"
-  },
-  {
-   "lines": [
-    11
-   ],
-   "set": "msg",
-   "img": "pink"
-  },
-  {
-   "lines": [
-    12
-   ],
-   "set": "msg",
-   "react": "1f60d"
-  },
-  {
-   "lines": [
-    13
-   ],
-   "set": "cta"
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.4"
+   ]
   }
  ],
- "caption": "Aapke products ka group chat leak ho gaya 🤫\n\nAapki shelf par kaun sabse zyada bolta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #groupchat\n\nApna store chahiye? Comment STORE",
+ "caption": "Raat ke 2 baje. Ek creator dikha. 🦉\n\nAap is prajaati ke hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #wildlife\n\nDheere se: Comment STORE",
  "voice": {
-  "name": "Achird+Puck",
-  "score": 9.2,
-  "match": 0.914,
+  "name": "g:Charon",
+  "score": 9.42,
+  "match": 0.888,
   "judge": {
-   "human": 9,
+   "human": 9.5,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with natural pacing and distinct character shifts that make the reel highly engaging.",
-   "score": 9.2
+   "note": "Excellent documentary-style parody; the whispering adds a great layer of humor and engagement for a reel.",
+   "score": 9.42
   },
-  "tempo": 1.0
+  "tempo": 1.01
  }
 }
