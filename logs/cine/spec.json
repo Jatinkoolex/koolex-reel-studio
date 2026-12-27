@@ -1,60 +1,96 @@
 {
- "id": "P16",
- "name": "P16-Aapka-Cake",
- "theme": "peach",
- "mood": "play",
- "style": "warm storyteller, slightly amused at an unfair moment, then joyful",
+ "id": "P07",
+ "name": "P07-Mummy-Ka-Sawaal",
+ "theme": "lilac",
+ "mood": "warm",
+ "style": "a real, affectionate conversation at home; quick natural replies, warm humour",
  "hold": 2.8,
  "cast": [
-  "g:Achird",
-  "g:Iapetus",
-  "sunny_hi_reels"
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Vindemiatrix"
+  },
+  {
+   "a": "Achird",
+   "b": "Sulafat"
+  }
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, इस केक को ध्यान से देखिए।",
-   "cap": "Creators, is cake ko dhyaan se dekhiye.",
-   "tone": "intriguing, smiling"
+   "say": "बेटा, दिन भर फ़ोन में करते क्या हो?",
+   "cap": "Beta, din bhar phone mein karte kya ho?",
+   "tone": "caring mother, mildly suspicious",
+   "who": "b"
   },
   {
-   "say": "रेसिपी आपकी। मेहनत आपकी। क्रीम भी आपने लगाई।",
-   "cap": "Recipe aapki. Mehnat aapki. Cream bhi aapne lagayi.",
-   "tone": "proud, rhythmic"
+   "say": "रील बनाता हूँ मम्मी। लोग देखते हैं।",
+   "cap": "Reel banata hoon mummy. Log dekhte hain.",
+   "tone": "cheerful, a bit proud",
+   "who": "a"
   },
   {
-   "say": "फिर मेहमान आए।",
-   "cap": "Phir mehmaan aaye.",
-   "tone": "light, ominous fun"
+   "say": "अच्छा... फिर?",
+   "cap": "Achha… phir?",
+   "tone": "dry, patient",
+   "who": "b"
   },
   {
-   "say": "और आपके हिस्से आया... ये।",
-   "cap": "Aur aapke hisse aaya… ye.",
-   "tone": "deadpan, long pause"
+   "say": "फिर पूछते हैं, ये कहाँ से लिया?",
+   "cap": "Phir poochte hain, ye kahan se liya?",
+   "tone": "happy",
+   "who": "a"
   },
   {
-   "say": "हर वायरल रील के साथ, कुछ ऐसा ही होता है।",
-   "cap": "Har viral reel ke saath, kuch aisa hi hota hai.",
-   "tone": "honest, softer"
+   "say": "फिर?",
+   "cap": "Phir?",
+   "tone": "drier",
+   "who": "b"
   },
   {
-   "say": "तो क्यों ना, इस बार केक आपके घर कटे?",
-   "cap": "To kyun na, is baar cake aapke ghar kate?",
-   "tone": "idea lighting up"
+   "say": "फिर... ख़रीद लेते हैं।",
+   "cap": "Phir… khareed lete hain.",
+   "tone": "slowing down, realising",
+   "who": "a"
   },
   {
-   "say": "कूलेक्स पर, स्टोर आपके नाम का। हर सेल में, आपका हिस्सा।",
-   "cap": "Koolex par, store aapke naam ka. Har sale mein, aapka hissa.",
-   "tone": "bright, friendly"
+   "say": "तो दुकान किसकी चली?",
+   "cap": "To dukaan kiski chali?",
+   "tone": "gentle, sharp as only mothers are",
+   "who": "b"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, बर्तन हम धो लेंगे।",
-   "cap": "Payment, delivery, support, bartan hum dho lenge.",
-   "tone": "relaxed, reassuring"
+   "say": "...किसी और की।",
+   "cap": "…Kisi aur ki.",
+   "tone": "sheepish, long pause first",
+   "who": "a"
   },
   {
-   "say": "अपना हिस्सा चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna hissa chahiye? Comment mein likhiye, STORE.",
-   "tone": "warm invitation"
+   "say": "मम्मी ने दो मिनट में समझा दिया, जो मुझे दो साल में समझ नहीं आया।",
+   "cap": "Mummy ne do minute mein samjha diya, jo mujhe do saal mein samajh nahi aaya.",
+   "tone": "laughing at himself, to the viewer",
+   "who": "a"
+  },
+  {
+   "say": "क्रिएटर्स के लिए कूलेक्स यही बनाता है। आपके नाम का स्टोर। हर सेल पर, आपकी कमाई।",
+   "cap": "Creators ke liye Koolex yahi banata hai. Aapke naam ka store. Har sale par, aapki kamai.",
+   "tone": "bright, friendly",
+   "who": "a"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, वो देखते हैं।",
+   "cap": "Payment, delivery, support, wo dekhte hain.",
+   "tone": "relaxed",
+   "who": "a"
+  },
+  {
+   "say": "मम्मी सही थीं ना? कमेंट में लिखिए, स्टोर।",
+   "cap": "Mummy sahi thi na? Comment mein likhiye, STORE.",
+   "tone": "smiling",
+   "who": "a"
   }
  ],
  "shots": [
@@ -62,73 +98,134 @@
    "lines": [
     0
    ],
-   "set": "cake",
+   "set": "two",
    "cam": "front",
-   "do": []
+   "do": [
+    "b"
+   ],
+   "text": "Karte kya ho?",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
+    },
+    "b": {
+     "top": "#d6426f",
+     "look": "mummy",
+     "long": false,
+     "skin": "#c98a5e",
+     "hair": "#3a2a2c"
+    }
+   }
   },
   {
    "lines": [
     1
    ],
-   "set": "cake",
-   "cam": "close",
-   "do": []
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Reel, mummy!"
   },
   {
    "lines": [
     2
    ],
-   "set": "cake",
-   "cam": "left",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "slice@0.2"
-   ]
+    "b"
+   ],
+   "text": "Phir?"
   },
   {
    "lines": [
     3
    ],
-   "set": "cake",
-   "cam": "front",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "take@0"
-   ]
+    "a"
+   ],
+   "text": "Kahan se liya?"
   },
   {
    "lines": [
     4
    ],
-   "set": "studio",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "likes@0.2",
-    "sad@1.4"
-   ]
+    "b"
+   ],
+   "text": "Phir??"
   },
   {
    "lines": [
     5
    ],
-   "set": "cake",
-   "cam": "close",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "give@0.7"
-   ]
+    "a"
+   ],
+   "text": "Khareed lete hain"
   },
   {
    "lines": [
     6
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "store"
+    "b"
    ],
-   "name": "Aapka Naam"
+   "text": "Dukaan kiski?"
   },
   {
    "lines": [
     7
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "Kisi aur ki…"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "long": false,
+   "top": "#ffc24b"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@2.0"
+   ],
+   "sign": "KISI AUR KA",
+   "sign2": "AAPKA STORE",
+   "top": "#ffc24b",
+   "long": false
+  },
+  {
+   "lines": [
+    10
    ],
    "set": "trio",
    "cam": "left",
@@ -138,28 +235,28 @@
   },
   {
    "lines": [
-    8
+    11
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.3"
+    "type@1.2"
    ]
   }
  ],
- "caption": "Cake kisne banaya, kisne khaya? 🎂\n\nAapke saath aisa kab hua? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #relatable\n\nApna hissa chahiye? Comment STORE",
+ "caption": "“To dukaan kiski chali?” 😅\n\nAapki mummy bhi yahi poochti hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mummy\n\nMummy sahi thi? Comment STORE",
  "voice": {
-  "name": "sunny_hi_reels",
-  "score": 9.2,
-  "match": 0.932,
+  "name": "Achird+Gacrux",
+  "score": 9.0,
+  "match": 0.951,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 10,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Fantastic reel pacing with punchy delivery, great dramatic pauses, and a natural conversational tone.",
-   "score": 9.2
+   "note": "Exceptionally natural dialogue with great conversational pacing, warm delivery, and flawless script execution.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
