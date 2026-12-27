@@ -1,0 +1,150 @@
+{
+ "id": "P45",
+ "name": "P45-Mausam-Report",
+ "engine": "mausam",
+ "mood": "bright",
+ "style": "a cheerful TV weather presenter; breezy, charming, plays it completely straight",
+ "hold": 2.8,
+ "cast": [
+  "g:Leda",
+  "g:Laomedeia",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आज के मौसम का हाल।",
+   "cap": "Creators, aaj ke mausam ka haal.",
+   "tone": "bright presenter opening"
+  },
+  {
+   "say": "सुबह से, लिंक भेजो की भारी बारिश।",
+   "cap": "Subah se, link bhejo ki bhaari baarish.",
+   "tone": "weather presenter, amused"
+  },
+  {
+   "say": "दोपहर में, थैंक यू की तेज़ धूप।",
+   "cap": "Dopahar mein, Thank You ki tez dhoop.",
+   "tone": "cheerful"
+  },
+  {
+   "say": "और कमाई का... वही पुराना सूखा।",
+   "cap": "Aur kamai ka… wahi purana sookha.",
+   "tone": "sympathetic pause"
+  },
+  {
+   "say": "पर रुकिए! कूलेक्स के बादल आ रहे हैं।",
+   "cap": "Par rukiye! Koolex ke baadal aa rahe hain.",
+   "tone": "excited weather alert"
+  },
+  {
+   "say": "कल से, आपके नाम का स्टोर खिलेगा।",
+   "cap": "Kal se, aapke naam ka store khilega.",
+   "tone": "sunny optimism"
+  },
+  {
+   "say": "जगह जगह, कूलहग की फुहार।",
+   "cap": "Jagah jagah, Koolhug ki phuhaar.",
+   "tone": "delighted"
+  },
+  {
+   "say": "और हर सेल पर, कमाई की बौछार। सिर्फ़ आपकी।",
+   "cap": "Aur har sale par, kamai ki bauchhaar. Sirf aapki.",
+   "tone": "joyful"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट? छाता कूलेक्स पकड़ेगा।",
+   "cap": "Payment, delivery, support? Chhaata Koolex pakdega.",
+   "tone": "reassuring, playful"
+  },
+  {
+   "say": "अपना मौसम बदलिए। कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna mausam badaliye. Comment mein likhiye, STORE.",
+   "tone": "warm sign-off"
+  }
+ ],
+ "shots": [
+  {
+   "set": "w",
+   "lines": [
+    0
+   ],
+   "w": "map"
+  },
+  {
+   "set": "w",
+   "lines": [
+    1
+   ],
+   "w": "rain",
+   "top": "LINK KI BAARISH",
+   "temp": "Reelpur: 100% DM"
+  },
+  {
+   "set": "w",
+   "lines": [
+    2
+   ],
+   "w": "sun",
+   "top": "THANK YOU KI DHOOP",
+   "tc": "#ffe14d",
+   "temp": "Editnagar: bahut garam"
+  },
+  {
+   "set": "w",
+   "lines": [
+    3
+   ],
+   "w": "dry",
+   "top": "KAMAI KA SOOKHA",
+   "temp": "Linkabad: 0 boond"
+  },
+  {
+   "set": "w",
+   "lines": [
+    4
+   ],
+   "w": "storm",
+   "top": "MAUSAM ALERT!",
+   "tc": "#ffe14d"
+  },
+  {
+   "set": "w",
+   "lines": [
+    5
+   ],
+   "w": "store",
+   "top": "SAAF AASMAAN"
+  },
+  {
+   "set": "w",
+   "lines": [
+    6
+   ],
+   "w": "hug",
+   "top": "KOOLHUG KI PHUHAAR"
+  },
+  {
+   "set": "w",
+   "lines": [
+    7
+   ],
+   "w": "rainbow",
+   "top": "KAMAI AAPKI!",
+   "tc": "#ffe14d"
+  },
+  {
+   "set": "w",
+   "lines": [
+    8
+   ],
+   "w": "help"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ]
+  }
+ ],
+ "caption": "Aaj Creator Pradesh ka mausam ⛈️\n\nAapke yahan aaj kaunsa mausam hai: baarish, dhoop ya sookha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mausam\n\nMausam badaliye: Comment STORE"
+}

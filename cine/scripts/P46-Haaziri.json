@@ -1,0 +1,221 @@
+{
+ "id": "P46",
+ "name": "P46-Haaziri",
+ "engine": "chalk",
+ "mood": "indie",
+ "style": "a school classroom roll call; a loving strict madam and an enthusiastic student, perfect timing",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Gacrux",
+   "b": "Puck"
+  },
+  {
+   "a": "Vindemiatrix",
+   "b": "Leda"
+  },
+  {
+   "a": "Kore",
+   "b": "Puck"
+  }
+ ],
+ "lines": [
+  {
+   "who": "a",
+   "say": "कक्षा क्रिएटर्स! हाज़िरी लगेगी।",
+   "cap": "Kaksha creators! Haaziri lagegi.",
+   "tone": "strict but loving school teacher"
+  },
+  {
+   "who": "a",
+   "say": "मेहनत?",
+   "cap": "Mehnat?",
+   "tone": "calling the register"
+  },
+  {
+   "who": "b",
+   "say": "प्रेज़ेंट मैडम!",
+   "cap": "Present madam!",
+   "tone": "bright eager student"
+  },
+  {
+   "who": "a",
+   "say": "व्यूज़?",
+   "cap": "Views?",
+   "tone": "calling the register"
+  },
+  {
+   "who": "b",
+   "say": "प्रेज़ेंट मैडम!",
+   "cap": "Present madam!",
+   "tone": "even more eager"
+  },
+  {
+   "who": "a",
+   "say": "कहाँ से लिया पूछने वाले?",
+   "cap": "Kahan se liya poochne waale?",
+   "tone": "calling the register, amused"
+  },
+  {
+   "who": "b",
+   "say": "प्रेज़ेंट! प्रेज़ेंट! प्रेज़ेंट!",
+   "cap": "Present! Present! Present!",
+   "tone": "shouting all at once"
+  },
+  {
+   "who": "a",
+   "say": "और... कमाई? ...कमाई?",
+   "cap": "Aur… kamai? …Kamai?",
+   "tone": "looking up, repeating, worried"
+  },
+  {
+   "who": "b",
+   "say": "मैडम... वो आज भी नहीं आई।",
+   "cap": "Madam… wo aaj bhi nahi aayi.",
+   "tone": "small, sad voice"
+  },
+  {
+   "who": "a",
+   "say": "कोई बात नहीं। कल से उसका एडमिशन, कूलेक्स में। आपके नाम का स्टोर।",
+   "cap": "Koi baat nahi. Kal se uska admission, Koolex mein. Aapke naam ka store.",
+   "tone": "kind, decisive"
+  },
+  {
+   "who": "a",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट का होमवर्क भी, वही करेंगे।",
+   "cap": "Payment, delivery, support ka homework bhi, wahi karenge.",
+   "tone": "reassuring"
+  },
+  {
+   "who": "a",
+   "say": "और ये नए स्टूडेंट, कूलहग।",
+   "cap": "Aur ye naye student, Koolhug.",
+   "tone": "affectionate"
+  },
+  {
+   "who": "b",
+   "say": "मैडम! हर सेल पर, कमाई प्रेज़ेंट!",
+   "cap": "Madam! Har sale par, kamai present!",
+   "tone": "overjoyed"
+  },
+  {
+   "who": "a",
+   "say": "शाबाश! बाकी सब, कमेंट में लिखें, स्टोर।",
+   "cap": "Shabaash! Baaki sab, comment mein likhein, STORE.",
+   "tone": "proud, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ],
+   "bell": 1
+  },
+  {
+   "set": "b",
+   "lines": [
+    1
+   ],
+   "row": "Mehnat"
+  },
+  {
+   "set": "b",
+   "lines": [
+    2
+   ],
+   "mark": "v",
+   "hands": 1
+  },
+  {
+   "set": "b",
+   "lines": [
+    3
+   ],
+   "row": "Views"
+  },
+  {
+   "set": "b",
+   "lines": [
+    4
+   ],
+   "mark": "v",
+   "hands": 1
+  },
+  {
+   "set": "b",
+   "lines": [
+    5
+   ],
+   "row": "Link?"
+  },
+  {
+   "set": "b",
+   "lines": [
+    6
+   ],
+   "mark": "v",
+   "hands": 2
+  },
+  {
+   "set": "b",
+   "lines": [
+    7
+   ],
+   "row": "Kamai"
+  },
+  {
+   "set": "b",
+   "lines": [
+    8
+   ],
+   "mark": "x"
+  },
+  {
+   "set": "b",
+   "lines": [
+    9
+   ],
+   "wipe": 1,
+   "say": [
+    "Aapke naam ka",
+    "STORE",
+    "by Koolex"
+   ]
+  },
+  {
+   "set": "b",
+   "lines": [
+    10
+   ],
+   "list": 1
+  },
+  {
+   "set": "b",
+   "lines": [
+    11
+   ],
+   "photo": "pink"
+  },
+  {
+   "set": "b",
+   "lines": [
+    12
+   ],
+   "say": [
+    "Har sale par",
+    "KAMAI",
+    "Present!"
+   ],
+   "hands": 2
+  },
+  {
+   "set": "cta",
+   "lines": [
+    13
+   ]
+  }
+ ],
+ "caption": "Mehnat? Present! Kamai? … 🏫\n\nAapki class mein aaj kaun absent tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #schooldays\n\nHaaziri lagaiye: Comment STORE"
+}

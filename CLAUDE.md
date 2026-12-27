@@ -49,3 +49,10 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Every film says "creators" early (yellow pill + voice). On-screen cards must carry the story on mute. No invented testimonials, not even in sketches.
 - State = one file per reel in `state/cine/`. Runs can be parallel (2 render at once, others queue). Re-render under a new name: spec key `ver` ("-v2"). Takes under 8.5 trigger more takes.
 - Always look at the FINISHED mp4 (media branch `creators/`), not only the preview.
+
+## Different looks (27 Dec night; Jatin: "completely different, non-stop, premium, until I say stop")
+- Never make two reels in a row in the same look. Spec key `engine` picks a flat film engine (canvas 2D, 0.03 s/frame): `pixel` 8-bit game, `paper` self-drawing notebook, `bill` receipt printer, `type` giant letters, `chat` group chat, `rashi` horoscope cards, `lux` perfume ad on real photos, `flap` station board, `saanp` snakes and ladders, `shaadi` invitation card, `mausam` weather report, `chalk` blackboard. No `engine` = 3D world, with optional `look`: `doc` wildlife film, `news`, `silent` (black and white, `colour` on a shot brings colour), `vhs` teleshopping. New 3D sets: wild, news, report, museum.
+- Files: `cine/flat.js` (base class: hook2 headline, pill subtitle) to `flat7.js`; register new ones in `cine/index.html`. Music moods and sound effects: `cine/score.py`.
+- Each concept should be an Indian everyday format people already love, with STORE as the payoff inside the story, not after it.
+- Render waves: `gh workflow run auto.yml -f script=scripts/X.json`; push to main first (scripts/push may need a pull --rebase retry).
+- Ideas not made yet: court case (Creator vs Thank You), lift/elevator pitch in a real lift, cooking show recipe, exam paper, auto-rickshaw meter, treasure map, puppet show, origami, metro map, KBC-like quiz must stay generic.
