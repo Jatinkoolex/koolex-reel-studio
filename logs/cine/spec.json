@@ -1,44 +1,44 @@
 {
- "id": "P82",
- "name": "P82-Darzi-Ka-Coat",
+ "id": "P83",
+ "name": "P83-Raat-Ki-Train",
  "hold": 3.0,
  "cast": [
-  "ritu_hi_reels",
-  "ritu_hi_reels"
+  "aditya_hi_conversational",
+  "aditya_hi_conversational"
  ],
- "engine": "darzi",
+ "engine": "rail",
  "at": 0.52,
- "mood": "swing",
- "style": "Warm, playful storyteller, natural and unhurried",
+ "mood": "rail",
+ "style": "Warm, curious storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।",
-   "cap": "Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",
+   "say": "इस ट्रेन में एक पैसेंजर है, जो सालों से उतरी ही नहीं।",
+   "cap": "Is train mein ek passenger hai, jo saalon se utri hi nahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सेठ जी आए। दर्ज़ी बोला, ये आपका नहीं है। एक हीरो आया। उसे भी मना कर दिया।",
-   "cap": "Seth ji aaye. Darzi bola, ye aapka nahi hai. Ek hero aaya. Use bhi mana kar diya.",
+   "say": "हर स्टेशन पर लोग उतरते, और अपनी मंज़िल पर पहुँच जाते। वो बस, बैठी रहती।",
+   "cap": "Har station par log utarte, aur apni manzil par pahunch jaate. Wo bas, baithi rehti.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सब पूछते, आख़िर ये कोट है किसका? दर्ज़ी बस मुस्कुरा देता।",
-   "cap": "Sab poochte, aakhir ye coat hai kiska? Darzi bas muskura deta.",
+   "say": "एक रात टी टी ने पूछा, आपका स्टेशन कौन सा है? वो बोली, पता नहीं।",
+   "cap": "Ek raat TT ne poocha, aapka station kaun sa hai? Wo boli, pata nahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फिर एक दिन, आप आए। दर्ज़ी ने कोट खोला। और अंदर, आपका नाम लिखा था।",
-   "cap": "Phir ek din, aap aaye. Darzi ne coat khola. Aur andar, aapka naam likha tha.",
+   "say": "टी टी ने टिकट देखा। उस पर लिखा था, क्रिएटर। रील से, थैंक यू तक। और कमाई, ज़ीरो।",
+   "cap": "TT ne ticket dekha. Us par likha tha, creator. Reel se, thank you tak. Aur kamai, zero.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, अब तक आप दूसरों का कोट पहनते आए हैं। रील आपकी, और कमाई किसी और की।",
-   "cap": "Creators, ab tak aap doosron ka coat pehente aaye hain. Reel aapki, aur kamai kisi aur ki.",
+   "say": "क्रिएटर्स, रील आपकी चलती है, पर कमाई का स्टेशन आता ही नहीं।",
+   "cap": "Creators, reel aapki chalti hai, par kamai ka station aata hi nahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "say": "अगला स्टेशन, कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का, ऑनलाइन स्टोर बनाता है।",
+   "cap": "Agla station, Koolex. Ek Indian brand, jo aapke naam ka, online store banata hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपके नाम वाला कोट, आपका इंतज़ार कर रहा है। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Aapke naam wala coat, aapka intezaar kar raha hai. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "इस बार, अपने स्टेशन पर उतरिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar, apne station par utariye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,7 +68,7 @@
    "lines": [
     0
    ],
-   "sky": "d",
+   "sky": "in",
    "pop": []
   },
   {
@@ -76,78 +76,87 @@
    "lines": [
     1
    ],
-   "sky": "d",
+   "sky": "in",
    "pop": [],
-   "visit": 1
+   "stops": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "d",
+   "sky": "in",
    "pop": [],
-   "crowd": 1
+   "tt": 1,
+   "sad": 1,
+   "zoom": 0.12,
+   "say": [
+    [
+     "Aapka station?",
+     300,
+     850,
+     0.28,
+     0.68
+    ],
+    [
+     "Pata nahi…",
+     650,
+     850,
+     0.72,
+     1,
+     "#e0245e"
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "d",
+   "sky": "in",
    "pop": [],
-   "enter": 1,
-   "open": 0.4
+   "ticket": 1
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "d",
-   "top": "Coat kisi aur ka",
+   "sky": "in",
+   "top": "Kamai ka station?",
    "pop": [],
-   "dressed": 1,
    "sad": 1,
-   "shop": 1
+   "zoom": 0.14
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "d",
-   "top": "Ab aapke naam ka",
-   "pop": [
-    [
-     "card:KOOLEX/Indian brand/#e0245e",
-     270,
-     480,
-     680,
-     0.08
-    ]
-   ],
-   "dressed": 1,
-   "own": 1,
-   "rise": 0.5
+   "sky": "out",
+   "pop": [],
+   "arrive": 1,
+   "sign": [
+    "KOOLEX",
+    "Indian brand",
+    0.12
+   ]
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "d",
+   "sky": "out",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:pink",
+     "toy:grey",
      540,
      900,
      1375
     ]
    ],
-   "dressed": 1,
-   "own": 1,
    "dim": 1
   },
   {
@@ -155,80 +164,82 @@
    "lines": [
     7
    ],
-   "sky": "d",
+   "sky": "out",
    "top": "Har sale par kamai",
-   "pop": [
+   "pop": [],
+   "flow": 1,
+   "coach": [
     [
-     "card:Payment//#17b083",
-     215,
-     310,
-     610,
-     0.62
+     "Store share",
+     "bas itna kijiye",
+     "#8a55ff",
+     0
     ],
     [
-     "card:Delivery//#ff8a1f",
-     540,
-     310,
-     610,
-     0.7
+     "Kamai aapki",
+     "har sale par",
+     "#e0245e",
+     0.27
     ],
     [
-     "card:Support//#4f6bff",
-     865,
-     310,
-     610,
-     0.78
+     "Payment",
+     "hum karenge",
+     "#17a673",
+     0.56
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     "#f07a13",
+     0.67
+    ],
+    [
+     "Support",
+     "hum karenge",
+     "#3a57e8",
+     0.79
     ]
-   ],
-   "dressed": 1,
-   "own": 1,
-   "flow": 1
+   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "d",
+   "sky": "out",
    "top": "Koi bhi creator",
-   "pop": [
+   "pop": [],
+   "coach": [
     [
-     "card:Followers/kitne bhi/#5b3df5",
-     300,
-     470,
-     670,
-     0.05
+     "Followers",
+     "kitne bhi",
+     "#8a55ff",
+     0
     ],
     [
-     "card:Account/public/#e0245e",
-     790,
-     470,
-     670,
-     0.5
+     "Account",
+     "public ho",
+     "#e0245e",
+     0.52
     ]
-   ],
-   "dressed": 1,
-   "own": 1,
-   "flow": 1
+   ]
   },
   {
    "set": "cta",
    "lines": [
     9
    ],
-   "sky": "d",
+   "sky": "out",
    "top": "Comment kijiye",
    "pop": [],
-   "dressed": 1,
-   "own": 1,
    "flow": 1
   }
  ],
- "caption": "Ek coat, jo darzi kisi ko nahi bechta tha… 🧵\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke coat ke andar kya naam likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam ka store: Comment STORE",
+ "caption": "Is train mein ek passenger saalon se baithi hai… 🚂🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ticket par kaunsa station likha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna station: Comment STORE",
  "voice": {
-  "name": "ritu_hi_reels",
+  "name": "aditya_hi_conversational",
   "score": 7.5,
-  "match": 0.871,
+  "match": 0.935,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
