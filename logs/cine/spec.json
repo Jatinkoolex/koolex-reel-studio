@@ -1,66 +1,106 @@
 {
- "id": "P38",
- "name": "P38-Khushboo",
- "engine": "lux",
- "mood": "lux",
- "style": "a sensual, slow perfume commercial voice, hushed and serious; so serious that it is funny",
+ "id": "P37",
+ "name": "P37-Creator-Raashifal",
+ "engine": "rashi",
+ "mood": "mystic",
+ "style": "a theatrical TV astrologer with a twinkle in his eye; grand, warm, funny pauses",
  "hold": 2.8,
  "cast": [
-  "g:Leda",
-  "g:Achernar",
+  "g:Algenib",
+  "g:Gacrux",
   "g:Charon"
  ],
- "label": 0,
+ "emoji": [
+  "1f4f1",
+  "1f4ac",
+  "1f6cd-fe0f",
+  "1f64f",
+  "2728",
+  "1f3ea",
+  "1f31f",
+  "1f52e",
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
+ "wheel": [
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
  "lines": [
   {
-   "say": "क्या है वो... जो हर क्रिएटर के पास है?",
-   "cap": "Kya hai wo… jo har creator ke paas hai?",
-   "tone": "breathy, slow, mysterious"
+   "say": "क्रिएटर राशि वालों... आज का राशिफल।",
+   "cap": "Creator raashi waalon… aaj ka raashifal.",
+   "tone": "grand, mysterious"
   },
   {
-   "say": "भरोसा।",
-   "cap": "Bharosa.",
-   "tone": "whispered, one word, pause"
+   "say": "आज आप रील बनाएँगे। और फ़ोन, तीन बार गिरेगा।",
+   "cap": "Aaj aap reel banayenge. Aur phone, teen baar girega.",
+   "tone": "predicting gravely, comic"
   },
   {
-   "say": "लोग आपकी बात... महसूस करते हैं।",
-   "cap": "Log aapki baat… mehsoos karte hain.",
-   "tone": "slow, velvety"
+   "say": "शाम तक सब पूछेंगे, कहाँ से लिया?",
+   "cap": "Shaam tak sab poochenge, kahan se liya?",
+   "tone": "knowing"
   },
   {
-   "say": "आप कहते हैं... और वो ले लेते हैं।",
-   "cap": "Aap kehte hain… aur wo le lete hain.",
-   "tone": "seductive storytelling"
+   "say": "ख़रीदारी का योग है! ...पर किसी और की दुकान पर।",
+   "cap": "Khareedari ka yog hai! …Par kisi aur ki dukaan par.",
+   "tone": "delighted, then dropping"
   },
   {
-   "say": "बस बोतल पर नाम... किसी और का होता है।",
-   "cap": "Bas bottle par naam… kisi aur ka hota hai.",
-   "tone": "a sigh, regret"
+   "say": "और आपके धन के घर में, बैठा है... थैंक यू।",
+   "cap": "Aur aapke dhan ke ghar mein, baitha hai… thank you.",
+   "tone": "very grave, comic pause before thank you"
   },
   {
-   "say": "इसलिए पेश है... आपके नाम का स्टोर।",
-   "cap": "Isliye pesh hai… aapke naam ka store.",
-   "tone": "unveiling, slow crescendo"
+   "say": "घबराइए मत। उपाय है।",
+   "cap": "Ghabraiye mat. Upaay hai.",
+   "tone": "reassuring, leaning in"
   },
   {
-   "say": "हर सेल पर... आपकी कमाई।",
-   "cap": "Har sale par… aapki kamai.",
-   "tone": "velvety, satisfied"
+   "say": "कूलेक्स से, अपने नाम का स्टोर बनवाइए।",
+   "cap": "Koolex se, apne naam ka store banwaiye.",
+   "tone": "clear, warm"
   },
   {
-   "say": "और ये... परफ़्यूम नहीं है। ये कूलहग है। इसे गले लगाइए।",
-   "cap": "Aur ye… perfume nahi hai. Ye Koolhug hai. Ise gale lagaiye.",
-   "tone": "very serious, then a tiny laugh, warm"
+   "say": "आपका शुभ साथी, कूलहग।",
+   "cap": "Aapka shubh saathi, Koolhug.",
+   "tone": "fond"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट... हमारी तरफ़ से।",
-   "cap": "Payment, delivery, support… hamari taraf se.",
-   "tone": "elegant list"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के ग्रह, कूलेक्स सँभालेगा।",
+   "cap": "Payment, delivery, support ke grah, Koolex sambhaalega.",
+   "tone": "authoritative, amused"
   },
   {
-   "say": "कमेंट कीजिए... स्टोर।",
-   "cap": "Comment kijiye… STORE.",
-   "tone": "final whisper, smiling"
+   "say": "और हर सेल पर कमाई का योग... सिर्फ़ आपका।",
+   "cap": "Aur har sale par kamai ka yog… sirf aapka.",
+   "tone": "joyful prophecy"
+  },
+  {
+   "say": "आपके शुभ अक्षर, पाँच हैं। कमेंट कीजिए, स्टोर।",
+   "cap": "Aapke shubh akshar, paanch hain. Comment kijiye, STORE.",
+   "tone": "grand finale, smiling"
   }
  ],
  "shots": [
@@ -68,219 +108,110 @@
    "lines": [
     0
    ],
-   "set": "shot",
-   "photo": "purple",
-   "z": [
-    2.3,
-    2.5
-   ],
-   "f": [
-    0.14,
-    0.42
-   ],
-   "y": 1060,
-   "l": [
-    1300,
-    300
-   ],
-   "r": 720
+   "set": "hook",
+   "icon": "1f52e"
   },
   {
    "lines": [
     1
    ],
-   "set": "shot",
-   "photo": "pink",
-   "z": [
-    2.7,
-    2.9
-   ],
-   "f": [
-    0.28,
-    0.86
-   ],
-   "y": 960,
-   "word": "Bharosa",
-   "l": [
-    -200,
-    700
-   ],
-   "r": 700,
-   "wat": 0.05,
-   "wy": 420
+   "set": "card",
+   "icon": "1f4f1",
+   "title": "Reel Yog",
+   "sub": "Phone sambhaal kar"
   },
   {
    "lines": [
     2
    ],
-   "set": "shot",
-   "photo": "blue",
-   "z": [
-    2.7,
-    2.5
-   ],
-   "f": [
-    0.28,
-    0.88
-   ],
-   "y": 960,
-   "l": [
-    1200,
-    200
-   ],
-   "r": 760,
-   "bg": "#10233a"
+   "set": "card",
+   "icon": "1f4ac",
+   "title": "Sawaal Yog",
+   "sub": "Kahan se liya?"
   },
   {
    "lines": [
     3
    ],
-   "set": "shot",
-   "photo": "grey",
-   "z": [
-    2.2,
-    2.4
-   ],
-   "f": [
-    0.14,
-    0.26
-   ],
-   "y": 900,
-   "l": [
-    -200,
-    900
-   ],
-   "bg": "#22222e"
+   "set": "card",
+   "icon": "1f6cd-fe0f",
+   "title": "Sale Yog",
+   "sub": "Kisi aur ki dukaan par"
   },
   {
    "lines": [
     4
    ],
-   "set": "shot",
-   "photo": "pink",
-   "z": [
-    2.3,
-    2.5
-   ],
-   "f": [
-    0.835,
-    0.66
-   ],
-   "y": 880,
-   "word": "Kisi aur ka",
-   "wz": 118,
-   "l": [
-    1100,
-    480
-   ],
-   "r": 640,
-   "bg": "#0f2a2a",
-   "wy": 1010
+   "set": "card",
+   "icon": "1f64f",
+   "title": "Dhan Yog",
+   "sub": "Sirf: Thank You"
   },
   {
    "lines": [
     5
    ],
-   "set": "shot",
-   "word": "Aapka Store",
-   "wy": 860,
-   "wz": 200,
-   "wat": 0.7,
-   "small": "by Koolex Creators"
+   "set": "card",
+   "icon": "2728",
+   "title": "Upaay",
+   "sub": "Bahut aasaan"
   },
   {
    "lines": [
     6
    ],
-   "set": "shot",
-   "z": [
-    0.92,
-    1.0
-   ],
-   "f": [
-    0.5,
-    0.6
-   ],
-   "y": 900,
-   "l": [
-    -100,
-    700
-   ],
-   "dark": 0.7,
-   "word": "Aapki kamai",
-   "wy": 880,
-   "wz": 170,
-   "bg": "#1d2b52"
+   "set": "card",
+   "icon": "1f3ea",
+   "title": "Aapka Store",
+   "sub": "Koolex Creators",
+   "shop": 1
   },
   {
    "lines": [
     7
    ],
-   "set": "shot",
-   "photo": "pink",
-   "z": [
-    0.8,
-    0.86
-   ],
-   "f": [
-    0.5,
-    0.58
-   ],
-   "y": 1000,
-   "l": [
-    200,
-    560
-   ],
-   "dark": 0.45,
-   "word": "Koolhug",
-   "wy": 390,
-   "wz": 190,
-   "wat": 1.4,
-   "bg": "#4a1f38"
+   "set": "card",
+   "icon": "",
+   "title": "Koolhug",
+   "sub": "Shubh saathi",
+   "photo": "pink"
   },
   {
    "lines": [
     8
    ],
-   "set": "help"
+   "set": "planets"
   },
   {
    "lines": [
     9
    ],
-   "set": "cta",
-   "photo": "purple",
-   "z": [
-    0.62,
-    0.66
+   "set": "card",
+   "icon": "1f31f",
+   "title": "Kamai Yog",
+   "sub": "Sirf aapka"
+  },
+  {
+   "lines": [
+    10
    ],
-   "f": [
-    0.5,
-    0.6
-   ],
-   "y": 800,
-   "l": [
-    300,
-    600
-   ],
-   "dark": 0.35,
-   "bg": "#33205c"
+   "set": "cta"
   }
  ],
- "caption": "Perfume? Nahi. Isse bhi soft. 🖤\n\nAapki sabse badi taaqat kya hai: bharosa, humour ya style? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #luxury\n\nAapke naam ka store: Comment STORE",
+ "caption": "Creator raashi waalon, aaj ka raashifal 🔮\n\nAaj phone kitni baar gira? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rashifal\n\nUpaay: Comment STORE",
  "voice": {
-  "name": "g:Leda",
-  "score": 9.05,
-  "match": 0.919,
+  "name": "g:Charon",
+  "score": 9.0,
+  "match": 0.857,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with natural pacing and professional tone; perfectly suited for a high-end brand reel.",
-   "score": 9.05
+   "note": "Excellent delivery with a perfect 'astrologer' persona; the pauses and comedic timing are spot on for a reel.",
+   "score": 9.0
   },
-  "tempo": 1.0
+  "tempo": 1.14
  }
 }
