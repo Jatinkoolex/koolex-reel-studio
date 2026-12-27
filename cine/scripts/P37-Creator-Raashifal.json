@@ -1,0 +1,202 @@
+{
+ "id": "P37",
+ "name": "P37-Creator-Raashifal",
+ "engine": "rashi",
+ "mood": "mystic",
+ "style": "a theatrical TV astrologer with a twinkle in his eye; grand, warm, funny pauses",
+ "hold": 2.8,
+ "cast": [
+  "g:Algenib",
+  "g:Gacrux",
+  "g:Charon"
+ ],
+ "emoji": [
+  "1f4f1",
+  "1f4ac",
+  "1f6cd-fe0f",
+  "1f64f",
+  "2728",
+  "1f3ea",
+  "1f31f",
+  "1f52e",
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
+ "wheel": [
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर राशि वालों... आज का राशिफल।",
+   "cap": "Creator raashi waalon… aaj ka raashifal.",
+   "tone": "grand, mysterious"
+  },
+  {
+   "say": "आज आप रील बनाएँगे। और फ़ोन, तीन बार गिरेगा।",
+   "cap": "Aaj aap reel banayenge. Aur phone, teen baar girega.",
+   "tone": "predicting gravely, comic"
+  },
+  {
+   "say": "शाम तक सब पूछेंगे, कहाँ से लिया?",
+   "cap": "Shaam tak sab poochenge, kahan se liya?",
+   "tone": "knowing"
+  },
+  {
+   "say": "ख़रीदारी का योग है! ...पर किसी और की दुकान पर।",
+   "cap": "Khareedari ka yog hai! …Par kisi aur ki dukaan par.",
+   "tone": "delighted, then dropping"
+  },
+  {
+   "say": "और आपके धन के घर में, बैठा है... थैंक यू।",
+   "cap": "Aur aapke dhan ke ghar mein, baitha hai… thank you.",
+   "tone": "very grave, comic pause before thank you"
+  },
+  {
+   "say": "घबराइए मत। उपाय है।",
+   "cap": "Ghabraiye mat. Upaay hai.",
+   "tone": "reassuring, leaning in"
+  },
+  {
+   "say": "कूलेक्स से, अपने नाम का स्टोर बनवाइए।",
+   "cap": "Koolex se, apne naam ka store banwaiye.",
+   "tone": "clear, warm"
+  },
+  {
+   "say": "आपका शुभ साथी, कूलहग।",
+   "cap": "Aapka shubh saathi, Koolhug.",
+   "tone": "fond"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के ग्रह, कूलेक्स सँभालेगा।",
+   "cap": "Payment, delivery, support ke grah, Koolex sambhaalega.",
+   "tone": "authoritative, amused"
+  },
+  {
+   "say": "और हर सेल पर कमाई का योग... सिर्फ़ आपका।",
+   "cap": "Aur har sale par kamai ka yog… sirf aapka.",
+   "tone": "joyful prophecy"
+  },
+  {
+   "say": "आपके शुभ अक्षर, पाँच हैं। कमेंट कीजिए, स्टोर।",
+   "cap": "Aapke shubh akshar, paanch hain. Comment kijiye, STORE.",
+   "tone": "grand finale, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "hook",
+   "icon": "1f52e"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "card",
+   "icon": "1f4f1",
+   "title": "Reel Yog",
+   "sub": "Phone sambhaal kar"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "card",
+   "icon": "1f4ac",
+   "title": "Sawaal Yog",
+   "sub": "Kahan se liya?"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "card",
+   "icon": "1f6cd-fe0f",
+   "title": "Sale Yog",
+   "sub": "Kisi aur ki dukaan par"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "card",
+   "icon": "1f64f",
+   "title": "Dhan Yog",
+   "sub": "Sirf: Thank You"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "card",
+   "icon": "2728",
+   "title": "Upaay",
+   "sub": "Bahut aasaan"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "card",
+   "icon": "1f3ea",
+   "title": "Aapka Store",
+   "sub": "Koolex Creators",
+   "shop": 1
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "card",
+   "icon": "",
+   "title": "Koolhug",
+   "sub": "Shubh saathi",
+   "photo": "pink"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "planets"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "card",
+   "icon": "1f31f",
+   "title": "Kamai Yog",
+   "sub": "Sirf aapka"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "cta"
+  }
+ ],
+ "caption": "Creator raashi waalon, aaj ka raashifal 🔮\n\nAaj phone kitni baar gira? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rashifal\n\nUpaay: Comment STORE"
+}

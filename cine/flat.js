@@ -7,11 +7,11 @@ const hash = n => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s 
 const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
 export async function loadFlat(base = '..', spec = {}) {
-  for (const [n, u, w] of [['P', 'poppins900.ttf', '800 900'], ['P', 'poppins700.ttf', '700'], ['Pix', 'pixel.woff2', '400'], ['Hand', 'hand.woff2', '700'], ['Brush', 'brush.woff2', '400'], ['Mono', 'mono.woff2', '400']]) document.fonts.add(await new FontFace(n, `url(fonts/${u})`, { weight: w }).load());
-  const img = u => new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = u; }), prod = {};
-  for (const c of ['pink', 'blue', 'purple', 'grey']) { const a = await img(`${base}/assets/hd/${c}.png`), k = cv(1100, Math.round(1100 * a.height / a.width)), g = k.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(a, 0, 0, k.width, k.height); prod[c] = k; }
+  for (const [n, u, w] of [['P', 'poppins900.ttf', '800 900'], ['P', 'poppins700.ttf', '700'], ['Pix', 'pixel.woff2', '400'], ['Hand', 'hand.woff2', '700'], ['Brush', 'brush.woff2', '400'], ['Mono', 'mono.woff2', '400'], ['Lux', 'lux.woff2', '700'], ['Fat', 'fat.woff2', '400']]) document.fonts.add(await new FontFace(n, `url(fonts/${u})`, { weight: w }).load());
+  const img = u => new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = u; }), prod = {}, big = {};
+  for (const c of ['pink', 'blue', 'purple', 'grey']) { const a = await img(`${base}/assets/hd/${c}.png`); if (spec.engine === 'lux') big[c] = a; const k = cv(1100, Math.round(1100 * a.height / a.width)), g = k.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(a, 0, 0, k.width, k.height); prod[c] = k; }
   const emoji = {}; for (const e of spec.emoji || []) emoji[e] = await img(`${base}/vendor/assets/node_modules/@lobehub/fluent-emoji-3d/assets/${e}.webp`);
-  return { prod, emoji };
+  return { prod, emoji, big };
 }
 
 export { clamp, pr, lerp, eO, eIO, back, hash, cv };

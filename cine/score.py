@@ -16,6 +16,8 @@ MOODS = {  # bpm, chords (midi), melody pattern, instrument
     'indie': (104, [[48, 60, 64, 67, 72], [43, 59, 62, 67, 74], [45, 60, 64, 69, 76], [41, 60, 65, 69, 72]], [4, 1, 3, 2, 4, 3, 1, 2], 'uke'),
     'safari': (84, [[50, 57, 62, 65, 69], [48, 55, 60, 64, 67], [46, 53, 58, 62, 65], [45, 52, 57, 61, 64]], [0, 4, 2, 3, 1, 4, 3, 2], 'mallet'),
     'funk': (108, [[45, 57, 60, 64, 67], [50, 57, 60, 65, 69], [43, 55, 59, 62, 65], [48, 55, 59, 64, 67]], [0, 3, 1, 4, 2, 0, 3, 2], 'pluck'),
+    'mystic': (78, [[50, 57, 62, 66, 69], [51, 58, 63, 67, 70], [50, 57, 62, 66, 69], [48, 55, 60, 64, 67]], [0, 4, 3, 4, 2, 3, 1, 2], 'uke'),
+    'lux': (70, [[45, 52, 57, 60, 64], [41, 53, 57, 60, 65], [50, 53, 57, 62, 65], [40, 52, 56, 59, 64]], [4, 2, 3, 1, 4, 2, 1, 3], 'piano'),
     'news': (120, [[45, 57, 60, 64, 69], [41, 57, 60, 65, 69], [48, 55, 60, 64, 67], [43, 55, 59, 62, 67]], [4, 4, 2, 4, 3, 3, 1, 3], 'stab'),
 }
 
@@ -78,6 +80,8 @@ def own(k):
     if k == 'down': t = np.arange(n(.62)) / SR; return bp(sq(np.array([392., 330., 262., 196.])[np.minimum(3, (t / .15).astype(int))], 0) * np.exp(-(t % .15) * 6), 'lowpass', 4000)
     if k == 'power': t = np.arange(n(.62)) / SR; return bp(sq(np.array([523., 659., 784., 1047., 1319., 1568.])[np.minimum(5, (t / .075).astype(int))], 0) * np.exp(-np.maximum(0, t - .4) * 12), 'lowpass', 7000)
     if k == 'pen': d = n(.34); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 2200), 'lowpass', 6500) * (.25 + .75 * np.abs(np.sin(2 * np.pi * 7 * t + R.uniform(0, 3)))) * np.minimum(1, t / .02) * np.minimum(1, (.34 - t) / .05) * .05
+    if k == 'deep': d = n(1.1); t = np.arange(d) / SR; return np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 1.2) + 32) / SR) * np.exp(-t * 3.2) * np.minimum(1, t / .02) * .2
+    if k == 'power2': d = n(1.2); t = np.arange(d) / SR; return sum(np.sin(2 * np.pi * f * t) * np.exp(-np.maximum(0, t - i * .07) * 4) * (t > i * .07) for i, f in enumerate((587, 740, 880, 1175, 1480))) * .035
     if k == 'print': d = n(.36); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 1200), 'lowpass', 5200) * (np.sin(2 * np.pi * 46 * t) > .1) * np.minimum(1, t / .01) * np.minimum(1, (.36 - t) / .03) * .06 + .012 * np.sin(2 * np.pi * 420 * t) * (np.sin(2 * np.pi * 46 * t) > .1)
     if k == 'rip': d = n(.7); t = np.arange(d) / SR; return bp(R.normal(0, 1, d), 'highpass', 1500) * (.4 + .6 * (R.uniform(0, 1, d // 300 + 1).repeat(300)[:d] > .35)) * np.minimum(1, t / .02) * np.exp(-t * 3.5) * .16
     if k == 'page': d = n(.42); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 900), 'lowpass', 5200) * np.sin(np.pi * t / .42) ** 2 * (.6 + .4 * np.sin(2 * np.pi * 21 * t)) * .11
