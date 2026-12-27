@@ -222,18 +222,18 @@
   "sunny_hi_reels"
  ],
  "voice": {
-  "name": "g:Iapetus",
-  "score": 8.99,
-  "match": 0.859,
+  "name": "g:Achird",
+  "score": 8.85,
+  "match": 0.834,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Exceptional conversational delivery with natural pauses, perfect warmth, and flawless pronunciation throughout.",
-   "score": 9.0
+   "note": "Exceptional, natural conversational delivery with flawless pronunciation and realistic pauses.",
+   "score": 8.85
   },
-  "tempo": 1.03
+  "tempo": 1.108
  }
 }
