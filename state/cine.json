@@ -1,7 +1,9 @@
 {
  "done": [
   "P01-Dukaan",
-  "P01-Dukaan"
+  "P01-Dukaan",
+  "P03-Link-Bhejna",
+  "P03-Link-Bhejna"
  ],
  "log": [
   {
@@ -22,6 +24,28 @@
    "match": 0.834,
    "look": {
     "score": 8,
+    "defects": []
+   },
+   "delivered": true
+  },
+  {
+   "name": "P03-Link-Bhejna",
+   "voice": "sunny_hi_reels",
+   "voice_score": 9.2,
+   "match": 0.914,
+   "look": {
+    "score": 8,
+    "defects": []
+   },
+   "delivered": true
+  },
+  {
+   "name": "P03-Link-Bhejna",
+   "voice": "g:Iapetus",
+   "voice_score": 9.2,
+   "match": 0.928,
+   "look": {
+    "score": 9,
     "defects": []
    },
    "delivered": true
