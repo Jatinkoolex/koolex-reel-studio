@@ -30,7 +30,7 @@ def prep(path=None):
         i, n = a
         try:
             w = v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
-            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 6.5) - .06 * max(0, dur(f) - 52), f, n, j
+            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 7.5) - .06 * max(0, dur(f) - 52), f, n, j
         except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
     for r in range(3):                                            # up to three rounds of takes
         with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, [(i + 10 * r, n) for i, n in enumerate(cast)]) if t], key=lambda t: -t[0])

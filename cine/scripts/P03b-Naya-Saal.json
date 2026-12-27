@@ -1,0 +1,158 @@
+{
+ "id": "P15",
+ "name": "P03b-Naya-Saal",
+ "theme": "dusk",
+ "mood": "warm",
+ "style": "warm end-of-year reflection between friends, hopeful",
+ "hold": 2.6,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "इस साल आपने कितनी रील्स बनाईं?",
+   "cap": "Is saal aapne kitni reels banayi?",
+   "tone": "warm, curious"
+  },
+  {
+   "say": "रात को एडिट। सुबह पोस्ट। फिर से वही।",
+   "cap": "Raat ko edit. Subah post. Phir se wahi.",
+   "tone": "understanding, a little tired"
+  },
+  {
+   "say": "कितने लोगों ने आपकी वजह से कुछ ख़रीदा?",
+   "cap": "Kitne logon ne aapki wajah se kuch khareeda?",
+   "tone": "gentle question"
+  },
+  {
+   "say": "और साल के अंत में... आपके पास क्या बचा?",
+   "cap": "Aur saal ke ant mein… aapke paas kya bacha?",
+   "tone": "honest pause"
+  },
+  {
+   "say": "अगले साल, बस एक चीज़ बदलते हैं।",
+   "cap": "Agle saal, bas ek cheez badalte hain.",
+   "tone": "hope rising, smiling"
+  },
+  {
+   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स बनाएगा।",
+   "cap": "Aapke naam ka online store. Koolex banayega.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "उसमें मिलेगा कूलहग। और हर सेल पर, आप कमाएँगे।",
+   "cap": "Usme milega Koolhug. Aur har sale par, aap kamaayenge.",
+   "tone": "warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़ से।",
+   "cap": "Payment, delivery, support, hamari taraf se.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "नया साल, नया बोर्ड। कमेंट में लिखिए, स्टोर।",
+   "cap": "Naya saal, naya board. Comment mein likhiye, STORE.",
+   "tone": "celebratory, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [],
+   "sign": "2026",
+   "sign2": "2027"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "shop",
+   "cam": "wide",
+   "do": [
+    "open@0.1",
+    "crowd@0.7"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "shop",
+   "cam": "side",
+   "do": [
+    "leave@0.2"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.7"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "hero",
+   "cam": "left",
+   "do": [
+    "drop"
+   ],
+   "color": "purple"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.3"
+   ]
+  }
+ ],
+ "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE"
+}

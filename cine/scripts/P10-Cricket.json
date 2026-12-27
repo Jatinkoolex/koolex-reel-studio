@@ -1,0 +1,177 @@
+{
+ "id": "P10",
+ "name": "P10-Cricket",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "excited cricket fan telling a funny unfair situation, then triumphant",
+ "hold": 2.6,
+ "cast": [
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "छक्का आपने मारा...",
+   "cap": "Chhakka aapne maara…",
+   "tone": "excited, dramatic"
+  },
+  {
+   "say": "और रन, किसी और के खाते में गए।",
+   "cap": "aur run, kisi aur ke khaate mein gaye.",
+   "tone": "comic disbelief"
+  },
+  {
+   "say": "अजीब मैच है ना?",
+   "cap": "Ajeeb match hai na?",
+   "tone": "chuckling"
+  },
+  {
+   "say": "पर हर वायरल रील के साथ, यही होता है।",
+   "cap": "Par har viral reel ke saath, yahi hota hai.",
+   "tone": "honest"
+  },
+  {
+   "say": "भीड़ आपके लिए आती है।",
+   "cap": "Bheed aapke liye aati hai.",
+   "tone": "building up"
+  },
+  {
+   "say": "स्कोर, किसी और का बढ़ता है।",
+   "cap": "Score, kisi aur ka badhta hai.",
+   "tone": "deadpan"
+  },
+  {
+   "say": "तो चलिए, स्कोरबोर्ड ठीक करते हैं।",
+   "cap": "To chaliye, scoreboard theek karte hain.",
+   "tone": "triumphant, smiling"
+  },
+  {
+   "say": "कूलेक्स पर स्टोर आपके नाम का, और हर सेल पर आपकी कमाई।",
+   "cap": "Koolex par store aapke naam ka, aur har sale par aapki kamai.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, फील्डिंग हमारी।",
+   "cap": "Payment, delivery, support, fielding hamari.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "अगला छक्का अपने लिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Agla chhakka apne liye? Comment mein likhiye, STORE.",
+   "tone": "energetic invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "grey",
+   "handle": "aapki reel"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [],
+   "o": {
+    "open": 1
+   },
+   "sign": "RUN: KISI AUR KE",
+   "sign2": "RUN: AAPKE"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "shop",
+   "cam": "low",
+   "do": []
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "close",
+   "id": "ph2",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "grey",
+   "handle": "viral reel"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "wide",
+   "do": [
+    "crowd"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "sign"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.9"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.3"
+   ]
+  }
+ ],
+ "caption": "Chhakka aapka, run kisi aur ke? 🏏\n\nKis dost ka scoreboard theek karna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka apne liye? Comment STORE"
+}

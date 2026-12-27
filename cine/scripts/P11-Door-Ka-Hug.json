@@ -1,0 +1,165 @@
+{
+ "id": "P11",
+ "name": "P11-Door-Ka-Hug",
+ "theme": "night",
+ "mood": "night",
+ "style": "tender and quiet, about missing someone far away; sincere, never dramatic",
+ "hold": 2.6,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "कुछ लोगों को गले लगाने का मन करता है... पर वो दूर होते हैं।",
+   "cap": "Kuch logon ko gale lagaane ka mann karta hai… par wo door hote hain.",
+   "tone": "tender, soft smile"
+  },
+  {
+   "say": "कोई हॉस्टल में है। कोई दूसरे शहर में।",
+   "cap": "Koi hostel mein hai. Koi doosre shehar mein.",
+   "tone": "gentle"
+  },
+  {
+   "say": "तो किसी ने सोचा, हग को ही भेज देते हैं।",
+   "cap": "To kisi ne socha, hug ko hi bhej dete hain.",
+   "tone": "a lovely idea arriving"
+  },
+  {
+   "say": "ये है कूलहग। नरम सा, और साथ में गरम पानी की बॉटल।",
+   "cap": "Ye hai Koolhug. Naram sa, aur saath mein garam paani ki bottle.",
+   "tone": "cosy, warm"
+  },
+  {
+   "say": "अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
+   "cap": "Ab sochiye, ye hug logon tak aap pahunchaayein.",
+   "tone": "inviting"
+  },
+  {
+   "say": "आपके नाम के स्टोर से।",
+   "cap": "Aapke naam ke store se.",
+   "tone": "quiet proud reveal"
+  },
+  {
+   "say": "हर सेल पर, आप कमाते भी हैं।",
+   "cap": "Har sale par, aap kamaate bhi hain.",
+   "tone": "simple, warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स संभालता है।",
+   "cap": "Payment, delivery, support, Koolex sambhaalta hai.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "किसी की दूरी कम करनी है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Kisi ki doori kam karni hai? Comment mein likhiye, STORE.",
+   "tone": "soft invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "road",
+   "cam": "track",
+   "do": [
+    "drive"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "road",
+   "cam": "top",
+   "do": []
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "parcel",
+   "cam": "front",
+   "do": [
+    "open@1.3"
+   ],
+   "o": {
+    "closed": 1
+   },
+   "label": "TUMHARE LIYE",
+   "color": "pink"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "hero",
+   "cam": "left",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "pink",
+   "handle": "aapki reel"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "open@0",
+    "flip@0.6"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "10:12"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.6"
+   ]
+  }
+ ],
+ "caption": "Kise hug bhejne ka mann hai? 🤍\n\nTag kar dijiye, wo samajh jaayenge 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #longdistance\n\nHug pahunchana hai? Comment STORE"
+}

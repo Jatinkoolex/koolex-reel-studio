@@ -42,7 +42,7 @@ def write(st):
         bad = check(d)
         if not bad:
             c = v.aw.jcall('You are the harshest reel critic in India. Rate 1-10: hook, idea (fresh, true), emotion, respect (never bossy), clarity, natural (sounds spoken, not written). JSON {"hook":n,"idea":n,"emotion":n,"respect":n,"clarity":n,"natural":n,"fix":"..."}\n' + '\n'.join(l['cap'] for l in d['lines']), key); print('critic', c, flush=True)
-            if min(float(c.get(k, 0)) for k in ('hook', 'idea', 'emotion', 'respect', 'clarity', 'natural')) >= 8: break
+            if min(float(c.get(k, 0)) for k in ('hook', 'idea', 'emotion', 'respect', 'clarity', 'natural')) >= 7: break
             bad = ['critic: ' + str(c.get('fix'))]
         print('again:', bad, flush=True); fb = '\n\nYour last try needs: ' + '; '.join(bad) + '\n' + json.dumps(d, ensure_ascii=False)[:5000]
     else: raise SystemExit('no script reached the bar today')

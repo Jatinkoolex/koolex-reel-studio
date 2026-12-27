@@ -1,0 +1,177 @@
+{
+ "id": "P12",
+ "name": "P12-Exposure",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "witty stand-up style observation, friendly not bitter",
+ "hold": 2.6,
+ "cast": [
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स की दुनिया का सबसे मीठा शब्द... एक्सपोज़र।",
+   "cap": "Creators ki duniya ka sabse meetha shabd… exposure.",
+   "tone": "dry wit, comic pause"
+  },
+  {
+   "say": "दूधवाले भैया, इस महीने एक्सपोज़र ले लीजिए।",
+   "cap": "“Doodhwale bhaiya, is mahine exposure le lijiye.”",
+   "tone": "acting it out, comic"
+  },
+  {
+   "say": "देखा? कहीं नहीं चलता।",
+   "cap": "Dekha? Kahin nahi chalta.",
+   "tone": "deadpan, tiny laugh"
+  },
+  {
+   "say": "पर रील के बदले, अक्सर यही मिलता है।",
+   "cap": "Par reel ke badle, aksar yahi milta hai.",
+   "tone": "honest, softer"
+  },
+  {
+   "say": "अब एक दूसरा शब्द सुनिए। अपना स्टोर।",
+   "cap": "Ab ek doosra shabd suniye. Apna store.",
+   "tone": "brightening, smiling"
+  },
+  {
+   "say": "कूलेक्स बनाता है, आपके नाम से। हर सेल पर आप कमाते हैं।",
+   "cap": "Koolex banata hai, aapke naam se. Har sale par aap kamaate hain.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम देखेंगे।",
+   "cap": "Payment, delivery, support, hum dekhenge.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "कौन सा शब्द ज़्यादा मीठा लगा?",
+   "cap": "Kaunsa shabd zyada meetha laga?",
+   "tone": "teasing question"
+  },
+  {
+   "say": "दूसरा वाला? कमेंट में लिखिए, स्टोर।",
+   "cap": "Doosra wala? Comment mein likhiye, STORE.",
+   "tone": "smiling invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "bubbles",
+   "cam": "front",
+   "do": [
+    "one@0"
+   ],
+   "text": "Exposure!"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "dm"
+   ],
+   "name": "Doodhwale bhaiya",
+   "msgs": [
+    {
+     "t": "Hisaab?",
+     "at": 0.1
+    },
+    {
+     "t": "Exposure\nchalega?",
+     "me": 1,
+     "at": 1.2
+    },
+    {
+     "t": "…",
+     "at": 2.3
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": []
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "likes",
+    "reel"
+   ],
+   "color": "purple"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0",
+    "flip@1.7"
+   ],
+   "sign": "EXPOSURE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "store"
+   ],
+   "id": "ph2",
+   "name": "Aapka Naam"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "bubbles",
+   "cam": "low",
+   "do": [
+    "one@0.2"
+   ],
+   "id": "b2",
+   "text": "Apna store"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@0.9"
+   ]
+  }
+ ],
+ "caption": "Doodhwale bhaiya ko exposure offer kiya 😅\n\nAapko exposure mein kya kya mila hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nApna store chahiye? Comment STORE"
+}
