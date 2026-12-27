@@ -1,84 +1,96 @@
 {
- "id": "P12",
- "name": "P12-Exposure",
- "theme": "peach",
- "mood": "play",
- "style": "a funny doorstep conversation, natural comic timing, never mean",
+ "id": "P18",
+ "name": "P18-Interview",
+ "theme": "dusk",
+ "mood": "night",
+ "style": "a job interview that slowly becomes funny and then kind; natural, underplayed",
  "hold": 2.8,
  "cast": [
   {
    "a": "Achird",
-   "b": "Algenib"
+   "b": "Erinome"
   },
   {
    "a": "Iapetus",
-   "b": "Zubenelgenubi"
+   "b": "Kore"
   },
   {
    "a": "Achird",
-   "b": "Umbriel"
+   "b": "Despina"
   }
  ],
  "lines": [
   {
-   "say": "भैया, इस महीने का हिसाब?",
-   "cap": "Bhaiya, is mahine ka hisaab?",
-   "tone": "polite milkman, everyday tone",
+   "say": "तो... आप करते क्या हैं?",
+   "cap": "To… aap karte kya hain?",
+   "tone": "professional interviewer, curious",
    "who": "b"
   },
   {
-   "say": "जी... इस बार, एक्सपोज़र ले लीजिए।",
-   "cap": "Ji… is baar, exposure le lijiye.",
-   "tone": "trying to sound confident",
+   "say": "मैं एक चीज़ दिखाता हूँ... और लोग ख़रीद लेते हैं।",
+   "cap": "Main ek cheez dikhaata hoon… aur log khareed lete hain.",
+   "tone": "honest, shy pride",
    "who": "a"
   },
   {
-   "say": "एक्सपोज़र? वो कितने लीटर होता है?",
-   "cap": "Exposure? Wo kitne litre hota hai?",
-   "tone": "genuinely confused",
+   "say": "अरे वाह! ये तो सेल्स का काम हुआ।",
+   "cap": "Arre waah! Ye to sales ka kaam hua.",
+   "tone": "impressed",
    "who": "b"
   },
   {
-   "say": "नहीं मतलब... मैं आपकी स्टोरी डाल दूँगा।",
-   "cap": "Nahi matlab… main aapki story daal dunga.",
-   "tone": "explaining eagerly",
+   "say": "हाँ... कह सकते हैं।",
+   "cap": "Haan… keh sakte hain.",
+   "tone": "modest little laugh",
    "who": "a"
   },
   {
-   "say": "स्टोरी से मेरी भैंस चारा खा लेगी?",
-   "cap": "Story se meri bhains chaara kha legi?",
-   "tone": "deadpan, dead serious",
+   "say": "फिर तो कमीशन, अच्छा मिलता होगा?",
+   "cap": "Phir to commission, achha milta hoga?",
+   "tone": "assuming, cheerful",
    "who": "b"
   },
   {
-   "say": "अजीब लगा ना? पर क्रिएटर्स को, रोज़ यही मिलता है।",
-   "cap": "Ajeeb laga na? Par creators ko, roz yahi milta hai.",
-   "tone": "turning to the viewer, warm and honest",
+   "say": "जी... एक प्रोडक्ट मिलता है।",
+   "cap": "Ji… ek product milta hai.",
+   "tone": "small voice, pause first",
    "who": "a"
   },
   {
-   "say": "इसलिए कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Isliye Koolex, creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
-   "tone": "bright, friendly",
-   "who": "a"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, वो उनका काम।",
-   "cap": "Payment, delivery, support, wo unka kaam.",
-   "tone": "relaxed",
-   "who": "a"
-  },
-  {
-   "say": "भैया... मेरा भी बन जाएगा?",
-   "cap": "Bhaiya… mera bhi ban jaayega?",
-   "tone": "hopeful, sweet",
+   "say": "...बस?",
+   "cap": "…Bas?",
+   "tone": "stunned, quiet",
    "who": "b"
   },
   {
-   "say": "पब्लिक इंस्टाग्राम है? तो कमेंट में लिखिए, स्टोर।",
-   "cap": "Public Instagram hai? To comment mein likhiye, STORE.",
-   "tone": "laughing warmly",
+   "say": "देखिए, आपको नौकरी की नहीं, अपने स्टोर की ज़रूरत है।",
+   "cap": "Dekhiye, aapko naukri ki nahi, apne store ki zaroorat hai.",
+   "tone": "sincere, kind",
+   "who": "b"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के लिए बनाता है। आपके नाम से। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex creators ke liye banata hai. Aapke naam se. Har sale par, aapki kamai.",
+   "tone": "warm, clear",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब वही देखते हैं।",
+   "cap": "Payment, delivery, support, sab wahi dekhte hain.",
+   "tone": "reassuring",
+   "who": "b"
+  },
+  {
+   "say": "अप्लाई कहाँ करना है?",
+   "cap": "Apply kahan karna hai?",
+   "tone": "excited",
    "who": "a"
+  },
+  {
+   "say": "कमेंट में लिखिए, स्टोर।",
+   "cap": "Comment mein likhiye, STORE.",
+   "tone": "smiling",
+   "who": "b"
   }
  ],
  "shots": [
@@ -86,15 +98,25 @@
    "lines": [
     0
    ],
-   "set": "door",
+   "set": "two",
    "cam": "front",
    "do": [
-    "knock@0",
-    "open@0.9"
+    "b"
    ],
-   "sign": "CREATOR KA GHAR",
-   "top": "#ffc24b",
-   "long": false
+   "text": "Aap karte kya hain?",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
+    },
+    "b": {
+     "top": "#2b3368",
+     "look": "suit",
+     "long": true,
+     "skin": "#c98a5e"
+    }
+   }
   },
   {
    "lines": [
@@ -105,21 +127,7 @@
    "do": [
     "a"
    ],
-   "text": "Exposure lijiye!",
-   "o": {
-    "a": {
-     "top": "#ffc24b",
-     "long": false,
-     "skin": "#c98a5e"
-    },
-    "b": {
-     "top": "#f4f6ff",
-     "long": false,
-     "skin": "#8d5535",
-     "look": "",
-     "can": 1
-    }
-   }
+   "text": "Log khareed lete hain"
   },
   {
    "lines": [
@@ -130,7 +138,7 @@
    "do": [
     "b"
    ],
-   "text": "Kitne litre?"
+   "text": "Arre waah!"
   },
   {
    "lines": [
@@ -141,47 +149,70 @@
    "do": [
     "a"
    ],
-   "text": "Story daal dunga"
+   "text": "Haan…"
   },
   {
    "lines": [
     4
    ],
    "set": "two",
-   "cam": "front",
+   "cam": "b",
    "do": [
     "b"
    ],
-   "text": "Bhains khaayegi?"
+   "text": "Commission?"
   },
   {
    "lines": [
     5
    ],
-   "set": "studio",
-   "cam": "close",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "talk@0"
+    "a"
    ],
-   "long": false,
-   "top": "#ffc24b"
+   "text": "Ek product…"
   },
   {
    "lines": [
     6
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "two",
+   "cam": "front",
    "do": [
-    "store"
+    "b"
    ],
-   "name": "Aapka Naam",
-   "long": false,
-   "top": "#ffc24b"
+   "text": "Bas??"
   },
   {
    "lines": [
     7
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Apna store!"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@2.2"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "top": "#ffc24b",
+   "long": false
+  },
+  {
+   "lines": [
+    9
    ],
    "set": "trio",
    "cam": "front",
@@ -191,38 +222,38 @@
   },
   {
    "lines": [
-    8
+    10
    ],
    "set": "two",
-   "cam": "b",
+   "cam": "a",
    "do": [
-    "b"
+    "a"
    ],
-   "text": "Mera bhi?"
+   "text": "Apply kahan?"
   },
   {
    "lines": [
-    9
+    11
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.6"
+    "type@0.4"
    ]
   }
  ],
- "caption": "Exposure kitne litre hota hai? 🥛😅\n\nAapko exposure mein kya mila hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nApna store chahiye? Comment STORE",
+ "caption": "Interview mein sach bol diya 😅\n\nAap apna kaam kaise samjhaate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #interview\n\nApply karna hai? Comment STORE",
  "voice": {
-  "name": "Achird+Algenib",
+  "name": "Achird+Erinome",
   "score": 9.0,
-  "match": 0.892,
+  "match": 0.948,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional act-switching between the shopkeeper, creator, and narrator with flawless Hinglish pacing.",
+   "note": "Exceptionally natural turn-taking and conversational rhythm that sounds like a genuine, high-quality human ad recording.",
    "score": 9.0
   },
   "tempo": 1.0
