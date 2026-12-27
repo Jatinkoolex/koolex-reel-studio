@@ -1,44 +1,49 @@
 {
- "id": "P84",
- "name": "P84-Suraj-Ki-Chhutti",
+ "id": "P85",
+ "name": "P85-Gullak-Mein-Kya-Tha",
  "hold": 3.0,
  "cast": [
-  "sunny_hi_reels",
-  "sunny_hi_reels"
+  "manan_hi_conversational",
+  "manan_hi_conversational"
  ],
- "engine": "suraj",
+ "engine": "gullak",
  "at": 0.52,
- "mood": "play",
- "style": "Warm, lightly amused storyteller, natural and unhurried",
+ "mood": "maa",
+ "style": "Warm, gentle storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "एक दिन सूरज ने, अचानक छुट्टी ले ली।",
-   "cap": "Ek din suraj ne, achanak chhutti le li.",
+   "say": "एक गुल्लक थी, जो पाँच साल में भर गई।",
+   "cap": "Ek gullak thi, jo paanch saal mein bhar gayi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "गाँव में कोई उठा ही नहीं। मुर्गा सोता रहा, दूध वाला सोता रहा, और दुकान भी बंद रही।",
-   "cap": "Gaon mein koi utha hi nahi. Murga sota raha, doodh wala sota raha, aur dukaan bhi band rahi.",
+   "say": "हर रात एक लड़की, अपनी मेहनत उसमें डाल देती। बारिश में भी, और सर्दी में भी।",
+   "cap": "Har raat ek ladki, apni mehnat usme daal deti. Baarish mein bhi, aur sardi mein bhi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सेठ जी भागे भागे आए। बोले, सूरज जी, आप चमकते हैं, तभी तो मेरी दुकान चलती है!",
-   "cap": "Seth ji bhaage bhaage aaye. Bole, suraj ji, aap chamakte hain, tabhi to meri dukaan chalti hai!",
+   "say": "फिर एक दिन माँ ने कहा, चलो, आज इसे तोड़कर देखते हैं।",
+   "cap": "Phir ek din maa ne kaha, chalo, aaj ise todkar dekhte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सूरज ने पूछा, तो उसमें मेरा हिस्सा? सेठ जी बोले, थैंक यू!",
-   "cap": "Suraj ne poocha, to usme mera hissa? Seth ji bole, thank you!",
+   "say": "गुल्लक टूटी। और उसमें से, एक भी सिक्का नहीं निकला।",
+   "cap": "Gullak tooti. Aur usme se, ek bhi sikka nahi nikla.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, वो सूरज आप हैं। चमकते आप हैं, और दुकान किसी और की चलती है।",
-   "cap": "Creators, wo suraj aap hain. Chamakte aap hain, aur dukaan kisi aur ki chalti hai.",
+   "say": "सिर्फ़ पर्चियाँ निकलीं। और हर पर्ची पर लिखा था, थैंक यू।",
+   "cap": "Sirf parchiyan nikli. Aur har parchi par likha tha, thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "say": "क्रिएटर्स, ये गुल्लक आपकी रील्स की है। सामान बिकता है, पर कमाई किसी और के पास जाती है।",
+   "cap": "Creators, ye gullak aapki reels ki hai. Saamaan bikta hai, par kamai kisi aur ke paas jaati hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको नई गुल्लक देते हैं। आपके नाम का, ऑनलाइन स्टोर।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapko nayi gullak dete hain. Aapke naam ka, online store.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +62,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार, अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar, apne liye chamakiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "इस बार गुल्लक में, सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar gullak mein, sikke aane dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,64 +73,42 @@
    "lines": [
     0
    ],
-   "sky": "s",
+   "sky": "g",
    "pop": [],
-   "r": 0,
-   "dy": 190,
-   "l": 0,
-   "sun": [
-    540,
-    890,
-    150,
-    "sleep"
-   ]
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "girl": "x"
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "s",
-   "top": "Subah ke 11 baje…",
+   "sky": "g",
    "pop": [],
-   "r": 20,
-   "r1": -12,
-   "l": 0,
-   "moon": 1,
-   "doodh": 1
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "years": 1,
+   "girl": "x"
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "s",
+   "sky": "g",
    "pop": [],
-   "r": 0,
-   "l": 0,
-   "l1": 0.12,
-   "sun": [
-    700,
-    620,
-    150,
-    "ask"
-   ],
-   "wake": 1,
-   "seth": 1,
-   "doodh": 1,
+   "old": 1,
+   "girl": "up",
+   "maa": 1,
    "say": [
     [
-     "Suraj ji! Uthiye!",
-     330,
-     850,
-     0.24,
-     0.55
-    ],
-    [
-     "Meri dukaan!",
-     330,
-     850,
-     0.6,
+     "Aaj ise todte hain!",
+     715,
+     770,
+     0.4,
      1
     ]
    ]
@@ -135,36 +118,15 @@
    "lines": [
     3
    ],
-   "sky": "s",
+   "sky": "g",
    "pop": [],
-   "r": 0,
-   "l": 0.12,
-   "l1": 0.2,
-   "sun": [
-    700,
-    620,
-    190,
-    "ask"
-   ],
-   "flat": 1,
-   "seth": 1,
-   "doodh": 1,
-   "say": [
-    [
-     "Mera hissa?",
-     330,
-     430,
-     0.16,
-     0.6
-    ],
-    [
-     "Thank you!",
-     330,
-     850,
-     0.66,
-     1,
-     "#e0245e"
-    ]
+   "old": 1,
+   "girl": "sad",
+   "maa": 2,
+   "smash": 0.16,
+   "big": [
+    "Ek bhi sikka nahi!",
+    0.6
    ]
   },
   {
@@ -172,124 +134,132 @@
    "lines": [
     4
    ],
-   "sky": "s",
+   "sky": "g",
    "pop": [],
-   "r": 36,
-   "l": 0.2,
-   "ring": 0.14
+   "girl": "sad",
+   "maa": 2,
+   "slips": 1,
+   "zoom": 0.08
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "s",
-   "top": "Ab aapki dukaan",
-   "pop": [
-    [
-     "card:KOOLEX/Indian brand/#e0245e",
-     300,
-     480,
-     700,
-     0.1
-    ]
-   ],
-   "r": -88,
-   "sun": [
-    850,
-    610,
-    105,
-    "happy"
-   ],
-   "own": 1,
-   "rise": 0.5
+   "sky": "g",
+   "pop": [],
+   "girl": "sad",
+   "gx": 230,
+   "pile": 1,
+   "other": 1,
+   "big": [
+    "Creators ki gullak",
+    0.03
+   ]
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "s",
-   "top": "Koolhug",
+   "sky": "g",
+   "top": "Aapka online store",
    "pop": [
     [
-     "toy:pink",
+     "card:KOOLEX/Indian brand/#e0245e",
      540,
-     900,
-     1375
+     470,
+     690,
+     0.05
     ]
    ],
-   "r": -88,
-   "own": 1,
-   "dim": 1
+   "girl": "x",
+   "gx": 165,
+   "neu": 1,
+   "fresh": 0.42
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "s",
-   "top": "Har sale par kamai",
-   "pop": [],
-   "r": -88,
-   "r1": -171,
-   "turn": 0.5,
-   "own": 1,
-   "sun": [
-    540,
-    575,
-    105,
-    "happy"
+   "sky": "g",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375
+    ]
    ],
-   "flow": 1,
-   "houses": [
-    0.58,
-    0.68,
-    0.78
-   ]
+   "neu": 1,
+   "dim": 1
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "s",
+   "sky": "g",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "girl": "up",
+   "gx": 165,
+   "neu": 1,
+   "fill": [
+    0.06,
+    0.8
+   ],
+   "turn": 0.5,
+   "c1": 1080,
+   "pots": [
+    0.57,
+    0.67,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "g",
    "top": "Koi bhi creator",
    "pop": [],
-   "r": -252.5,
-   "sun": [
-    540,
-    600,
-    120,
-    "happy"
-   ],
+   "cx": 2160,
    "pub": [
-    0.12,
+    0.1,
     0.5
    ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    10
    ],
-   "sky": "s",
+   "sky": "g",
    "top": "Comment kijiye",
    "pop": [],
-   "r": -450,
-   "own": 1,
-   "crowd": 1
+   "girl": "up",
+   "gx": 165,
+   "maa": 2,
+   "neu": 1,
+   "fill": [
+    0.8,
+    1
+   ]
   }
  ],
- "caption": "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne liye chamakiye: Comment STORE",
+ "caption": "5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki gullak mein kya nikalta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nNayi gullak: Comment STORE",
  "voice": {
-  "name": "sunny_hi_reels",
-  "score": 8.5,
-  "match": 0.907,
+  "name": "manan_hi_conversational",
+  "score": 7.49,
+  "match": 0.819,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.0
+  "tempo": 1.14
  }
 }
