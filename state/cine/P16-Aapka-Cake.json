@@ -1,0 +1,13 @@
+{
+ "name": "P16-Aapka-Cake",
+ "voice": "sunny_hi_reels",
+ "voice_score": 9.2,
+ "note": "Fantastic reel pacing with punchy delivery, great dramatic pauses, and a natural conversational tone.",
+ "match": 0.932,
+ "look": {
+  "score": 9,
+  "defects": []
+ },
+ "seconds": 27.8,
+ "delivered": true
+}
