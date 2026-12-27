@@ -1,15 +1,10 @@
 {
  "name": "P53-Bachpan-Ki-Dukaan",
  "voice": "sunny_hi_reels",
- "voice_score": 8.5,
- "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
- "match": 0.922,
- "look": {
-  "score": 6,
-  "defects": [
-   "text unreadable"
-  ]
- },
+ "voice_score": 8.65,
+ "note": "Excellent delivery; sounds like a genuine creator-to-creator pitch with natural pauses and great Hinglish flow.",
+ "match": 0.776,
+ "look": null,
  "seconds": 40.8,
- "delivered": false
+ "delivered": true
 }
