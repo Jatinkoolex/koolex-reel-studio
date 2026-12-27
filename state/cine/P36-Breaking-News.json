@@ -1,0 +1,16 @@
+{
+ "name": "P36-Breaking-News",
+ "voice": "Gacrux+Achird",
+ "voice_score": 9.35,
+ "note": "Excellent delivery with natural pacing and great character distinction between the anchor and reporter roles.",
+ "match": 0.914,
+ "look": {
+  "score": 7,
+  "defects": [
+   "important text cut off by the screen edge in final frames",
+   "ticker text unreadable due to small scale"
+  ]
+ },
+ "seconds": 36.9,
+ "delivered": true
+}
