@@ -24,6 +24,7 @@ MOODS = {  # bpm, chords (midi), melody pattern, instrument
     'maa': (76, [[48, 60, 64, 67, 71], [45, 57, 60, 64, 67], [41, 57, 60, 65, 72], [43, 55, 59, 62, 69]], [3, 2, 4, 3, 1, 2, 3, 4], 'piano'),
     'daud': (128, [[45, 57, 60, 64, 69], [41, 57, 60, 65, 69], [48, 60, 64, 67, 72], [43, 59, 62, 67, 71]], [2, 2, 3, 2, 4, 3, 2, 1], 'stab'),
     'khilone': (92, [[53, 60, 65, 69, 72], [50, 57, 62, 65, 69], [46, 58, 62, 65, 70], [48, 55, 60, 64, 70]], [4, 2, 3, 1, 2, 4, 3, 2], 'mallet'),
+    'lehar': (88, [[52, 59, 64, 68, 71], [49, 56, 61, 64, 68], [45, 57, 61, 64, 68], [47, 54, 59, 63, 68]], [2, 4, 3, 1, 3, 2, 4, 1], 'rhodes'),
     'ragtime': (112, [[48, 60, 64, 67, 72], [45, 57, 61, 64, 67], [50, 60, 62, 66, 69], [43, 59, 62, 65, 67]], [0, 4, 2, 4, 3, 1, 4, 2], 'piano'),
     'baraat': (116, [[50, 57, 62, 66, 69], [55, 59, 62, 67, 71], [57, 61, 64, 69, 73], [50, 57, 62, 66, 74]], [4, 3, 4, 2, 3, 1, 2, 4], 'pluck'),
     'news': (120, [[45, 57, 60, 64, 69], [41, 57, 60, 65, 69], [48, 55, 60, 64, 67], [43, 55, 59, 62, 67]], [4, 4, 2, 4, 3, 3, 1, 3], 'stab'),
@@ -88,6 +89,7 @@ def own(k):
     if k == 'down': t = np.arange(n(.62)) / SR; return bp(sq(np.array([392., 330., 262., 196.])[np.minimum(3, (t / .15).astype(int))], 0) * np.exp(-(t % .15) * 6), 'lowpass', 4000)
     if k == 'power': t = np.arange(n(.62)) / SR; return bp(sq(np.array([523., 659., 784., 1047., 1319., 1568.])[np.minimum(5, (t / .075).astype(int))], 0) * np.exp(-np.maximum(0, t - .4) * 12), 'lowpass', 7000)
     if k == 'pen': d = n(.34); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 2200), 'lowpass', 6500) * (.25 + .75 * np.abs(np.sin(2 * np.pi * 7 * t + R.uniform(0, 3)))) * np.minimum(1, t / .02) * np.minimum(1, (.34 - t) / .05) * .05
+    if k == 'lehar': d = n(2.6); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 250), 'lowpass', 2600) * np.sin(np.pi * np.minimum(1, t / 2.6) ** .7) ** 2 * (.8 + .2 * np.sin(2 * np.pi * 1.7 * t)) * .1
     if k == 'deep': d = n(1.1); t = np.arange(d) / SR; return np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 1.2) + 32) / SR) * np.exp(-t * 3.2) * np.minimum(1, t / .02) * .2
     if k == 'power2': d = n(1.2); t = np.arange(d) / SR; return sum(np.sin(2 * np.pi * f * t) * np.exp(-np.maximum(0, t - i * .07) * 4) * (t > i * .07) for i, f in enumerate((587, 740, 880, 1175, 1480))) * .035
     if k == 'flap': d = n(.95); y = np.zeros(d + 900); [y.__setitem__(slice(int(q * SR), int(q * SR) + 700), y[int(q * SR):int(q * SR) + 700] + R.normal(0, 1, 700) * np.exp(-np.arange(700) / 90) * R.uniform(.3, 1)) for q in R.uniform(0, .9, 85) ** 1.15 if int(q * SR) + 700 < d]; return bp(bp(y[:d], 'highpass', 900), 'lowpass', 6000) * .1

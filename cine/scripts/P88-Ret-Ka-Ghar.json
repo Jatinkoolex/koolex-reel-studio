@@ -1,0 +1,296 @@
+{
+ "id": "P88",
+ "name": "P88-Ret-Ka-Ghar",
+ "hold": 3.0,
+ "cast": [
+  "rehan_hi_social",
+  "rehan_hi_social"
+ ],
+ "engine": "ret",
+ "at": 0.55,
+ "mood": "lehar",
+ "style": "Warm, calm storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "वो रोज़ रेत का घर बनाती थी। और रोज़, लहर उसे मिटा देती।",
+   "cap": "Wo roz ret ka ghar banati thi. Aur roz, lehar use mita deti.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कभी महल बनाया, कभी क़िला। लोग आते, तारीफ़ करते, फ़ोटो भी लेते।",
+   "cap": "Kabhi mahal banaya, kabhi qila. Log aate, taareef karte, photo bhi lete.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर शाम को, एक लहर आती। और सब, फिर से ख़ाली।",
+   "cap": "Par shaam ko, ek lehar aati. Aur sab, phir se khaali.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "एक दिन लहर लौटी, तो रेत पर, कुछ लिखा रह गया। क्रिएटर्स, ये कहानी आपकी है।",
+   "cap": "Ek din lehar lauti, to ret par, kuch likha reh gaya. Creators, ye kahani aapki hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ब्रांड डील आती है, आप रील बनाते हैं, और डील ख़त्म। अगले महीने, फिर शुरू से।",
+   "cap": "Brand deal aati hai, aap reel banate hain, aur deal khatam. Agle mahine, phir shuru se.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं, जो हर रील के बाद भी रहता है।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain, jo har reel ke baad bhi rehta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार रेत का नहीं, अपना स्टोर बनाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar ret ka nahi, apna store banaiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "girl": "up",
+   "wave": [
+    [
+     0.5,
+     1.1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     1,
+     0.02
+    ],
+    [
+     2,
+     0.26
+    ]
+   ],
+   "girl": "up",
+   "fans": 1,
+   "cx": 500,
+   "cs": 0.92,
+   "say": [
+    [
+     "Wah!",
+     850,
+     960,
+     0.5,
+     0.8
+    ],
+    [
+     "Kya baat hai!",
+     640,
+     790,
+     0.7,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     2,
+     0
+    ]
+   ],
+   "girl": "sad",
+   "dusk": 1,
+   "cx": 560,
+   "cs": 0.92,
+   "wave": [
+    [
+     0.14,
+     0.82
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "r",
+   "pop": [],
+   "wave": [
+    [
+     -0.12,
+     0.5
+    ]
+   ],
+   "write": 0.12
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     0,
+     0.02,
+     "DEAL 1"
+    ],
+    [
+     1,
+     0.62,
+     "DEAL 2"
+    ]
+   ],
+   "girl": "sad",
+   "cx": 520,
+   "cs": 0.9,
+   "wave": [
+    [
+     0.22,
+     0.62
+    ],
+    [
+     0.74,
+     1.12
+    ]
+   ],
+   "big": [
+    "Deal khatam, phir zero",
+    0.36
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "r",
+   "top": "Ab apna store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.04
+    ]
+   ],
+   "rise": 0.36,
+   "own": 1,
+   "girl": "x",
+   "gx": 170,
+   "wave": [
+    [
+     0.62,
+     1.02,
+     700
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "r",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "own": 1,
+   "dim": 1,
+   "surf": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "r",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "own": 1,
+   "flow": 1,
+   "girl": "up",
+   "gx": 170,
+   "boards": [
+    0.57,
+    0.67,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "r",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "fol": 1,
+   "boards": [
+    0.05,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "r",
+   "top": "Comment kijiye",
+   "pop": [],
+   "own": 1,
+   "surf": 1,
+   "joy": 1,
+   "girl": "up",
+   "gx": 170
+  }
+ ],
+ "caption": "Wo roz ghar banati thi. Roz lehar use mita deti… 🌊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli brand deal kitne din chali? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apna store: Comment STORE"
+}
