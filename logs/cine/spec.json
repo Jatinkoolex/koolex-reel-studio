@@ -1,96 +1,65 @@
 {
- "id": "P18",
- "name": "P18-Interview",
- "theme": "dusk",
- "mood": "night",
- "style": "a job interview that slowly becomes funny and then kind; natural, underplayed",
+ "id": "P20",
+ "name": "P20-Ek-Ungli-Giraiye",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "hosting a fun game with friends, playful pauses, building to a surprise",
  "hold": 2.8,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Erinome"
-  },
-  {
-   "a": "Iapetus",
-   "b": "Kore"
-  },
-  {
-   "a": "Achird",
-   "b": "Despina"
-  }
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
  ],
  "lines": [
   {
-   "say": "तो... आप करते क्या हैं?",
-   "cap": "To… aap karte kya hain?",
-   "tone": "professional interviewer, curious",
-   "who": "b"
+   "say": "क्रिएटर्स, एक गेम खेलते हैं। हाथ उठाइए।",
+   "cap": "Creators, ek game khelte hain. Haath uthaiye.",
+   "tone": "excited host"
   },
   {
-   "say": "मैं एक चीज़ दिखाता हूँ... और लोग ख़रीद लेते हैं।",
-   "cap": "Main ek cheez dikhaata hoon… aur log khareed lete hain.",
-   "tone": "honest, shy pride",
-   "who": "a"
+   "say": "एक उंगली गिराइए, अगर किसी ने पूछा हो, ये कहाँ से लिया?",
+   "cap": "Ek ungli giraiye, agar kisi ne poocha ho, ye kahan se liya?",
+   "tone": "playful"
   },
   {
-   "say": "अरे वाह! ये तो सेल्स का काम हुआ।",
-   "cap": "Arre waah! Ye to sales ka kaam hua.",
-   "tone": "impressed",
-   "who": "b"
+   "say": "एक और, अगर आपने तुरंत लिंक भेज दिया।",
+   "cap": "Ek aur, agar aapne turant link bhej diya.",
+   "tone": "knowing smile"
   },
   {
-   "say": "हाँ... कह सकते हैं।",
-   "cap": "Haan… keh sakte hain.",
-   "tone": "modest little laugh",
-   "who": "a"
+   "say": "एक और, अगर उसने ख़रीद भी लिया।",
+   "cap": "Ek aur, agar usne khareed bhi liya.",
+   "tone": "teasing"
   },
   {
-   "say": "फिर तो कमीशन, अच्छा मिलता होगा?",
-   "cap": "Phir to commission, achha milta hoga?",
-   "tone": "assuming, cheerful",
-   "who": "b"
+   "say": "और एक... अगर आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Aur ek… agar aapko mila, sirf thank you.",
+   "tone": "comic pause, soft"
   },
   {
-   "say": "जी... एक प्रोडक्ट मिलता है।",
-   "cap": "Ji… ek product milta hai.",
-   "tone": "small voice, pause first",
-   "who": "a"
+   "say": "अब देखिए, क्या बचा?",
+   "cap": "Ab dekhiye, kya bacha?",
+   "tone": "suspense"
   },
   {
-   "say": "...बस?",
-   "cap": "…Bas?",
-   "tone": "stunned, quiet",
-   "who": "b"
+   "say": "थम्स अप! अपने स्टोर के लिए।",
+   "cap": "Thumbs up! Apne store ke liye.",
+   "tone": "delighted reveal"
   },
   {
-   "say": "देखिए, आपको नौकरी की नहीं, अपने स्टोर की ज़रूरत है।",
-   "cap": "Dekhiye, aapko naukri ki nahi, apne store ki zaroorat hai.",
-   "tone": "sincere, kind",
-   "who": "b"
+   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "bright, friendly"
   },
   {
-   "say": "कूलेक्स क्रिएटर्स के लिए बनाता है। आपके नाम से। हर सेल पर, आपकी कमाई।",
-   "cap": "Koolex creators ke liye banata hai. Aapke naam se. Har sale par, aapki kamai.",
-   "tone": "warm, clear",
-   "who": "b"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे हाथ में।",
+   "cap": "Payment, delivery, support, hamare haath mein.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब वही देखते हैं।",
-   "cap": "Payment, delivery, support, sab wahi dekhte hain.",
-   "tone": "reassuring",
-   "who": "b"
-  },
-  {
-   "say": "अप्लाई कहाँ करना है?",
-   "cap": "Apply kahan karna hai?",
-   "tone": "excited",
-   "who": "a"
-  },
-  {
-   "say": "कमेंट में लिखिए, स्टोर।",
-   "cap": "Comment mein likhiye, STORE.",
-   "tone": "smiling",
-   "who": "b"
+   "say": "कितनी उंगलियाँ गिरीं? और स्टोर चाहिए, तो लिखिए, स्टोर।",
+   "cap": "Kitni ungliyan giri? Aur store chahiye, to likhiye, STORE.",
+   "tone": "smiling invitation"
   }
  ],
  "shots": [
@@ -98,121 +67,86 @@
    "lines": [
     0
    ],
-   "set": "two",
+   "set": "hand",
    "cam": "front",
    "do": [
-    "b"
-   ],
-   "text": "Aap karte kya hain?",
-   "o": {
-    "a": {
-     "top": "#ffc24b",
-     "long": false,
-     "skin": "#c98a5e"
-    },
-    "b": {
-     "top": "#2b3368",
-     "look": "suit",
-     "long": true,
-     "skin": "#c98a5e"
-    }
-   }
+    "wave@0.4"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "two",
-   "cam": "a",
+   "set": "hand",
+   "cam": "close",
    "do": [
-    "a"
-   ],
-   "text": "Log khareed lete hain"
+    "down1@1.2"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "hand",
+   "cam": "left",
    "do": [
-    "b"
-   ],
-   "text": "Arre waah!"
+    "down2@0.8"
+   ]
   },
   {
    "lines": [
     3
    ],
-   "set": "two",
-   "cam": "a",
+   "set": "hand",
+   "cam": "close",
    "do": [
-    "a"
-   ],
-   "text": "Haan…"
+    "down3@0.8"
+   ]
   },
   {
    "lines": [
     4
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "hand",
+   "cam": "front",
    "do": [
-    "b"
-   ],
-   "text": "Commission?"
+    "down4@1.4"
+   ]
   },
   {
    "lines": [
     5
    ],
-   "set": "two",
-   "cam": "a",
-   "do": [
-    "a"
-   ],
-   "text": "Ek product…"
+   "set": "hand",
+   "cam": "low",
+   "do": []
   },
   {
    "lines": [
     6
    ],
-   "set": "two",
+   "set": "hand",
    "cam": "front",
    "do": [
-    "b"
-   ],
-   "text": "Bas??"
+    "thumb@0.05"
+   ]
   },
   {
    "lines": [
     7
    ],
-   "set": "two",
-   "cam": "b",
-   "do": [
-    "b"
-   ],
-   "text": "Apna store!"
-  },
-  {
-   "lines": [
-    8
-   ],
    "set": "shop",
    "cam": "front",
    "do": [
     "open@0.1",
-    "flip@2.2"
+    "flip@1.8"
    ],
    "sign": "STORE",
-   "sign2": "AAPKA STORE",
-   "top": "#ffc24b",
-   "long": false
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
-    9
+    8
    ],
    "set": "trio",
    "cam": "front",
@@ -222,38 +156,27 @@
   },
   {
    "lines": [
-    10
-   ],
-   "set": "two",
-   "cam": "a",
-   "do": [
-    "a"
-   ],
-   "text": "Apply kahan?"
-  },
-  {
-   "lines": [
-    11
+    9
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@0.4"
+    "type@2.0"
    ]
   }
  ],
- "caption": "Interview mein sach bol diya 😅\n\nAap apna kaam kaise samjhaate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #interview\n\nApply karna hai? Comment STORE",
+ "caption": "Ek ungli giraiye agar… 🖐️\n\nAapki kitni giri? Number comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #putafingerdown\n\nThumbs up? Comment STORE",
  "voice": {
-  "name": "Achird+Erinome",
+  "name": "g:Achird",
   "score": 9.0,
-  "match": 0.948,
+  "match": 0.901,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptionally natural turn-taking and conversational rhythm that sounds like a genuine, high-quality human ad recording.",
+   "note": "Fantastic conversational reel tone with perfect pacing, natural pauses, and engaging energy throughout.",
    "score": 9.0
   },
   "tempo": 1.0
