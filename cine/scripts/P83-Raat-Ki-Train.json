@@ -1,0 +1,239 @@
+{
+ "id": "P83",
+ "name": "P83-Raat-Ki-Train",
+ "hold": 3.0,
+ "cast": [
+  "aditya_hi_conversational",
+  "aditya_hi_conversational"
+ ],
+ "engine": "rail",
+ "at": 0.52,
+ "mood": "rail",
+ "style": "Warm, curious storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "इस ट्रेन में एक पैसेंजर है, जो सालों से उतरी ही नहीं।",
+   "cap": "Is train mein ek passenger hai, jo saalon se utri hi nahi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हर स्टेशन पर लोग उतरते, और अपनी मंज़िल पर पहुँच जाते। वो बस, बैठी रहती।",
+   "cap": "Har station par log utarte, aur apni manzil par pahunch jaate. Wo bas, baithi rehti.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "एक रात टी टी ने पूछा, आपका स्टेशन कौन सा है? वो बोली, पता नहीं।",
+   "cap": "Ek raat TT ne poocha, aapka station kaun sa hai? Wo boli, pata nahi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "टी टी ने टिकट देखा। उस पर लिखा था, क्रिएटर। रील से, थैंक यू तक। और कमाई, ज़ीरो।",
+   "cap": "TT ne ticket dekha. Us par likha tha, creator. Reel se, thank you tak. Aur kamai, zero.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, रील आपकी चलती है, पर कमाई का स्टेशन आता ही नहीं।",
+   "cap": "Creators, reel aapki chalti hai, par kamai ka station aata hi nahi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अगला स्टेशन, कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का, ऑनलाइन स्टोर बनाता है।",
+   "cap": "Agla station, Koolex. Ek Indian brand, jo aapke naam ka, online store banata hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार, अपने स्टेशन पर उतरिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar, apne station par utariye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "in",
+   "pop": []
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "in",
+   "pop": [],
+   "stops": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "in",
+   "pop": [],
+   "tt": 1,
+   "sad": 1,
+   "zoom": 0.12,
+   "say": [
+    [
+     "Aapka station?",
+     300,
+     850,
+     0.28,
+     0.68
+    ],
+    [
+     "Pata nahi…",
+     650,
+     850,
+     0.72,
+     1,
+     "#e0245e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "in",
+   "pop": [],
+   "ticket": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "in",
+   "top": "Kamai ka station?",
+   "pop": [],
+   "sad": 1,
+   "zoom": 0.14
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "out",
+   "pop": [],
+   "arrive": 1,
+   "sign": [
+    "KOOLEX",
+    "Indian brand",
+    0.12
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "out",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "out",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "flow": 1,
+   "coach": [
+    [
+     "Store share",
+     "bas itna kijiye",
+     "#8a55ff",
+     0
+    ],
+    [
+     "Kamai aapki",
+     "har sale par",
+     "#e0245e",
+     0.27
+    ],
+    [
+     "Payment",
+     "hum karenge",
+     "#17a673",
+     0.56
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     "#f07a13",
+     0.67
+    ],
+    [
+     "Support",
+     "hum karenge",
+     "#3a57e8",
+     0.79
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "out",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "coach": [
+    [
+     "Followers",
+     "kitne bhi",
+     "#8a55ff",
+     0
+    ],
+    [
+     "Account",
+     "public ho",
+     "#e0245e",
+     0.52
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "out",
+   "top": "Comment kijiye",
+   "pop": [],
+   "flow": 1
+  }
+ ],
+ "caption": "Is train mein ek passenger saalon se baithi hai… 🚂🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ticket par kaunsa station likha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna station: Comment STORE"
+}
