@@ -27,25 +27,23 @@ def sheet(mp4, out):
 
 
 def visual_ok(mp4):
-    keys = autowriter.all_keys()
-    key = [k for k in keys if k not in autowriter._DEAD][:1]
-    if not key:
-        return True, ''
-    key = key[0]
+    keys = [k for k in autowriter.all_keys() if k not in autowriter._DEAD] or autowriter.all_keys()
+    founder = 'HiMainJatin' in os.path.basename(mp4)      # fixed, tested layout: fine to deliver if the checker is unavailable
     img = base64.b64encode(open(sheet(mp4, '/tmp/qa.jpg'), 'rb').read()).decode()
     body = {'contents': [{'role': 'user', 'parts': [{'text': QA}, {'inline_data': {'mime_type': 'image/jpeg', 'data': img}}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}
-    for model in autowriter.pick_models(key, 'vision')[:3]:
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(
-                f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
-                data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'}), timeout=120)
-            d = json.loads(json.loads(r.read())['candidates'][0]['content']['parts'][0]['text'])
-            print('visual check:', d, flush=True)
-            return bool(d.get('ok')), d.get('problems', '')
-        except Exception as e:
-            print('visual check error', e, flush=True)
-    return True, ''
+    for key in keys:
+        for model in autowriter.pick_models(key, 'vision')[:3]:
+            try:
+                r = urllib.request.urlopen(urllib.request.Request(
+                    f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
+                    data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'}), timeout=120)
+                d = json.loads(json.loads(r.read())['candidates'][0]['content']['parts'][0]['text'])
+                print('visual check:', d, flush=True)
+                return bool(d.get('ok')), d.get('problems', '')
+            except Exception as e:
+                print('visual check error', e, flush=True)
+    return founder, 'visual check unavailable'
 
 
 def main():

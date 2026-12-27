@@ -106,7 +106,7 @@ class Founder(premium.Reel):
 
     def sc_count(self, sid, s, a, b, p):
         inner = (f'<div id="{sid}n" class="big mid" style="top:200px;font-size:900px;line-height:1;color:{p["hi"]}">{esc(s.get("num", 3))}</div>'
-                 + self.big(sid, s['big'], 1130, s.get('size', 120), a, b, '#fff', mid=True) + self.lineup(sid, a))
+                 + self.big(sid, re.sub(r'^\s*\[?\d+\]?\s*', '', s['big']) or 'tarah ke log', 1130, s.get('size', 120), a, b, '#fff', mid=True) + self.lineup(sid, a))
         self.shell(sid, a, b, NAVY, inner, 'up')
         self.add(f'tl.fromTo("#{sid}n",{{scale:1.9,opacity:0}},{{scale:1,opacity:1,duration:.34,ease:"power4.in"}},{t(a + .12)})')
         self.shake(f'#{sid}c', a + .46, 16)
