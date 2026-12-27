@@ -1,196 +1,157 @@
 {
- "id": "P58",
- "name": "P58-Creator-Ka-Ek-Din",
+ "id": "P62",
+ "name": "P62-Lift-Mein-Creator",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "theme": "peach",
- "mood": "warm",
+ "engine": "lift",
+ "mood": "bright",
  "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f9ed",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
  "lines": [
   {
-   "say": "क्रिएटर्स, अपना ऑनलाइन स्टोर हो, तो दिन कैसा होगा?",
-   "cap": "Creators, apna online store ho, to din kaisa hoga?",
+   "say": "क्रिएटर्स, लिफ़्ट में आइए। ऊपर आपकी कमाई है।",
+   "cap": "Creators, lift mein aaiye. Upar aapki kamai hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "सुबह, आपने एक रील बनाई, और उसमें अपना स्टोर शेयर किया।",
-   "cap": "Subah, aapne ek reel banayi, aur usme apna store share kiya.",
+   "say": "पहली मंज़िल। आप रील बनाते हैं, लोग सामान ख़रीदते हैं, और आपकी कमाई, ज़ीरो।",
+   "cap": "Pehli manzil. Aap reel banate hain, log saamaan khareedte hain, aur aapki kamai, zero.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दोपहर में, लोगों ने रील देखी, और पूछा, ये कहाँ मिलेगा?",
-   "cap": "Dopahar mein, logon ne reel dekhi, aur poocha, ye kahan milega?",
+   "say": "दूसरी मंज़िल, कूलेक्स। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Doosri manzil, Koolex. Hum ek Indian brand hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपने कहा, मेरे स्टोर पर। और उन्होंने वहीं से ऑर्डर कर दिया।",
-   "cap": "Aapne kaha, mere store par. Aur unhone wahin se order kar diya.",
+   "say": "तीसरी मंज़िल। यहाँ हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Teesri manzil. Yahan hum aapke naam ka, online store banate hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "शाम को आप आराम कर रहे थे, और कूलेक्स, सामान पैक करके भेज रहा था।",
-   "cap": "Shaam ko aap aaraam kar rahe the, aur Koolex, saamaan pack karke bhej raha tha.",
+   "say": "चौथी मंज़िल, हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। यही आपके स्टोर में मिलता है।",
+   "cap": "Chauthi manzil, hamara Koolhug. Soft toy, garam paani ki bottle ke saath. Yahi aapke store mein milta hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "और रात को, हर सेल की कमाई, आपके नाम।",
-   "cap": "Aur raat ko, har sale ki kamai, aapke naam.",
+   "say": "पाँचवीं मंज़िल। आप बस अपनी रील में, स्टोर शेयर करते हैं।",
+   "cap": "Paanchvi manzil. Aap bas apni reel mein, store share karte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ये स्टोर, कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं, और इसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Ye store, Koolex banata hai. Hum ek Indian brand hain, aur isme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "छठी मंज़िल। पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Chhathi manzil. Payment, delivery aur support, sab Koolex karta hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब हमारी तरफ़ से।",
-   "cap": "Payment, delivery, support, sab hamari taraf se.",
+   "say": "सातवीं मंज़िल, आपकी कमाई। आपके स्टोर की, हर सेल पर।",
+   "cap": "Saatvi manzil, aapki kamai. Aapke store ki, har sale par.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
-   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "say": "फ़ॉलोअर्स कितने भी हों, लिफ़्ट सबके लिए है। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, lift sabke liye hai. Bas account, public hona chahiye.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ऐसा दिन चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Aisa din chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "ऊपर चलना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Upar chalna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "shop",
+   "set": "start",
    "lines": [
     0
-   ],
-   "cam": "front",
-   "do": [
-    "open@0.4",
-    "flip@1.6"
-   ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE",
-   "top": "#ffc24b",
-   "long": true
+   ]
   },
   {
-   "set": "studio",
+   "set": "gone",
    "lines": [
     1
    ],
-   "cam": "front",
-   "do": [
-    "rec@0",
-    "talk@0"
-   ],
-   "top": "#ffc24b",
-   "long": true
+   "sign": "Abhi",
+   "fl": "1"
   },
   {
-   "set": "bubbles",
+   "set": "brand",
    "lines": [
     2
    ],
-   "cam": "front",
-   "do": [
-    "many"
-   ],
-   "texts": [
-    "Kahan milega?",
-    "Link?",
-    "Mujhe chahiye"
-   ],
-   "top": "#ffc24b",
-   "long": true
+   "sign": "Hum kaun?",
+   "fl": "2"
   },
   {
    "set": "shop",
    "lines": [
     3
    ],
-   "cam": "low",
-   "do": [
-    "crowd@0.2"
-   ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
+   "sign": "Online store",
+   "fl": "3"
   },
   {
-   "set": "road",
+   "set": "toy",
    "lines": [
     4
    ],
-   "cam": "front",
-   "do": [
-    "drive"
-   ]
+   "sign": "Koolhug",
+   "fl": "4"
   },
   {
-   "set": "phone",
+   "set": "share",
    "lines": [
     5
    ],
-   "cam": "front",
-   "do": [
-    "order"
-   ],
-   "count": 3,
-   "top": "#ffc24b",
-   "long": true
+   "sign": "Aapka kaam",
+   "fl": "5"
   },
   {
-   "set": "hero",
+   "set": "help",
    "lines": [
     6
    ],
-   "cam": "front",
-   "do": [
-    "drop"
-   ],
-   "color": "purple"
+   "sign": "Hamara kaam",
+   "fl": "6"
   },
   {
-   "set": "trio",
+   "set": "coins",
    "lines": [
     7
    ],
-   "cam": "front",
-   "do": [
-    "show"
-   ]
+   "sign": "Aapki kamai",
+   "fl": "7"
   },
   {
-   "set": "studio",
+   "set": "who",
    "lines": [
     8
    ],
-   "cam": "left",
-   "do": [
-    "happy@0.3"
-   ],
-   "top": "#ffc24b",
-   "long": true
+   "sign": "Kaun aa sakta hai?",
+   "fl": "8"
   },
   {
-   "set": "store",
+   "set": "cta",
    "lines": [
     9
    ],
-   "cam": "front",
-   "do": [
-    "type@1.4"
-   ]
+   "sign": "Comment kijiye",
+   "fl": "9"
   }
  ],
- "caption": "Apna online store ho, to creator ka din kaisa hoga? ☀️🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dayinmylife\n\nAisa din chahiye? Comment STORE",
+ "caption": "Lift mein aaiye, upar aapki kamai hai 🛗\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap abhi kaunsi manzil par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nUpar chalna hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.936,
+  "match": 0.917,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
