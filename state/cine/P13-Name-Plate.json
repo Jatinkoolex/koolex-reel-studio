@@ -1,0 +1,15 @@
+{
+ "name": "P13-Name-Plate",
+ "voice": "g:Achird",
+ "voice_score": 7.6,
+ "note": "Clear enunciation and friendly warmth, though slight staccato pauses give away its AI origins.",
+ "match": 0.935,
+ "look": {
+  "score": 7,
+  "defects": [
+   "important text cut off by the screen edge"
+  ]
+ },
+ "seconds": 36.1,
+ "delivered": true
+}
