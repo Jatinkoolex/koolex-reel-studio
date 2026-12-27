@@ -1,44 +1,44 @@
 {
- "id": "P79",
- "name": "P79-Diye-Wali-Amma",
+ "id": "P80",
+ "name": "P80-Chidiya-Aur-Beej",
  "hold": 3.0,
  "cast": [
-  "manan_hi_conversational",
-  "manan_hi_conversational"
+  "ishita_hi_social",
+  "ishita_hi_social"
  ],
- "engine": "diya",
+ "engine": "beej",
  "at": 0.52,
- "mood": "night",
+ "mood": "safari",
  "style": "Warm, gentle storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "एक अम्मा थीं, जो पूरे शहर के लिए दीये बनाती थीं।",
-   "cap": "Ek amma thi, jo poore sheher ke liye diye banati thi.",
+   "say": "एक चिड़िया थी, जो रोज़ एक बीज गिराती थी।",
+   "cap": "Ek chidiya thi, jo roz ek beej giraati thi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उनका एक दीया पहुँचता, और एक घर रोशन हो जाता। फिर दूसरा, फिर तीसरा।",
-   "cap": "Unka ek diya pahunchta, aur ek ghar roshan ho jaata. Phir doosra, phir teesra.",
+   "say": "पहले एक पेड़ उगा। फिर दूसरा। और सूखी ज़मीन, धीरे धीरे जंगल बन गई।",
+   "cap": "Pehle ek ped uga. Phir doosra. Aur sookhi zameen, dheere dheere jungle ban gayi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "धीरे धीरे, पूरा शहर जगमगा उठा। सबने कहा, शुक्रिया अम्मा।",
-   "cap": "Dheere dheere, poora sheher jagmaga utha. Sabne kaha, shukriya amma.",
+   "say": "सबने उन पेड़ों पर घर बना लिए। और चिड़िया से कहा, थैंक यू।",
+   "cap": "Sabne un pedon par ghar bana liye. Aur chidiya se kaha, thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर एक घर में, अब भी अँधेरा था। अम्मा के, अपने घर में।",
-   "cap": "Par ek ghar mein, ab bhi andhera tha. Amma ke, apne ghar mein.",
+   "say": "फिर बारिश आई। सबके पास घर था। बस, उसी के पास नहीं था।",
+   "cap": "Phir baarish aayi. Sabke paas ghar tha. Bas, usi ke paas nahi tha.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "क्रिएटर्स, वो अम्मा, आप हैं।",
-   "cap": "Creators, wo amma, aap hain.",
+   "say": "उसने पानी में झाँका। क्रिएटर्स, उसमें आप दिखे।",
+   "cap": "Usne paani mein jhaanka. Creators, usme aap dikhe.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपकी रील से, किसी और की दुकान रोशन होती है। लोग वहीं से ख़रीदते हैं, और आपको मिलता है, सिर्फ़ शुक्रिया।",
-   "cap": "Aapki reel se, kisi aur ki dukaan roshan hoti hai. Log wahin se khareedte hain, aur aapko milta hai, sirf shukriya.",
+   "say": "आपकी रील से, किसी और की दुकान बढ़ती है। लोग वहीं से ख़रीदते हैं, और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Aapki reel se, kisi aur ki dukaan badhti hai. Log wahin se khareedte hain, aur aapko milta hai, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -62,8 +62,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार, अपने घर का दीया जलाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar, apne ghar ka diya jalaiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "इस बार बीज, अपनी ज़मीन में डालिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar beej, apni zameen mein daaliye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -73,11 +73,11 @@
    "lines": [
     0
    ],
-   "sky": "n",
+   "sky": "b",
    "pop": [],
-   "lit": [
-    0,
-    0.09
+   "g": [
+    -1.2,
+    0.9
    ]
   },
   {
@@ -85,11 +85,11 @@
    "lines": [
     1
    ],
-   "sky": "n",
+   "sky": "b",
    "pop": [],
-   "lit": [
-    0.09,
-    0.45
+   "g": [
+    0.9,
+    15.2
    ]
   },
   {
@@ -97,32 +97,30 @@
    "lines": [
     2
    ],
-   "sky": "n",
+   "sky": "b",
    "pop": [],
-   "lit": [
-    0.45,
-    1.12
-   ],
+   "nests": 1,
+   "hero": "fly",
    "say": [
     [
-     "Shukriya amma!",
-     330,
-     820,
+     "Thank you!",
+     250,
+     480,
      0.62,
      1
     ],
     [
-     "Shukriya!",
-     760,
-     730,
+     "Thank you!",
+     800,
+     440,
      0.72,
      1
     ],
     [
-     "Shukriya!",
-     560,
-     930,
-     0.8,
+     "Thank you!",
+     540,
+     350,
+     0.82,
      1
     ]
    ]
@@ -132,35 +130,37 @@
    "lines": [
     3
    ],
-   "sky": "n",
+   "sky": "b",
    "pop": [],
-   "dark": 1
+   "nests": 2,
+   "rain": 1,
+   "hero": "wet"
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "n",
+   "sky": "b",
    "pop": [],
-   "out": 1
+   "pud": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "n",
-   "top": "Roshni kisi aur ki",
+   "sky": "b",
+   "top": "Beej aapka, ghar unka",
    "pop": [],
    "you": 1,
    "shop": 1,
    "say": [
     [
-     "Shukriya!",
+     "Thank you!",
      330,
-     960,
-     0.72,
+     900,
+     0.74,
      1
     ]
    ]
@@ -170,14 +170,14 @@
    "lines": [
     6
    ],
-   "sky": "n",
+   "sky": "b",
    "top": "Ab aapka store",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
-     520,
-     720,
+     500,
+     700,
      0.08
     ]
    ],
@@ -190,14 +190,14 @@
    "lines": [
     7
    ],
-   "sky": "n",
+   "sky": "b",
    "top": "Koolhug",
    "pop": [
     [
      "toy:pink",
      540,
      900,
-     1370
+     1375
     ]
    ],
    "you": 1,
@@ -209,7 +209,7 @@
    "lines": [
     8
    ],
-   "sky": "n",
+   "sky": "b",
    "top": "Har sale par kamai",
    "pop": [
     [
@@ -243,7 +243,7 @@
    "lines": [
     9
    ],
-   "sky": "n",
+   "sky": "b",
    "top": "Koi bhi creator",
    "pop": [
     [
@@ -270,7 +270,7 @@
    "lines": [
     10
    ],
-   "sky": "n",
+   "sky": "b",
    "top": "Comment kijiye",
    "pop": [],
    "you": 1,
@@ -278,11 +278,11 @@
    "flow": 1
   }
  ],
- "caption": "Poora sheher roshan. Bas ek ghar mein andhera… 🪔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki roshni kiske ghar jaa rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna diya jalaiye: Comment STORE",
+ "caption": "Ek chidiya thi. Usne poora jungle ugaya… 🐦🌱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke beej kiski zameen mein ug rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApni zameen, apna store: Comment STORE",
  "voice": {
-  "name": "manan_hi_conversational",
-  "score": 7.5,
-  "match": 0.906,
+  "name": "ishita_hi_social",
+  "score": 7.45,
+  "match": 0.78,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
