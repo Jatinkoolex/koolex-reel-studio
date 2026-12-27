@@ -1,0 +1,13 @@
+{
+ "name": "P25-Aapka-Naam",
+ "voice": "g:Achird",
+ "voice_score": 8.6,
+ "note": "Excellent clarity and professional tone, though a bit more conversational 'breathiness' would make it indistinguishable from a human.",
+ "match": 0.915,
+ "look": {
+  "score": 9,
+  "defects": []
+ },
+ "seconds": 28.3,
+ "delivered": true
+}
