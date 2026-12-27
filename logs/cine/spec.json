@@ -1,0 +1,239 @@
+{
+ "id": "P01",
+ "name": "P01-Dukaan",
+ "theme": "night",
+ "mood": "night",
+ "style": "a quiet, intriguing story told at night; first line almost like sharing a secret, a slow reveal at \"board par naam, aapka\", then warm and light",
+ "hold": 2.6,
+ "lines": [
+  {
+   "say": "आप एक दुकान में काम करते हैं...",
+   "cap": "Aap ek dukaan mein kaam karte hain…",
+   "tone": "intriguing, like sharing a secret, full voice"
+  },
+  {
+   "say": "और शायद, आपको पता भी नहीं।",
+   "cap": "aur shayad, aapko pata bhi nahi.",
+   "tone": "softer, a small knowing pause"
+  },
+  {
+   "say": "हर रोज़ शटर आप उठाते हैं। एक नई रील के साथ।",
+   "cap": "Har roz shutter aap uthaate hain. Ek nayi reel ke saath.",
+   "tone": "warm, storytelling"
+  },
+  {
+   "say": "लोग आपकी वजह से आते हैं। आप पर भरोसा करते हैं।",
+   "cap": "Log aapki wajah se aate hain. Aap par bharosa karte hain.",
+   "tone": "warm, fond"
+  },
+  {
+   "say": "और फिर... ख़रीद के चले जाते हैं।",
+   "cap": "Aur phir… khareed ke chale jaate hain.",
+   "tone": "gently wistful"
+  },
+  {
+   "say": "बस एक चीज़ अजीब है। बोर्ड पर नाम, किसी और का है।",
+   "cap": "Bas ek cheez ajeeb hai. Board par naam, kisi aur ka hai.",
+   "tone": "curious, leaning in"
+  },
+  {
+   "say": "अब ज़रा सोचिए। वही दुकान, वही लोग...",
+   "cap": "Ab zara sochiye. Wahi dukaan, wahi log…",
+   "tone": "thoughtful, building up"
+  },
+  {
+   "say": "पर बोर्ड पर नाम... आपका।",
+   "cap": "par board par naam… aapka.",
+   "tone": "proud reveal, smiling, pause before the last word"
+  },
+  {
+   "say": "कूलेक्स यही बनाता है। आपके नाम का ऑनलाइन स्टोर, जिसमें मिलता है कूलहग।",
+   "cap": "Koolex yahi banata hai. Aapke naam ka online store, jisme milta hai Koolhug.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "हर सेल पर, आप कमाते हैं।",
+   "cap": "Har sale par, aap kamaate hain.",
+   "tone": "simple and warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, कस्टमर के सवाल, वो सब हमारी ज़िम्मेदारी।",
+   "cap": "Payment, delivery, customer ke sawaal, wo sab hamari zimmedari.",
+   "tone": "reassuring, relaxed"
+  },
+  {
+   "say": "आप बस वही कीजिए, जो रोज़ करते हैं।",
+   "cap": "Aap bas wahi kijiye, jo roz karte hain.",
+   "tone": "light and encouraging"
+  },
+  {
+   "say": "अपना बोर्ड देखना है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna board dekhna hai? Comment mein likhiye, STORE.",
+   "tone": "friendly invitation, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "shop",
+   "sign": "KISI AUR KA STORE",
+   "sign2": "AAPKA STORE",
+   "cam": "front",
+   "move": "push"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "shop",
+   "cam": "low",
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open"
+   ],
+   "move": "push"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "shop",
+   "cam": "wide",
+   "do": [
+    "crowd"
+   ],
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "side",
+   "do": [
+    "leave"
+   ],
+   "move": "pull"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "sign"
+   ],
+   "move": "push"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "low",
+   "move": "orbitL"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.55"
+   ],
+   "move": "pull"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam",
+   "move": "push"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "9:41",
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ],
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "blue",
+   "move": "push"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type"
+   ],
+   "move": "push"
+  }
+ ],
+ "caption": "Aap roz ek dukaan mein kaam karte hain. Board par naam kiska hai?\n\nAgar board par aapka naam ho, to kya likhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #smallbusinessindia\n\nApna store dekhna hai? Comment STORE",
+ "cast": [
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
+ ],
+ "voice": {
+  "name": "g:Iapetus",
+  "score": 8.99,
+  "match": 0.859,
+  "judge": {
+   "human": 9,
+   "warmth": 9,
+   "clarity": 9,
+   "energy": 9,
+   "wrong": [],
+   "note": "Exceptional conversational delivery with natural pauses, perfect warmth, and flawless pronunciation throughout.",
+   "score": 9.0
+  },
+  "tempo": 1.03
+ }
+}
