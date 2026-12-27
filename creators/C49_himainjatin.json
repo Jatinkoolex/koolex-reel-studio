@@ -1,0 +1,197 @@
+{
+ "concept": "Founder Jatin invites Home Aesthetic, Late-night Student, and Self-care creators to launch their own named stores with Koolhug.",
+ "lines": [
+  {
+   "say": "हाय, मैं जतिन। साथ मिलकर काम करते हैं?",
+   "cap": "Hi, main Jatin. Saath milkar kaam karte hain?"
+  },
+  {
+   "say": "मैं कूलेक्स चलाता हूँ और ये हमारा कूलहग है।",
+   "cap": "Main Koolex chalata hoon aur ye hamara Koolhug hai."
+  },
+  {
+   "say": "इस सॉफ्ट प्लश के साथ एक गरम पानी की बोतल आती है।",
+   "cap": "Is soft plush ke saath ek garam paani ki bottle aati hai."
+  },
+  {
+   "say": "मुझे तीन तरह के पार्टनर्स चाहिए।",
+   "cap": "Mujhe teen tarah ke partners chahiye."
+  },
+  {
+   "say": "पहले, वो जो होम एस्थेटिक या डेकोर दिखाते हैं।",
+   "cap": "Pehle, wo jo home aesthetic ya decor dikhate hain."
+  },
+  {
+   "say": "दूसरे, वो स्टूडेंट्स जो लेट नाइट पढ़ाई करते हैं।",
+   "cap": "Doosre, wo students jo late night padhai karte hain."
+  },
+  {
+   "say": "तीसरे, जिन्हें सेल्फ-केयर और रिलैक्सेशन पसंद है।",
+   "cap": "Teesre, jinhe self-care aur relaxation pasand hai."
+  },
+  {
+   "say": "आपको मिलेगा अपना ऑनलाइन स्टोर, आपके नाम से।",
+   "cap": "Aapko milega apna online store, aapke naam se."
+  },
+  {
+   "say": "हर सेल पर आपकी अपनी सीधी कमाई होगी।",
+   "cap": "Har sale par aapki apni seedhi kamai hogi."
+  },
+  {
+   "say": "पेमेंट और कस्टमर सपोर्ट हम संभाल लेंगे।",
+   "cap": "Payment aur customer support hum sambhaal lenge."
+  },
+  {
+   "say": "बस एक पब्लिक इंस्टाग्राम अकाउंट होना चाहिए।",
+   "cap": "Bas ek public Instagram account hona chahiye."
+  },
+  {
+   "say": "शुरू करना है? तो कमेंट में STORE लिखिए।",
+   "cap": "Shuru karna hai? To comment mein STORE likhiye."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hello",
+   "lines": [
+    0
+   ],
+   "big": "Hi, main Jatin.\n[Kaam] karte hain?",
+   "sub": "founder, Koolex"
+  },
+  {
+   "type": "product",
+   "lines": [
+    1
+   ],
+   "big": "Ye hai\n[Koolhug]"
+  },
+  {
+   "type": "inside",
+   "lines": [
+    2
+   ],
+   "big": "Garam [paani]\nki bottle"
+  },
+  {
+   "type": "count",
+   "lines": [
+    3
+   ],
+   "num": 3,
+   "big": "3 tarah ke [log]"
+  },
+  {
+   "type": "who",
+   "lines": [
+    4
+   ],
+   "n": 1,
+   "big": "Home [aesthetic]\nke creators",
+   "e": [
+    "🏡",
+    "✨",
+    "🛋️"
+   ]
+  },
+  {
+   "type": "who",
+   "lines": [
+    5
+   ],
+   "n": 2,
+   "big": "Late night\n[students]",
+   "e": [
+    "📚",
+    "☕",
+    "🌙"
+   ]
+  },
+  {
+   "type": "who",
+   "lines": [
+    6
+   ],
+   "n": 3,
+   "big": "[Self-care]\npasand log",
+   "e": [
+    "🧘",
+    "💆",
+    "☁️"
+   ]
+  },
+  {
+   "type": "store",
+   "lines": [
+    7
+   ],
+   "big": "Store, [aapke\nnaam] se",
+   "name": "Aapka Naam"
+  },
+  {
+   "type": "sale",
+   "lines": [
+    8
+   ],
+   "big": "Har sale par\n[kamai]"
+  },
+  {
+   "type": "handle",
+   "lines": [
+    9
+   ],
+   "big": "Ye hum\n[sambhaal] lenge",
+   "rows": [
+    [
+     "💳",
+     "Payment"
+    ],
+    [
+     "🚚",
+     "Shipping"
+    ],
+    [
+     "📞",
+     "Support"
+    ]
+   ]
+  },
+  {
+   "type": "you",
+   "lines": [
+    10
+   ],
+   "big": "Public [Insta]\naccount",
+   "e": "📸"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    11
+   ],
+   "big": "Comment\n[STORE]",
+   "steps": [
+    "Comment mein STORE",
+    "Hum details bhejenge",
+    "Apna store setup"
+   ]
+  }
+ ],
+ "caption": "Hi, main Jatin. Mere paas ek solid idea hai.\n\nKya aap bhi mere saath kaam karna chahte ho?\n\n#koolex #koolhug #creators #partnership #startup\n\nApna store setup karne ke liye niche STORE comment karein!",
+ "id": "C49",
+ "name": "C49-HiMainJatin02",
+ "engine": "founder",
+ "seed": 101,
+ "end_hold": 3.0,
+ "gap": 0.2,
+ "music": [
+  "uke",
+  100
+ ],
+ "voice": {
+  "speaker": "aditya",
+  "pace": 1.15,
+  "pitch": 0,
+  "models": "bulbul:v4-flash,bulbul:v4,bulbul:v3"
+ }
+}
