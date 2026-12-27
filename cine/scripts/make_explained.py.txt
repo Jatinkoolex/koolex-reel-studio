@@ -438,3 +438,16 @@ w(81,'Naav-Wale-Bhaiya',[
 ("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('morn','Koi bhi creator',('card:Followers/kitne bhi/#5b3df5',300,470,670,.05),('card:Account/public/#e0245e',790,470,670,.5),phone=1,own=1,flow=1,ferry=1)),
 ("इस बार सबको, अपने किनारे उतारिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar sabko, apne kinaare utaariye. Comment mein STORE likhiye, hum aapko DM karenge.",V('morn','Comment kijiye',phone=1,own=1,flow=1,ferry=1,set='cta'))],
 "Ek naav wala tha. Sabko paar pahunchaya, khud khaali lauta… 🛶"+CAP+"Aapki naav logon ko kiske kinaare utaarti hai? 👇\n\n"+H+"#kahani\n\nApna kinaara, apna store: Comment STORE",engine='naav',cast=['rehan_hi_social','rehan_hi_social'],at=.52,mood='river',style="Warm, calm storyteller, natural and unhurried")
+
+w(82,'Darzi-Ka-Coat',[
+("एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।","Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",V('d')),
+("सेठ जी आए। दर्ज़ी बोला, ये आपका नहीं है। एक हीरो आया। उसे भी मना कर दिया।","Seth ji aaye. Darzi bola, ye aapka nahi hai. Ek hero aaya. Use bhi mana kar diya.",V('d',visit=1)),
+("सब पूछते, आख़िर ये कोट है किसका? दर्ज़ी बस मुस्कुरा देता।","Sab poochte, aakhir ye coat hai kiska? Darzi bas muskura deta.",V('d',crowd=1)),
+("फिर एक दिन, आप आए। दर्ज़ी ने कोट खोला। और अंदर, आपका नाम लिखा था।","Phir ek din, aap aaye. Darzi ne coat khola. Aur andar, aapka naam likha tha.",V('d',enter=1,open=.4)),
+("क्रिएटर्स, अब तक आप दूसरों का कोट पहनते आए हैं। रील आपकी, और कमाई किसी और की।","Creators, ab tak aap doosron ka coat pehente aaye hain. Reel aapki, aur kamai kisi aur ki.",V('d','Coat kisi aur ka',dressed=1,sad=1,shop=1)),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।","Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",V('d','Ab aapke naam ka',('card:KOOLEX/Indian brand/#e0245e',270,480,680,.08),dressed=1,own=1,rise=.5)),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('d','Koolhug',('toy:pink',540,900,1375),dressed=1,own=1,dim=1)),
+("आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।","Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",V('d','Har sale par kamai',('card:Payment//#17b083',215,310,610,.62),('card:Delivery//#ff8a1f',540,310,610,.7),('card:Support//#4f6bff',865,310,610,.78),dressed=1,own=1,flow=1)),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('d','Koi bhi creator',('card:Followers/kitne bhi/#5b3df5',300,470,670,.05),('card:Account/public/#e0245e',790,470,670,.5),dressed=1,own=1,flow=1)),
+("आपके नाम वाला कोट, आपका इंतज़ार कर रहा है। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Aapke naam wala coat, aapka intezaar kar raha hai. Comment mein STORE likhiye, hum aapko DM karenge.",V('d','Comment kijiye',dressed=1,own=1,flow=1,set='cta'))],
+"Ek coat, jo darzi kisi ko nahi bechta tha… 🧵"+CAP+"Aapke coat ke andar kya naam likha hoga? 👇\n\n"+H+"#kahani\n\nApne naam ka store: Comment STORE",engine='darzi',cast=['ritu_hi_reels','ritu_hi_reels'],at=.52,mood='swing',style="Warm, playful storyteller, natural and unhurried")

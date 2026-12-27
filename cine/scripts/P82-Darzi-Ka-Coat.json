@@ -1,0 +1,228 @@
+{
+ "id": "P82",
+ "name": "P82-Darzi-Ka-Coat",
+ "hold": 3.0,
+ "cast": [
+  "ritu_hi_reels",
+  "ritu_hi_reels"
+ ],
+ "engine": "darzi",
+ "at": 0.52,
+ "mood": "swing",
+ "style": "Warm, playful storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।",
+   "cap": "Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सेठ जी आए। दर्ज़ी बोला, ये आपका नहीं है। एक हीरो आया। उसे भी मना कर दिया।",
+   "cap": "Seth ji aaye. Darzi bola, ye aapka nahi hai. Ek hero aaya. Use bhi mana kar diya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सब पूछते, आख़िर ये कोट है किसका? दर्ज़ी बस मुस्कुरा देता।",
+   "cap": "Sab poochte, aakhir ye coat hai kiska? Darzi bas muskura deta.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर एक दिन, आप आए। दर्ज़ी ने कोट खोला। और अंदर, आपका नाम लिखा था।",
+   "cap": "Phir ek din, aap aaye. Darzi ne coat khola. Aur andar, aapka naam likha tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, अब तक आप दूसरों का कोट पहनते आए हैं। रील आपकी, और कमाई किसी और की।",
+   "cap": "Creators, ab tak aap doosron ka coat pehente aaye hain. Reel aapki, aur kamai kisi aur ki.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपके नाम वाला कोट, आपका इंतज़ार कर रहा है। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Aapke naam wala coat, aapka intezaar kar raha hai. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "d",
+   "pop": []
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "d",
+   "pop": [],
+   "visit": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "d",
+   "pop": [],
+   "crowd": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "d",
+   "pop": [],
+   "enter": 1,
+   "open": 0.4
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "d",
+   "top": "Coat kisi aur ka",
+   "pop": [],
+   "dressed": 1,
+   "sad": 1,
+   "shop": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "d",
+   "top": "Ab aapke naam ka",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     270,
+     480,
+     680,
+     0.08
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "rise": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "d",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "d",
+   "top": "Har sale par kamai",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     310,
+     610,
+     0.7
+    ],
+    [
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "d",
+   "top": "Koi bhi creator",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     470,
+     670,
+     0.5
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "d",
+   "top": "Comment kijiye",
+   "pop": [],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
+  }
+ ],
+ "caption": "Ek coat, jo darzi kisi ko nahi bechta tha… 🧵\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke coat ke andar kya naam likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam ka store: Comment STORE"
+}
