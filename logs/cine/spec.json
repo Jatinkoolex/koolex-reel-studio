@@ -1,60 +1,65 @@
 {
- "id": "P15",
- "name": "P03b-Naya-Saal",
- "theme": "dusk",
- "mood": "warm",
- "style": "warm end-of-year reflection between friends, hopeful",
- "hold": 2.6,
+ "id": "P20",
+ "name": "P20-Ek-Ungli-Giraiye",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "hosting a fun game with friends, playful pauses, building to a surprise",
+ "hold": 2.8,
  "cast": [
-  "g:Achird",
+  "sunny_hi_reels",
   "g:Iapetus",
-  "sunny_hi_reels"
+  "g:Achird"
  ],
  "lines": [
   {
-   "say": "इस साल आपने कितनी रील्स बनाईं?",
-   "cap": "Is saal aapne kitni reels banayi?",
-   "tone": "warm, curious"
+   "say": "क्रिएटर्स, एक गेम खेलते हैं। हाथ उठाइए।",
+   "cap": "Creators, ek game khelte hain. Haath uthaiye.",
+   "tone": "excited host"
   },
   {
-   "say": "रात को एडिट। सुबह पोस्ट। फिर से वही।",
-   "cap": "Raat ko edit. Subah post. Phir se wahi.",
-   "tone": "understanding, a little tired"
+   "say": "एक उंगली गिराइए, अगर किसी ने पूछा हो, ये कहाँ से लिया?",
+   "cap": "Ek ungli giraiye, agar kisi ne poocha ho, ye kahan se liya?",
+   "tone": "playful"
   },
   {
-   "say": "कितने लोगों ने आपकी वजह से कुछ ख़रीदा?",
-   "cap": "Kitne logon ne aapki wajah se kuch khareeda?",
-   "tone": "gentle question"
+   "say": "एक और, अगर आपने तुरंत लिंक भेज दिया।",
+   "cap": "Ek aur, agar aapne turant link bhej diya.",
+   "tone": "knowing smile"
   },
   {
-   "say": "और साल के अंत में... आपके पास क्या बचा?",
-   "cap": "Aur saal ke ant mein… aapke paas kya bacha?",
-   "tone": "honest pause"
+   "say": "एक और, अगर उसने ख़रीद भी लिया।",
+   "cap": "Ek aur, agar usne khareed bhi liya.",
+   "tone": "teasing"
   },
   {
-   "say": "अगले साल, बस एक चीज़ बदलते हैं।",
-   "cap": "Agle saal, bas ek cheez badalte hain.",
-   "tone": "hope rising, smiling"
+   "say": "और एक... अगर आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Aur ek… agar aapko mila, sirf thank you.",
+   "tone": "comic pause, soft"
   },
   {
-   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स बनाएगा।",
-   "cap": "Aapke naam ka online store. Koolex banayega.",
-   "tone": "bright and friendly"
+   "say": "अब देखिए, क्या बचा?",
+   "cap": "Ab dekhiye, kya bacha?",
+   "tone": "suspense"
   },
   {
-   "say": "उसमें मिलेगा कूलहग। और हर सेल पर, आप कमाएँगे।",
-   "cap": "Usme milega Koolhug. Aur har sale par, aap kamaayenge.",
-   "tone": "warm"
+   "say": "थम्स अप! अपने स्टोर के लिए।",
+   "cap": "Thumbs up! Apne store ke liye.",
+   "tone": "delighted reveal"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़ से।",
-   "cap": "Payment, delivery, support, hamari taraf se.",
+   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "bright, friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे हाथ में।",
+   "cap": "Payment, delivery, support, hamare haath mein.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "नया साल, नया बोर्ड। कमेंट में लिखिए, स्टोर।",
-   "cap": "Naya saal, naya board. Comment mein likhiye, STORE.",
-   "tone": "celebratory, smiling"
+   "say": "कितनी उंगलियाँ गिरीं? और स्टोर चाहिए, तो लिखिए, स्टोर।",
+   "cap": "Kitni ungliyan giri? Aur store chahiye, to likhiye, STORE.",
+   "tone": "smiling invitation"
   }
  ],
  "shots": [
@@ -62,80 +67,86 @@
    "lines": [
     0
    ],
-   "set": "phone",
+   "set": "hand",
    "cam": "front",
    "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "pink"
+    "wave@0.4"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "shop",
-   "cam": "front",
-   "do": [],
-   "sign": "2026",
-   "sign2": "2027"
+   "set": "hand",
+   "cam": "close",
+   "do": [
+    "down1@1.2"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "shop",
-   "cam": "wide",
+   "set": "hand",
+   "cam": "left",
    "do": [
-    "open@0.1",
-    "crowd@0.7"
+    "down2@0.8"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "shop",
-   "cam": "side",
+   "set": "hand",
+   "cam": "close",
    "do": [
-    "leave@0.2"
+    "down3@0.8"
    ]
   },
   {
    "lines": [
     4
    ],
-   "set": "shop",
-   "cam": "sign",
+   "set": "hand",
+   "cam": "front",
    "do": [
-    "flip@0.7"
+    "down4@1.4"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "phone",
-   "cam": "left",
-   "do": [
-    "store"
-   ],
-   "name": "Aapka Naam"
+   "set": "hand",
+   "cam": "low",
+   "do": []
   },
   {
    "lines": [
     6
    ],
-   "set": "hero",
-   "cam": "left",
+   "set": "hand",
+   "cam": "front",
    "do": [
-    "drop"
-   ],
-   "color": "purple"
+    "thumb@0.05"
+   ]
   },
   {
    "lines": [
     7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@1.8"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    8
    ],
    "set": "trio",
    "cam": "front",
@@ -145,28 +156,28 @@
   },
   {
    "lines": [
-    8
+    9
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.3"
+    "type@2.0"
    ]
   }
  ],
- "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE",
+ "caption": "Ek ungli giraiye agar… 🖐️\n\nAapki kitni giri? Number comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #putafingerdown\n\nThumbs up? Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.911,
+  "name": "g:Iapetus",
+  "score": 9.0,
+  "match": 0.91,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 10,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with natural pauses and a perfect conversational tone for a reel; sounds like a real person.",
-   "score": 9.2
+   "note": "Exceptional conversational delivery with natural pauses and warm engagement, perfect for an Instagram reel.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
