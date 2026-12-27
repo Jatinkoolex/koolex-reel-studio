@@ -52,26 +52,30 @@ def gemini_models():
     return []
 
 
-def gemini(text, voice, style, models=None):
+def gemini(parts, voice):
+    """parts = [(text, style), ...]: one continuous take, each line with its own direction"""
     last = ''
-    for m in models or gemini_models():
+    for m in ('gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'):
         for k in aw.all_keys():
             try:
-                d = post(f'{GB}{m}:generateContent?key={k}', {
-                    'contents': [{'parts': [{'text': style + '\n\n' + text}]}],
-                    'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}})
-                p = d['candidates'][0]['content']['parts'][0]['inlineData']
-                raw = base64.b64decode(p['data'])
-                if raw[:4] == b'RIFF':
-                    return raw, m
-                rate = int((re.search(r'rate=(\d+)', p.get('mimeType', '')) or [0, 24000])[1])
-                b = io.BytesIO()
-                with wave.open(b, 'wb') as w:
-                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(raw)
-                return b.getvalue(), m
+                d = post(GB[:-7] + 'interactions', {
+                    'model': m, 'input': [{'type': 'user_input', 'content': [{'type': 'text', 'text': t, 'annotations': [{'type': 'speech_metadata', 'style': st}]} for t, st in parts]}],
+                    'response_format': {'type': 'audio'}, 'generation_config': {'speech_config': [{'voice': voice}]}}, {'x-goog-api-key': k}, 120)
+                a = [c['data'] for x in d['steps'] if x.get('type') == 'model_output' for c in x['content'] if c.get('type') == 'audio']
+                return join([base64.b64decode(x) for x in a]) if len(a) > 1 else base64.b64decode(a[0])
             except Exception as e:
-                last = m + ' ' + err(e)[:250]
+                last = m + ' ' + err(e)[:260]
     raise RuntimeError('gemini: ' + last)
+
+
+def join(ws):
+    fr, pa = [], None
+    for w in ws:
+        r = wave.open(io.BytesIO(w)); pa = pa or r.getparams(); fr.append(r.readframes(r.getnframes()))
+    b = io.BytesIO()
+    with wave.open(b, 'wb') as o:
+        o.setparams(pa); o.writeframes(b''.join(fr))
+    return b.getvalue()
 
 
 JUDGE = """You are a strict Indian audio director. Listen to this Hinglish voice-over for an Instagram reel. The script is:
@@ -85,15 +89,17 @@ def judge(wav, text):
     mp3 = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-ac', '1', '-b:a', '64k', '-f', 'mp3', '-'], input=wav, capture_output=True, check=True).stdout
     body = {'contents': [{'parts': [{'text': JUDGE % text}, {'inline_data': {'mime_type': 'audio/mp3', 'data': base64.b64encode(mp3).decode()}}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}
-    keys, last = aw.all_keys(), ''
-    for m in (aw.pick_models(keys[0]) if keys else [])[:4]:
-        for k in keys:
+    last = ''
+    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-3-flash-preview'):
+        for k in aw.all_keys():
             try:
-                d = post(f'{GB}{m}:generateContent?key={k}', body)
+                d = post(f'{GB}{m}:generateContent?key={k}', body, timeout=75)
                 r = json.loads(d['candidates'][0]['content']['parts'][0]['text'])
                 r = r[0] if isinstance(r, list) else r
-                r['score'] = round(.45 * r['human'] + .2 * r['warmth'] + .2 * r['clarity'] + .15 * r['energy'] - .6 * len(r.get('wrong') or []), 2)
+                r['score'] = round(.45 * r['human'] + .2 * r['warmth'] + .2 * r['clarity'] + .15 * r['energy'] - .5 * min(3, len(r.get('wrong') or [])), 2)
                 return r
             except Exception as e:
-                last = err(e)[:200]
+                last = m + ' ' + err(e)[:160]
+                if '503' in last:
+                    break                      # overloaded model: the next one is quicker than waiting
     return {'score': None, 'note': 'judge unavailable ' + last}

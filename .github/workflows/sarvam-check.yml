@@ -32,8 +32,8 @@ jobs:
           SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
           SARVAM_API_KEY5: ${{ secrets.SARVAM_API_KEY5 }}
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null
-          cd cine && python -u audition.py
+          sudo apt-get install -y -qq ffmpeg > /dev/null; mkdir -p /tmp/aud
+          cd cine && timeout 1100 python -u audition.py scripts/P01-Dukaan.json /tmp/aud g:Achird g:Puck g:Algieba g:Iapetus g:Sulafat g:Charon shubh_hi_stories_mixed shubh_hi_stories_dramatic ratan_hi_latenight_warm ritu_hi_reels sunny_hi_reels roopa_hi_narration tanya_hi_narration shilpa_hi_narration simran_hi_latenight shubh_enhi_companion ishita_enhi_companion vaibhav_hi_social | tee /tmp/aud.log; for f in /tmp/aud/*.wav; do ffmpeg -v error -y -i $f -b:a 128k ${f%.wav}.mp3; done; rm -f /tmp/aud/*.wav
       - name: Save
         if: always()
         run: |

@@ -1,0 +1,201 @@
+{
+ "id": "P02",
+ "name": "P02-Ulti-Kahani",
+ "theme": "peach",
+ "mood": "warm",
+ "style": "a storyteller playing a film backwards; playful and curious, each \"usse pehle\" pulls the listener one step further back, soft and proud on \"wo reel, aapki thi\"",
+ "hold": 2.6,
+ "lines": [
+  {
+   "say": "ये कहानी... उल्टी चलेगी।",
+   "cap": "Ye kahani… ulti chalegi.",
+   "tone": "playful storyteller, mysterious pause"
+  },
+  {
+   "say": "किसी ने एक पार्सल खोला, और मुस्कुरा दी।",
+   "cap": "Kisi ne ek parcel khola, aur muskura di.",
+   "tone": "delighted, smiling"
+  },
+  {
+   "say": "उससे पहले, ये पार्सल एक शहर से दूसरे शहर आया।",
+   "cap": "Usse pehle, ye parcel ek shehar se doosre shehar aaya.",
+   "tone": "curious, stepping back in time"
+  },
+  {
+   "say": "उससे पहले, इसे किसी ने प्यार से पैक किया।",
+   "cap": "Usse pehle, ise kisi ne pyaar se pack kiya.",
+   "tone": "tender"
+  },
+  {
+   "say": "उससे पहले, रात के ग्यारह बजे, एक ऑर्डर आया।",
+   "cap": "Usse pehle, raat ke gyaarah baje, ek order aaya.",
+   "tone": "hushed, late night"
+  },
+  {
+   "say": "और उससे भी पहले... उसने एक रील देखी थी।",
+   "cap": "Aur usse bhi pehle… usne ek reel dekhi thi.",
+   "tone": "curious, building suspense"
+  },
+  {
+   "say": "वो रील... आपकी थी।",
+   "cap": "Wo reel… aapki thi.",
+   "tone": "slow quiet reveal, moved, smiling"
+  },
+  {
+   "say": "सब कुछ आपसे शुरू हुआ। तो स्टोर भी, आपके नाम का होना चाहिए।",
+   "cap": "Sab kuch aapse shuru hua. To store bhi, aapke naam ka hona chahiye.",
+   "tone": "sincere and warm"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स में, यही होता है। हर सेल पर आपकी कमाई।",
+   "cap": "Koolex Creators mein, yahi hota hai. Har sale par aapki kamai.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम देख लेंगे।",
+   "cap": "Payment, delivery, support, hum dekh lenge.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "तो अगली कहानी, आपसे शुरू करें? कमेंट में लिखिए, स्टोर।",
+   "cap": "To agli kahani, aapse shuru karein? Comment mein likhiye, STORE.",
+   "tone": "warm invitation, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "parcel",
+   "cam": "front",
+   "move": "push"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "parcel",
+   "cam": "close",
+   "move": "orbit",
+   "do": [
+    "close@1.7"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "road",
+   "cam": "track",
+   "do": [
+    "reverse"
+   ],
+   "o": {
+    "rev": 1
+   },
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "parcel",
+   "id": "pack",
+   "color": "blue",
+   "label": "AAPKE LIYE",
+   "cam": "front",
+   "do": [
+    "close@0.7"
+   ],
+   "move": "push"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "order"
+   ],
+   "clock": "11:04",
+   "move": "push"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "reel"
+   ],
+   "color": "blue",
+   "handle": "ek reel",
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "likes"
+   ],
+   "move": "pull"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "o": {
+    "open": 1
+   },
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "do": [
+    "flip@1.9"
+   ],
+   "move": "push"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "hero",
+   "cam": "left",
+   "color": "pink",
+   "do": [
+    "drop"
+   ],
+   "move": "orbit"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ],
+   "move": "orbitL"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.2"
+   ],
+   "move": "push"
+  }
+ ],
+ "caption": "Ye kahani ulti chalti hai. End mein pata chalega, shuru kisne ki thi.\n\nAapko kab samajh aaya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelitfeelit\n\nAgli kahani aapse? Comment STORE"
+}

@@ -1,0 +1,73 @@
+"""Soft music written for each film (never a loop from the internet), ducked under the voice, plus sound effects."""
+import os, subprocess, sys
+import numpy as np, soundfile as sf
+from scipy.signal import butter, fftconvolve, resample_poly, sosfilt
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'engine'))
+import audio
+SR = 44100
+f0 = lambda m: 440 * 2 ** ((m - 69) / 12)
+bp = lambda x, kind, fc: sosfilt(butter(2, fc, kind, fs=SR, output='sos'), x)
+MOODS = {  # bpm, chords (midi), melody pattern, instrument
+    'night': (76, [[50, 57, 60, 64, 65], [46, 53, 57, 62, 65], [53, 57, 60, 64, 67], [48, 55, 59, 62, 64]], [0, 3, 2, 4, 3, 2, 1, 2], 'rhodes'),
+    'warm': (88, [[53, 57, 60, 64, 69], [52, 55, 60, 64, 67], [50, 57, 60, 65, 69], [46, 53, 58, 62, 65]], [4, 2, 3, 1, 4, 3, 2, 3], 'piano'),
+    'play': (102, [[48, 55, 60, 64, 67], [45, 52, 57, 60, 64], [50, 57, 60, 65, 69], [43, 50, 55, 59, 65]], [0, 2, 4, 2, 3, 4, 2, 1], 'pluck'),
+    'bright': (96, [[55, 59, 62, 66, 71], [52, 59, 62, 67, 71], [48, 55, 60, 64, 71], [50, 57, 62, 66, 69]], [2, 4, 3, 4, 1, 3, 2, 4], 'mallet'),
+}
+
+
+def tone(kind, f, d):
+    t = np.arange(int(d * SR)) / SR
+    if kind == 'rhodes':
+        y = np.sin(2 * np.pi * f * t + 1.1 * np.exp(-t * 5) * np.sin(2 * np.pi * f * 14 * t) * .25 + .7 * np.exp(-t * 2.2) * np.sin(2 * np.pi * f * t)) * np.exp(-t * 1.5) * (1 + .12 * np.sin(2 * np.pi * 4.5 * t))
+    elif kind == 'piano':
+        y = sum(np.sin(2 * np.pi * f * n * (1 + .0004 * n * n) * t) * np.exp(-t * (1.3 + .9 * n)) / n ** 1.35 for n in range(1, 8))
+    elif kind == 'mallet':
+        y = np.sin(2 * np.pi * f * t) * np.exp(-t * 4.2) + .35 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 13)
+    else:
+        y = sum(np.sin(2 * np.pi * f * n * t) * np.exp(-t * (3.6 + 2.2 * n)) / n for n in range(1, 7))
+    y[:90] *= np.linspace(0, 1, 90); k = min(len(y), 700); y[-k:] *= np.linspace(1, 0, k)
+    return y
+
+
+def music(T, mood, seed=1):
+    bpm, ch, mel, ins = MOODS.get(mood, MOODS['warm']); R = np.random.default_rng(seed); N = int((T + 3) * SR); L, Rr, dr = np.zeros(N), np.zeros(N), np.zeros(N); b = 60 / bpm; bar = 4 * b
+    def put(buf, y, t, g):
+        i = int(max(0, t) * SR); n = min(len(y), N - i)
+        if n > 0: buf[i:i + n] += y[:n] * g
+    k = 0
+    while k * bar < T:
+        c, t0 = ch[k % 4], k * bar; full = k >= 1
+        for j, m in enumerate(c[1:]):
+            y = tone(ins if ins in ('rhodes', 'piano') else 'rhodes', f0(m), bar * 1.05); p = .5 + .16 * (j - 1.5); d = j * .014 + R.normal(0, .004); put(L, y, t0 + d, .1 * (1 - p)); put(Rr, y, t0 + d, .1 * p)
+        t = np.arange(int(bar * SR)) / SR; bs = np.sin(2 * np.pi * f0(c[0] - 12) * t) * np.minimum(1, t / .02) * np.exp(-t * .7); put(L, bs, t0, .13); put(Rr, bs, t0, .13)
+        for j in range(8):
+            if (k + j) % 7 == 3 or not full and j % 2: continue
+            y = tone(ins, f0(c[mel[j] % 5] + 12), 1.3); p = .3 + .4 * (j % 2); d = R.normal(0, .006) + (.055 * b if j % 2 else 0); g = .085 * R.uniform(.75, 1.05); put(L, y, t0 + j * b / 2 + d, g * (1 - p)); put(Rr, y, t0 + j * b / 2 + d, g * p)
+        if k >= 2:
+            for j in range(4):
+                tt = np.arange(int(.3 * SR)) / SR
+                if j in (0, 2): put(dr, np.sin(2 * np.pi * np.cumsum(46 + 60 * np.exp(-tt * 38)) / SR) * np.exp(-tt * 13), t0 + j * b, .17)
+                else: put(dr, bp(R.normal(0, 1, len(tt)), 'highpass', 1500) * np.exp(-tt * 30), t0 + j * b, .02)
+            for j in range(8): tt = np.arange(int(.07 * SR)) / SR; put(dr, bp(R.normal(0, 1, len(tt)), 'highpass', 7000) * np.exp(-tt * 75), t0 + j * b / 2 + (.055 * b if j % 2 else 0), .012)
+        k += 1
+    ir_t = np.arange(int(1.8 * SR)) / SR
+    out = []
+    for i, x in enumerate((L, Rr)):
+        ir = np.random.default_rng(9 + i).normal(0, 1, len(ir_t)) * np.exp(-ir_t * 3.6); ir = bp(ir, 'lowpass', 4200); ir /= np.sqrt((ir ** 2).sum()); out.append(bp(x + .32 * fftconvolve(x, ir)[:N], 'lowpass', 6500) + dr)
+    m = np.stack(out, 1)[:int(T * SR)]; e = int(1.6 * SR); m[-e:] *= np.linspace(1, 0, e)[:, None] ** 1.3; return m
+
+
+def mix(voice, sfx, T, mood, out, seed=1):
+    v, sr = sf.read(voice); v = v.mean(1) if v.ndim > 1 else v
+    v = resample_poly(v, SR, sr) if sr != SR else v; v = bp(v, 'highpass', 75); v = v / np.abs(v).max()
+    pr = bp(v, 'bandpass', [2600, 6500]); v = v + .16 * pr                                   # presence
+    env = np.sqrt(np.maximum(1e-9, fftconvolve(v ** 2, np.ones(882) / 882, 'same'))); g = np.minimum(1, (.16 / np.maximum(env, .16)) ** .35); v = v * g; v = v / np.abs(v).max() * .92   # gentle levelling
+    N = int(T * SR); V = np.zeros(N); V[:min(N, len(v))] = v[:N]
+    m = audio.Mix(T)
+    for t, k, gn in sfx:
+        if 0 <= t < T: m.sfx(k, t, gn * .62)
+    M = music(T, mood, seed); duck = fftconvolve(np.abs(V), np.ones(13230) / 13230, 'same'); duck = 1 - .55 * np.clip(duck / (duck.max() or 1) * 2.2, 0, 1)
+    M = M / np.abs(M).max() * .2 * duck[:len(M), None]; F = m.fx[:N] * .5
+    st = np.stack([V + F, V + np.roll(F, 380)], 1); st[:len(M)] += M; st = np.tanh(st * .98)
+    sf.write(out + '.raw.wav', st.astype(np.float32), SR)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.raw.wav', '-af', 'loudnorm=I=-14:TP=-1.2:LRA=9', '-ar', '48000', out], check=True); os.remove(out + '.raw.wav')

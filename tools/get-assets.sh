@@ -7,5 +7,5 @@ cd "$(dirname "$0")/.."
 mkdir -p vendor/assets && cd vendor/assets
 [ -d node_modules/@lobehub/fluent-emoji-3d ] && { echo "already here"; exit 0; }
 npm init -y >/dev/null
-npm i -s @lobehub/fluent-emoji-3d @fontsource/poppins @fontsource/baloo-2 @fontsource/bricolage-grotesque gsap three lottie-web
+npm i -s @lobehub/fluent-emoji-3d @fontsource/poppins @fontsource/baloo-2 @fontsource/bricolage-grotesque gsap three@0.188.0 opentype.js lottie-web
 echo "3D emoji: node_modules/@lobehub/fluent-emoji-3d/assets/<codepoint>.webp (e.g. 1f6cd-fe0f = shopping bags)"
