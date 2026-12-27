@@ -45,3 +45,7 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Preview locally: `python cine/shoot.py cine/scripts/X.json - out.jpg` (contact sheet), add `0,5,8` for chosen seconds.
 - Drive: the script deployed in Jatin's account is the older one: it only copies files named `C<number>-*.mp4` and never deletes. Cine reels are therefore delivered as C101- (= P01), C102- ...
 - Tone: respectful "aap", never bossy ("mujhe log chahiye" was rejected), one idea/metaphor per film. Old Pop and founder reels are retired from the automation.
+- More worlds (27 Dec): studio, scale, cake, pitch (scoreboard flip; `id` makes a second copy), door (name plate flip), two (dialogue, `text` = bubble), hand (finger-down game, `cards`). Dialogue films: each line has `who` a/b, `cast` = list of {"a": voice, "b": voice} (Achird+Gacrux, Achird+Erinome, Leda+Puck scored 9).
+- Every film says "creators" early (yellow pill + voice). On-screen cards must carry the story on mute. No invented testimonials, not even in sketches.
+- State = one file per reel in `state/cine/`. Runs can be parallel (2 render at once, others queue). Re-render under a new name: spec key `ver` ("-v2"). Takes under 8.5 trigger more takes.
+- Always look at the FINISHED mp4 (media branch `creators/`), not only the preview.
