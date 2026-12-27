@@ -1,0 +1,255 @@
+{
+ "id": "P36",
+ "name": "P36-Breaking-News",
+ "theme": "lilac",
+ "look": "news",
+ "mood": "news",
+ "style": "a parody of a loud Hindi news bulletin; big energy, perfect comic timing, never mean",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Kore",
+   "b": "Puck"
+  },
+  {
+   "a": "Gacrux",
+   "b": "Achird"
+  },
+  {
+   "a": "Laomedeia",
+   "b": "Sadachbia"
+  }
+ ],
+ "lines": [
+  {
+   "who": "a",
+   "say": "ब्रेकिंग न्यूज़! एक क्रिएटर ने कमाल कर दिया।",
+   "cap": "Breaking news! Ek creator ne kamaal kar diya.",
+   "tone": "over-dramatic Hindi news anchor, urgent"
+  },
+  {
+   "who": "a",
+   "say": "उसने अपना... स्टोर खोल लिया है!",
+   "cap": "Usne apna… store khol liya hai!",
+   "tone": "shocked, suspense before store"
+  },
+  {
+   "who": "a",
+   "say": "सीधे चलते हैं हमारे रिपोर्टर के पास।",
+   "cap": "Seedhe chalte hain hamare reporter ke paas.",
+   "tone": "urgent, professional"
+  },
+  {
+   "who": "b",
+   "say": "जी! मैं क्रिएटर के घर के बाहर हूँ। माहौल, एकदम शादी वाला है!",
+   "cap": "Ji! Main creator ke ghar ke bahar hoon. Maahaul, ekdam shaadi waala hai!",
+   "tone": "breathless field reporter, shouting over noise, happy"
+  },
+  {
+   "who": "a",
+   "say": "पर ये हुआ कैसे?",
+   "cap": "Par ye hua kaise?",
+   "tone": "demanding, leaning in"
+  },
+  {
+   "who": "b",
+   "say": "सूत्रों के मुताबिक़, उसने बस एक शब्द लिखा था।",
+   "cap": "Sutron ke mutabik, usne bas ek shabd likha tha.",
+   "tone": "secretive, serious"
+  },
+  {
+   "who": "a",
+   "say": "कौन सा शब्द?",
+   "cap": "Kaunsa shabd?",
+   "tone": "barely able to wait"
+  },
+  {
+   "who": "b",
+   "say": "स्टोर। बाकी सब, कूलेक्स ने किया।",
+   "cap": "STORE. Baaki sab, Koolex ne kiya.",
+   "tone": "big reveal, then relaxed"
+  },
+  {
+   "who": "b",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स देखता है।",
+   "cap": "Payment, delivery, support, sab Koolex dekhta hai.",
+   "tone": "reporting facts, friendly"
+  },
+  {
+   "who": "a",
+   "say": "और हर सेल पर कमाई?",
+   "cap": "Aur har sale par kamai?",
+   "tone": "very interested now"
+  },
+  {
+   "who": "b",
+   "say": "क्रिएटर की!",
+   "cap": "Creator ki!",
+   "tone": "joyful"
+  },
+  {
+   "who": "a",
+   "say": "माफ़ कीजिए। मुझे भी एक कमेंट करना है।",
+   "cap": "Maaf kijiye. Mujhe bhi ek comment karna hai.",
+   "tone": "suddenly in a hurry, comic"
+  },
+  {
+   "who": "b",
+   "say": "हेलो? स्टूडियो? ...आप ही लिख दीजिए। कमेंट में, स्टोर।",
+   "cap": "Hello? Studio? …Aap hi likh dijiye. Comment mein, STORE.",
+   "tone": "confused, then smiling to the viewer"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "flip@1.0"
+   ],
+   "head": "CREATOR NE KHOLA STORE"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "news",
+   "cam": "left",
+   "do": [
+    "talk@0"
+   ],
+   "head": "CREATOR NE KHOLA STORE"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "report",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "party@1.4"
+   ],
+   "tag": "GROUND REPORT",
+   "head": "GHAR PAR JASHN"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0",
+    "shock@0"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "report",
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "SUTRA",
+   "head": "SIRF EK SHABD!"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "shock@0"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "report",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "party@0.1"
+   ],
+   "tag": "EXCLUSIVE",
+   "head": "WO SHABD: STORE"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "news",
+   "cam": "close",
+   "do": [
+    "talk@0"
+   ],
+   "tag": "BADA SAWAAL",
+   "head": "KAMAI KISKI?"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "report",
+   "cam": "low",
+   "do": [
+    "talk@0",
+    "party@0"
+   ],
+   "tag": "JAWAB",
+   "head": "CREATOR KI!"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "news",
+   "cam": "front",
+   "do": [
+    "talk@0",
+    "leave@1.9"
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.4"
+   ]
+  }
+ ],
+ "caption": "BREAKING: ek creator ne kamaal kar diya 📺\n\nKis creator dost ko ye khabar bhejni hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #breakingnews\n\nWo ek shabd: Comment STORE"
+}

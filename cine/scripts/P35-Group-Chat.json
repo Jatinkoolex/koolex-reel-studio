@@ -1,0 +1,223 @@
+{
+ "id": "P35",
+ "name": "P35-Group-Chat",
+ "engine": "chat",
+ "mood": "play",
+ "style": "two chatty little friends gossiping in voice notes; cute, quick, natural",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Sadachbia"
+  }
+ ],
+ "emoji": [
+  "1f375",
+  "1fab4",
+  "1f389",
+  "1f97a",
+  "1f60d"
+ ],
+ "chat": {
+  "name": "Creator ki Shelf",
+  "a": {
+   "name": "Chai Cup",
+   "icon": "1f375",
+   "bg": "#ffd28a"
+  },
+  "b": {
+   "name": "Gamla",
+   "icon": "1fab4",
+   "bg": "#b9efcf"
+  }
+ },
+ "lines": [
+  {
+   "who": "a",
+   "say": "क्रिएटर्स, आपके पीछे आपके प्रोडक्ट क्या बातें करते हैं?",
+   "cap": "Creators, aapke peeche aapke products kya baatein karte hain?",
+   "tone": "whispering a secret, amused"
+  },
+  {
+   "who": "b",
+   "say": "भाई! आज मैं रील में आया!",
+   "cap": "Bhai! Aaj main reel mein aaya!",
+   "tone": "thrilled, bouncy"
+  },
+  {
+   "who": "a",
+   "say": "मैं भी! सुबह से सब पूछ रहे हैं, कहाँ से लिया?",
+   "cap": "Main bhi! Subah se sab pooch rahe hain, kahan se liya?",
+   "tone": "proud"
+  },
+  {
+   "who": "b",
+   "say": "मेरे भाई तो, घर घर पहुँच गए!",
+   "cap": "Mere bhai to, ghar ghar pahunch gaye!",
+   "tone": "bragging, laughing"
+  },
+  {
+   "who": "a",
+   "say": "और हमारे क्रिएटर को, क्या मिला?",
+   "cap": "Aur hamare creator ko, kya mila?",
+   "tone": "curious, a little worried"
+  },
+  {
+   "who": "b",
+   "say": "...थैंक यू।",
+   "cap": "…Thank you.",
+   "tone": "awkward pause, small voice"
+  },
+  {
+   "who": "a",
+   "say": "बस? उसने रात भर एडिटिंग की थी!",
+   "cap": "Bas? Usne raat bhar editing ki thi!",
+   "tone": "shocked, caring"
+  },
+  {
+   "who": "b",
+   "say": "एक मिनट। ग्रुप का नाम बदल गया!",
+   "cap": "Ek minute. Group ka naam badal gaya!",
+   "tone": "sudden excitement"
+  },
+  {
+   "who": "a",
+   "say": "मेरा स्टोर? उसने अपना स्टोर खोल लिया!",
+   "cap": "Mera Store? Usne apna store khol liya!",
+   "tone": "reading, then overjoyed"
+  },
+  {
+   "who": "b",
+   "say": "हाँ! कूलेक्स ने बनाया है। अब हर सेल पर, उसकी कमाई।",
+   "cap": "Haan! Koolex ne banaya hai. Ab har sale par, uski kamai.",
+   "tone": "happy, explaining"
+  },
+  {
+   "who": "a",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट भी, कूलेक्स देखेगा।",
+   "cap": "Payment, delivery, support bhi, Koolex dekhega.",
+   "tone": "relieved"
+  },
+  {
+   "who": "b",
+   "say": "और ये नया कौन आया? इतना सॉफ़्ट!",
+   "cap": "Aur ye naya kaun aaya? Itna soft!",
+   "tone": "adoring"
+  },
+  {
+   "who": "a",
+   "say": "कूलहग है। अपने स्टोर का स्टार!",
+   "cap": "Koolhug hai. Apne store ka star!",
+   "tone": "proud"
+  },
+  {
+   "who": "a",
+   "say": "आपको भी अपना स्टोर चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Aapko bhi apna store chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm, to the viewer"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "hook"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "msg",
+   "react": "1f389"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "msg",
+   "react": "1f97a"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "msg",
+   "sys": "Creator ne group ka naam badla",
+   "rename": "Mera Store",
+   "sysAt": 0
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "msg",
+   "react": "1f389"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "msg"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "msg",
+   "img": "pink"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "msg",
+   "react": "1f60d"
+  },
+  {
+   "lines": [
+    13
+   ],
+   "set": "cta"
+  }
+ ],
+ "caption": "Aapke products ka group chat leak ho gaya 🤫\n\nAapki shelf par kaun sabse zyada bolta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #groupchat\n\nApna store chahiye? Comment STORE"
+}
