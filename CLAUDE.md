@@ -43,4 +43,5 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - `voice.py`: whole script in one take. Google `gemini-3.8-flash-tts` (per-line `tone`) and Sarvam `bulbul:v4-flash` persona ids (plain names like "aditya" silently fall back to old v3!). Voices in `cast.json` won a scored audition.
 - `auto.yml`: prep (voice, timing) -> 10 parallel renders -> finish (music, loudness, quality gate) -> `creators/list.txt` on `media` -> Drive Apps Script (hourly).
 - Preview locally: `python cine/shoot.py cine/scripts/X.json - out.jpg` (contact sheet), add `0,5,8` for chosen seconds.
+- Drive: the script deployed in Jatin's account is the older one: it only copies files named `C<number>-*.mp4` and never deletes. Cine reels are therefore delivered as C101- (= P01), C102- ...
 - Tone: respectful "aap", never bossy ("mujhe log chahiye" was rejected), one idea/metaphor per film. Old Pop and founder reels are retired from the automation.

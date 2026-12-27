@@ -118,5 +118,5 @@ jobs:
           git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           git fetch -q --depth 1 o media && git checkout -q -b media FETCH_HEAD
           mkdir -p logs/cine; for f in spec.json tab.json sheet.jpg final.jpg; do cp $GITHUB_WORKSPACE/work/cine/$f logs/cine/; done
-          if [ -f $GITHUB_WORKSPACE/work/cine/ok.txt ]; then f=$(cat $GITHUB_WORKSPACE/work/cine/ok.txt); cp "$f" creators/; [ "${{ github.ref_name }}" = main ] && { grep -qx "$(basename "$f")" creators/list.txt || basename "$f" >> creators/list.txt; } || true; fi
+          if [ -f $GITHUB_WORKSPACE/work/cine/ok.txt ]; then f=$(cat $GITHUB_WORKSPACE/work/cine/ok.txt); d=$(basename "$f" | python3 -c "import re,sys;print(re.sub(r'^P(\d+)b?-', lambda m: 'C%d-' % (100+int(sys.argv[1])), input()))" "$(python3 -c "import json,os;print(int(json.load(open(os.environ['GITHUB_WORKSPACE']+'/work/cine/spec.json'))['id'][1:]))")"); cp "$f" "creators/$d"; [ "${{ github.ref_name }}" = main ] && { grep -qx "$d" creators/list.txt || echo "$d" >> creators/list.txt; } || true; fi   # Drive script only takes C<number>- names
           git add -A && git commit -qm "cine reel" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
