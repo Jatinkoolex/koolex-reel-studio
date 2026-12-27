@@ -1,0 +1,16 @@
+{
+ "name": "P10-Chhakka",
+ "voice": "g:Iapetus",
+ "voice_score": 9.0,
+ "note": "Exceptionally natural, expressive Hinglish voice-over with realistic pauses and chuckles perfectly suited for an Instagram reel.",
+ "match": 0.876,
+ "look": {
+  "score": 7,
+  "defects": [
+   "important text cut off by the screen edge in frames 2 and 3",
+   "text unreadable in frame 6 due to extreme motion blur and framing"
+  ]
+ },
+ "seconds": 29.4,
+ "delivered": true
+}
