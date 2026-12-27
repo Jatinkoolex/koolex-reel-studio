@@ -1,60 +1,60 @@
 {
- "id": "P08",
- "name": "P08-Dukaan-Dukaan",
+ "id": "P06",
+ "name": "P06-Do-Ending",
  "theme": "peach",
  "mood": "warm",
- "style": "nostalgic and tender, remembering childhood, then delighted",
+ "style": "calm storyteller comparing two endings, tender and hopeful",
  "hold": 2.6,
- "cast": [
-  "g:Iapetus",
-  "g:Achird",
-  "sunny_hi_reels"
- ],
  "lines": [
   {
-   "say": "बचपन में आपने भी खेला होगा... दुकान दुकान।",
-   "cap": "Bachpan mein aapne bhi khela hoga… dukaan dukaan.",
-   "tone": "nostalgic, smiling"
+   "say": "क्रिएटर्स... एक ही रील, दो एंडिंग।",
+   "cap": "Creators… ek hi reel, do ending.",
+   "tone": "cinematic, intriguing"
   },
   {
-   "say": "एक चादर की छत। दो डिब्बे। नकली पैसे।",
-   "cap": "Ek chaadar ki chhat. Do dabbe. Nakli paise.",
-   "tone": "remembering fondly"
+   "say": "आपने दिल से बनाई। लोगों को पसंद आई।",
+   "cap": "Aapne dil se banayi. Logon ko pasand aayi.",
+   "tone": "fond"
   },
   {
-   "say": "और पूरा मोहल्ला, आपका कस्टमर।",
-   "cap": "Aur poora mohalla, aapka customer.",
-   "tone": "amused, proud"
+   "say": "पहली एंडिंग। लोग लिंक मांगते हैं, आप भेज देते हैं।",
+   "cap": "Pehli ending. Log link maangte hain, aap bhej dete hain.",
+   "tone": "plain, matter of fact"
   },
   {
-   "say": "फिर हम बड़े हो गए।",
-   "cap": "Phir hum bade ho gaye.",
-   "tone": "soft, wistful"
+   "say": "सामान बिकता है। और बात... वहीं ख़त्म।",
+   "cap": "Saamaan bikta hai. Aur baat… wahin khatam.",
+   "tone": "fading, a little sad"
   },
   {
-   "say": "पर लोग आज भी पूछते हैं, ये कहाँ से लिया?",
-   "cap": "Par log aaj bhi poochte hain, ye kahan se liya?",
-   "tone": "curious, brighter"
+   "say": "दूसरी एंडिंग। वही लोग, वही रील...",
+   "cap": "Doosri ending. Wahi log, wahi reel…",
+   "tone": "hope rising"
   },
   {
-   "say": "तो चलिए, वो खेल फिर से खेलते हैं। इस बार, सच में।",
-   "cap": "To chaliye, wo khel phir se khelte hain. Is baar, sach mein.",
-   "tone": "excited reveal, smiling"
+   "say": "पर इस बार, स्टोर आपके नाम का है।",
+   "cap": "par is baar, store aapke naam ka hai.",
+   "tone": "warm reveal, smiling"
   },
   {
-   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर आपकी कमाई।",
-   "cap": "Koolex creators ke naam ka store banata hai. Har sale par aapki kamai.",
+   "say": "और हर सेल पर, आप भी कमाते हैं।",
+   "cap": "Aur har sale par, aap bhi kamaate hain.",
+   "tone": "quiet pride"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स, यही दूसरी एंडिंग है।",
+   "cap": "Koolex Creators, yahi doosri ending hai.",
    "tone": "bright and friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, बड़ों वाला काम हमारा।",
-   "cap": "Payment, delivery, support, badon wala kaam hamara.",
-   "tone": "relaxed, reassuring"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम संभालते हैं।",
+   "cap": "Payment, delivery, support, hum sambhaalte hain.",
+   "tone": "reassuring"
   },
   {
-   "say": "खेलेंगे? कमेंट में लिखिए, स्टोर।",
-   "cap": "Khelenge? Comment mein likhiye, STORE.",
-   "tone": "playful invitation"
+   "say": "आपकी एंडिंग कौन सी होगी? कमेंट में लिखिए, स्टोर।",
+   "cap": "Aapki ending kaunsi hogi? Comment mein likhiye, STORE.",
+   "tone": "gentle question, smiling"
   }
  ],
  "shots": [
@@ -62,66 +62,60 @@
    "lines": [
     0
    ],
-   "set": "shop",
+   "set": "studio",
    "cam": "front",
-   "do": [],
-   "o": {
-    "open": 1
-   },
-   "sign": "MERI DUKAAN",
-   "sign2": "AAPKA STORE"
+   "do": [
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "parcel",
-   "cam": "front",
+   "set": "phone",
+   "cam": "close",
    "do": [
-    "open@0.9"
+    "reel",
+    "likes"
    ],
-   "o": {
-    "closed": 1
-   },
-   "label": "DUKAAN",
-   "color": "grey"
+   "color": "purple"
   },
   {
    "lines": [
     2
    ],
-   "set": "shop",
+   "set": "bubbles",
    "cam": "wide",
    "do": [
-    "crowd"
-   ]
+    "many@0.4"
+   ],
+   "text": "Link?"
   },
   {
    "lines": [
     3
    ],
-   "set": "shop",
-   "cam": "side",
+   "set": "road",
+   "cam": "track",
    "do": [
-    "leave@0.1"
+    "drive"
    ]
   },
   {
    "lines": [
     4
    ],
-   "set": "bubbles",
+   "set": "shop",
    "cam": "wide",
    "do": [
-    "many@0.9"
+    "crowd"
    ],
-   "texts": [
-    "Ye kahan se?",
-    "Link?",
-    "Mujhe bhi!",
-    "Naam batao",
-    "Kitna cute!"
-   ]
+   "o": {
+    "open": 1
+   },
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
@@ -130,7 +124,7 @@
    "set": "shop",
    "cam": "sign",
    "do": [
-    "flip@1.9"
+    "flip@0.5"
    ]
   },
   {
@@ -140,44 +134,56 @@
    "set": "phone",
    "cam": "left",
    "do": [
-    "store"
+    "order"
    ],
-   "name": "Aapka Naam"
+   "count": 3,
+   "clock": "8:15"
   },
   {
    "lines": [
     7
    ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    8
+   ],
    "set": "trio",
-   "cam": "left",
+   "cam": "front",
    "do": [
     "show"
    ]
   },
   {
    "lines": [
-    8
+    9
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@0.7"
+    "type@1.4"
    ]
   }
  ],
- "caption": "Bachpan mein kis kis ne khela hai, dukaan dukaan? 🙋\n\nAapki dukaan mein kya milta tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nIs baar sach mein? Comment STORE",
+ "caption": "Ek reel, do ending. 🎬\n\nAapko kaunsi pasand aayi, 1 ya 2? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nEnding 2? Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.2,
-  "match": 0.936,
+  "name": "g:Achird",
+  "score": 9.0,
+  "match": 0.914,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 10,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Extremely natural and engaging voice-over with great nostalgic warmth, realistic pauses, and flawless clarity.",
-   "score": 9.2
+   "note": "Excellent conversational delivery with natural pauses and realistic Hinglish cadence suitable for a promo reel.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
