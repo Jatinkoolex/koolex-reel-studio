@@ -1,64 +1,59 @@
 {
- "id": "P88",
- "name": "P88-Ret-Ka-Ghar",
+ "id": "P89",
+ "name": "P89-Khula-Pinjra",
  "hold": 3.0,
  "cast": [
-  "rehan_hi_social",
-  "rehan_hi_social"
+  "manan_hi_conversational",
+  "manan_hi_conversational"
  ],
- "engine": "ret",
- "at": 0.55,
- "mood": "lehar",
- "style": "Warm, calm storyteller, natural and unhurried",
+ "engine": "pinjra",
+ "at": 0.5,
+ "mood": "pinjra",
+ "style": "Warm, gentle storyteller, natural and unhurried",
  "lines": [
   {
-   "say": "वो रोज़ रेत का घर बनाती थी। और रोज़, लहर उसे मिटा देती।",
-   "cap": "Wo roz ret ka ghar banati thi. Aur roz, lehar use mita deti.",
+   "say": "पिंजरे का दरवाज़ा खुला था। फिर भी, चिड़िया उड़ी नहीं।",
+   "cap": "Pinjre ka darwaza khula tha. Phir bhi, chidiya udi nahi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कभी महल बनाया, कभी क़िला। लोग आते, तारीफ़ करते, फ़ोटो भी लेते।",
-   "cap": "Kabhi mahal banaya, kabhi qila. Log aate, taareef karte, photo bhi lete.",
+   "say": "रोज़ आसमान देखती। पंख खोलती, और फिर, रुक जाती।",
+   "cap": "Roz aasmaan dekhti. Pankh kholti, aur phir, ruk jaati.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर शाम को, एक लहर आती। और सब, फिर से ख़ाली।",
-   "cap": "Par shaam ko, ek lehar aati. Aur sab, phir se khaali.",
+   "say": "पास जाकर देखा, तो सलाखें लोहे की थीं ही नहीं। वो शब्दों की थीं।",
+   "cap": "Paas jaakar dekha, to salaakhein lohe ki thi hi nahi. Wo shabdon ki thi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "एक दिन लहर लौटी, तो रेत पर, कुछ लिखा रह गया। क्रिएटर्स, ये कहानी आपकी है।",
-   "cap": "Ek din lehar lauti, to ret par, kuch likha reh gaya. Creators, ye kahani aapki hai.",
+   "say": "मेरे फ़ॉलोअर्स कम हैं। मुझे बिज़नेस नहीं आता। सामान कौन भेजेगा?",
+   "cap": "Mere followers kam hain. Mujhe business nahi aata. Saamaan kaun bhejega?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "ब्रांड डील आती है, आप रील बनाते हैं, और डील ख़त्म। अगले महीने, फिर शुरू से।",
-   "cap": "Brand deal aati hai, aap reel banate hain, aur deal khatam. Agle mahine, phir shuru se.",
+   "say": "क्रिएटर्स, क्या आप भी, इन्हीं सलाखों के पीछे हैं?",
+   "cap": "Creators, kya aap bhi, inhi salaakhon ke peeche hain?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं, जो हर रील के बाद भी रहता है।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain, jo har reel ke baad bhi rehta hai.",
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं। और हर सेल पर, कमाई आपकी।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain. Aur har sale par, kamai aapki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो। बिज़नेस हम देखते हैं, आप बस स्टोर शेयर कीजिए। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Followers kitne bhi hon, bas account public ho. Business hum dekhte hain, aap bas store share kijiye. Payment, delivery aur support, hamara kaam.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
-   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "say": "स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, bas account public ho.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "इस बार रेत का नहीं, अपना स्टोर बनाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Is baar ret ka nahi, apna store banaiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "say": "दरवाज़ा खुला है। इस बार उड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Darwaza khula hai. Is baar udiye. Comment mein STORE likhiye, hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,134 +63,59 @@
    "lines": [
     0
    ],
-   "sky": "r",
+   "sky": "p",
    "pop": [],
-   "cas": [
-    [
-     0,
-     0
-    ]
-   ],
-   "girl": "up",
-   "wave": [
-    [
-     0.5,
-     1.1
-    ]
-   ]
+   "cage": 1
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "r",
+   "sky": "p",
    "pop": [],
-   "cas": [
-    [
-     1,
-     0.02
-    ],
-    [
-     2,
-     0.26
-    ]
+   "cage": 1,
+   "try": [
+    0.3
    ],
-   "girl": "up",
-   "fans": 1,
-   "cx": 500,
-   "cs": 0.92,
-   "say": [
-    [
-     "Wah!",
-     850,
-     960,
-     0.5,
-     0.8
-    ],
-    [
-     "Kya baat hai!",
-     640,
-     790,
-     0.7,
-     1
-    ]
-   ]
+   "sad": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "r",
+   "sky": "p",
    "pop": [],
-   "cas": [
-    [
-     2,
-     0
-    ]
-   ],
-   "girl": "sad",
-   "dusk": 1,
-   "cx": 560,
-   "cs": 0.92,
-   "wave": [
-    [
-     0.14,
-     0.82
-    ]
-   ]
+   "cage": 1,
+   "words": 0.56,
+   "sad": 1
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "r",
+   "sky": "p",
    "pop": [],
-   "wave": [
-    [
-     -0.12,
-     0.5
-    ]
-   ],
-   "write": 0.12
+   "bars": 1,
+   "read": [
+    0,
+    0.36,
+    0.68
+   ]
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "r",
+   "sky": "p",
    "pop": [],
-   "cas": [
-    [
-     0,
-     0.02,
-     "DEAL 1"
-    ],
-    [
-     1,
-     0.62,
-     "DEAL 2"
-    ]
-   ],
-   "girl": "sad",
-   "cx": 520,
-   "cs": 0.9,
-   "wave": [
-    [
-     0.22,
-     0.62
-    ],
-    [
-     0.74,
-     1.12
-    ]
-   ],
+   "bars": 1,
    "big": [
-    "Deal khatam, phir zero",
-    0.36
+    "Kya AAP bhi?",
+    0.2
    ]
   },
   {
@@ -203,8 +123,8 @@
    "lines": [
     5
    ],
-   "sky": "r",
-   "top": "Ab apna store",
+   "sky": "p",
+   "top": "Har sale par kamai",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
@@ -214,24 +134,32 @@
      0.04
     ]
    ],
-   "rise": 0.36,
-   "own": 1,
-   "girl": "x",
-   "gx": 170,
-   "wave": [
-    [
-     0.62,
-     1.02,
-     700
-    ]
-   ]
+   "store": 1,
+   "rise": 0.34,
+   "tape": 1
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "r",
+   "sky": "p",
+   "top": "Har doubt ka jawaab",
+   "pop": [],
+   "store": 1,
+   "tape": 1,
+   "tear": [
+    0.05,
+    0.38,
+    0.72
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "p",
    "top": "Koolhug",
    "pop": [
     [
@@ -241,66 +169,30 @@
      1375
     ]
    ],
-   "own": 1,
-   "dim": 1,
-   "surf": 1
-  },
-  {
-   "set": "v",
-   "lines": [
-    7
-   ],
-   "sky": "r",
-   "top": "Har sale par kamai",
-   "pop": [],
-   "own": 1,
-   "flow": 1,
-   "girl": "up",
-   "gx": 170,
-   "boards": [
-    0.57,
-    0.67,
-    0.78
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "r",
-   "top": "Koi bhi creator",
-   "pop": [],
-   "fol": 1,
-   "boards": [
-    0.05,
-    0.5
-   ]
+   "store": 1,
+   "dim": 1
   },
   {
    "set": "cta",
    "lines": [
-    9
+    8
    ],
-   "sky": "r",
-   "top": "Comment kijiye",
+   "sky": "p",
+   "top": "Is baar udiye",
    "pop": [],
-   "own": 1,
-   "surf": 1,
-   "joy": 1,
-   "girl": "up",
-   "gx": 170
+   "store": 1,
+   "free": 1
   }
  ],
- "caption": "Wo roz ghar banati thi. Roz lehar use mita deti… 🌊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli brand deal kitne din chali? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apna store: Comment STORE",
+ "caption": "Pinjre ka darwaza khula tha. Phir bhi chidiya udi nahi. Kyun? 🕊️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko kaunsi baat rok rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar udiye: Comment STORE",
  "voice": {
-  "name": "rehan_hi_social",
+  "name": "manan_hi_conversational",
   "score": 7.5,
-  "match": 0.919,
+  "match": 0.776,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.14
+  "tempo": 1.032
  }
 }
