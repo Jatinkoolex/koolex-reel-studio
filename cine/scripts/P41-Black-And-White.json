@@ -1,0 +1,208 @@
+{
+ "id": "P41",
+ "name": "P41-Black-And-White",
+ "hold": 2.8,
+ "cast": [
+  "g:Gacrux",
+  "g:Charon",
+  "g:Iapetus"
+ ],
+ "theme": "peach",
+ "look": "silent",
+ "mood": "ragtime",
+ "style": "an old-time storyteller narrating a 1920s silent film; charming, theatrical, warm",
+ "lines": [
+  {
+   "say": "बहुत पुरानी बात है। एक क्रिएटर था।",
+   "cap": "Bahut purani baat hai. Ek creator tha.",
+   "tone": "old storyteller, nostalgic, crackling charm"
+  },
+  {
+   "say": "वो दिन रात, रील्स बनाता था।",
+   "cap": "Wo din raat, reels banata tha.",
+   "tone": "fond"
+  },
+  {
+   "say": "लोग कहते, वाह! कहाँ से लिया?",
+   "cap": "Log kehte, waah! Kahan se liya?",
+   "tone": "acting out admiring crowd"
+  },
+  {
+   "say": "और सब दौड़ पड़ते... किसी और की दुकान पर।",
+   "cap": "Aur sab daud padte… kisi aur ki dukaan par.",
+   "tone": "picking up speed, then falling"
+  },
+  {
+   "say": "क्रिएटर को मिलता...",
+   "cap": "Creator ko milta…",
+   "tone": "pause"
+  },
+  {
+   "say": "सिर्फ़ धन्यवाद।",
+   "cap": "Sirf dhanyavaad.",
+   "tone": "silent movie title card, flat"
+  },
+  {
+   "say": "फिर एक दिन... उसने एक शब्द लिखा।",
+   "cap": "Phir ek din… usne ek shabd likha.",
+   "tone": "mystery, hope"
+  },
+  {
+   "say": "और उसके नाम का, अपना स्टोर खुल गया।",
+   "cap": "Aur uske naam ka, apna store khul gaya.",
+   "tone": "joy bursting, the world gains colour"
+  },
+  {
+   "say": "कूलेक्स ने बनाया। हर सेल पर, अब उसकी कमाई।",
+   "cap": "Koolex ne banaya. Har sale par, ab uski kamai.",
+   "tone": "bright, warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स देखता है।",
+   "cap": "Payment, delivery, support, Koolex dekhta hai.",
+   "tone": "relaxed"
+  },
+  {
+   "say": "क्रिएटर्स, अब रंग भरने की बारी आपकी है। लिखिए, स्टोर।",
+   "cap": "Creators, ab rang bharne ki baari aapki hai. Likhiye, STORE.",
+   "tone": "smiling at the viewer"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "talk@0"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "studio",
+   "cam": "close",
+   "do": [
+    "rec@0",
+    "talk@0"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "bubbles",
+   "cam": "front",
+   "do": [
+    "many"
+   ],
+   "texts": [
+    "Waah!",
+    "Kahan se?",
+    "Link?"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "shop",
+   "cam": "wide",
+   "do": [
+    "crowd@0.2"
+   ],
+   "o": {
+    "open": 1
+   },
+   "sign": "KISI AUR KI",
+   "sign2": "AAPKA STORE",
+   "long": false
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "studio",
+   "cam": "left",
+   "do": [
+    "sad@0.1"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "studio",
+   "cam": "left",
+   "do": [],
+   "card2": [
+    "~ Dhanyavaad ~",
+    "Bas itna hi."
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "comment@0"
+   ],
+   "long": false
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.6"
+   ],
+   "colour": 0.7,
+   "long": false
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "long": false
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.4"
+   ]
+  }
+ ],
+ "caption": "Pehle zindagi black and white thi… 🎞️\n\nAapki reel journey kis saal shuru hui? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #blackandwhite\n\nRang bharna hai? Comment STORE"
+}

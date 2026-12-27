@@ -1,0 +1,320 @@
+{
+ "id": "P39",
+ "name": "P39-Yatrigan",
+ "engine": "flap",
+ "mood": "indie",
+ "style": "an Indian railway station announcer: formal, melodic, perfectly polite, with dry comedy underneath",
+ "hold": 2.8,
+ "cast": [
+  "g:Erinome",
+  "g:Kore",
+  "g:Vindemiatrix"
+ ],
+ "lines": [
+  {
+   "say": "यात्रीगण कृपया ध्यान दें। ये घोषणा, क्रिएटर्स के लिए है।",
+   "cap": "Yatrigan kripya dhyaan dein. Ye ghoshna, creators ke liye hai.",
+   "tone": "Indian railway station announcer, formal sing-song, polite"
+  },
+  {
+   "say": "आपकी रील से चलने वाली, सेल एक्सप्रेस...",
+   "cap": "Aapki reel se chalne waali, Sale Express…",
+   "tone": "formal announcement"
+  },
+  {
+   "say": "प्लेटफ़ॉर्म नंबर, किसी और पर आ रही है।",
+   "cap": "Platform number, kisi aur par aa rahi hai.",
+   "tone": "formal, slightly awkward"
+  },
+  {
+   "say": "कमाई लोकल, अपने समय से, कई साल लेट है।",
+   "cap": "Kamai Local, apne samay se, kai saal late hai.",
+   "tone": "formal, apologetic"
+  },
+  {
+   "say": "थैंक यू पैसेंजर... बिल्कुल समय पर है।",
+   "cap": "Thank You Passenger… bilkul samay par hai.",
+   "tone": "formal, deadpan, proud"
+  },
+  {
+   "say": "असुविधा के लिए खेद नहीं... समाधान है।",
+   "cap": "Asuvidha ke liye khed nahi… samadhaan hai.",
+   "tone": "formal turning hopeful"
+  },
+  {
+   "say": "आ रही है, कूलेक्स एक्सप्रेस। आपके नाम के स्टोर के साथ।",
+   "cap": "Aa rahi hai, Koolex Express. Aapke naam ke store ke saath.",
+   "tone": "excited announcement"
+  },
+  {
+   "say": "अब हर सेल की कमाई, आपके प्लेटफ़ॉर्म पर।",
+   "cap": "Ab har sale ki kamai, aapke platform par.",
+   "tone": "happy announcement"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के डिब्बे, कूलेक्स लगाएगा।",
+   "cap": "Payment, delivery, support ke dibbe, Koolex lagayega.",
+   "tone": "formal, assured"
+  },
+  {
+   "say": "सामान में, कूलहग ज़रूर रखें।",
+   "cap": "Saamaan mein, Koolhug zaroor rakhein.",
+   "tone": "warm, caring"
+  },
+  {
+   "say": "अपनी सीट के लिए, कमेंट में लिखें, स्टोर।",
+   "cap": "Apni seat ke liye, comment mein likhein, STORE.",
+   "tone": "smiling, formal invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ],
+   "rows": [
+    "",
+    [
+     "YATRIGAN",
+     "#ffd21f"
+    ],
+    [
+     "KRIPYA",
+     "#ffd21f"
+    ],
+    [
+     "DHYAAN DEIN",
+     "#ffd21f"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    1
+   ],
+   "rows": [
+    [
+     "SALE EXPRESS",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "VIA:",
+     "#ffffff"
+    ],
+    [
+     "AAPKI REEL",
+     "#ffffff"
+    ],
+    [
+     "HOUSEFULL!",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    2
+   ],
+   "rows": [
+    [
+     "SALE EXPRESS",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "PLATFORM:",
+     "#ffffff"
+    ],
+    [
+     "KISI AUR KA",
+     "#ff5a5a"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    3
+   ],
+   "rows": [
+    [
+     "KAMAI LOCAL",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "STATUS:",
+     "#ffffff"
+    ],
+    [
+     "KAI SAAL",
+     "#ff5a5a"
+    ],
+    [
+     "LATE",
+     "#ff5a5a"
+    ]
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    4
+   ],
+   "rows": [
+    [
+     "THANK YOU",
+     "#ffd21f"
+    ],
+    [
+     "PASSENGER",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "STATUS:",
+     "#ffffff"
+    ],
+    [
+     "ON TIME!",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    5
+   ],
+   "rows": [
+    "",
+    [
+     "KHED NAHI",
+     "#ffffff"
+    ],
+    "",
+    [
+     "SAMADHAAN",
+     "#5dff9b"
+    ],
+    [
+     "HAI!",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    6
+   ],
+   "train": 1,
+   "rows": [
+    [
+     "KOOLEX",
+     "#ffd21f"
+    ],
+    [
+     "EXPRESS",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "AAPKA STORE",
+     "#5dff9b"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    7
+   ],
+   "rows": [
+    [
+     "HAR SALE",
+     "#ffd21f"
+    ],
+    [
+     "KI KAMAI",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "PLATFORM:",
+     "#ffffff"
+    ],
+    [
+     "AAPKA!",
+     "#5dff9b"
+    ]
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    8
+   ],
+   "rows": [
+    "",
+    [
+     "PAYMENT    OK",
+     "#5dff9b"
+    ],
+    [
+     "DELIVERY   OK",
+     "#5dff9b"
+    ],
+    [
+     "SUPPORT    OK",
+     "#5dff9b"
+    ],
+    ""
+   ]
+  },
+  {
+   "set": "rows",
+   "lines": [
+    9
+   ],
+   "photo": "pink",
+   "rows": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "rows": [
+    [
+     "AAPKI SEAT",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "S T O R E",
+     "#5dff9b"
+    ],
+    "",
+    [
+     "COMMENT MEIN",
+     "#ffffff"
+    ]
+   ]
+  }
+ ],
+ "caption": "Yatrigan kripya dhyaan dein 🚉\n\nAapki Kamai Local kitni late hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #indianrailways\n\nSeat pakki: Comment STORE"
+}
