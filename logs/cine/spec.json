@@ -1,54 +1,49 @@
 {
- "id": "P67",
- "name": "P67-Gumshuda-Kamai",
+ "id": "P70",
+ "name": "P70-Radio-Koolex",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "case",
- "at": 0.42,
- "mood": "mystic",
- "style": "Natural, warm and clear, like telling a friend an interesting case, light suspense in the first line only",
+ "engine": "radio",
+ "at": 0.38,
+ "mood": "ragtime",
+ "style": "Warm, friendly radio host speaking to one listener, natural and clear, unhurried",
  "lines": [
   {
-   "say": "गुमशुदा की तलाश! क्रिएटर्स की कमाई।",
-   "cap": "Gumshuda ki talaash! Creators ki kamai.",
+   "say": "क्रिएटर्स, आज का सवाल। आपकी कमाई कहाँ जाती है?",
+   "cap": "Creators, aaj ka sawaal. Aapki kamai kahan jaati hai?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पहला सुराग। रील क्रिएटर ने बनाई, और ख़ूब चली।",
-   "cap": "Pehla suraag. Reel creator ne banayi, aur khoob chali.",
+   "say": "आपकी रील देखकर, लोग सामान ख़रीदते हैं। पर आपको कुछ क्यों नहीं मिलता?",
+   "cap": "Aapki reel dekhkar, log saamaan khareedte hain. Par aapko kuch kyun nahi milta?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "दूसरा सुराग। रील देखकर, लोगों ने सामान ख़रीदा।",
-   "cap": "Doosra suraag. Reel dekhkar, logon ne saamaan khareeda.",
+   "say": "जवाब आसान है। क्योंकि दुकान, किसी और की है।",
+   "cap": "Jawaab aasaan hai. Kyunki dukaan, kisi aur ki hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "तीसरा सुराग। दुकान किसी और की थी। कमाई वहीं चली गई।",
-   "cap": "Teesra suraag. Dukaan kisi aur ki thi. Kamai wahin chali gayi.",
+   "say": "तो दुकान अपनी कर लीजिए। कूलेक्स, आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To dukaan apni kar lijiye. Koolex, aapke naam ka online store banata hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "केस सुलझाया कूलेक्स ने, जो एक इंडियन ब्रांड है। अब स्टोर, आपके नाम का होगा।",
-   "cap": "Case suljhaya Koolex ne, jo ek Indian brand hai. Ab store, aapke naam ka hoga.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। और स्टोर में मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex ek Indian brand hai. Aur store mein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "आप रील में स्टोर शेयर कीजिए। हर सेल पर, आपकी कमाई होगी।",
+   "cap": "Aap reel mein store share kijiye. Har sale par, aapki kamai hogi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील में अपना स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
-   "cap": "Aap reel mein apna store share kijiye. Aur har sale par, kamai aapki.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करेगा।",
-   "cap": "Payment, delivery, support, sab Koolex karega.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभालेगा।",
+   "cap": "Payment, delivery, support, sab Koolex sambhalega.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +52,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अपनी कमाई ढूँढनी है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Apni kamai dhoondhni hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "आप भी जुड़िए। कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Aap bhi judiye. Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,36 +63,37 @@
    "lines": [
     0
    ],
-   "sky": "x",
-   "pop": []
+   "sky": "day",
+   "pop": [
+    [
+     "girl:up",
+     540,
+     440,
+     650
+    ]
+   ]
   },
   {
    "set": "pg",
    "lines": [
     1
    ],
-   "top": "Suraag 1: Reel",
-   "sky": "x",
+   "top": "Aaj ka sawaal",
+   "sky": "sad",
    "pop": [
     [
-     "girl:up",
-     330,
-     430,
-     -60,
-     0,
-     -5,
+     "girl:sad",
+     300,
      560,
-     "#cfe6ff"
+     800
     ],
     [
-     "phone:khali",
-     760,
-     400,
-     80,
-     0.35,
-     4,
-     620,
-     "#ffd9e8"
+     "card:Aapko kuch/kyun nahi milta?/#5b3df5",
+     700,
+     480,
+     430,
+     0.45,
+     3
     ]
    ]
   },
@@ -106,38 +102,14 @@
    "lines": [
     2
    ],
-   "top": "Suraag 2: Log khareede",
-   "sky": "x",
+   "top": "Jawaab",
+   "sky": "sad",
    "pop": [
     [
-     "kid:#ff6f91/#3a2016",
-     270,
-     370,
-     -120,
-     0,
-     -6,
-     470,
-     "#fff0b3"
-    ],
-    [
-     "kid:#4f8bff/#1d1410",
-     770,
-     370,
-     -60,
-     0.3,
-     5,
-     470,
-     "#d4f5e4"
-    ],
-    [
-     "kid:#17b083/#2b1a14",
-     520,
-     370,
-     235,
-     0.45,
-     -2,
-     410,
-     "#ffd9e8"
+     "shop:KISI AUR KI",
+     540,
+     840,
+     790
     ]
    ]
   },
@@ -146,49 +118,44 @@
    "lines": [
     3
    ],
-   "top": "Suraag 3: Dukaan",
-   "sky": "x",
+   "top": "Apna online store",
+   "sky": "day",
    "pop": [
     [
-     "shop:KISI AUR KI",
-     540,
-     760,
-     60,
-     0,
-     -2,
-     720,
-     "#d9deea"
+     "shop:AAPKA STORE/1",
+     610,
+     700,
+     790
+    ],
+    [
+     "girl:up",
+     240,
+     430,
+     805
     ]
-   ],
-   "x": 0.6
+   ]
   },
   {
    "set": "pg",
    "lines": [
     4
    ],
-   "top": "Case solved!",
-   "sky": "win",
+   "top": "Koolex ka Koolhug",
+   "sky": "pink",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     400,
-     560,
-     -225,
-     0.03,
-     -4,
-     320,
-     "#ffe3b0"
+     540,
+     500,
+     300,
+     0.02
     ],
     [
-     "shop:AAPKA STORE/1",
-     610,
-     680,
-     205,
-     0.55,
-     3,
-     520,
-     "#fff0b3"
+     "toy:pink",
+     540,
+     640,
+     815,
+     0.33
     ]
    ]
   },
@@ -197,18 +164,21 @@
    "lines": [
     5
    ],
-   "top": "Store mein: Koolhug",
-   "sky": "win",
+   "top": "Har sale par kamai",
+   "sky": "mint",
    "pop": [
     [
-     "toy:pink",
-     540,
+     "phone:x",
+     290,
+     680,
+     790
+    ],
+    [
+     "coins:x",
+     710,
+     620,
      780,
-     60,
-     0,
-     -2,
-     800,
-     "#ffd9e8"
+     0.45
     ]
    ]
   },
@@ -217,28 +187,29 @@
    "lines": [
     6
    ],
-   "top": "Kamai mil gayi!",
-   "sky": "win",
+   "top": "Koolex ka kaam",
+   "sky": "blue",
    "pop": [
     [
-     "phone:x",
-     290,
-     430,
-     -60,
-     0,
-     -5,
-     620,
-     "#cfe6ff"
+     "card:Payment//#17b083",
+     540,
+     500,
+     275,
+     0.02
     ],
     [
-     "coins:x",
-     740,
+     "card:Delivery//#ff8a1f",
+     540,
+     500,
      520,
-     100,
-     0.5,
-     4,
-     600,
-     "#d4f5e4"
+     0.2
+    ],
+    [
+     "card:Support//#4f6bff",
+     540,
+     500,
+     765,
+     0.38
     ]
    ]
   },
@@ -247,86 +218,40 @@
    "lines": [
     7
    ],
-   "top": "Koolex ka kaam",
-   "sky": "win",
-   "pop": [
-    [
-     "card:Payment//#17b083",
-     360,
-     480,
-     -235,
-     0.02,
-     -4,
-     290,
-     "#d4f5e4"
-    ],
-    [
-     "card:Delivery//#ff8a1f",
-     710,
-     480,
-     20,
-     0.2,
-     4,
-     290,
-     "#ffe3b0"
-    ],
-    [
-     "card:Support//#4f6bff",
-     380,
-     480,
-     275,
-     0.38,
-     -3,
-     290,
-     "#cfe6ff"
-    ]
-   ]
-  },
-  {
-   "set": "pg",
-   "lines": [
-    8
-   ],
    "top": "Kaun kar sakta hai?",
-   "sky": "win",
+   "sky": "lilac",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     420,
-     580,
-     -130,
-     0.02,
-     -4,
-     360,
-     "#e8dcff"
+     540,
+     680,
+     385,
+     0.02
     ],
     [
      "card:Account/public/#e0245e",
-     660,
-     580,
-     260,
-     0.5,
-     4,
-     360,
-     "#ffd9e8"
+     540,
+     680,
+     745,
+     0.5
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    8
    ],
    "top": "Comment kijiye",
-   "sky": "win",
+   "sky": "pink",
    "pop": []
   }
  ],
- "caption": "GUMSHUDA: creators ki kamai 🔍\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki kamai aakhri baar kahan dekhi gayi thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #gumshuda\n\nKamai dhoondhni hai? Comment STORE",
+ "caption": "Aaj ka sawaal: creators ki kamai kahan jaati hai? 📻\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka sawaal kya hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #radio\n\nJudna hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.889,
+  "match": 0.851,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
