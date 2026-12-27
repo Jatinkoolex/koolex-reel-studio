@@ -1,13 +1,15 @@
 {
  "name": "P20-Ek-Ungli-Giraiye",
- "voice": "g:Iapetus",
+ "voice": "g:Achird",
  "voice_score": 9.0,
- "note": "Exceptional conversational delivery with natural pauses and warm engagement, perfect for an Instagram reel.",
- "match": 0.91,
+ "note": "Fantastic conversational reel tone with perfect pacing, natural pauses, and engaging energy throughout.",
+ "match": 0.901,
  "look": {
-  "score": 9,
-  "defects": []
+  "score": 8,
+  "defects": [
+   "Large 'STORE' text at the bottom of frames 17 and 18 is cut off by the screen edge"
+  ]
  },
- "seconds": 34.8,
+ "seconds": 33.2,
  "delivered": true
 }
