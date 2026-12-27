@@ -100,6 +100,6 @@ def judge(wav, text):
                 return r
             except Exception as e:
                 last = m + ' ' + err(e)[:160]
-                if '503' in last:
+                if '503' in last or 'timed out' in last:
                     break                      # overloaded model: the next one is quicker than waiting
     return {'score': None, 'note': 'judge unavailable ' + last}

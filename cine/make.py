@@ -55,12 +55,16 @@ QA = """These frames (in order) are from one animated Instagram reel. You are a 
 def vision(sheet):
     import voice as v
     img = base64.b64encode(open(sheet, 'rb').read()).decode()
-    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash'):
+    import time; end = time.time() + 300
+    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-3-flash-preview'):
         for k in v.aw.all_keys():
+            if time.time() > end: return None
             try:
                 d = v.post(f'{v.GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': QA}, {'inline_data': {'mime_type': 'image/jpeg', 'data': img}}]}], 'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}, timeout=75)
                 return json.loads(d['candidates'][0]['content']['parts'][0]['text'])
-            except Exception as e: print('vision', m, v.err(e)[:120])
+            except Exception as e:
+                x = v.err(e)[:120]; print('vision', m, x)
+                if '503' in x or 'timed out' in x: break
     return None
 
 
