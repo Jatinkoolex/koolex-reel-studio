@@ -1,34 +1,34 @@
 {
- "id": "P75",
- "name": "P75-Hero-Aap-Hain",
+ "id": "P76",
+ "name": "P76-Khaali-Dabba",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "cinema",
- "at": 0.4,
- "mood": "funk",
+ "engine": "dabba",
+ "at": 0.45,
+ "mood": "warm",
  "style": "natural, warm, clear, like explaining to a friend across the table",
  "lines": [
   {
-   "say": "क्रिएटर्स, हीरो आप हैं। तो कमाई किसी और की क्यों?",
-   "cap": "Creators, hero aap hain. To kamai kisi aur ki kyun?",
+   "say": "क्रिएटर्स, आप सबका डिब्बा भरते हैं। आपका ख़ाली क्यों?",
+   "cap": "Creators, aap sabka dabba bharte hain. Aapka khaali kyun?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपकी रील हिट होती है। लोग देखते हैं, और सामान ख़रीदते हैं।",
-   "cap": "Aapki reel hit hoti hai. Log dekhte hain, aur saamaan khareedte hain.",
+   "say": "आप रील बनाते हैं। लोग देखते हैं, और सामान ख़रीदते हैं।",
+   "cap": "Aap reel banate hain. Log dekhte hain, aur saamaan khareedte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर कमाई जाती है, किसी और की दुकान में। हीरो को मिलता है, सिर्फ़ थैंक यू।",
-   "cap": "Par kamai jaati hai, kisi aur ki dukaan mein. Hero ko milta hai, sirf thank you.",
+   "say": "पर कमाई जाती है, किसी और के डिब्बे में। और आपको मिलता है, सिर्फ़ थैंक यू।",
+   "cap": "Par kamai jaati hai, kisi aur ke dabbe mein. Aur aapko milta hai, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इंटरवल के बाद, कहानी बदलती है। हीरो का, अपना ऑनलाइन स्टोर खुलता है।",
-   "cap": "Interval ke baad, kahani badalti hai. Hero ka, apna online store khulta hai.",
+   "say": "अब अपना डिब्बा खोलिए। इसमें है, आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Ab apna dabba kholiye. Isme hai, aapke naam ka online store.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -37,8 +37,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "स्टोर में मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Store mein milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हीरो बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Hero banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "अपना डिब्बा भरना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Apna dabba bharna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -68,13 +68,13 @@
    "lines": [
     0
    ],
-   "sky": "gold",
+   "sky": "day",
    "pop": [
     [
-     "girl:up",
-     455,
-     480,
-     668
+     "card:KHAALI?//#8a93a2",
+     540,
+     520,
+     -20
     ]
    ]
   },
@@ -83,40 +83,40 @@
    "lines": [
     1
    ],
-   "top": "Reel superhit",
+   "top": "Reel aapki",
    "sky": "blue",
    "pop": [
     [
      "phone:khali",
-     185,
-     600,
-     655
+     270,
+     640,
+     60
     ],
     [
      "girl:up",
-     365,
-     420,
-     670
+     430,
+     450,
+     60
     ],
     [
      "kid:#ff6f91/#3a2016",
-     560,
-     370,
-     655,
+     620,
+     400,
+     60,
      0.35
     ],
     [
      "kid:#4f8bff/#1d1410",
-     695,
-     370,
-     670,
+     740,
+     400,
+     64,
      0.42
     ],
     [
      "kid:#17b083/#2b1a14",
-     825,
-     370,
-     655,
+     850,
+     400,
+     60,
      0.49
     ]
    ]
@@ -131,21 +131,21 @@
    "pop": [
     [
      "shop:KISI AUR KI",
-     630,
+     700,
      540,
-     650
+     30
     ],
     [
      "girl:sad",
-     200,
-     460,
-     660
+     300,
+     480,
+     60
     ],
     [
      "card:Thank you//#e0245e",
-     225,
-     410,
-     255,
+     320,
+     430,
+     -330,
      0.62,
      -4
     ]
@@ -156,21 +156,15 @@
    "lines": [
     3
    ],
-   "top": "INTERVAL",
+   "top": "Aapka dabba",
    "sky": "gold",
    "pop": [
     [
      "shop:AAPKA STORE/1",
-     570,
-     660,
-     660,
-     0.4
-    ],
-    [
-     "girl:up",
-     160,
-     430,
-     672
+     540,
+     740,
+     30,
+     0.3
     ]
    ]
   },
@@ -179,14 +173,14 @@
    "lines": [
     4
    ],
-   "top": "Store kaun banata hai?",
+   "top": "Kaun banata hai?",
    "sky": "lilac",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     455,
-     800,
-     540
+     540,
+     780,
+     -90
     ]
    ]
   },
@@ -200,9 +194,9 @@
    "pop": [
     [
      "toy:pink",
-     455,
-     700,
-     680
+     540,
+     740,
+     70
     ]
    ]
   },
@@ -211,20 +205,20 @@
    "lines": [
     6
    ],
-   "top": "Kamai hero ki",
+   "top": "Dabba bhar gaya!",
    "sky": "mint",
    "pop": [
     [
      "phone:x",
-     215,
-     630,
-     655
+     300,
+     660,
+     60
     ],
     [
      "coins:x",
-     630,
-     600,
-     655,
+     690,
+     620,
+     50,
      0.5
     ]
    ]
@@ -239,23 +233,23 @@
    "pop": [
     [
      "card:Payment//#17b083",
-     455,
-     450,
-     235,
+     540,
+     460,
+     -460,
      0.08
     ],
     [
      "card:Delivery//#ff8a1f",
-     455,
-     450,
-     450,
+     540,
+     460,
+     -240,
      0.24
     ],
     [
      "card:Support//#4f6bff",
-     455,
-     450,
-     665,
+     540,
+     460,
+     -20,
      0.4
     ]
    ]
@@ -265,21 +259,21 @@
    "lines": [
     8
    ],
-   "top": "Kaun hero ban sakta hai?",
+   "top": "Kaun kar sakta hai?",
    "sky": "lilac",
    "pop": [
     [
      "card:Followers/kitne bhi/#5b3df5",
-     455,
-     580,
-     330,
+     540,
+     560,
+     -330,
      0.08
     ],
     [
      "card:Account/public/#e0245e",
-     455,
-     580,
-     650,
+     540,
+     560,
+     -20,
      0.5
     ]
    ]
@@ -294,11 +288,11 @@
    "pop": []
   }
  ],
- "caption": "Hero aap hain. To kamai kisi aur ki kyun? 🎬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki film ka naam kya hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #filmy\n\nHero banna hai? Comment STORE",
+ "caption": "Aap sabka dabba bharte hain. Aapka khaali kyun? 🍱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke dabbe mein aaj kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dabba\n\nApna dabba bharna hai? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.901,
+  "match": 0.91,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
