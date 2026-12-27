@@ -1,0 +1,306 @@
+{
+ "id": "P69",
+ "name": "P69-Jaadu-Ka-Shabd",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "jaadu",
+ "at": 0.2,
+ "mood": "mystic",
+ "style": "Warm, playful magician talking to a friend, natural and clear, not theatrical",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, जादू देखिए। रील आपकी, और कमाई ग़ायब!",
+   "cap": "Creators, jaadu dekhiye. Reel aapki, aur kamai gaayab!",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपने रील बनाई। लोगों ने देखी, और सामान ख़रीद लिया।",
+   "cap": "Aapne reel banayi. Logon ne dekhi, aur saamaan khareed liya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर पैसे गए, किसी और की दुकान में। आपके हाथ आया, सिर्फ़ थैंक यू।",
+   "cap": "Par paise gaye, kisi aur ki dukaan mein. Aapke haath aaya, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अब असली जादू देखिए। आपके नाम का, अपना ऑनलाइन स्टोर।",
+   "cap": "Ab asli jaadu dekhiye. Aapke naam ka, apna online store.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ये जादू कूलेक्स करता है। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Ye jaadu Koolex karta hai. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप रील में अपना स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
+   "cap": "Aap reel mein apna store share kijiye. Aur har sale par, kamai aapki.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Payment, delivery, support, sab Koolex karta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "जादू का शब्द है, स्टोर। कमेंट में लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Jaadu ka shabd hai, STORE. Comment mein likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "coins:x",
+     540,
+     520,
+     1130,
+     0,
+     0.72
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "top": "Reel aapki",
+   "sky": "blue",
+   "pop": [
+    [
+     "phone:khali",
+     290,
+     640,
+     1010
+    ],
+    [
+     "girl:up",
+     480,
+     430,
+     1040
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     700,
+     390,
+     1010,
+     0.4
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     900,
+     390,
+     1010,
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "top": "Kamai gaayab!",
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     700,
+     580,
+     1040
+    ],
+    [
+     "girl:sad",
+     260,
+     480,
+     1050
+    ],
+    [
+     "card:Thank you//#e0245e",
+     265,
+     440,
+     620,
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "top": "Asli jaadu",
+   "sky": "pink",
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     540,
+     860,
+     1080,
+     0.35
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "top": "Jaadugar kaun?",
+   "sky": "day",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     860,
+     960
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "top": "Koolhug",
+   "sky": "mint",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     780,
+     1080
+    ],
+    [
+     "toy:blue",
+     210,
+     330,
+     690,
+     0.45
+    ],
+    [
+     "toy:purple",
+     880,
+     330,
+     690,
+     0.55
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "top": "Kamai wapas!",
+   "sky": "gold",
+   "pop": [
+    [
+     "phone:x",
+     270,
+     620,
+     1030
+    ],
+    [
+     "coins:x",
+     720,
+     640,
+     1040,
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "top": "Koolex karta hai",
+   "sky": "blue",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     540,
+     520,
+     640,
+     0.02
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     520,
+     880,
+     0.2
+    ],
+    [
+     "card:Support//#4f6bff",
+     540,
+     520,
+     1120,
+     0.38
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "top": "Kaun kar sakta hai?",
+   "sky": "pink",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     290,
+     500,
+     700,
+     0.02
+    ],
+    [
+     "card:Account/public/#e0245e",
+     790,
+     500,
+     700,
+     0.5
+    ],
+    [
+     "girl:up",
+     540,
+     480,
+     1100
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "top": "Jaadu ka shabd",
+   "sky": "day",
+   "pop": []
+  }
+ ],
+ "caption": "Jaadu dekhiye: reel aapki, kamai gaayab! 🎩\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke saath ye jaadu kitni baar hua hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jaadu\n\nJaadu ka shabd: Comment STORE"
+}

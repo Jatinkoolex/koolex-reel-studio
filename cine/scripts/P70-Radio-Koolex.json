@@ -1,0 +1,251 @@
+{
+ "id": "P70",
+ "name": "P70-Radio-Koolex",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "radio",
+ "at": 0.38,
+ "mood": "ragtime",
+ "style": "Warm, friendly radio host speaking to one listener, natural and clear, unhurried",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आज का सवाल। आपकी कमाई कहाँ जाती है?",
+   "cap": "Creators, aaj ka sawaal. Aapki kamai kahan jaati hai?",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील देखकर, लोग सामान ख़रीदते हैं। पर आपको कुछ क्यों नहीं मिलता?",
+   "cap": "Aapki reel dekhkar, log saamaan khareedte hain. Par aapko kuch kyun nahi milta?",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "जवाब आसान है। क्योंकि दुकान, किसी और की है।",
+   "cap": "Jawaab aasaan hai. Kyunki dukaan, kisi aur ki hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "तो दुकान अपनी कर लीजिए। कूलेक्स, आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To dukaan apni kar lijiye. Koolex, aapke naam ka online store banata hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। और स्टोर में मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex ek Indian brand hai. Aur store mein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप रील में स्टोर शेयर कीजिए। हर सेल पर, आपकी कमाई होगी।",
+   "cap": "Aap reel mein store share kijiye. Har sale par, aapki kamai hogi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभालेगा।",
+   "cap": "Payment, delivery, support, sab Koolex sambhalega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप भी जुड़िए। कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Aap bhi judiye. Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "girl:up",
+     540,
+     440,
+     650
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "top": "Aaj ka sawaal",
+   "sky": "sad",
+   "pop": [
+    [
+     "girl:sad",
+     300,
+     560,
+     800
+    ],
+    [
+     "card:Aapko kuch/kyun nahi milta?/#5b3df5",
+     700,
+     480,
+     430,
+     0.45,
+     3
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "top": "Jawaab",
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     540,
+     840,
+     790
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "top": "Apna online store",
+   "sky": "day",
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     610,
+     700,
+     790
+    ],
+    [
+     "girl:up",
+     240,
+     430,
+     805
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "top": "Koolex ka Koolhug",
+   "sky": "pink",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     500,
+     300,
+     0.02
+    ],
+    [
+     "toy:pink",
+     540,
+     640,
+     815,
+     0.33
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "top": "Har sale par kamai",
+   "sky": "mint",
+   "pop": [
+    [
+     "phone:x",
+     290,
+     680,
+     790
+    ],
+    [
+     "coins:x",
+     710,
+     620,
+     780,
+     0.45
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "top": "Koolex ka kaam",
+   "sky": "blue",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     540,
+     500,
+     275,
+     0.02
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     540,
+     500,
+     520,
+     0.2
+    ],
+    [
+     "card:Support//#4f6bff",
+     540,
+     500,
+     765,
+     0.38
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "top": "Kaun kar sakta hai?",
+   "sky": "lilac",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     540,
+     680,
+     385,
+     0.02
+    ],
+    [
+     "card:Account/public/#e0245e",
+     540,
+     680,
+     745,
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "top": "Comment kijiye",
+   "sky": "pink",
+   "pop": []
+  }
+ ],
+ "caption": "Aaj ka sawaal: creators ki kamai kahan jaati hai? 📻\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka sawaal kya hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #radio\n\nJudna hai? Comment STORE"
+}
