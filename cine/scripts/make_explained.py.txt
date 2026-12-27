@@ -542,3 +542,17 @@ w(89,'Khula-Pinjra',[
 ("स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('p','Koolhug',('toy:pink',540,900,1375),store=1,dim=1)),
 ("दरवाज़ा खुला है। इस बार उड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Darwaza khula hai. Is baar udiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('p','Is baar udiye',store=1,free=1,set='cta'))],
 "Pinjre ka darwaza khula tha. Phir bhi chidiya udi nahi. Kyun? 🕊️"+CAP+"Aapko kaunsi baat rok rahi hai? 👇\n\n"+H+"#kahani\n\nIs baar udiye: Comment STORE",engine='pinjra',cast=['manan_hi_conversational','manan_hi_conversational'],at=.5,mood='pinjra',style="Warm, gentle storyteller, natural and unhurried")
+
+w(90,'Hoarding-Ya-Dost',[
+("बड़े हॉर्डिंग से, कुछ नहीं बिका। दोस्त की एक बात से, सब बिक गया।","Bade hoarding se, kuch nahi bika. Dost ki ek baat se, sab bik gaya.",V('c')),
+("हज़ारों लोग, उस हॉर्डिंग के नीचे से निकले। किसी ने, ऊपर देखा तक नहीं।","Hazaaron log, us hoarding ke neeche se nikle. Kisi ne, upar dekha tak nahi.",V('c',ad=1)),
+("उसी सड़क पर, एक लड़की ने अपनी दोस्त से कहा, ये बहुत अच्छा है।","Usi sadak par, ek ladki ne apni dost se kaha, ye bahut achha hai.",V('c',two=1,say=[['Ye bahut|achha hai!',560,850,.56,1,1]])),
+("दोस्त ने अपनी दोस्त को बताया। उसने, अपनी दोस्त को। और शाम तक, पूरा शहर वही ढूँढ रहा था।","Dost ne apni dost ko bataya. Usne, apni dost ko. Aur shaam tak, poora shehar wahi dhoondh raha tha.",V('c',grid=1)),
+("क्रिएटर्स, वो लड़की आप हैं। फ़ॉलोअर्स आप पर, दोस्त जैसा भरोसा करते हैं।","Creators, wo ladki aap hain. Followers aap par, dost jaisa bharosa karte hain.",V('c',grid=2,big=['Wo ladki AAP hain!',.16])),
+("पर उस भरोसे से, दुकान किसी और की चलती है।","Par us bharose se, dukaan kisi aur ki chalti hai.",V('c','Bharosa aapka…',unki=1)),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।","Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",V('c','Dukaan bhi aapki!',('card:KOOLEX/Indian brand/#e0245e',540,505,700,.05),store=1,rise=.46)),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('c','Koolhug',('toy:pink',540,900,1375),store=1,dim=1)),
+("आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।","Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",V('c','Har sale par kamai',first=1,flow=1,panels=[['Payment','hum karenge','#8ff0c0','#a9f7d0',.57,'pay'],['Delivery','hum karenge','#ffc27a','#ffd096',.67,'del'],['Support','hum karenge','#a9c4ff','#bdd2ff',.78,'sup']])),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('c','Koi bhi creator',panels=[['Followers','kitne bhi','#d9bcff','#e4ceff',.03,'fol'],['Account','public ho','#ff9dbb','#ffb1c9',.5,'pub']])),
+("अगली बार दोस्तों को, अपनी दुकान का पता दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Agli baar doston ko, apni dukaan ka pata dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('c','Comment kijiye',store=1,set='cta'))],
+"Bada hoarding ya dost ki baat? Aap kispar bharosa karte hain? 🤔"+CAP+"Aapne kis creator ke kehne par kuch khareeda hai? Tag kijiye 👇\n\n"+H+"#comic\n\nApni dukaan ka pata: Comment STORE",engine='comic',cast=['aditya_hi_conversational','aditya_hi_conversational'],at=.55,mood='comic',style="Warm, lively storyteller, natural and unhurried")

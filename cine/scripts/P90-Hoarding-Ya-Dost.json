@@ -1,0 +1,252 @@
+{
+ "id": "P90",
+ "name": "P90-Hoarding-Ya-Dost",
+ "hold": 3.0,
+ "cast": [
+  "aditya_hi_conversational",
+  "aditya_hi_conversational"
+ ],
+ "engine": "comic",
+ "at": 0.55,
+ "mood": "comic",
+ "style": "Warm, lively storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "बड़े हॉर्डिंग से, कुछ नहीं बिका। दोस्त की एक बात से, सब बिक गया।",
+   "cap": "Bade hoarding se, kuch nahi bika. Dost ki ek baat se, sab bik gaya.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हज़ारों लोग, उस हॉर्डिंग के नीचे से निकले। किसी ने, ऊपर देखा तक नहीं।",
+   "cap": "Hazaaron log, us hoarding ke neeche se nikle. Kisi ne, upar dekha tak nahi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसी सड़क पर, एक लड़की ने अपनी दोस्त से कहा, ये बहुत अच्छा है।",
+   "cap": "Usi sadak par, ek ladki ne apni dost se kaha, ye bahut achha hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दोस्त ने अपनी दोस्त को बताया। उसने, अपनी दोस्त को। और शाम तक, पूरा शहर वही ढूँढ रहा था।",
+   "cap": "Dost ne apni dost ko bataya. Usne, apni dost ko. Aur shaam tak, poora shehar wahi dhoondh raha tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, वो लड़की आप हैं। फ़ॉलोअर्स आप पर, दोस्त जैसा भरोसा करते हैं।",
+   "cap": "Creators, wo ladki aap hain. Followers aap par, dost jaisa bharosa karte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर उस भरोसे से, दुकान किसी और की चलती है।",
+   "cap": "Par us bharose se, dukaan kisi aur ki chalti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अगली बार दोस्तों को, अपनी दुकान का पता दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Agli baar doston ko, apni dukaan ka pata dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "c",
+   "pop": []
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "c",
+   "pop": [],
+   "ad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "c",
+   "pop": [],
+   "two": 1,
+   "say": [
+    [
+     "Ye bahut|achha hai!",
+     560,
+     850,
+     0.56,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "c",
+   "pop": [],
+   "grid": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "c",
+   "pop": [],
+   "grid": 2,
+   "big": [
+    "Wo ladki AAP hain!",
+    0.16
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "c",
+   "top": "Bharosa aapka…",
+   "pop": [],
+   "unki": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "c",
+   "top": "Dukaan bhi aapki!",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     505,
+     700,
+     0.05
+    ]
+   ],
+   "store": 1,
+   "rise": 0.46
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "c",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "store": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "c",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "first": 1,
+   "flow": 1,
+   "panels": [
+    [
+     "Payment",
+     "hum karenge",
+     "#8ff0c0",
+     "#a9f7d0",
+     0.57,
+     "pay"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     "#ffc27a",
+     "#ffd096",
+     0.67,
+     "del"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     "#a9c4ff",
+     "#bdd2ff",
+     0.78,
+     "sup"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "c",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "panels": [
+    [
+     "Followers",
+     "kitne bhi",
+     "#d9bcff",
+     "#e4ceff",
+     0.03,
+     "fol"
+    ],
+    [
+     "Account",
+     "public ho",
+     "#ff9dbb",
+     "#ffb1c9",
+     0.5,
+     "pub"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "c",
+   "top": "Comment kijiye",
+   "pop": [],
+   "store": 1
+  }
+ ],
+ "caption": "Bada hoarding ya dost ki baat? Aap kispar bharosa karte hain? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapne kis creator ke kehne par kuch khareeda hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #comic\n\nApni dukaan ka pata: Comment STORE"
+}
