@@ -3,7 +3,7 @@ import { W, H, clamp, pr, lerp, eO, eIO, back, hash, cv } from './flat.js';
 import { Kitaab } from './flat12.js';
 const COL = ['#e0245e', '#ff7a1a', '#12a77f', '#3a57e8', '#8a55ff'], spring = e => e <= 0 ? 0 : 1 - Math.cos(e * 7.5) * Math.exp(-e * 4.6), RF = { willReadFrequently: true };
 const BG = { day: ['#fff4d0', '#ffd57a'], sad: ['#d6dcea', '#a3aec9'], pink: ['#ffe3ee', '#ffa9ca'], mint: ['#dcf9ec', '#8adbbd'], blue: ['#deebff', '#93b9f8'], lilac: ['#ede4ff', '#bda2f3'], gold: ['#fff3bf', '#ffc53a'] };
-class Boxed extends Kitaab {
+export class Boxed extends Kitaab {
   when(k, p, i) { return k.i ? k.a + (p[4] ? p[4] * (k.b - k.a) : this.lag + i * .13) : -1; }
   // one scene painted on its own canvas (w x h, sprites placed in box coordinates)
   box(k, t, w, h, slot, floor) { this.bx = this.bx || {}; const o = this.bx[slot] || (this.bx[slot] = cv(w, h)), c = o.getContext('2d', RF), m = this.g, C = BG[k.sky || 'day']; this.g = c; c.setTransform(1, 0, 0, 1, 0, 0); const l = c.createRadialGradient(w / 2, h * .5, 40, w / 2, h * .5, w * .8); l.addColorStop(0, C[0]); l.addColorStop(1, C[1]); c.fillStyle = l; c.fillRect(0, 0, w, h); c.save(); c.translate(w / 2, h * .52); c.rotate(t * .07); c.fillStyle = 'rgba(255,255,255,.3)'; for (let i = 0; i < 12; i++) { c.rotate(Math.PI / 6); c.beginPath(); c.moveTo(0, 0); c.lineTo(-70, -900); c.lineTo(70, -900); c.fill(); } c.restore(); if (floor) { c.fillStyle = 'rgba(90,45,30,.16)'; c.fillRect(0, floor, w, h); }

@@ -342,3 +342,28 @@ w(74,'Mela-Aapka',[
 ("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",K('Kaun aa sakta hai?','lilac',('card:Followers/kitne bhi/#5b3df5',400,530,350,.06),('card:Account/public/#e0245e',400,530,630,.5))),
 ("मेले में अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Mele mein apna store chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",K('Comment kijiye','gold',set='cta'))],
 "Mela aapka, ticket ke paise kisi aur ke? 🎡"+CAP+"Aapke mele mein kitne log aate hain? 👇\n\n"+H+"#mela\n\nApna store chahiye? Comment STORE",engine='mela',at=.45,mood='baraat',style=T)
+
+w(75,'Hero-Aap-Hain',[
+("क्रिएटर्स, हीरो आप हैं। तो कमाई किसी और की क्यों?","Creators, hero aap hain. To kamai kisi aur ki kyun?",K(None,'gold',('girl:up',455,480,668))),
+("आपकी रील हिट होती है। लोग देखते हैं, और सामान ख़रीदते हैं।","Aapki reel hit hoti hai. Log dekhte hain, aur saamaan khareedte hain.",K('Reel superhit','blue',('phone:khali',185,600,655),('girl:up',365,420,670),('kid:#ff6f91/#3a2016',560,370,655,.35),('kid:#4f8bff/#1d1410',695,370,670,.42),('kid:#17b083/#2b1a14',825,370,655,.49))),
+("पर कमाई जाती है, किसी और की दुकान में। हीरो को मिलता है, सिर्फ़ थैंक यू।","Par kamai jaati hai, kisi aur ki dukaan mein. Hero ko milta hai, sirf thank you.",K('Kamai kisi aur ki','sad',('shop:KISI AUR KI',630,540,650),('girl:sad',200,460,660),('card:Thank you//#e0245e',225,410,255,.62,-4))),
+("इंटरवल के बाद, कहानी बदलती है। हीरो का, अपना ऑनलाइन स्टोर खुलता है।","Interval ke baad, kahani badalti hai. Hero ka, apna online store khulta hai.",K('INTERVAL','gold',('shop:AAPKA STORE/1',570,660,660,.4),('girl:up',160,430,672))),
+("ये स्टोर बनाता है कूलेक्स, जो एक इंडियन ब्रांड है।","Ye store banata hai Koolex, jo ek Indian brand hai.",K('Store kaun banata hai?','lilac',('card:KOOLEX/Indian brand/#e0245e',455,800,540))),
+("स्टोर में मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Store mein milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",K('Koolhug','pink',('toy:pink',455,700,680))),
+("आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।","Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",K('Kamai hero ki','mint',('phone:x',215,630,655),('coins:x',630,600,655,.5))),
+("पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।","Payment, delivery, support, sab Koolex karta hai.",K('Koolex karta hai','blue',('card:Payment//#17b083',455,450,235,.08),('card:Delivery//#ff8a1f',455,450,450,.24),('card:Support//#4f6bff',455,450,665,.4))),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",K('Kaun hero ban sakta hai?','lilac',('card:Followers/kitne bhi/#5b3df5',455,580,330,.08),('card:Account/public/#e0245e',455,580,650,.5))),
+("हीरो बनना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Hero banna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",K('Comment kijiye','gold',set='cta'))],
+"Hero aap hain. To kamai kisi aur ki kyun? 🎬"+CAP+"Aapki film ka naam kya hoga? 👇\n\n"+H+"#filmy\n\nHero banna hai? Comment STORE",engine='cinema',at=.4,mood='funk',style=T)
+w(76,'Khaali-Dabba',[
+("क्रिएटर्स, आप सबका डिब्बा भरते हैं। आपका ख़ाली क्यों?","Creators, aap sabka dabba bharte hain. Aapka khaali kyun?",K(None,'day',('card:KHAALI?//#8a93a2',540,520,-20))),
+("आप रील बनाते हैं। लोग देखते हैं, और सामान ख़रीदते हैं।","Aap reel banate hain. Log dekhte hain, aur saamaan khareedte hain.",K('Reel aapki','blue',('phone:khali',270,640,60),('girl:up',430,450,60),('kid:#ff6f91/#3a2016',620,400,60,.35),('kid:#4f8bff/#1d1410',740,400,64,.42),('kid:#17b083/#2b1a14',850,400,60,.49))),
+("पर कमाई जाती है, किसी और के डिब्बे में। और आपको मिलता है, सिर्फ़ थैंक यू।","Par kamai jaati hai, kisi aur ke dabbe mein. Aur aapko milta hai, sirf thank you.",K('Kamai kisi aur ki','sad',('shop:KISI AUR KI',700,540,30),('girl:sad',300,480,60),('card:Thank you//#e0245e',320,430,-330,.62,-4))),
+("अब अपना डिब्बा खोलिए। इसमें है, आपके नाम का ऑनलाइन स्टोर।","Ab apna dabba kholiye. Isme hai, aapke naam ka online store.",K('Aapka dabba','gold',('shop:AAPKA STORE/1',540,740,30,.3))),
+("ये स्टोर बनाता है कूलेक्स, जो एक इंडियन ब्रांड है।","Ye store banata hai Koolex, jo ek Indian brand hai.",K('Kaun banata hai?','lilac',('card:KOOLEX/Indian brand/#e0245e',540,780,-90))),
+("उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",K('Koolhug','pink',('toy:pink',540,740,70))),
+("आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।","Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",K('Dabba bhar gaya!','mint',('phone:x',300,660,60),('coins:x',690,620,50,.5))),
+("पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।","Payment, delivery, support, sab Koolex karta hai.",K('Koolex karta hai','blue',('card:Payment//#17b083',540,460,-460,.08),('card:Delivery//#ff8a1f',540,460,-240,.24),('card:Support//#4f6bff',540,460,-20,.4))),
+("फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।","Followers kitne bhi hon. Bas account, public hona chahiye.",K('Kaun kar sakta hai?','lilac',('card:Followers/kitne bhi/#5b3df5',540,560,-330,.08),('card:Account/public/#e0245e',540,560,-20,.5))),
+("अपना डिब्बा भरना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।","Apna dabba bharna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",K('Comment kijiye','gold',set='cta'))],
+"Aap sabka dabba bharte hain. Aapka khaali kyun? 🍱"+CAP+"Aapke dabbe mein aaj kya hai? 👇\n\n"+H+"#dabba\n\nApna dabba bharna hai? Comment STORE",engine='dabba',at=.45,mood='warm',style=T)
