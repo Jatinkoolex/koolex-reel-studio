@@ -1,90 +1,65 @@
 {
- "id": "P21",
- "name": "P21-Rishta",
- "theme": "peach",
- "mood": "play",
- "style": "a funny rishta meeting over chai; polite, warm, sitcom timing, never mocking",
+ "id": "P13",
+ "name": "P13-Name-Plate",
+ "theme": "mint",
+ "mood": "warm",
+ "style": "tender storyteller describing a house, a soft surprise",
  "hold": 2.8,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Iapetus",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Achird",
-   "b": "Vindemiatrix"
-  }
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "तो बेटा... करते क्या हो?",
-   "cap": "To beta… karte kya ho?",
-   "tone": "polite aunty, inspecting",
-   "who": "b"
+   "say": "क्रिएटर्स, एक घर दिखाता हूँ आपको।",
+   "cap": "Creators, ek ghar dikhaata hoon aapko.",
+   "tone": "inviting"
   },
   {
-   "say": "जी, मैं क्रिएटर हूँ।",
-   "cap": "Ji, main creator hoon.",
-   "tone": "nervous, polite",
-   "who": "a"
+   "say": "रंग आपने किया। फूल आपने लगाए।",
+   "cap": "Rang aapne kiya. Phool aapne lagaye.",
+   "tone": "fond"
   },
   {
-   "say": "वो तो ठीक है। पर... करते क्या हो?",
-   "cap": "Wo to theek hai. Par… karte kya ho?",
-   "tone": "sweet, not satisfied",
-   "who": "b"
+   "say": "रोज़ मेहमान भी, आप ही लाते हैं।",
+   "cap": "Roz mehmaan bhi, aap hi laate hain.",
+   "tone": "fond, light"
   },
   {
-   "say": "जी, रील्स बनाता हूँ। लोग देख कर चीज़ें ख़रीदते हैं।",
-   "cap": "Ji, reels banata hoon. Log dekh kar cheezein khareedte hain.",
-   "tone": "trying hard to explain",
-   "who": "a"
+   "say": "बस, नेमप्लेट किसी और की है।",
+   "cap": "Bas, nameplate kisi aur ki hai.",
+   "tone": "quiet pause, tender"
   },
   {
-   "say": "अच्छा! तो दुकान है तुम्हारी?",
-   "cap": "Achha! To dukaan hai tumhari?",
-   "tone": "suddenly interested",
-   "who": "b"
+   "say": "आपकी हर रील, ऐसा ही एक घर है।",
+   "cap": "Aapki har reel, aisa hi ek ghar hai.",
+   "tone": "sincere"
   },
   {
-   "say": "जी... दुकान तो... किसी और की है।",
-   "cap": "Ji… dukaan to… kisi aur ki hai.",
-   "tone": "voice sinking",
-   "who": "a"
+   "say": "तो चलिए, नेमप्लेट बदलते हैं।",
+   "cap": "To chaliye, nameplate badalte hain.",
+   "tone": "smiling, hopeful"
   },
   {
-   "say": "चाय वापस ले जाओ!",
-   "cap": "Chai waapas le jaao!",
-   "tone": "loud call to the kitchen, comic",
-   "who": "b"
+   "say": "आइए। अब ये स्टोर, आपका है।",
+   "cap": "Aaiye. Ab ye store, aapka hai.",
+   "tone": "welcoming, warm"
   },
   {
-   "say": "रुकिए आंटी! कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, मेरी कमाई।",
-   "cap": "Rukiye aunty! Koolex creators ke naam ka store banata hai. Har sale par, meri kamai.",
-   "tone": "hurried, then proud",
-   "who": "a"
+   "say": "कूलेक्स क्रिएटर्स के लिए यही करता है। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex creators ke liye yahi karta hai. Har sale par, aapki kamai.",
+   "tone": "bright, friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब वो देखते हैं।",
-   "cap": "Payment, delivery, support, sab wo dekhte hain.",
-   "tone": "confident now",
-   "who": "a"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, घर के काम हमारे।",
+   "cap": "Payment, delivery, support, ghar ke kaam hamare.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "अरे चाय लाओ! और समोसे भी!",
-   "cap": "Arre chai laao! Aur samose bhi!",
-   "tone": "delighted, loud",
-   "who": "b"
-  },
-  {
-   "say": "अपना स्टोर चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna store chahiye? Comment mein likhiye, STORE.",
-   "tone": "laughing, to the viewer",
-   "who": "a"
+   "say": "अपनी नेमप्लेट चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apni nameplate chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm invitation"
   }
  ],
  "shots": [
@@ -92,107 +67,79 @@
    "lines": [
     0
    ],
-   "set": "two",
+   "set": "door",
    "cam": "front",
-   "do": [
-    "b"
-   ],
-   "text": "Karte kya ho?",
-   "o": {
-    "a": {
-     "top": "#ffc24b",
-     "long": false,
-     "skin": "#c98a5e"
-    },
-    "b": {
-     "top": "#7b3fd6",
-     "look": "mummy",
-     "long": false,
-     "skin": "#c98a5e",
-     "hair": "#8a7f86"
-    }
-   }
+   "do": [],
+   "sign": "KISI AUR KA GHAR"
   },
   {
    "lines": [
     1
    ],
-   "set": "two",
-   "cam": "a",
-   "do": [
-    "a"
-   ],
-   "text": "Creator hoon"
+   "set": "door",
+   "cam": "low",
+   "do": []
   },
   {
    "lines": [
     2
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "door",
+   "cam": "left",
    "do": [
-    "b"
-   ],
-   "text": "Par karte kya ho?"
+    "knock@0.6"
+   ]
   },
   {
    "lines": [
     3
    ],
-   "set": "two",
-   "cam": "a",
-   "do": [
-    "a"
-   ],
-   "text": "Reels, aunty ji"
+   "set": "door",
+   "cam": "plate",
+   "do": []
   },
   {
    "lines": [
     4
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "phone",
+   "cam": "front",
    "do": [
-    "b"
+    "reel",
+    "likes"
    ],
-   "text": "Dukaan hai?!"
+   "color": "grey"
   },
   {
    "lines": [
     5
    ],
-   "set": "two",
-   "cam": "front",
+   "set": "door",
+   "cam": "plate",
    "do": [
-    "a"
-   ],
-   "text": "Kisi aur ki…"
+    "plate@0.6"
+   ]
   },
   {
    "lines": [
     6
    ],
-   "set": "two",
-   "cam": "b",
+   "set": "door",
+   "cam": "front",
    "do": [
-    "b"
-   ],
-   "text": "Chai waapas!"
+    "open@0.1"
+   ]
   },
   {
    "lines": [
     7
    ],
-   "set": "shop",
+   "set": "hero",
    "cam": "front",
    "do": [
-    "open@0.4",
-    "flip@2.6"
+    "drop"
    ],
-   "sign": "STORE",
-   "sign2": "MERA STORE",
-   "top": "#ffc24b",
-   "long": false
+   "color": "pink"
   },
   {
    "lines": [
@@ -208,37 +155,26 @@
    "lines": [
     9
    ],
-   "set": "two",
-   "cam": "b",
-   "do": [
-    "b"
-   ],
-   "text": "Samose bhi!"
-  },
-  {
-   "lines": [
-    10
-   ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.2"
+    "type@1.4"
    ]
   }
  ],
- "caption": "“Creator hoon.” “Wo to theek hai… par karte kya ho?” 😅☕\n\nYe sawaal aapse kisne poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rishta\n\nApna store chahiye? Comment STORE",
+ "caption": "Rang aapka, phool aapke… nameplate kisi aur ki? 🏡\n\nAapki nameplate par kya likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nApni nameplate? Comment STORE",
  "voice": {
-  "name": "Achird+Gacrux",
-  "score": 9.0,
-  "match": 0.916,
+  "name": "g:Achird",
+  "score": 9.05,
+  "match": 0.907,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 9,
-   "energy": 9,
+   "clarity": 10,
+   "energy": 8,
    "wrong": [],
-   "note": "Fantastic multi-character execution with crisp Hinglish diction, great comedic timing, and strong reel-style engagement.",
-   "score": 9.0
+   "note": "Excellent conversational flow with natural pauses and clear Hinglish diction, perfectly suited for an Instagram audience.",
+   "score": 9.05
   },
   "tempo": 1.0
  }
