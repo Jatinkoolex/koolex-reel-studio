@@ -1,0 +1,17 @@
+{
+ "name": "P22-Fan-Mil-Gaya",
+ "voice": "Despina+Achird",
+ "voice_score": 9.05,
+ "note": "Excellent conversational flow and natural chemistry between the two voices; the transition from dialogue to CTA is seamless.",
+ "match": 0.927,
+ "look": {
+  "score": 8,
+  "defects": [
+   "Text 'STORE' cut off by the bottom screen edge in the final frame",
+   "Character arms clipping through the box in frames 3 and 4",
+   "Character hand clipping through the store counter in frame 11"
+  ]
+ },
+ "seconds": 32.2,
+ "delivered": true
+}
