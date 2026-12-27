@@ -1,0 +1,15 @@
+{
+ "name": "P30-Cheat-Code",
+ "voice": "g:Achird",
+ "voice_score": 8.65,
+ "note": "Excellent delivery with a natural conversational flow; perfectly captures the upbeat energy required for an Instagram reel.",
+ "match": 0.853,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Text 'THANK YOU' is cut off as 'THANK YO' in frame 6 speech bubble."
+  ]
+ },
+ "seconds": 43.9,
+ "delivered": true
+}
