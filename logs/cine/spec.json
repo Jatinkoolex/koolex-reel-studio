@@ -1,71 +1,66 @@
 {
- "id": "P32",
- "name": "P32-Prajaati-Creator",
- "theme": "jungle",
- "look": "doc",
- "mood": "safari",
- "style": "a hushed, awestruck wildlife documentary narrator with dry comic timing",
+ "id": "P38",
+ "name": "P38-Khushboo",
+ "engine": "lux",
+ "mood": "lux",
+ "style": "a sensual, slow perfume commercial voice, hushed and serious; so serious that it is funny",
  "hold": 2.8,
  "cast": [
-  "g:Charon",
-  "g:Gacrux",
-  "g:Iapetus"
+  "g:Leda",
+  "g:Achernar",
+  "g:Charon"
  ],
+ "label": 0,
  "lines": [
   {
-   "say": "श्श्श... रात के दो बजे, एक क्रिएटर दिखा है।",
-   "cap": "Shhh… raat ke 2 baje, ek creator dikha hai.",
-   "tone": "whispering nature documentary narrator, thrilled"
+   "say": "क्या है वो... जो हर क्रिएटर के पास है?",
+   "cap": "Kya hai wo… jo har creator ke paas hai?",
+   "tone": "breathy, slow, mysterious"
   },
   {
-   "say": "ये प्रजाति, एक ही लाइन सत्रह बार बोलती है।",
-   "cap": "Ye prajaati, ek hi line satrah baar bolti hai.",
-   "tone": "fascinated, hushed, scholarly"
+   "say": "भरोसा।",
+   "cap": "Bharosa.",
+   "tone": "whispered, one word, pause"
   },
   {
-   "say": "इसका मुख्य भोजन, ठंडी चाय है।",
-   "cap": "Iska mukhya bhojan, thandi chai hai.",
-   "tone": "deadpan scholarly"
+   "say": "लोग आपकी बात... महसूस करते हैं।",
+   "cap": "Log aapki baat… mehsoos karte hain.",
+   "tone": "slow, velvety"
   },
   {
-   "say": "रुकिए। एक ब्रांड, पास आ रहा है।",
-   "cap": "Rukiye. Ek brand, paas aa raha hai.",
-   "tone": "sudden whisper, tension"
+   "say": "आप कहते हैं... और वो ले लेते हैं।",
+   "cap": "Aap kehte hain… aur wo le lete hain.",
+   "tone": "seductive storytelling"
   },
   {
-   "say": "एक फ़्री प्रोडक्ट रखा... और ग़ायब।",
-   "cap": "Ek free product rakha… aur gaayab.",
-   "tone": "comic timing"
+   "say": "बस बोतल पर नाम... किसी और का होता है।",
+   "cap": "Bas bottle par naam… kisi aur ka hota hai.",
+   "tone": "a sigh, regret"
   },
   {
-   "say": "सदियों से, यही होता आया है।",
-   "cap": "Sadiyon se, yahi hota aaya hai.",
-   "tone": "grave, amused"
+   "say": "इसलिए पेश है... आपके नाम का स्टोर।",
+   "cap": "Isliye pesh hai… aapke naam ka store.",
+   "tone": "unveiling, slow crescendo"
   },
   {
-   "say": "पर प्रकृति बदल रही है। इस क्रिएटर ने, अपने नाम का स्टोर बना लिया है।",
-   "cap": "Par prakriti badal rahi hai. Is creator ne, apne naam ka store bana liya hai.",
-   "tone": "wonder growing, warm"
+   "say": "हर सेल पर... आपकी कमाई।",
+   "cap": "Har sale par… aapki kamai.",
+   "tone": "velvety, satisfied"
   },
   {
-   "say": "कूलेक्स की मदद से। अब हर सेल पर, ये ख़ुद कमाता है।",
-   "cap": "Koolex ki madad se. Ab har sale par, ye khud kamata hai.",
-   "tone": "proud narrator"
+   "say": "और ये... परफ़्यूम नहीं है। ये कूलहग है। इसे गले लगाइए।",
+   "cap": "Aur ye… perfume nahi hai. Ye Koolhug hai. Ise gale lagaiye.",
+   "tone": "very serious, then a tiny laugh, warm"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट? ये प्रजाति उसकी चिंता नहीं करती।",
-   "cap": "Payment, delivery, support? Ye prajaati uski chinta nahi karti.",
-   "tone": "relaxed, amused"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट... हमारी तरफ़ से।",
+   "cap": "Payment, delivery, support… hamari taraf se.",
+   "tone": "elegant list"
   },
   {
-   "say": "और ये है कूलहग। बेहद नर्म, बेहद दोस्ताना।",
-   "cap": "Aur ye hai Koolhug. Behad narm, behad dostana.",
-   "tone": "delighted discovery"
-  },
-  {
-   "say": "अगर आप भी इसी प्रजाति के हैं, तो धीरे से कमेंट कीजिए, स्टोर।",
-   "cap": "Agar aap bhi isi prajaati ke hain, to dheere se comment kijiye, STORE.",
-   "tone": "whispered invitation, smiling"
+   "say": "कमेंट कीजिए... स्टोर।",
+   "cap": "Comment kijiye… STORE.",
+   "tone": "final whisper, smiling"
   }
  ],
  "shots": [
@@ -73,157 +68,219 @@
    "lines": [
     0
    ],
-   "set": "wild",
-   "cam": "front",
-   "do": [
-    "talk@0"
+   "set": "shot",
+   "photo": "purple",
+   "z": [
+    2.3,
+    2.5
    ],
-   "bino": 1,
-   "long": false,
-   "zoom": 0.95,
-   "up": 0.35
+   "f": [
+    0.14,
+    0.42
+   ],
+   "y": 1060,
+   "l": [
+    1300,
+    300
+   ],
+   "r": 720
   },
   {
    "lines": [
     1
    ],
-   "set": "wild",
-   "cam": "close",
-   "do": [
-    "talk@0",
-    "note@1.4"
+   "set": "shot",
+   "photo": "pink",
+   "z": [
+    2.7,
+    2.9
    ],
-   "text": "Take 17!",
-   "card": [
-    "Creator",
-    "Reelus Banaus"
+   "f": [
+    0.28,
+    0.86
    ],
-   "long": false
+   "y": 960,
+   "word": "Bharosa",
+   "l": [
+    -200,
+    700
+   ],
+   "r": 700,
+   "wat": 0.05,
+   "wy": 420
   },
   {
    "lines": [
     2
    ],
-   "set": "wild",
-   "cam": "left",
-   "do": [
-    "tea@0.2"
+   "set": "shot",
+   "photo": "blue",
+   "z": [
+    2.7,
+    2.5
    ],
-   "long": false
+   "f": [
+    0.28,
+    0.88
+   ],
+   "y": 960,
+   "l": [
+    1200,
+    200
+   ],
+   "r": 760,
+   "bg": "#10233a"
   },
   {
    "lines": [
     3
    ],
-   "set": "wild",
-   "cam": "front",
-   "do": [
-    "brand@0.3"
+   "set": "shot",
+   "photo": "grey",
+   "z": [
+    2.2,
+    2.4
    ],
-   "bino": 1,
-   "long": false
+   "f": [
+    0.14,
+    0.26
+   ],
+   "y": 900,
+   "l": [
+    -200,
+    900
+   ],
+   "bg": "#22222e"
   },
   {
    "lines": [
     4
    ],
-   "set": "wild",
-   "cam": "front",
-   "do": [
-    "gone@0.7"
+   "set": "shot",
+   "photo": "pink",
+   "z": [
+    2.3,
+    2.5
    ],
-   "long": false
+   "f": [
+    0.835,
+    0.66
+   ],
+   "y": 880,
+   "word": "Kisi aur ka",
+   "wz": 118,
+   "l": [
+    1100,
+    480
+   ],
+   "r": 640,
+   "bg": "#0f2a2a",
+   "wy": 1010
   },
   {
    "lines": [
     5
    ],
-   "set": "wild",
-   "cam": "close",
-   "do": [],
-   "card": [
-    "Thank You",
-    "Sirf Yahi Milta Hai"
-   ],
-   "long": false
+   "set": "shot",
+   "word": "Aapka Store",
+   "wy": 860,
+   "wz": 200,
+   "wat": 0.7,
+   "small": "by Koolex Creators"
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
-   "cam": "front",
-   "do": [
-    "open@1.2",
-    "flip@2.6"
+   "set": "shot",
+   "z": [
+    0.92,
+    1.0
    ],
-   "sign": "...",
-   "sign2": "AAPKA STORE",
-   "long": false
+   "f": [
+    0.5,
+    0.6
+   ],
+   "y": 900,
+   "l": [
+    -100,
+    700
+   ],
+   "dark": 0.7,
+   "word": "Aapki kamai",
+   "wy": 880,
+   "wz": 170,
+   "bg": "#1d2b52"
   },
   {
    "lines": [
     7
    ],
-   "set": "phone",
-   "cam": "left",
-   "do": [
-    "order"
+   "set": "shot",
+   "photo": "pink",
+   "z": [
+    0.8,
+    0.86
    ],
-   "count": 3,
-   "clock": "02:17",
-   "long": false
+   "f": [
+    0.5,
+    0.58
+   ],
+   "y": 1000,
+   "l": [
+    200,
+    560
+   ],
+   "dark": 0.45,
+   "word": "Koolhug",
+   "wy": 390,
+   "wz": 190,
+   "wat": 1.4,
+   "bg": "#4a1f38"
   },
   {
    "lines": [
     8
    ],
-   "set": "trio",
-   "cam": "front",
-   "do": [
-    "show"
-   ]
+   "set": "help"
   },
   {
    "lines": [
     9
    ],
-   "set": "hero",
-   "cam": "front",
-   "do": [
-    "drop"
+   "set": "cta",
+   "photo": "purple",
+   "z": [
+    0.62,
+    0.66
    ],
-   "color": "pink",
-   "card": [
-    "Koolhug",
-    "Softus Huggus"
-   ]
-  },
-  {
-   "lines": [
-    10
+   "f": [
+    0.5,
+    0.6
    ],
-   "set": "store",
-   "cam": "front",
-   "do": [
-    "type@2.4"
-   ]
+   "y": 800,
+   "l": [
+    300,
+    600
+   ],
+   "dark": 0.35,
+   "bg": "#33205c"
   }
  ],
- "caption": "Raat ke 2 baje. Ek creator dikha. 🦉\n\nAap is prajaati ke hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #wildlife\n\nDheere se: Comment STORE",
+ "caption": "Perfume? Nahi. Isse bhi soft. 🖤\n\nAapki sabse badi taaqat kya hai: bharosa, humour ya style? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #luxury\n\nAapke naam ka store: Comment STORE",
  "voice": {
-  "name": "g:Charon",
-  "score": 9.42,
-  "match": 0.888,
+  "name": "g:Leda",
+  "score": 9.05,
+  "match": 0.919,
   "judge": {
-   "human": 9.5,
+   "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent documentary-style parody; the whispering adds a great layer of humor and engagement for a reel.",
-   "score": 9.42
+   "note": "Excellent delivery with natural pacing and professional tone; perfectly suited for a high-end brand reel.",
+   "score": 9.05
   },
-  "tempo": 1.01
+  "tempo": 1.0
  }
 }
