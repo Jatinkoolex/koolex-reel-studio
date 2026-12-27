@@ -1,0 +1,188 @@
+{
+ "id": "P40",
+ "name": "P40-Creator-Museum",
+ "hold": 2.8,
+ "cast": [
+  "g:Charon",
+  "g:Iapetus",
+  "g:Sulafat"
+ ],
+ "theme": "peach",
+ "mood": "lux",
+ "style": "a calm, elegant museum audio guide with bone-dry humour",
+ "lines": [
+  {
+   "say": "क्रिएटर म्यूज़ियम में, स्वागत है।",
+   "cap": "Creator Museum mein swagat hai.",
+   "tone": "hushed, refined museum audio guide"
+  },
+  {
+   "say": "पहला नमूना। दस हज़ारवाँ मैसेज, ये कहाँ से लिया?",
+   "cap": "Pehla namoona. Das hazaarvaan message, ye kahan se liya?",
+   "tone": "scholarly"
+  },
+  {
+   "say": "दूसरा। मुफ़्त टी-शर्ट। साइज़, ग़लत।",
+   "cap": "Doosra. Muft T-shirt. Size, galat.",
+   "tone": "deadpan"
+  },
+  {
+   "say": "और हमारा सबसे बड़ा कलेक्शन... थैंक यू।",
+   "cap": "Aur hamara sabse bada collection… thank you.",
+   "tone": "reverent, comic pause"
+  },
+  {
+   "say": "यहाँ, कमाई लगनी थी। फ़्रेम, अब तक ख़ाली है।",
+   "cap": "Yahan, kamai lagni thi. Frame, ab tak khaali hai.",
+   "tone": "quiet, a little sad"
+  },
+  {
+   "say": "पर इस साल, एक नया विंग खुला है।",
+   "cap": "Par is saal, ek naya wing khula hai.",
+   "tone": "lifting, excited whisper"
+  },
+  {
+   "say": "आपके नाम का स्टोर। कूलेक्स ने बनाया है।",
+   "cap": "Aapke naam ka store. Koolex ne banaya hai.",
+   "tone": "proud reveal"
+  },
+  {
+   "say": "और ये कूलहग। इसे छूना मना नहीं है। गले लगाइए।",
+   "cap": "Aur ye Koolhug. Ise chhoona mana nahi hai. Gale lagaiye.",
+   "tone": "warm, amused"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स की ज़िम्मेदारी।",
+   "cap": "Payment, delivery, support, Koolex ki zimmedari.",
+   "tone": "assured"
+  },
+  {
+   "say": "और वो ख़ाली फ़्रेम? अब हर सेल पर, भरता है।",
+   "cap": "Aur wo khaali frame? Ab har sale par, bharta hai.",
+   "tone": "full-circle, moved"
+  },
+  {
+   "say": "अंदर आने के लिए, कमेंट कीजिए, स्टोर।",
+   "cap": "Andar aane ke liye, comment kijiye, STORE.",
+   "tone": "gracious invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "museum",
+   "cam": "e0",
+   "do": [
+    "walk"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "museum",
+   "cam": "e1",
+   "do": [
+    "walk"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "museum",
+   "cam": "e2",
+   "do": [
+    "walk"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "museum",
+   "cam": "e3",
+   "do": [
+    "walk"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "museum",
+   "cam": "e4",
+   "do": [
+    "walk"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "museum",
+   "cam": "e5",
+   "do": [
+    "walk",
+    "open@1.3"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0",
+    "flip@0.8"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "museum",
+   "cam": "e4",
+   "do": [
+    "fill@1.3"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.5"
+   ]
+  }
+ ],
+ "caption": "Creator Museum mein aapka swagat hai 🏛️\n\nAapke museum mein sabse anokhi cheez kya hogi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #museum\n\nEntry ke liye: Comment STORE"
+}
