@@ -1,65 +1,90 @@
 {
- "id": "P13",
- "name": "P13-Name-Plate",
+ "id": "P09",
+ "name": "P09-Ek-Sawaal",
  "theme": "mint",
- "mood": "warm",
- "style": "tender storyteller describing a house, a soft surprise",
+ "mood": "bright",
+ "style": "a sharp, funny business chat; the creator is calm and polite, the brand person over-sweet",
  "hold": 2.8,
  "cast": [
-  "g:Achird",
-  "g:Iapetus",
-  "sunny_hi_reels"
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Callirrhoe",
+   "b": "Sadachbia"
+  },
+  {
+   "a": "Despina",
+   "b": "Puck"
+  }
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, एक घर दिखाता हूँ आपको।",
-   "cap": "Creators, ek ghar dikhaata hoon aapko.",
-   "tone": "inviting"
+   "say": "हाय! आपकी रील्स कमाल की हैं। कोलैब करेंगे?",
+   "cap": "Hi! Aapki reels kamaal ki hain. Collab karenge?",
+   "tone": "over-sweet, salesy",
+   "who": "b"
   },
   {
-   "say": "रंग आपने किया। फूल आपने लगाए।",
-   "cap": "Rang aapne kiya. Phool aapne lagaye.",
-   "tone": "fond"
+   "say": "जी ज़रूर। क्या करना होगा?",
+   "cap": "Ji zaroor. Kya karna hoga?",
+   "tone": "pleasant, calm woman",
+   "who": "a"
   },
   {
-   "say": "रोज़ मेहमान भी, आप ही लाते हैं।",
-   "cap": "Roz mehmaan bhi, aap hi laate hain.",
-   "tone": "fond, light"
+   "say": "बस तीन रील, दो स्टोरी। बदले में, हमारा प्रोडक्ट।",
+   "cap": "Bas teen reel, do story. Badle mein, hamara product.",
+   "tone": "breezy, as if it is nothing",
+   "who": "b"
   },
   {
-   "say": "बस, नेमप्लेट किसी और की है।",
-   "cap": "Bas, nameplate kisi aur ki hai.",
-   "tone": "quiet pause, tender"
+   "say": "ठीक है। बस एक छोटा सा सवाल।",
+   "cap": "Theek hai. Bas ek chhota sa sawaal.",
+   "tone": "sweet, unhurried",
+   "who": "a"
   },
   {
-   "say": "आपकी हर रील, ऐसा ही एक घर है।",
-   "cap": "Aapki har reel, aisa hi ek ghar hai.",
-   "tone": "sincere"
+   "say": "जी, पूछिए?",
+   "cap": "Ji, poochiye?",
+   "tone": "still smiling",
+   "who": "b"
   },
   {
-   "say": "तो चलिए, नेमप्लेट बदलते हैं।",
-   "cap": "To chaliye, nameplate badalte hain.",
-   "tone": "smiling, hopeful"
+   "say": "मेरी रील से सेल हुई, तो मेरा हिस्सा?",
+   "cap": "Meri reel se sale hui, to mera hissa?",
+   "tone": "clear, calm, confident",
+   "who": "a"
   },
   {
-   "say": "आइए। अब ये स्टोर, आपका है।",
-   "cap": "Aaiye. Ab ye store, aapka hai.",
-   "tone": "welcoming, warm"
+   "say": "हेलो? हेलो? आवाज़ कट रही है...",
+   "cap": "Hello? Hello? Awaaz kat rahi hai…",
+   "tone": "pretending a bad line, comic panic",
+   "who": "b"
   },
   {
-   "say": "कूलेक्स क्रिएटर्स के लिए यही करता है। हर सेल पर, आपकी कमाई।",
-   "cap": "Koolex creators ke liye yahi karta hai. Har sale par, aapki kamai.",
-   "tone": "bright, friendly"
+   "say": "क्रिएटर्स, ये सवाल ज़रूर पूछिएगा।",
+   "cap": "Creators, ye sawaal zaroor poochiyega.",
+   "tone": "amused, to the viewer",
+   "who": "a"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, घर के काम हमारे।",
-   "cap": "Payment, delivery, support, ghar ke kaam hamare.",
-   "tone": "relaxed, reassuring"
+   "say": "और हिस्सा हर सेल पर चाहिए, तो कूलेक्स पर, स्टोर आपके नाम का।",
+   "cap": "Aur hissa har sale par chahiye, to Koolex par, store aapke naam ka.",
+   "tone": "bright, friendly",
+   "who": "a"
   },
   {
-   "say": "अपनी नेमप्लेट चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apni nameplate chahiye? Comment mein likhiye, STORE.",
-   "tone": "warm invitation"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
+   "cap": "Payment, delivery, support, hamare zimme.",
+   "tone": "relaxed",
+   "who": "a"
+  },
+  {
+   "say": "यहाँ आवाज़ नहीं कटेगी। कमेंट कीजिए, स्टोर।",
+   "cap": "Yahan awaaz nahi kategi. Comment kijiye, STORE.",
+   "tone": "witty, smiling",
+   "who": "a"
   }
  ],
  "shots": [
@@ -67,83 +92,125 @@
    "lines": [
     0
    ],
-   "set": "door",
+   "set": "two",
    "cam": "front",
-   "do": [],
-   "sign": "KISI AUR KA GHAR"
+   "do": [
+    "b"
+   ],
+   "text": "Collab?",
+   "o": {
+    "a": {
+     "top": "#ff5c93",
+     "long": true,
+     "skin": "#e0a878"
+    },
+    "b": {
+     "top": "#2b3368",
+     "look": "suit",
+     "long": false,
+     "skin": "#a96b43"
+    }
+   }
   },
   {
    "lines": [
     1
    ],
-   "set": "door",
-   "cam": "low",
-   "do": []
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Ji zaroor!"
   },
   {
    "lines": [
     2
    ],
-   "set": "door",
-   "cam": "left",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "knock@0.6"
-   ]
+    "b"
+   ],
+   "text": "3 reel, 2 story"
   },
   {
    "lines": [
     3
    ],
-   "set": "door",
-   "cam": "plate",
-   "do": []
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Ek sawaal…"
   },
   {
    "lines": [
     4
    ],
-   "set": "phone",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "reel",
-    "likes"
+    "b"
    ],
-   "color": "grey"
+   "text": "Ji?"
   },
   {
    "lines": [
     5
    ],
-   "set": "door",
-   "cam": "plate",
+   "set": "two",
+   "cam": "front",
    "do": [
-    "plate@0.6"
-   ]
+    "a"
+   ],
+   "text": "Mera hissa?"
   },
   {
    "lines": [
     6
    ],
-   "set": "door",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "open@0.1"
-   ]
+    "b"
+   ],
+   "text": "Hello?? Hello??"
   },
   {
    "lines": [
     7
    ],
-   "set": "hero",
-   "cam": "front",
+   "set": "studio",
+   "cam": "close",
    "do": [
-    "drop"
+    "talk@0",
+    "rec@0.1"
    ],
-   "color": "pink"
+   "long": true,
+   "skin": "#e0a878",
+   "top": "#ff5c93"
   },
   {
    "lines": [
     8
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@2.4"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "top": "#ff5c93",
+   "long": true,
+   "skin": "#e0a878"
+  },
+  {
+   "lines": [
+    9
    ],
    "set": "trio",
    "cam": "left",
@@ -153,7 +220,7 @@
   },
   {
    "lines": [
-    9
+    10
    ],
    "set": "store",
    "cam": "front",
@@ -162,19 +229,19 @@
    ]
   }
  ],
- "caption": "Rang aapka, phool aapke… nameplate kisi aur ki? 🏡\n\nAapki nameplate par kya likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nApni nameplate? Comment STORE",
+ "caption": "“Mera hissa?” … “Hello? Awaaz kat rahi hai” 📞😅\n\nYe sawaal kisne poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #brandcollab\n\nHar sale par hissa? Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 7.6,
-  "match": 0.935,
+  "name": "Leda+Puck",
+  "score": 9.0,
+  "match": 0.901,
   "judge": {
-   "human": 7,
+   "human": 9,
    "warmth": 8,
-   "clarity": 9,
-   "energy": 7,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Clear enunciation and friendly warmth, though slight staccato pauses give away its AI origins.",
-   "score": 7.6
+   "note": "Excellent conversational flow and realistic acting on the 'call drop' part; very professional delivery.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
