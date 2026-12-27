@@ -1,60 +1,71 @@
 {
- "id": "P11",
- "name": "P11-Door-Ka-Hug",
- "theme": "night",
- "mood": "night",
- "style": "tender and quiet, about missing someone far away; sincere, never dramatic",
- "hold": 2.6,
+ "id": "P41",
+ "name": "P41-Black-And-White",
+ "hold": 2.8,
  "cast": [
-  "g:Achird",
-  "g:Iapetus",
-  "sunny_hi_reels"
+  "g:Gacrux",
+  "g:Charon",
+  "g:Iapetus"
  ],
+ "theme": "peach",
+ "look": "silent",
+ "mood": "ragtime",
+ "style": "an old-time storyteller narrating a 1920s silent film; charming, theatrical, warm",
  "lines": [
   {
-   "say": "कुछ लोग... गले लगाने के लिए, बहुत दूर होते हैं।",
-   "cap": "Kuch log… gale lagaane ke liye, bahut door hote hain.",
-   "tone": "tender, soft smile"
+   "say": "बहुत पुरानी बात है। एक क्रिएटर था।",
+   "cap": "Bahut purani baat hai. Ek creator tha.",
+   "tone": "old storyteller, nostalgic, crackling charm"
   },
   {
-   "say": "कोई हॉस्टल में है। कोई दूसरे शहर में।",
-   "cap": "Koi hostel mein hai. Koi doosre shehar mein.",
-   "tone": "gentle"
+   "say": "वो दिन रात, रील्स बनाता था।",
+   "cap": "Wo din raat, reels banata tha.",
+   "tone": "fond"
   },
   {
-   "say": "तो किसी ने सोचा, हग को ही भेज देते हैं।",
-   "cap": "To kisi ne socha, hug ko hi bhej dete hain.",
-   "tone": "a lovely idea arriving"
+   "say": "लोग कहते, वाह! कहाँ से लिया?",
+   "cap": "Log kehte, waah! Kahan se liya?",
+   "tone": "acting out admiring crowd"
   },
   {
-   "say": "ये है कूलहग। नरम सा, और साथ में गरम पानी की बॉटल।",
-   "cap": "Ye hai Koolhug. Naram sa, aur saath mein garam paani ki bottle.",
-   "tone": "cosy, warm"
+   "say": "और सब दौड़ पड़ते... किसी और की दुकान पर।",
+   "cap": "Aur sab daud padte… kisi aur ki dukaan par.",
+   "tone": "picking up speed, then falling"
   },
   {
-   "say": "क्रिएटर्स, अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
-   "cap": "Creators, ab sochiye, ye hug logon tak aap pahunchaayein.",
-   "tone": "inviting"
+   "say": "क्रिएटर को मिलता...",
+   "cap": "Creator ko milta…",
+   "tone": "pause"
   },
   {
-   "say": "आपके नाम के स्टोर से।",
-   "cap": "Aapke naam ke store se.",
-   "tone": "quiet proud reveal"
+   "say": "सिर्फ़ धन्यवाद।",
+   "cap": "Sirf dhanyavaad.",
+   "tone": "silent movie title card, flat"
   },
   {
-   "say": "हर सेल पर, आप कमाते भी हैं।",
-   "cap": "Har sale par, aap kamaate bhi hain.",
-   "tone": "simple, warm"
+   "say": "फिर एक दिन... उसने एक शब्द लिखा।",
+   "cap": "Phir ek din… usne ek shabd likha.",
+   "tone": "mystery, hope"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स संभालता है।",
-   "cap": "Payment, delivery, support, Koolex sambhaalta hai.",
-   "tone": "relaxed, reassuring"
+   "say": "और उसके नाम का, अपना स्टोर खुल गया।",
+   "cap": "Aur uske naam ka, apna store khul gaya.",
+   "tone": "joy bursting, the world gains colour"
   },
   {
-   "say": "किसी की दूरी कम करनी है? कमेंट में लिखिए, स्टोर।",
-   "cap": "Kisi ki doori kam karni hai? Comment mein likhiye, STORE.",
-   "tone": "soft invitation"
+   "say": "कूलेक्स ने बनाया। हर सेल पर, अब उसकी कमाई।",
+   "cap": "Koolex ne banaya. Har sale par, ab uski kamai.",
+   "tone": "bright, warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स देखता है।",
+   "cap": "Payment, delivery, support, Koolex dekhta hai.",
+   "tone": "relaxed"
+  },
+  {
+   "say": "क्रिएटर्स, अब रंग भरने की बारी आपकी है। लिखिए, स्टोर।",
+   "cap": "Creators, ab rang bharne ki baari aapki hai. Likhiye, STORE.",
+   "tone": "smiling at the viewer"
   }
  ],
  "shots": [
@@ -62,118 +73,150 @@
    "lines": [
     0
    ],
-   "set": "road",
-   "cam": "track",
+   "set": "studio",
+   "cam": "front",
    "do": [
-    "drive"
+    "talk@0"
    ],
-   "up": 3.2,
-   "zoom": 1.12
+   "long": false
   },
   {
    "lines": [
     1
    ],
-   "set": "road",
-   "cam": "top",
-   "do": []
+   "set": "studio",
+   "cam": "close",
+   "do": [
+    "rec@0",
+    "talk@0"
+   ],
+   "long": false
   },
   {
    "lines": [
     2
    ],
-   "set": "parcel",
+   "set": "bubbles",
    "cam": "front",
    "do": [
-    "open@1.3"
+    "many"
    ],
-   "o": {
-    "closed": 1
-   },
-   "label": "TUMHARE LIYE",
-   "color": "pink"
+   "texts": [
+    "Waah!",
+    "Kahan se?",
+    "Link?"
+   ],
+   "long": false
   },
   {
    "lines": [
     3
    ],
-   "set": "hero",
-   "cam": "left",
+   "set": "shop",
+   "cam": "wide",
    "do": [
-    "drop"
+    "crowd@0.2"
    ],
-   "color": "pink"
+   "o": {
+    "open": 1
+   },
+   "sign": "KISI AUR KI",
+   "sign2": "AAPKA STORE",
+   "long": false
   },
   {
    "lines": [
     4
    ],
    "set": "studio",
-   "cam": "front",
+   "cam": "left",
    "do": [
-    "rec@0",
-    "talk@0"
-   ]
+    "sad@0.1"
+   ],
+   "long": false
   },
   {
    "lines": [
     5
    ],
-   "set": "shop",
-   "cam": "sign",
-   "do": [
-    "open@0",
-    "flip@0.6"
+   "set": "studio",
+   "cam": "left",
+   "do": [],
+   "card2": [
+    "~ Dhanyavaad ~",
+    "Bas itna hi."
    ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
+   "long": false
   },
   {
    "lines": [
     6
    ],
    "set": "phone",
-   "cam": "close",
+   "cam": "front",
    "do": [
-    "order"
+    "comment@0"
    ],
-   "count": 3,
-   "clock": "10:12"
+   "long": false
   },
   {
    "lines": [
     7
    ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.6"
+   ],
+   "colour": 0.7,
+   "long": false
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "long": false
+  },
+  {
+   "lines": [
+    9
+   ],
    "set": "trio",
-   "cam": "front",
+   "cam": "left",
    "do": [
     "show"
    ]
   },
   {
    "lines": [
-    8
+    10
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.6"
+    "type@2.4"
    ]
   }
  ],
- "caption": "Kise hug bhejne ka mann hai? 🤍\n\nTag kar dijiye, wo samajh jaayenge 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #longdistance\n\nHug pahunchana hai? Comment STORE",
+ "caption": "Pehle zindagi black and white thi… 🎞️\n\nAapki reel journey kis saal shuru hui? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #blackandwhite\n\nRang bharna hai? Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.05,
-  "match": 0.898,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.896,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "The delivery is very natural with great emotional resonance in the opening and a clear, professional shift to the business pitch.",
-   "score": 9.05
+   "note": "Excellent storytelling pace with natural breaths; the transition from narrative to call-to-action is seamless and professional.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
