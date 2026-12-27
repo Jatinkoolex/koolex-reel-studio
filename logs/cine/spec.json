@@ -1,65 +1,65 @@
 {
- "id": "P20",
- "name": "P20-Ek-Ungli-Giraiye",
- "theme": "lilac",
- "mood": "play",
- "style": "hosting a fun game with friends, playful pauses, building to a surprise",
- "hold": 2.8,
- "cast": [
-  "sunny_hi_reels",
-  "g:Iapetus",
-  "g:Achird"
- ],
+ "id": "P02",
+ "name": "P02-Ulti-Kahani",
+ "theme": "peach",
+ "mood": "warm",
+ "style": "a storyteller playing a film backwards; playful and curious, each \"usse pehle\" pulls the listener one step further back, soft and proud on \"wo reel, aapki thi\"",
+ "hold": 2.6,
  "lines": [
   {
-   "say": "क्रिएटर्स, एक गेम खेलते हैं। हाथ उठाइए।",
-   "cap": "Creators, ek game khelte hain. Haath uthaiye.",
-   "tone": "excited host"
+   "say": "ये कहानी... उल्टी चलेगी।",
+   "cap": "Ye kahani… ulti chalegi.",
+   "tone": "playful storyteller, mysterious pause"
   },
   {
-   "say": "एक उंगली गिराइए, अगर किसी ने पूछा हो, ये कहाँ से लिया?",
-   "cap": "Ek ungli giraiye, agar kisi ne poocha ho, ye kahan se liya?",
-   "tone": "playful"
+   "say": "किसी ने एक पार्सल खोला, और मुस्कुरा दी।",
+   "cap": "Kisi ne ek parcel khola, aur muskura di.",
+   "tone": "delighted, smiling"
   },
   {
-   "say": "एक और, अगर आपने तुरंत लिंक भेज दिया।",
-   "cap": "Ek aur, agar aapne turant link bhej diya.",
-   "tone": "knowing smile"
+   "say": "उससे पहले, ये पार्सल एक शहर से दूसरे शहर आया।",
+   "cap": "Usse pehle, ye parcel ek shehar se doosre shehar aaya.",
+   "tone": "curious, stepping back in time"
   },
   {
-   "say": "एक और, अगर उसने ख़रीद भी लिया।",
-   "cap": "Ek aur, agar usne khareed bhi liya.",
-   "tone": "teasing"
+   "say": "उससे पहले, इसे किसी ने प्यार से पैक किया।",
+   "cap": "Usse pehle, ise kisi ne pyaar se pack kiya.",
+   "tone": "tender"
   },
   {
-   "say": "और एक... अगर आपको मिला, सिर्फ़ थैंक यू।",
-   "cap": "Aur ek… agar aapko mila, sirf thank you.",
-   "tone": "comic pause, soft"
+   "say": "उससे पहले, रात के ग्यारह बजे, एक ऑर्डर आया।",
+   "cap": "Usse pehle, raat ke gyaarah baje, ek order aaya.",
+   "tone": "soft, late evening"
   },
   {
-   "say": "अब देखिए, क्या बचा?",
-   "cap": "Ab dekhiye, kya bacha?",
-   "tone": "suspense"
+   "say": "और उससे भी पहले... उसने एक रील देखी थी।",
+   "cap": "Aur usse bhi pehle… usne ek reel dekhi thi.",
+   "tone": "curious, building suspense"
   },
   {
-   "say": "थम्स अप! अपने स्टोर के लिए।",
-   "cap": "Thumbs up! Apne store ke liye.",
-   "tone": "delighted reveal"
+   "say": "वो रील... आपकी थी।",
+   "cap": "Wo reel… aapki thi.",
+   "tone": "gentle reveal, moved, smiling"
   },
   {
-   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
-   "tone": "bright, friendly"
+   "say": "सब कुछ आपसे शुरू हुआ। तो स्टोर भी, आपके नाम का होना चाहिए।",
+   "cap": "Sab kuch aapse shuru hua. To store bhi, aapke naam ka hona chahiye.",
+   "tone": "sincere and warm"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे हाथ में।",
-   "cap": "Payment, delivery, support, hamare haath mein.",
+   "say": "कूलेक्स क्रिएटर्स में, यही होता है। हर सेल पर आपकी कमाई।",
+   "cap": "Koolex Creators mein, yahi hota hai. Har sale par aapki kamai.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम देख लेंगे।",
+   "cap": "Payment, delivery, support, hum dekh lenge.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "कितनी उंगलियाँ गिरीं? और स्टोर चाहिए, तो लिखिए, स्टोर।",
-   "cap": "Kitni ungliyan giri? Aur store chahiye, to likhiye, STORE.",
-   "tone": "smiling invitation"
+   "say": "तो अगली कहानी, आपसे शुरू करें? कमेंट में लिखिए, स्टोर।",
+   "cap": "To agli kahani, aapse shuru karein? Comment mein likhiye, STORE.",
+   "tone": "warm invitation, smiling"
   }
  ],
  "shots": [
@@ -67,69 +67,84 @@
    "lines": [
     0
    ],
-   "set": "hand",
+   "set": "parcel",
    "cam": "front",
-   "do": [
-    "wave@0.4"
-   ]
+   "move": "push"
   },
   {
    "lines": [
     1
    ],
-   "set": "hand",
+   "set": "parcel",
    "cam": "close",
+   "move": "orbit",
    "do": [
-    "down1@1.2"
+    "close@1.7"
    ]
   },
   {
    "lines": [
     2
    ],
-   "set": "hand",
-   "cam": "left",
+   "set": "road",
+   "cam": "track",
    "do": [
-    "down2@0.8"
-   ]
+    "reverse"
+   ],
+   "o": {
+    "rev": 1
+   },
+   "move": "orbit"
   },
   {
    "lines": [
     3
    ],
-   "set": "hand",
-   "cam": "close",
+   "set": "parcel",
+   "id": "pack",
+   "color": "blue",
+   "label": "AAPKE LIYE",
+   "cam": "front",
    "do": [
-    "down3@0.8"
-   ]
+    "close@0.7"
+   ],
+   "move": "push"
   },
   {
    "lines": [
     4
    ],
-   "set": "hand",
+   "set": "phone",
    "cam": "front",
    "do": [
-    "down4@1.4"
-   ]
+    "order"
+   ],
+   "clock": "11:04",
+   "move": "push"
   },
   {
    "lines": [
     5
    ],
-   "set": "hand",
-   "cam": "low",
-   "do": []
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "reel"
+   ],
+   "color": "blue",
+   "handle": "ek reel",
+   "move": "orbit"
   },
   {
    "lines": [
     6
    ],
-   "set": "hand",
-   "cam": "front",
+   "set": "phone",
+   "cam": "left",
    "do": [
-    "thumb@0.05"
-   ]
+    "likes"
+   ],
+   "move": "pull"
   },
   {
    "lines": [
@@ -137,47 +152,70 @@
    ],
    "set": "shop",
    "cam": "front",
-   "do": [
-    "open@0.1",
-    "flip@1.8"
-   ],
+   "o": {
+    "open": 1
+   },
    "sign": "STORE",
-   "sign2": "AAPKA STORE"
+   "sign2": "AAPKA STORE",
+   "do": [
+    "flip@1.9"
+   ],
+   "move": "push"
   },
   {
    "lines": [
     8
    ],
-   "set": "trio",
-   "cam": "front",
+   "set": "hero",
+   "cam": "left",
+   "color": "pink",
    "do": [
-    "show"
-   ]
+    "drop"
+   ],
+   "move": "orbit"
   },
   {
    "lines": [
     9
    ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ],
+   "move": "orbitL"
+  },
+  {
+   "lines": [
+    10
+   ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@2.0"
-   ]
+    "type@1.2"
+   ],
+   "move": "push"
   }
  ],
- "caption": "Ek ungli giraiye agar… 🖐️\n\nAapki kitni giri? Number comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #putafingerdown\n\nThumbs up? Comment STORE",
+ "caption": "Ye kahani ulti chalti hai. End mein pata chalega, shuru kisne ki thi.\n\nAapko kab samajh aaya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelitfeelit\n\nAgli kahani aapse? Comment STORE",
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "ver": "-v2",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.0,
-  "match": 0.91,
+  "name": "g:Achird",
+  "score": 8.85,
+  "match": 0.945,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Exceptional conversational delivery with natural pauses and warm engagement, perfect for an Instagram reel.",
-   "score": 9.0
+   "note": "Excellent natural pacing and warm storytelling tone that feels like a real creator talking directly to a friend.",
+   "score": 8.85
   },
   "tempo": 1.0
  }
