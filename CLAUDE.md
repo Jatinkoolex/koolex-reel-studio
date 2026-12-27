@@ -37,11 +37,10 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Telegram: `stories` lists scripts, `story` makes the next, `story S004`, `story all`.
 - Voice: Sarvam if SARVAM_API_KEY secret exists, else Microsoft neural Hindi (hi-IN-SwaraNeural via edge-tts).
 
-## Auto reels to Drive (no chat needed)
-- Workflow `auto.yml` runs every 3 h: `studio/auto_run.py` -> `autowriter.py` (Gemini writes a new Version B Pop script, rule checker, `autolayout.py` places items) -> `creator.py` render -> Gemini visual check (retry up to 3) -> upload to Drive folder "Buffer Upload - Version B Reels" through the Apps Script in `tools/drive-uploader.gs` -> script + `state/auto_reels.json` committed, mp4 backup on `media`.
-- Secrets: GEMINI_API_KEY, DRIVE_UPLOAD_URL (Apps Script web app URL), SARVAM_API_KEY1. Stops at `until` (default C122) in state/auto_reels.json.
-
-## Founder reels ("Hi, main Jatin...")
-- `studio/founder.py` + `founder.css` (clean big type, large real product photos), `studio/founder_writer.py` (Gemini script, own checker, 7 rotating angles). Reference: `creators/J01_hi_main_jatin.json`.
-- Every odd-numbered auto reel is a founder reel, every even one is a Pop reel. A reel that fails the visual check is no longer delivered.
-- GitHub skips many scheduled runs, so expect fewer than 7 reels a day.
+## Cine reels = the current standard (Dec 2026, Jatin: "one very nice reel beats five bad ones")
+- `cine/`: real 3D world (three.js, `engine.js`: sets shop, phone, parcel, road, bubbles, trio, hero, store; themes night/peach/mint/lilac/dusk), one continuous camera.
+- `cine/scripts/P*.json` = hand-written bank. When all are in `state/cine.json` done, `writer.py` writes new ones (hard checks + critic >= 8).
+- `voice.py`: whole script in one take. Google `gemini-3.8-flash-tts` (per-line `tone`) and Sarvam `bulbul:v4-flash` persona ids (plain names like "aditya" silently fall back to old v3!). Voices in `cast.json` won a scored audition.
+- `auto.yml`: prep (voice, timing) -> 10 parallel renders -> finish (music, loudness, quality gate) -> `creators/list.txt` on `media` -> Drive Apps Script (hourly).
+- Preview locally: `python cine/shoot.py cine/scripts/X.json - out.jpg` (contact sheet), add `0,5,8` for chosen seconds.
+- Tone: respectful "aap", never bossy ("mujhe log chahiye" was rejected), one idea/metaphor per film. Old Pop and founder reels are retired from the automation.

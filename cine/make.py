@@ -2,7 +2,7 @@
   python make.py prep [scripts/X.json]   pick/write a script, audition voices, time every line, dry-run the 3D film -> work/
   python shoot.py work/spec.json work/tab.json work/part_i.mp4 i n      (parallel)
   python make.py finish                  join, score, mix, quality gate -> work/out/<name>.mp4 (only if it passes)"""
-import base64, glob, json, os, re, subprocess, sys
+import base64, concurrent.futures as cf, glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); W = os.path.join(ROOT, 'work', 'cine'); sys.path.insert(0, HERE)
 STATE = os.path.join(ROOT, 'state', 'cine.json')
 run = lambda *a, **k: subprocess.run([str(x) for x in a], check=True, **k)
@@ -26,14 +26,17 @@ def prep(path=None):
             import writer; path = writer.write(st)
     spec = json.load(open(path)); text = ' '.join(l['say'] for l in spec['lines']); base = spec.get('style', '')
     cast = spec.get('cast') or [CAST[(len(st['done']) + i) % len(CAST)] for i in range(3)]; takes = []
-    for i, n in enumerate(cast):
+    def take(a):
+        i, n = a
         try:
             w = v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
-            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); tab, ratio, per, heard = align.align(f, spec['lines']); j = v.judge(w, text)
-            sc = (j.get('score') or 6.5) + 12 * min(0, ratio - .86) + 4 * min(0, min(per) - .5) - .06 * max(0, tab[-1]['end'] - 50); takes.append((sc, f, tab, ratio, per, n, j)); print(n, round(sc, 2), 'match', ratio, per, json.dumps(j, ensure_ascii=False)[:300], flush=True)
+            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 6.5) - .06 * max(0, dur(f) - 52), f, n, j
         except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
-    takes.sort(key=lambda t: -t[0])
-    if not takes or takes[0][3] < .72 or takes[0][0] < 5.5: raise SystemExit('no voice take is good enough, stopping')
+    with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, enumerate(cast)) if t], key=lambda t: -t[0])
+    for sc, f, n, j in got:                                       # best-sounding first; it must also have read every line
+        tab, ratio, per, heard = align.align(f, spec['lines']); print(n, round(sc, 2), 'match', ratio, per, flush=True)
+        if sc >= 7 and ratio >= .76 and min(per) >= .4: takes = [(sc, f, tab, ratio, per, n, j)]; break
+    if not takes: raise SystemExit('no voice take is good enough, stopping')
     sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.14, max(1.0, tab[-1]['end'] / 44))       # whole take gently tightened, never cut
     run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
     for r in tab: r['start'] = round(r['start'] / k, 3); r['end'] = round(r['end'] / k, 3)
