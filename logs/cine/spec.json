@@ -1,60 +1,75 @@
 {
- "id": "P11",
- "name": "P11-Door-Ka-Hug",
- "theme": "night",
- "mood": "night",
- "style": "tender and quiet, about missing someone far away; sincere, never dramatic",
- "hold": 2.6,
+ "id": "P30",
+ "name": "P30-Cheat-Code",
+ "engine": "pixel",
+ "mood": "chip",
+ "style": "excited video game narrator with real warmth, playful, quick but clear",
+ "hold": 2.8,
  "cast": [
+  "g:Puck",
   "g:Achird",
-  "g:Iapetus",
   "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "कुछ लोगों को गले लगाने का मन करता है... पर वो दूर होते हैं।",
-   "cap": "Kuch logon ko gale lagaane ka mann karta hai… par wo door hote hain.",
-   "tone": "tender, soft smile"
+   "say": "क्रिएटर्स, ये गेम आप रोज़ खेलते हैं।",
+   "cap": "Creators, ye game aap roz khelte hain.",
+   "tone": "mischievous, inviting"
   },
   {
-   "say": "कोई हॉस्टल में है। कोई दूसरे शहर में।",
-   "cap": "Koi hostel mein hai. Koi doosre shehar mein.",
-   "tone": "gentle"
+   "say": "रील बनाई... और जंप!",
+   "cap": "Reel banayi… aur jump!",
+   "tone": "energetic, bouncy"
   },
   {
-   "say": "तो किसी ने सोचा, हग को ही भेज देते हैं।",
-   "cap": "To kisi ne socha, hug ko hi bhej dete hain.",
-   "tone": "a lovely idea arriving"
+   "say": "व्यूज़ आए। लाइक्स आए। सबने पूछा, कहाँ से लिया?",
+   "cap": "Views aaye. Likes aaye. Sabne poocha, kahan se liya?",
+   "tone": "rising excitement"
   },
   {
-   "say": "ये है कूलहग। नरम सा, और साथ में गरम पानी की बॉटल।",
-   "cap": "Ye hai Koolhug. Naram sa, aur saath mein garam paani ki bottle.",
-   "tone": "cosy, warm"
+   "say": "फिर सेल हुई। और सारे कॉइन... किसी और के पास!",
+   "cap": "Phir sale hui. Aur saare coins… kisi aur ke paas!",
+   "tone": "excited, then comic shock"
   },
   {
-   "say": "क्रिएटर्स, अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
-   "cap": "Creators, ab sochiye, ye hug logon tak aap pahunchaayein.",
-   "tone": "inviting"
+   "say": "आपको मिला, थैंक यू।",
+   "cap": "Aapko mila, thank you.",
+   "tone": "flat, deadpan"
   },
   {
-   "say": "आपके नाम के स्टोर से।",
-   "cap": "Aapke naam ke store se.",
-   "tone": "quiet proud reveal"
+   "say": "गेम ओवर? अरे नहीं। इस गेम का एक चीट कोड है।",
+   "cap": "Game over? Arre nahi. Is game ka ek cheat code hai.",
+   "tone": "dramatic, then a secret whisper"
   },
   {
-   "say": "हर सेल पर, आप कमाते भी हैं।",
-   "cap": "Har sale par, aap kamaate bhi hain.",
-   "tone": "simple, warm"
+   "say": "ध्यान से देखिए। एस, टी, ओ, आर, ई।",
+   "cap": "Dhyaan se dekhiye. S, T, O, R, E.",
+   "tone": "slow, spelling each letter clearly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स संभालता है।",
-   "cap": "Payment, delivery, support, Koolex sambhaalta hai.",
-   "tone": "relaxed, reassuring"
+   "say": "लेवल अप! आपके नाम का, अपना स्टोर।",
+   "cap": "Level up! Aapke naam ka, apna store.",
+   "tone": "triumphant"
   },
   {
-   "say": "किसी की दूरी कम करनी है? कमेंट में लिखिए, स्टोर।",
-   "cap": "Kisi ki doori kam karni hai? Comment mein likhiye, STORE.",
-   "tone": "soft invitation"
+   "say": "अब हर सेल के कॉइन, आपके।",
+   "cap": "Ab har sale ke coins, aapke.",
+   "tone": "delighted"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट? वो लेवल कूलेक्स खेलता है।",
+   "cap": "Payment, delivery, support? Wo level Koolex khelta hai.",
+   "tone": "relaxed, confident"
+  },
+  {
+   "say": "और स्टोर में मिलता है, कूलहग।",
+   "cap": "Aur store mein milta hai, Koolhug.",
+   "tone": "warm reveal"
+  },
+  {
+   "say": "अब आपकी बारी। चीट कोड, कमेंट में लिखिए।",
+   "cap": "Ab aapki baari. Cheat code, comment mein likhiye.",
+   "tone": "smiling challenge"
   }
  ],
  "shots": [
@@ -62,116 +77,89 @@
    "lines": [
     0
    ],
-   "set": "road",
-   "cam": "track",
-   "do": [
-    "drive"
-   ]
+   "set": "hook"
   },
   {
    "lines": [
     1
    ],
-   "set": "road",
-   "cam": "top",
-   "do": []
+   "set": "reel"
   },
   {
    "lines": [
     2
    ],
-   "set": "parcel",
-   "cam": "front",
-   "do": [
-    "open@1.3"
-   ],
-   "o": {
-    "closed": 1
-   },
-   "label": "TUMHARE LIYE",
-   "color": "pink"
+   "set": "hearts"
   },
   {
    "lines": [
     3
    ],
-   "set": "hero",
-   "cam": "left",
-   "do": [
-    "drop"
-   ],
-   "color": "pink"
+   "set": "steal"
   },
   {
    "lines": [
     4
    ],
-   "set": "studio",
-   "cam": "front",
-   "do": [
-    "rec@0",
-    "talk@0"
-   ]
+   "set": "thanks"
   },
   {
    "lines": [
     5
    ],
-   "set": "shop",
-   "cam": "sign",
-   "do": [
-    "open@0",
-    "flip@0.6"
-   ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
+   "set": "over"
   },
   {
    "lines": [
     6
    ],
-   "set": "phone",
-   "cam": "close",
-   "do": [
-    "order"
-   ],
-   "count": 3,
-   "clock": "10:12"
+   "set": "code"
   },
   {
    "lines": [
     7
    ],
-   "set": "trio",
-   "cam": "front",
-   "do": [
-    "show"
-   ]
+   "set": "store"
   },
   {
    "lines": [
     8
    ],
-   "set": "store",
-   "cam": "front",
-   "do": [
-    "type@1.6"
-   ]
+   "set": "earn"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "powers"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "prize",
+   "color": "pink"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "cta"
   }
  ],
- "caption": "Kise hug bhejne ka mann hai? 🤍\n\nTag kar dijiye, wo samajh jaayenge 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #longdistance\n\nHug pahunchana hai? Comment STORE",
+ "caption": "Is game ka ek cheat code hai 🎮\n\nAap kaunse level par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #gaming\n\nCheat code: Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 9.05,
-  "match": 0.912,
+  "score": 8.65,
+  "match": 0.853,
   "judge": {
    "human": 9,
-   "warmth": 9,
-   "clarity": 10,
+   "warmth": 8,
+   "clarity": 9,
    "energy": 8,
    "wrong": [],
-   "note": "Excellent clarity and professional warmth; it sounds like a high-quality studio recording, though a bit more conversational 'grit' would make it feel less like an ad and more like a friend.",
-   "score": 9.05
+   "note": "Excellent delivery with a natural conversational flow; perfectly captures the upbeat energy required for an Instagram reel.",
+   "score": 8.65
   },
   "tempo": 1.0
  }
