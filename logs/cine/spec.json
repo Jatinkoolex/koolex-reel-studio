@@ -1,167 +1,148 @@
 {
- "id": "P43",
- "name": "P43-Nimantran",
- "engine": "shaadi",
- "mood": "baraat",
- "style": "reading a wedding invitation card with great love and pride, festive, a little cheeky",
- "hold": 2.8,
+ "id": "P53",
+ "name": "P53-Bachpan-Ki-Dukaan",
+ "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Gacrux",
-  "g:Leda"
+  "sunny_hi_reels",
+  "sunny_hi_reels"
  ],
+ "engine": "paper",
+ "mood": "indie",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
  "lines": [
   {
-   "say": "क्रिएटर्स, आपके लिए एक निमंत्रण आया है।",
-   "cap": "Creators, aapke liye ek nimantran aaya hai.",
-   "tone": "festive, curious"
+   "say": "क्रिएटर्स, बचपन में अपनी दुकान का सपना था?",
+   "cap": "Creators, bachpan mein apni dukaan ka sapna tha?",
+   "tone": "fond, curious, like a friend"
   },
   {
-   "say": "बड़े हर्ष के साथ, सूचित किया जाता है...",
-   "cap": "Bade harsh ke saath, soochit kiya jaata hai…",
-   "tone": "reading a formal wedding card"
+   "say": "ऐसी दुकान, जिस पर आपका नाम लिखा हो।",
+   "cap": "Aisi dukaan, jis par aapka naam likha ho.",
+   "tone": "fond"
   },
   {
-   "say": "कि आपकी मेहनत का रिश्ता... पक्का हो गया है।",
-   "cap": "Ki aapki mehnat ka rishta… pakka ho gaya hai.",
-   "tone": "proud, teasing pause"
+   "say": "आज आपकी रील देखकर, लोग रोज़ चीज़ें ख़रीदते हैं।",
+   "cap": "Aaj aapki reel dekhkar, log roz cheezein khareedte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपके अपने स्टोर के साथ!",
-   "cap": "Aapke apne store ke saath!",
-   "tone": "joyful announcement"
+   "say": "पर दुकान किसी और की होती है। और कमाई भी, उसी की।",
+   "cap": "Par dukaan kisi aur ki hoti hai. Aur kamai bhi, usi ki.",
+   "tone": "honest, a little sad"
   },
   {
-   "say": "जिस पर नाम, सिर्फ़ आपका होगा।",
-   "cap": "Jis par naam, sirf aapka hoga.",
-   "tone": "tender"
+   "say": "हम कूलेक्स हैं, एक इंडियन ब्रांड। और ये है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Hum Koolex hain, ek Indian brand. Aur ye hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कमाई, हर सेल पर, आपके घर आएगी।",
-   "cap": "Kamai, har sale par, aapke ghar aayegi.",
-   "tone": "delighted"
+   "say": "हम आपके नाम का ऑनलाइन स्टोर बनाते हैं, जहाँ लोग कूलहग ख़रीद सकते हैं।",
+   "cap": "Hum aapke naam ka online store banate hain, jahan log Koolhug khareed sakte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "मुख्य अतिथि, कूलहग।",
-   "cap": "Mukhya atithi, Koolhug.",
-   "tone": "announcing the chief guest"
+   "say": "आप अपनी रील में स्टोर शेयर कीजिए। हर सेल पर, आप कमाएँगे।",
+   "cap": "Aap apni reel mein store share kijiye. Har sale par, aap kamayenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट का इंतज़ाम, कूलेक्स परिवार देखेगा।",
-   "cap": "Payment, delivery, support ka intezaam, Koolex parivaar dekhega.",
-   "tone": "assured, hospitable"
+   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स सँभालेगा।",
+   "cap": "Payment, delivery aur customer support, Koolex sambhaalega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आने की ख़बर, कमेंट में ज़रूर दें। लिखिए, स्टोर।",
-   "cap": "Aane ki khabar, comment mein zaroor dein. Likhiye, STORE.",
-   "tone": "warm insistence, smiling"
+   "say": "फ़ॉलोअर्स कम हैं, तो भी चलेगा। बस आपका अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kam hain, to bhi chalega. Bas aapka account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम करेंगे।",
+   "cap": "Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, hum aapko DM karenge.",
+   "tone": "warm invitation"
   }
  ],
  "shots": [
   {
-   "set": "hook",
+   "set": "essay",
    "lines": [
     0
    ]
   },
   {
-   "set": "open",
+   "set": "named",
    "lines": [
     1
-   ],
-   "l": [
-    "Bade harsh ke saath",
-    "Shubh Aarambh",
-    "soochit kiya jaata hai"
    ]
   },
   {
-   "set": "play",
+   "set": "phone",
    "lines": [
     2
-   ],
-   "l": [
-    "Aapki",
-    "Mehnat",
-    "ka rishta pakka!"
    ]
   },
   {
-   "set": "play",
+   "set": "other",
    "lines": [
     3
-   ],
-   "shop": 1,
-   "l": [
-    "ke saath"
    ]
   },
   {
-   "set": "play",
+   "set": "photo",
    "lines": [
     4
    ],
-   "l": [
-    "Store par naam",
-    "Aapka",
-    "sirf aapka"
-   ]
+   "color": "pink",
+   "t": "Koolex ka Koolhug"
   },
   {
-   "set": "play",
+   "set": "fresh",
    "lines": [
     5
-   ],
-   "l": [
-    "Har sale par",
-    "Kamai",
-    "aapke ghar"
    ]
   },
   {
-   "set": "play",
+   "set": "people",
    "lines": [
     6
    ],
-   "photo": "pink",
-   "l": [
-    "Mukhya Atithi: Koolhug"
-   ]
+   "t": "Har sale par kamai",
+   "s": "AAPKA"
   },
   {
-   "set": "play",
+   "set": "book",
    "lines": [
     7
    ],
-   "list": [
-    "Payment",
-    "Delivery",
-    "Support"
+   "t": "Koolex karega"
+  },
+  {
+   "set": "book",
+   "lines": [
+    8
    ],
-   "l": [
-    "Intezaam: Koolex"
-   ]
+   "t": "Kaun kar sakta hai?",
+   "list": [
+    "Koi bhi creator",
+    "Followers kitne bhi",
+    "Account public"
+   ],
+   "z": 78
   },
   {
    "set": "cta",
    "lines": [
-    8
+    9
    ]
   }
  ],
- "caption": "Bade harsh ke saath soochit kiya jaata hai… 💌\n\nKis creator dost ko ye card bhejna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #invitation\n\nAane ki khabar: Comment STORE",
+ "caption": "Bachpan mein aapne bhi apni dukaan socha tha? 📒\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nApna store chahiye? Comment STORE",
  "voice": {
-  "name": "g:Leda",
-  "score": 9.2,
-  "match": 0.9,
+  "name": "sunny_hi_reels",
+  "score": 8.5,
+  "match": 0.922,
   "judge": {
-   "human": 9,
-   "warmth": 9,
-   "clarity": 10,
-   "energy": 9,
-   "wrong": [],
-   "note": "Excellent delivery with natural breathing and perfect pacing; the 'wedding invitation' tone is spot on for an Instagram reel.",
-   "score": 9.2
+   "score": null,
+   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
   "tempo": 1.0
  }
