@@ -1,0 +1,13 @@
+{
+ "name": "P56-Zaroori-Soochna",
+ "voice": "sunny_hi_reels",
+ "voice_score": 8.5,
+ "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
+ "match": 0.923,
+ "look": {
+  "score": 7,
+  "defects": []
+ },
+ "seconds": 41.9,
+ "delivered": true
+}
