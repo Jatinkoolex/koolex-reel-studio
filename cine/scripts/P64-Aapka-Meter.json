@@ -1,0 +1,323 @@
+{
+ "id": "P64",
+ "name": "P64-Aapka-Meter",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "auto",
+ "at": 0.45,
+ "mood": "bright",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f3e1",
+  "1f333",
+  "1f69a"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, ऑटो का मीटर चलता है। आपका क्यों बंद है?",
+   "cap": "Creators, auto ka meter chalta hai. Aapka kyun band hai?",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आपकी रील देखकर, लोग सामान ख़रीदते हैं। पर उस सेल से, आपको कुछ नहीं मिलता।",
+   "cap": "Aapki reel dekhkar, log saamaan khareedte hain. Par us sale se, aapko kuch nahi milta.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, इसी मीटर को चालू करता है। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Koolex, isi meter ko chaalu karta hai. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हम आपके नाम से, एक ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Hum aapke naam se, ek online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप अपनी रील में स्टोर शेयर करते हैं। और जैसे ही कोई ख़रीदता है, आपका मीटर चल पड़ता है।",
+   "cap": "Aap apni reel mein store share karte hain. Aur jaise hi koi khareedta hai, aapka meter chal padta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "यानी हर सेल पर, आपकी कमाई।",
+   "cap": "Yaani har sale par, aapki kamai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery aur support, sab Koolex sambhalta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अपना मीटर चालू करना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Apna meter chaalu karna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "pg",
+   "lines": [
+    0
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "e:1f333",
+     150,
+     380,
+     0
+    ],
+    [
+     "e:1f3e1",
+     900,
+     420,
+     0
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     690,
+     640,
+     0
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     170,
+     360,
+     0,
+     0.3
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     330,
+     360,
+     0,
+     0.38
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "sky": "eve",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     800,
+     0,
+     0,
+     190
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "e:1f333",
+     110,
+     330,
+     0
+    ],
+    [
+     "shop:AAPKA STORE/1",
+     560,
+     780,
+     0
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "sky": "pink",
+   "pop": [
+    [
+     "toy:blue",
+     170,
+     330,
+     0,
+     0.35
+    ],
+    [
+     "toy:purple",
+     930,
+     330,
+     0,
+     0.4
+    ],
+    [
+     "toy:pink",
+     540,
+     740,
+     0
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "sky": "mint",
+   "pop": [
+    [
+     "phone:x",
+     250,
+     700,
+     0
+    ],
+    [
+     "shop:AAPKA STORE/1",
+     730,
+     560,
+     0,
+     0.3
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     560,
+     330,
+     0,
+     0.5
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     900,
+     330,
+     0,
+     0.56
+    ]
+   ],
+   "on": 0.72
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "sky": "eve",
+   "pop": [
+    [
+     "coins:x",
+     330,
+     620,
+     0
+    ],
+    [
+     "card:Har sale par/aapki kamai/#12a77f",
+     760,
+     520,
+     0,
+     0.3,
+     170
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "sky": "day",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     245,
+     320,
+     0,
+     0.05,
+     370
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     570,
+     320,
+     0,
+     0.2,
+     370
+    ],
+    [
+     "card:Support//#4f6bff",
+     895,
+     320,
+     0,
+     0.36,
+     370
+    ],
+    [
+     "e:1f69a",
+     560,
+     430,
+     0,
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "sky": "pink",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     290,
+     500,
+     0,
+     0.05,
+     260
+    ],
+    [
+     "card:Account/public/#e0245e",
+     800,
+     500,
+     0,
+     0.55,
+     260
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "mint",
+   "pop": []
+  }
+ ],
+ "caption": "Auto ka meter chalta hai. Aapka kyun band hai? 🛺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel dekhkar kisi ne kya khareeda hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #autorickshaw\n\nApna meter chaalu karna hai? Comment STORE"
+}
