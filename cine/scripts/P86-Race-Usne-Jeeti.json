@@ -1,0 +1,196 @@
+{
+ "id": "P86",
+ "name": "P86-Race-Usne-Jeeti",
+ "hold": 3.0,
+ "cast": [
+  "ishita_hi_social",
+  "ishita_hi_social"
+ ],
+ "engine": "daud",
+ "at": 0.52,
+ "mood": "daud",
+ "style": "Warm, lively storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "रेस उसने जीती। पर ट्रॉफ़ी, किसी और को मिली।",
+   "cap": "Race usne jeeti. Par trophy, kisi aur ko mili.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "वो सबसे तेज़ दौड़ी। सबको पीछे छोड़ा, और फ़िनिश लाइन, सबसे पहले पार की।",
+   "cap": "Wo sabse tez daudi. Sabko peeche chhoda, aur finish line, sabse pehle paar ki.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "भीड़ ने ज़ोर से नाम पुकारा। पर वो नाम, उसका था ही नहीं।",
+   "cap": "Bheed ne zor se naam pukaara. Par wo naam, uska tha hi nahi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर वो पलटी। और सबने देखा, उसकी जर्सी पर, किसी और का नाम लिखा था।",
+   "cap": "Phir wo palti. Aur sabne dekha, uski jersey par, kisi aur ka naam likha tha.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, दौड़ती आपकी रील है। पर जर्सी हर बार, किसी और के ब्रांड की होती है।",
+   "cap": "Creators, daudti aapki reel hai. Par jersey har baar, kisi aur ke brand ki hoti hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको देते हैं, आपके नाम की जर्सी। यानी आपका अपना, ऑनलाइन स्टोर।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapko dete hain, aapke naam ki jersey. Yaani aapka apna, online store.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट के लिए, हमारी टीम दौड़ेगी।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support ke liye, hamari team daudegi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "अगली रेस, अपने नाम से दौड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Agli race, apne naam se daudiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "r",
+   "pop": [],
+   "run": "hook"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "r",
+   "pop": [],
+   "run": 1,
+   "tape": 0.72
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "r",
+   "pop": [],
+   "shout": 1,
+   "jump": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "r",
+   "pop": [],
+   "turnr": 0.12
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "r",
+   "pop": [],
+   "lose": 1,
+   "big": [
+    "Reel aapki, jeet unki",
+    0.04
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "r",
+   "top": "Ab naam aapka",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.05
+    ]
+   ],
+   "jersey": 0.4,
+   "rise": 0.72
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "r",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "r",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "run": 1,
+   "flow": 1,
+   "team": [
+    0.5,
+    0.6,
+    0.69
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "r",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "run": 1,
+   "pub": [
+    0.05,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "r",
+   "top": "Comment kijiye",
+   "pop": [],
+   "win": 1,
+   "jump": 1
+  }
+ ],
+ "caption": "Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki jersey par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam se daudiye: Comment STORE"
+}

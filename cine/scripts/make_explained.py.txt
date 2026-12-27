@@ -491,3 +491,16 @@ w(85,'Gullak-Mein-Kya-Tha',[
 ("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('g','Koi bhi creator',cx=2160,pub=[.1,.5])),
 ("इस बार गुल्लक में, सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar gullak mein, sikke aane dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('g','Comment kijiye',girl='up',gx=165,maa=2,neu=1,fill=[.8,1],set='cta'))],
 "5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺"+CAP+"Aapki gullak mein kya nikalta? 👇\n\n"+H+"#kahani\n\nNayi gullak: Comment STORE",engine='gullak',cast=['manan_hi_conversational','manan_hi_conversational'],at=.52,mood='maa',style="Warm, gentle storyteller, natural and unhurried")
+
+w(86,'Race-Usne-Jeeti',[
+("रेस उसने जीती। पर ट्रॉफ़ी, किसी और को मिली।","Race usne jeeti. Par trophy, kisi aur ko mili.",V('r',run='hook')),
+("वो सबसे तेज़ दौड़ी। सबको पीछे छोड़ा, और फ़िनिश लाइन, सबसे पहले पार की।","Wo sabse tez daudi. Sabko peeche chhoda, aur finish line, sabse pehle paar ki.",V('r',run=1,tape=.72)),
+("भीड़ ने ज़ोर से नाम पुकारा। पर वो नाम, उसका था ही नहीं।","Bheed ne zor se naam pukaara. Par wo naam, uska tha hi nahi.",V('r',shout=1,jump=1)),
+("फिर वो पलटी। और सबने देखा, उसकी जर्सी पर, किसी और का नाम लिखा था।","Phir wo palti. Aur sabne dekha, uski jersey par, kisi aur ka naam likha tha.",V('r',turnr=.12)),
+("क्रिएटर्स, दौड़ती आपकी रील है। पर जर्सी हर बार, किसी और के ब्रांड की होती है।","Creators, daudti aapki reel hai. Par jersey har baar, kisi aur ke brand ki hoti hai.",V('r',lose=1,big=['Reel aapki, jeet unki',.04])),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपको देते हैं, आपके नाम की जर्सी। यानी आपका अपना, ऑनलाइन स्टोर।","Koolex, ek Indian brand hai. Hum aapko dete hain, aapke naam ki jersey. Yaani aapka apna, online store.",V('r','Ab naam aapka',('card:KOOLEX/Indian brand/#e0245e',540,480,690,.05),jersey=.4,rise=.72)),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('r','Koolhug',('toy:pink',540,900,1375),dim=1)),
+("आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट के लिए, हमारी टीम दौड़ेगी।","Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support ke liye, hamari team daudegi.",V('r','Har sale par kamai',run=1,flow=1,team=[.5,.6,.69])),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('r','Koi bhi creator',run=1,pub=[.05,.5])),
+("अगली रेस, अपने नाम से दौड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Agli race, apne naam se daudiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('r','Comment kijiye',win=1,jump=1,set='cta'))],
+"Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔"+CAP+"Aapki jersey par abhi kiska naam hai? 👇\n\n"+H+"#kahani\n\nApne naam se daudiye: Comment STORE",engine='daud',cast=['ishita_hi_social','ishita_hi_social'],at=.52,mood='daud',style="Warm, lively storyteller, natural and unhurried")
