@@ -1,0 +1,156 @@
+{
+ "id": "P59",
+ "name": "P59-Paanch-Sawaal-Jawaab",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "rashi",
+ "plain": 1,
+ "mood": "mystic",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f4f1",
+  "1f6cd-fe0f",
+  "1f31f",
+  "1f44d",
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
+ "wheel": [
+  "1f3a4",
+  "1f3a5",
+  "1f4a1",
+  "1f4f8",
+  "1f3ac",
+  "1f3a7",
+  "1f3a8",
+  "1f3b5",
+  "1f485",
+  "1f373",
+  "1f525",
+  "1f496"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, अपने नाम का ऑनलाइन स्टोर। सारे जवाब, एक मिनट में।",
+   "cap": "Creators, apne naam ka online store. Saare jawaab, ek minute mein.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पहला सवाल। स्टोर कौन बनाएगा? कूलेक्स। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Pehla sawaal. Store kaun banayega? Koolex. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दूसरा। स्टोर में क्या मिलेगा? कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Doosra. Store mein kya milega? Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "तीसरा। मुझे क्या करना होगा? बस अपनी रील में, स्टोर शेयर करना है।",
+   "cap": "Teesra. Mujhe kya karna hoga? Bas apni reel mein, store share karna hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "चौथा। मेरी कमाई कैसे होगी? जब भी कोई आपके स्टोर से ख़रीदेगा, उस सेल पर आप कमाएँगे।",
+   "cap": "Chautha. Meri kamai kaise hogi? Jab bhi koi aapke store se khareedega, us sale par aap kamayenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पाँचवाँ। डिलीवरी कौन करेगा? पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करेगा।",
+   "cap": "Paanchva. Delivery kaun karega? Payment, delivery aur support, sab Koolex karega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "और फ़ॉलोअर्स? कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Aur followers? Kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "शुरू करने के लिए, कमेंट में स्टोर लिखिए। पूरी जानकारी, हम डी एम करेंगे।",
+   "cap": "Shuru karne ke liye, comment mein STORE likhiye. Poori jaankari, hum DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "hook",
+   "lines": [
+    0
+   ],
+   "icon": "1f6cd-fe0f"
+  },
+  {
+   "set": "card",
+   "lines": [
+    1
+   ],
+   "icon": "",
+   "title": "Koolex banayega",
+   "sub": "Indian brand",
+   "shop": 1
+  },
+  {
+   "set": "card",
+   "lines": [
+    2
+   ],
+   "icon": "",
+   "title": "Koolhug milega",
+   "sub": "Soft toy + hot water bottle",
+   "photo": "pink"
+  },
+  {
+   "set": "card",
+   "lines": [
+    3
+   ],
+   "icon": "1f4f1",
+   "title": "Aap share kijiye",
+   "sub": "apni reel mein"
+  },
+  {
+   "set": "card",
+   "lines": [
+    4
+   ],
+   "icon": "1f31f",
+   "title": "Har sale par kamai",
+   "sub": "aapki"
+  },
+  {
+   "set": "planets",
+   "lines": [
+    5
+   ]
+  },
+  {
+   "set": "card",
+   "lines": [
+    6
+   ],
+   "icon": "1f44d",
+   "title": "Followers: kitne bhi",
+   "sub": "Account: public"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    7
+   ]
+  }
+ ],
+ "caption": "5 sawaal, 5 jawaab: apne naam ka online store 🛍️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAur koi sawaal? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nShuru karna hai? Comment STORE"
+}
