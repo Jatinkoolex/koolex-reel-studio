@@ -1,0 +1,320 @@
+{
+ "id": "P77",
+ "name": "P77-Kamai-Ki-Chitthi",
+ "hold": 3.0,
+ "cast": [
+  "ritu_hi_reels",
+  "ritu_hi_reels"
+ ],
+ "engine": "chitthi",
+ "at": 0.32,
+ "mood": "indie",
+ "style": "Warm and natural, gently reading a heartfelt letter aloud to a friend, clear and unhurried",
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आपके नाम एक चिट्ठी आई है। आपकी कमाई की तरफ़ से।",
+   "cap": "Creators, aapke naam ek chitthi aayi hai. Aapki kamai ki taraf se.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "लिखा है। लोग आपकी रील देखकर ख़रीदते हैं, और मैं आपके पास आने निकलती हूँ।",
+   "cap": "Likha hai. Log aapki reel dekhkar khareedte hain, aur main aapke paas aane nikalti hoon.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पर हर बार, किसी और की दुकान में पहुँच जाती हूँ। आपके पास पहुँचता है, सिर्फ़ थैंक यू।",
+   "cap": "Par har baar, kisi aur ki dukaan mein pahunch jaati hoon. Aapke paas pahunchta hai, sirf thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "मुझे घर चाहिए। आपके नाम का, एक ऑनलाइन स्टोर।",
+   "cap": "Mujhe ghar chahiye. Aapke naam ka, ek online store.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "वो स्टोर कूलेक्स बनाता है, जो एक इंडियन ब्रांड है।",
+   "cap": "Wo store Koolex banata hai, jo ek Indian brand hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है उनका कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai unka Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस रील में स्टोर शेयर कीजिए। फिर हर सेल पर, मैं आपके पास आऊँगी।",
+   "cap": "Aap bas reel mein store share kijiye. Phir har sale par, main aapke paas aaungi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभाल लेगा।",
+   "cap": "Payment, delivery, support, sab Koolex sambhaal lega.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "जवाब में बस एक शब्द लिखिए, स्टोर। कूलेक्स आपको डी एम करेगा। आपकी, कमाई।",
+   "cap": "Jawaab mein bas ek shabd likhiye, STORE. Koolex aapko DM karega. Aapki, kamai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "env",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    1
+   ],
+   "ink": [
+    "Priya Creator,",
+    "log aapki reel dekhkar",
+    "khareedte hain."
+   ],
+   "sky": "blue",
+   "pop": [
+    [
+     "phone:khali",
+     300,
+     380,
+     985,
+     0.2,
+     -5,
+     560
+    ],
+    [
+     "kid:#ff6f91/#3a2016",
+     760,
+     380,
+     985,
+     0.5,
+     4,
+     480
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    2
+   ],
+   "ink": [
+    "Par main pahunchti hoon",
+    "kisi aur ki dukaan mein."
+   ],
+   "sky": "sad",
+   "pop": [
+    [
+     "shop:KISI AUR KI",
+     380,
+     520,
+     900,
+     0.15,
+     -4,
+     520
+    ],
+    [
+     "card:Thank you//#e0245e",
+     720,
+     440,
+     1120,
+     0.62,
+     6,
+     300
+    ]
+   ],
+   "red": 1
+  },
+  {
+   "set": "pg",
+   "lines": [
+    3
+   ],
+   "ink": [
+    "Mujhe ghar chahiye:",
+    "aapke naam ka store!"
+   ],
+   "sky": "gold",
+   "pop": [
+    [
+     "shop:AAPKA STORE/1",
+     540,
+     720,
+     950,
+     0.35,
+     -2,
+     640
+    ]
+   ],
+   "red": 1
+  },
+  {
+   "set": "pg",
+   "lines": [
+    4
+   ],
+   "ink": [
+    "Wo store Koolex",
+    "banata hai."
+   ],
+   "sky": "lilac",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     780,
+     930,
+     0.2,
+     3,
+     520
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    5
+   ],
+   "ink": [
+    "Usme milta hai",
+    "unka Koolhug."
+   ],
+   "sky": "pink",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     730,
+     960,
+     0,
+     -2,
+     740
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    6
+   ],
+   "ink": [
+    "Aap store share kijiye.",
+    "Har sale par main aaungi!"
+   ],
+   "sky": "mint",
+   "pop": [
+    [
+     "phone:x",
+     290,
+     390,
+     945,
+     0.15,
+     -5,
+     600
+    ],
+    [
+     "coins:x",
+     745,
+     480,
+     975,
+     0.55,
+     4,
+     560
+    ]
+   ],
+   "red": 1
+  },
+  {
+   "set": "pg",
+   "lines": [
+    7
+   ],
+   "ink": [
+    "Baaki sab Koolex",
+    "sambhaal lega."
+   ],
+   "sky": "blue",
+   "pop": [
+    [
+     "card:Payment//#17b083",
+     320,
+     440,
+     770,
+     0.05,
+     -5,
+     290
+    ],
+    [
+     "card:Delivery//#ff8a1f",
+     745,
+     440,
+     890,
+     0.25,
+     4,
+     290
+    ],
+    [
+     "card:Support//#4f6bff",
+     340,
+     440,
+     1110,
+     0.42,
+     -3,
+     290
+    ]
+   ]
+  },
+  {
+   "set": "pg",
+   "lines": [
+    8
+   ],
+   "ink": [
+    "Followers kitne bhi hon,",
+    "account public ho."
+   ],
+   "sky": "lilac",
+   "pop": [
+    [
+     "card:Followers/kitne bhi/#5b3df5",
+     350,
+     520,
+     830,
+     0.05,
+     -4,
+     330
+    ],
+    [
+     "card:Account/public/#e0245e",
+     700,
+     520,
+     1090,
+     0.5,
+     4,
+     330
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "ink": [
+    "Jawaab mein bas",
+    "comment kijiye:"
+   ],
+   "sky": "gold",
+   "pop": []
+  }
+ ],
+ "caption": "Aapki kamai ne aapko chitthi likhi hai 💌\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apni kamai ko kya jawaab denge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #chitthi\n\nJawaab: Comment STORE"
+}
