@@ -1,0 +1,15 @@
+{
+ "name": "P12-Exposure",
+ "voice": "Achird+Algenib",
+ "voice_score": 9.0,
+ "note": "Exceptional act-switching between the shopkeeper, creator, and narrator with flawless Hinglish pacing.",
+ "match": 0.892,
+ "look": {
+  "score": 8,
+  "defects": [
+   "objects clipping badly"
+  ]
+ },
+ "seconds": 35.1,
+ "delivered": true
+}
