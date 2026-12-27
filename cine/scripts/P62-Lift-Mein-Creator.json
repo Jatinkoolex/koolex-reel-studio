@@ -1,0 +1,151 @@
+{
+ "id": "P62",
+ "name": "P62-Lift-Mein-Creator",
+ "hold": 3.0,
+ "cast": [
+  "sunny_hi_reels",
+  "sunny_hi_reels"
+ ],
+ "engine": "lift",
+ "mood": "bright",
+ "style": "natural, warm, clear, like explaining to a friend across the table",
+ "emoji": [
+  "1f9ed",
+  "1f4b3",
+  "1f4e6",
+  "1f3a7"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, लिफ़्ट में आइए। ऊपर आपकी कमाई है।",
+   "cap": "Creators, lift mein aaiye. Upar aapki kamai hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पहली मंज़िल। आप रील बनाते हैं, लोग सामान ख़रीदते हैं, और आपकी कमाई, ज़ीरो।",
+   "cap": "Pehli manzil. Aap reel banate hain, log saamaan khareedte hain, aur aapki kamai, zero.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "दूसरी मंज़िल, कूलेक्स। हम एक इंडियन ब्रांड हैं।",
+   "cap": "Doosri manzil, Koolex. Hum ek Indian brand hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "तीसरी मंज़िल। यहाँ हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Teesri manzil. Yahan hum aapke naam ka, online store banate hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "चौथी मंज़िल, हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। यही आपके स्टोर में मिलता है।",
+   "cap": "Chauthi manzil, hamara Koolhug. Soft toy, garam paani ki bottle ke saath. Yahi aapke store mein milta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "पाँचवीं मंज़िल। आप बस अपनी रील में, स्टोर शेयर करते हैं।",
+   "cap": "Paanchvi manzil. Aap bas apni reel mein, store share karte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "छठी मंज़िल। पेमेंट, डिलीवरी और सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Chhathi manzil. Payment, delivery aur support, sab Koolex karta hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सातवीं मंज़िल, आपकी कमाई। आपके स्टोर की, हर सेल पर।",
+   "cap": "Saatvi manzil, aapki kamai. Aapke store ki, har sale par.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, लिफ़्ट सबके लिए है। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, lift sabke liye hai. Bas account, public hona chahiye.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "ऊपर चलना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Upar chalna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "start",
+   "lines": [
+    0
+   ]
+  },
+  {
+   "set": "gone",
+   "lines": [
+    1
+   ],
+   "sign": "Abhi",
+   "fl": "1"
+  },
+  {
+   "set": "brand",
+   "lines": [
+    2
+   ],
+   "sign": "Hum kaun?",
+   "fl": "2"
+  },
+  {
+   "set": "shop",
+   "lines": [
+    3
+   ],
+   "sign": "Online store",
+   "fl": "3"
+  },
+  {
+   "set": "toy",
+   "lines": [
+    4
+   ],
+   "sign": "Koolhug",
+   "fl": "4"
+  },
+  {
+   "set": "share",
+   "lines": [
+    5
+   ],
+   "sign": "Aapka kaam",
+   "fl": "5"
+  },
+  {
+   "set": "help",
+   "lines": [
+    6
+   ],
+   "sign": "Hamara kaam",
+   "fl": "6"
+  },
+  {
+   "set": "coins",
+   "lines": [
+    7
+   ],
+   "sign": "Aapki kamai",
+   "fl": "7"
+  },
+  {
+   "set": "who",
+   "lines": [
+    8
+   ],
+   "sign": "Kaun aa sakta hai?",
+   "fl": "8"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sign": "Comment kijiye",
+   "fl": "9"
+  }
+ ],
+ "caption": "Lift mein aaiye, upar aapki kamai hai 🛗\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap abhi kaunsi manzil par hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nUpar chalna hai? Comment STORE"
+}
