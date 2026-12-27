@@ -12,6 +12,10 @@ MOODS = {  # bpm, chords (midi), melody pattern, instrument
     'warm': (88, [[53, 57, 60, 64, 69], [52, 55, 60, 64, 67], [50, 57, 60, 65, 69], [46, 53, 58, 62, 65]], [4, 2, 3, 1, 4, 3, 2, 3], 'piano'),
     'play': (102, [[48, 55, 60, 64, 67], [45, 52, 57, 60, 64], [50, 57, 60, 65, 69], [43, 50, 55, 59, 65]], [0, 2, 4, 2, 3, 4, 2, 1], 'pluck'),
     'bright': (96, [[55, 59, 62, 66, 71], [52, 59, 62, 67, 71], [48, 55, 60, 64, 71], [50, 57, 62, 66, 69]], [2, 4, 3, 4, 1, 3, 2, 4], 'mallet'),
+    'chip': (138, [[48, 60, 64, 67, 72], [43, 59, 62, 67, 71], [45, 60, 64, 69, 72], [41, 60, 65, 69, 72]], [4, 2, 3, 1, 4, 3, 4, 2], 'chip'),
+    'indie': (104, [[48, 60, 64, 67, 72], [43, 59, 62, 67, 74], [45, 60, 64, 69, 76], [41, 60, 65, 69, 72]], [4, 1, 3, 2, 4, 3, 1, 2], 'uke'),
+    'safari': (84, [[50, 57, 62, 65, 69], [48, 55, 60, 64, 67], [46, 53, 58, 62, 65], [45, 52, 57, 61, 64]], [0, 4, 2, 3, 1, 4, 3, 2], 'mallet'),
+    'news': (120, [[45, 57, 60, 64, 69], [41, 57, 60, 65, 69], [48, 55, 60, 64, 67], [43, 55, 59, 62, 67]], [4, 4, 2, 4, 3, 3, 1, 3], 'stab'),
 }
 
 
@@ -23,6 +27,12 @@ def tone(kind, f, d):
         y = sum(np.sin(2 * np.pi * f * n * (1 + .0004 * n * n) * t) * np.exp(-t * (1.3 + .9 * n)) / n ** 1.35 for n in range(1, 8))
     elif kind == 'mallet':
         y = np.sin(2 * np.pi * f * t) * np.exp(-t * 4.2) + .35 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 13)
+    elif kind == 'chip':
+        y = sum(np.sin(2 * np.pi * f * n * t) / n for n in (1, 3, 5, 7, 9)) * np.exp(-t * 5.5) * .8
+    elif kind == 'uke':
+        y = sum(np.sin(2 * np.pi * f * n * (1 + .0002 * n) * t) * np.exp(-t * (4.5 + 1.8 * n)) / n ** (.7 if n % 2 else 1.3) for n in range(1, 9)) * .75
+    elif kind == 'stab':
+        y = sum(np.sin(2 * np.pi * f * n * t + n) * np.exp(-t * (6 + n)) / n for n in range(1, 10)) * .8
     else:
         y = sum(np.sin(2 * np.pi * f * n * t) * np.exp(-t * (3.6 + 2.2 * n)) / n for n in range(1, 7))
     y[:90] *= np.linspace(0, 1, 90); k = min(len(y), 700); y[-k:] *= np.linspace(1, 0, k)
@@ -38,7 +48,7 @@ def music(T, mood, seed=1):
     while k * bar < T:
         c, t0 = ch[k % 4], k * bar; full = k >= 1
         for j, m in enumerate(c[1:]):
-            y = tone(ins if ins in ('rhodes', 'piano') else 'rhodes', f0(m), bar * 1.05); p = .5 + .16 * (j - 1.5); d = j * .014 + R.normal(0, .004); put(L, y, t0 + d, .1 * (1 - p)); put(Rr, y, t0 + d, .1 * p)
+            y = tone(ins if ins in ('rhodes', 'piano') else 'uke' if ins == 'uke' else 'rhodes', f0(m), bar * 1.05); p = .5 + .16 * (j - 1.5); d = j * .014 + R.normal(0, .004); put(L, y, t0 + d, .1 * (1 - p)); put(Rr, y, t0 + d, .1 * p)
         t = np.arange(int(bar * SR)) / SR; bs = np.sin(2 * np.pi * f0(c[0] - 12) * t) * np.minimum(1, t / .02) * np.exp(-t * .7); put(L, bs, t0, .13); put(Rr, bs, t0, .13)
         for j in range(8):
             if (k + j) % 7 == 3 or not full and j % 2: continue
@@ -57,6 +67,19 @@ def music(T, mood, seed=1):
     m = np.stack(out, 1)[:int(T * SR)]; e = int(1.6 * SR); m[-e:] *= np.linspace(1, 0, e)[:, None] ** 1.3; return m
 
 
+def own(k):
+    """Extra effects: 8-bit game, pencil and paper."""
+    R = np.random.default_rng(len(k)); sq = lambda f, d: np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * .055
+    n = lambda d: int(d * SR)
+    if k == 'coin': t = np.arange(n(.32)) / SR; return bp(sq(np.where(t < .07, 988., 1319.), 0) * np.exp(-t * 9), 'lowpass', 7000)
+    if k == 'jump': t = np.arange(n(.2)) / SR; return bp(sq(260 + 2600 * t, 0) * np.exp(-t * 9), 'lowpass', 5000)
+    if k == 'zap': t = np.arange(n(.16)) / SR; return bp(sq(900 - 4200 * t, 0) * np.exp(-t * 14), 'lowpass', 5000) * .8
+    if k == 'down': t = np.arange(n(.62)) / SR; return bp(sq(np.array([392., 330., 262., 196.])[np.minimum(3, (t / .15).astype(int))], 0) * np.exp(-(t % .15) * 6), 'lowpass', 4000)
+    if k == 'power': t = np.arange(n(.62)) / SR; return bp(sq(np.array([523., 659., 784., 1047., 1319., 1568.])[np.minimum(5, (t / .075).astype(int))], 0) * np.exp(-np.maximum(0, t - .4) * 12), 'lowpass', 7000)
+    if k == 'pen': d = n(.34); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 2200), 'lowpass', 6500) * (.25 + .75 * np.abs(np.sin(2 * np.pi * 7 * t + R.uniform(0, 3)))) * np.minimum(1, t / .02) * np.minimum(1, (.34 - t) / .05) * .05
+    if k == 'page': d = n(.42); t = np.arange(d) / SR; return bp(bp(R.normal(0, 1, d), 'highpass', 900), 'lowpass', 5200) * np.sin(np.pi * t / .42) ** 2 * (.6 + .4 * np.sin(2 * np.pi * 21 * t)) * .11
+
+
 def mix(voice, sfx, T, mood, out, seed=1):
     v, sr = sf.read(voice); v = v.mean(1) if v.ndim > 1 else v
     v = resample_poly(v, SR, sr) if sr != SR else v; v = bp(v, 'highpass', 75); v = v / np.abs(v).max()
@@ -65,7 +88,10 @@ def mix(voice, sfx, T, mood, out, seed=1):
     N = int(T * SR); V = np.zeros(N); V[:min(N, len(v))] = v[:N]
     m = audio.Mix(T)
     for t, k, gn in sfx:
-        if 0 <= t < T: m.sfx(k, t, gn * .62)
+        if not 0 <= t < T: continue
+        y = own(k)
+        if y is None: m.sfx(k, t, gn * .62)
+        else: m.add(m.fx, y, t, gn)
     M = music(T, mood, seed); duck = fftconvolve(np.abs(V), np.ones(13230) / 13230, 'same'); duck = 1 - .55 * np.clip(duck / (duck.max() or 1) * 2.2, 0, 1)
     M = M / np.abs(M).max() * .2 * duck[:len(M), None]; F = m.fx[:N] * .5
     st = np.stack([V + F, V + np.roll(F, 380)], 1); st[:len(M)] += M; st = np.tanh(st * .98)

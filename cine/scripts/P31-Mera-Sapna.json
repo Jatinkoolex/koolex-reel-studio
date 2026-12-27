@@ -1,0 +1,163 @@
+{
+ "id": "P31",
+ "name": "P31-Mera-Sapna",
+ "engine": "paper",
+ "mood": "indie",
+ "style": "reading an old school essay aloud, fond and nostalgic, gently funny, then honest and hopeful",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "g:Leda"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, अपना पुराना निबंध याद है?",
+   "cap": "Creators, apna purana nibandh yaad hai?",
+   "tone": "fond, curious"
+  },
+  {
+   "say": "मेरा सपना है, कि मेरी अपनी दुकान हो।",
+   "cap": "Mera sapna hai, ki meri apni dukaan ho.",
+   "tone": "reading like a sweet nine year old"
+  },
+  {
+   "say": "उस पर मेरा नाम हो।",
+   "cap": "Us par mera naam ho.",
+   "tone": "childlike pride"
+  },
+  {
+   "say": "लोग दूर दूर से आएँ।",
+   "cap": "Log door door se aayein.",
+   "tone": "childlike wonder"
+  },
+  {
+   "say": "और हिसाब, मम्मी रखें।",
+   "cap": "Aur hisaab, mummy rakhein.",
+   "tone": "cute, very serious"
+  },
+  {
+   "say": "टीचर ने लिखा था, सपना अच्छा है। दस में से सात।",
+   "cap": "Teacher ne likha tha, sapna achha hai. Das mein se saat.",
+   "tone": "adult voice, amused"
+  },
+  {
+   "say": "आज पंद्रह साल बाद...",
+   "cap": "Aaj pandrah saal baad…",
+   "tone": "quiet, a breath"
+  },
+  {
+   "say": "लोग सच में दूर दूर से आते हैं। आपकी रील पर।",
+   "cap": "Log sach mein door door se aate hain. Aapki reel par.",
+   "tone": "soft surprise"
+  },
+  {
+   "say": "बस दुकान, किसी और की है।",
+   "cap": "Bas dukaan, kisi aur ki hai.",
+   "tone": "tender, honest"
+  },
+  {
+   "say": "तो सपना पूरा करते हैं? कूलेक्स पर, आपके नाम का स्टोर।",
+   "cap": "To sapna poora karte hain? Koolex par, aapke naam ka store.",
+   "tone": "hope, smiling"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग, और हर सेल पर आपकी कमाई।",
+   "cap": "Usme milta hai Koolhug, aur har sale par aapki kamai.",
+   "tone": "warm, clear"
+  },
+  {
+   "say": "और हिसाब? मम्मी की जगह, कूलेक्स रखेगा।",
+   "cap": "Aur hisaab? Mummy ki jagah, Koolex rakhega.",
+   "tone": "playful callback"
+  },
+  {
+   "say": "इस बार दस में से दस। कमेंट में लिखिए, स्टोर।",
+   "cap": "Is baar das mein se das. Comment mein likhiye, STORE.",
+   "tone": "smiling, proud"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "essay"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "dream"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "named"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "people"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "mummy"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "grade"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "later",
+   "text": "15 saal baad…"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "phone"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "other"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "fresh"
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "photo",
+   "color": "pink"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "book"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "set": "cta"
+  }
+ ],
+ "caption": "“Mera sapna hai ki meri apni dukaan ho.” 📒\n\nBachpan mein aapne kya likha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nSapna poora karna hai? Comment STORE"
+}

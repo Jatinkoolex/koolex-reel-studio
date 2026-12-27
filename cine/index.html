@@ -1,7 +1,9 @@
 <!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><script type="importmap">{"imports":{"https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/+esm":"./opentype.js","three":"../vendor/assets/node_modules/three/build/three.module.js","three/addons/":"../vendor/assets/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
 import {Film,load} from './engine.js';
-window.start=async(spec,tab,fast)=>{const A=await load();window.film=new Film(spec,tab,A).build();film.fast=fast;return {total:film.total,sfx:film.sfx,keys:film.keys.map(k=>[k.a,k.b])}};
+import {Pixel,Paper,loadFlat} from './flat.js';
+const FLAT={pixel:Pixel,paper:Paper};
+window.start=async(spec,tab,fast)=>{const F=FLAT[spec.engine],A=F?await loadFlat():await load();window.film=new (F||Film)(spec,tab,A).build();film.fast=fast;return {total:film.total,sfx:film.sfx,keys:film.keys.map(k=>[k.a,k.b])}};
 window.frame=(t,q=.93)=>film.draw(t).toDataURL('image/jpeg',q);
 window.ok=1;
 </script>
