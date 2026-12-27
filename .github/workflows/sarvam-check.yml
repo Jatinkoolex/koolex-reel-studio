@@ -33,7 +33,7 @@ jobs:
           SARVAM_API_KEY5: ${{ secrets.SARVAM_API_KEY5 }}
         run: |
           sudo apt-get install -y -qq ffmpeg > /dev/null; mkdir -p /tmp/aud
-          cd cine && timeout 1500 python -u -c "import writer, shutil; p = writer.write({}); shutil.copy(p, '/tmp/aud/'); print(open(p).read())" 2>&1 | tee /tmp/aud/writer.log
+          cd cine && timeout 1500 python -u vtest.py 2>&1 | tee /tmp/aud/log.txt
       - name: Save
         if: always()
         run: |

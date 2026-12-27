@@ -55,7 +55,7 @@ def gemini_models():
 def gemini(parts, voice, who=None):
     """parts = [(text, style), ...]: one continuous take, each line with its own direction"""
     last = ''
-    for m in ('gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'):
+    for m in ('gemini-3.8-flash-tts',):          # never the lite model: it sounds cheap (C142 was rejected for its voice)
         for k in aw.all_keys():
             try:
                 d = post(GB[:-7] + 'interactions', {
