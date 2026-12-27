@@ -1,65 +1,65 @@
 {
- "id": "P03",
- "name": "P03-Link-Bhejna",
- "theme": "lilac",
- "mood": "play",
- "style": "playful and witty, like teasing a close friend; deadpan pause before \"link bhejna\" and before \"ek heart emoji\", smile in the voice",
+ "id": "P02",
+ "name": "P02-Ulti-Kahani",
+ "theme": "peach",
+ "mood": "warm",
+ "style": "a storyteller playing a film backwards; playful and curious, each \"usse pehle\" pulls the listener one step further back, soft and proud on \"wo reel, aapki thi\"",
  "hold": 2.6,
  "lines": [
   {
-   "say": "इंस्टाग्राम की सबसे महंगी लाइन, पता है कौन सी है?",
-   "cap": "Instagram ki sabse mehngi line, pata hai kaunsi hai?",
-   "tone": "teasing, playful question to a friend"
+   "say": "ये कहानी... उल्टी चलेगी।",
+   "cap": "Ye kahani… ulti chalegi.",
+   "tone": "playful storyteller, mysterious pause"
   },
   {
-   "say": "लिंक भेजना।",
-   "cap": "“Link bhejna.”",
-   "tone": "deadpan, dry humour"
+   "say": "किसी ने एक पार्सल खोला, और मुस्कुरा दी।",
+   "cap": "Kisi ne ek parcel khola, aur muskura di.",
+   "tone": "delighted, smiling"
   },
   {
-   "say": "आपने कुछ पहना, कुछ यूज़ किया... और मैसेज आने लगे।",
-   "cap": "Aapne kuch pehna, kuch use kiya… aur message aane lage.",
-   "tone": "chatty, amused"
+   "say": "उससे पहले, ये पार्सल एक शहर से दूसरे शहर आया।",
+   "cap": "Usse pehle, ye parcel ek shehar se doosre shehar aaya.",
+   "tone": "curious, stepping back in time"
   },
   {
-   "say": "आपने लिंक भेज दिया। सबको। प्यार से।",
-   "cap": "Aapne link bhej diya. Sabko. Pyaar se.",
-   "tone": "fond, unhurried"
+   "say": "उससे पहले, इसे किसी ने प्यार से पैक किया।",
+   "cap": "Usse pehle, ise kisi ne pyaar se pack kiya.",
+   "tone": "tender"
   },
   {
-   "say": "उन्होंने ख़रीदा। दुकान किसी और की चली।",
-   "cap": "Unhone khareeda. Dukaan kisi aur ki chali.",
-   "tone": "wry, matter of fact"
+   "say": "उससे पहले, रात के ग्यारह बजे, एक ऑर्डर आया।",
+   "cap": "Usse pehle, raat ke gyaarah baje, ek order aaya.",
+   "tone": "soft, late evening"
   },
   {
-   "say": "और आपको मिला... एक हार्ट इमोजी।",
-   "cap": "Aur aapko mila… ek heart emoji.",
-   "tone": "deadpan with a long pause before the last words, then a tiny laugh"
+   "say": "और उससे भी पहले... उसने एक रील देखी थी।",
+   "cap": "Aur usse bhi pehle… usne ek reel dekhi thi.",
+   "tone": "curious, building suspense"
   },
   {
-   "say": "अब सोचिए, वो लिंक, आपके अपने स्टोर का हो तो?",
-   "cap": "Ab sochiye, wo link, aapke apne store ka ho to?",
-   "tone": "curious, leaning in"
+   "say": "वो रील... आपकी थी।",
+   "cap": "Wo reel… aapki thi.",
+   "tone": "gentle reveal, moved, smiling"
   },
   {
-   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "say": "सब कुछ आपसे शुरू हुआ। तो स्टोर भी, आपके नाम का होना चाहिए।",
+   "cap": "Sab kuch aapse shuru hua. To store bhi, aapke naam ka hona chahiye.",
+   "tone": "sincere and warm"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स में, यही होता है। हर सेल पर आपकी कमाई।",
+   "cap": "Koolex Creators mein, yahi hota hai. Har sale par aapki kamai.",
    "tone": "bright and friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट... वो हम पर छोड़ दीजिए।",
-   "cap": "Payment, delivery, support… wo hum par chhod dijiye.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम देख लेंगे।",
+   "cap": "Payment, delivery, support, hum dekh lenge.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "तो अगली बार कोई बोले, लिंक भेजना...",
-   "cap": "To agli baar koi bole, link bhejna…",
-   "tone": "playful, setting up a joke"
-  },
-  {
-   "say": "मुस्कुरा के, अपना वाला भेजिएगा। कमेंट कीजिए, स्टोर।",
-   "cap": "muskura ke, apna wala bhejiyega. Comment kijiye, STORE.",
-   "tone": "smiling, warm invitation"
+   "say": "तो अगली कहानी, आपसे शुरू करें? कमेंट में लिखिए, स्टोर।",
+   "cap": "To agli kahani, aapse shuru karein? Comment mein likhiye, STORE.",
+   "tone": "warm invitation, smiling"
   }
  ],
  "shots": [
@@ -67,128 +67,82 @@
    "lines": [
     0
    ],
-   "set": "phone",
+   "set": "parcel",
    "cam": "front",
-   "do": [
-    "dm"
-   ],
-   "t": "",
-   "name": "follower",
-   "msgs": [
-    {
-     "t": "Hiii",
-     "at": -1
-    },
-    {
-     "t": "Ye kahan se\nliya aapne?",
-     "at": -1
-    },
-    {
-     "t": "…",
-     "at": 1.7
-    }
-   ],
-   "long": true,
    "move": "push"
   },
   {
    "lines": [
     1
    ],
-   "set": "bubbles",
-   "cam": "front",
-   "text": "Link bhejna",
+   "set": "parcel",
+   "cam": "close",
+   "move": "orbit",
    "do": [
-    "one"
-   ],
-   "move": "push"
+    "close@1.7"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "bubbles",
-   "cam": "wide",
+   "set": "road",
+   "cam": "track",
    "do": [
-    "many@0.5"
+    "reverse"
    ],
-   "move": "pull"
+   "o": {
+    "rev": 1
+   },
+   "move": "orbit"
   },
   {
    "lines": [
     3
    ],
-   "set": "phone",
-   "cam": "close",
+   "set": "parcel",
+   "id": "pack",
+   "color": "blue",
+   "label": "AAPKE LIYE",
+   "cam": "front",
    "do": [
-    "dm"
+    "close@0.7"
    ],
-   "name": "follower",
-   "msgs": [
-    {
-     "t": "Link bhejna",
-     "at": 0.1
-    },
-    {
-     "t": "Ye lo",
-     "me": 1,
-     "at": 0.6
-    },
-    {
-     "t": "Aapko bhi",
-     "me": 1,
-     "at": 1.1
-    },
-    {
-     "t": "Aur aapko bhi",
-     "me": 1,
-     "at": 1.6
-    }
-   ],
-   "move": "orbit"
+   "move": "push"
   },
   {
    "lines": [
     4
    ],
-   "set": "shop",
-   "cam": "wide",
-   "o": {
-    "open": 1
-   },
-   "sign": "KISI AUR KA STORE",
-   "sign2": "AAPKA STORE",
+   "set": "phone",
+   "cam": "front",
    "do": [
-    "crowd"
+    "order"
    ],
-   "move": "orbit"
+   "clock": "11:04",
+   "move": "push"
   },
   {
    "lines": [
     5
    ],
    "set": "phone",
-   "cam": "front",
+   "cam": "close",
    "do": [
-    "heart"
+    "reel"
    ],
-   "hat": 1.15,
-   "msgs": [
-    {
-     "t": "Le liya, mast hai!",
-     "at": 0.1
-    }
-   ],
-   "move": "push"
+   "color": "blue",
+   "handle": "ek reel",
+   "move": "orbit"
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
-   "cam": "sign",
+   "set": "phone",
+   "cam": "left",
    "do": [
-    "flip@1.3"
+    "likes"
    ],
    "move": "pull"
   },
@@ -196,22 +150,27 @@
    "lines": [
     7
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "shop",
+   "cam": "front",
+   "o": {
+    "open": 1
+   },
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
    "do": [
-    "store"
+    "flip@1.9"
    ],
-   "name": "Aapka Naam",
-   "move": "orbit"
+   "move": "push"
   },
   {
    "lines": [
     8
    ],
-   "set": "trio",
-   "cam": "front",
+   "set": "hero",
+   "cam": "left",
+   "color": "pink",
    "do": [
-    "show"
+    "drop"
    ],
    "move": "orbit"
   },
@@ -219,13 +178,10 @@
    "lines": [
     9
    ],
-   "set": "bubbles",
-   "id": "b2",
-   "text": "Link bhejna",
-   "long": false,
-   "cam": "low",
+   "set": "trio",
+   "cam": "left",
    "do": [
-    "one@1.0"
+    "show"
    ],
    "move": "orbitL"
   },
@@ -236,30 +192,30 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.6"
+    "type@1.2"
    ],
    "move": "push"
   }
  ],
- "caption": "“Link bhejna” 🙂\n\nAaj tak kitni baar bheja hai? Sach bataiyega 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #relatablereels\n\nApna wala link chahiye? Comment STORE",
+ "caption": "Ye kahani ulti chalti hai. End mein pata chalega, shuru kisne ki thi.\n\nAapko kab samajh aaya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelitfeelit\n\nAgli kahani aapse? Comment STORE",
  "cast": [
-  "sunny_hi_reels",
+  "g:Achird",
   "g:Iapetus",
-  "g:Achird"
+  "sunny_hi_reels"
  ],
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.2,
-  "match": 0.928,
+  "name": "g:Achird",
+  "score": 8.65,
+  "match": 0.94,
   "judge": {
    "human": 9,
-   "warmth": 9,
-   "clarity": 10,
-   "energy": 9,
+   "warmth": 8,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent conversational delivery with natural pauses and a persuasive tone perfect for social media marketing.",
-   "score": 9.2
+   "note": "Excellent delivery with natural pacing and professional clarity; perfectly suited for a brand storytelling reel.",
+   "score": 8.65
   },
-  "tempo": 1.0
+  "tempo": 1.049
  }
 }
