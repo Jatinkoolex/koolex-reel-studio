@@ -1,80 +1,60 @@
 {
- "id": "P31",
- "name": "P31-Mera-Sapna",
- "engine": "paper",
- "mood": "indie",
- "style": "reading an old school essay aloud, fond and nostalgic, gently funny, then honest and hopeful",
- "hold": 2.8,
+ "id": "P11",
+ "name": "P11-Door-Ka-Hug",
+ "theme": "night",
+ "mood": "night",
+ "style": "tender and quiet, about missing someone far away; sincere, never dramatic",
+ "hold": 2.6,
  "cast": [
   "g:Achird",
   "g:Iapetus",
-  "g:Leda"
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, अपना पुराना निबंध याद है?",
-   "cap": "Creators, apna purana nibandh yaad hai?",
-   "tone": "fond, curious"
+   "say": "कुछ लोगों को गले लगाने का मन करता है... पर वो दूर होते हैं।",
+   "cap": "Kuch logon ko gale lagaane ka mann karta hai… par wo door hote hain.",
+   "tone": "tender, soft smile"
   },
   {
-   "say": "मेरा सपना है, कि मेरी अपनी दुकान हो।",
-   "cap": "Mera sapna hai, ki meri apni dukaan ho.",
-   "tone": "reading like a sweet nine year old"
+   "say": "कोई हॉस्टल में है। कोई दूसरे शहर में।",
+   "cap": "Koi hostel mein hai. Koi doosre shehar mein.",
+   "tone": "gentle"
   },
   {
-   "say": "उस पर मेरा नाम हो।",
-   "cap": "Us par mera naam ho.",
-   "tone": "childlike pride"
+   "say": "तो किसी ने सोचा, हग को ही भेज देते हैं।",
+   "cap": "To kisi ne socha, hug ko hi bhej dete hain.",
+   "tone": "a lovely idea arriving"
   },
   {
-   "say": "लोग दूर दूर से आएँ।",
-   "cap": "Log door door se aayein.",
-   "tone": "childlike wonder"
+   "say": "ये है कूलहग। नरम सा, और साथ में गरम पानी की बॉटल।",
+   "cap": "Ye hai Koolhug. Naram sa, aur saath mein garam paani ki bottle.",
+   "tone": "cosy, warm"
   },
   {
-   "say": "और हिसाब, मम्मी रखें।",
-   "cap": "Aur hisaab, mummy rakhein.",
-   "tone": "cute, very serious"
+   "say": "क्रिएटर्स, अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
+   "cap": "Creators, ab sochiye, ye hug logon tak aap pahunchaayein.",
+   "tone": "inviting"
   },
   {
-   "say": "टीचर ने लिखा था, सपना अच्छा है। दस में से सात।",
-   "cap": "Teacher ne likha tha, sapna achha hai. Das mein se saat.",
-   "tone": "adult voice, amused"
+   "say": "आपके नाम के स्टोर से।",
+   "cap": "Aapke naam ke store se.",
+   "tone": "quiet proud reveal"
   },
   {
-   "say": "आज पंद्रह साल बाद...",
-   "cap": "Aaj pandrah saal baad…",
-   "tone": "quiet, a breath"
+   "say": "हर सेल पर, आप कमाते भी हैं।",
+   "cap": "Har sale par, aap kamaate bhi hain.",
+   "tone": "simple, warm"
   },
   {
-   "say": "लोग सच में दूर दूर से आते हैं। आपकी रील पर।",
-   "cap": "Log sach mein door door se aate hain. Aapki reel par.",
-   "tone": "soft surprise"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स संभालता है।",
+   "cap": "Payment, delivery, support, Koolex sambhaalta hai.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "बस दुकान, किसी और की है।",
-   "cap": "Bas dukaan, kisi aur ki hai.",
-   "tone": "tender, honest"
-  },
-  {
-   "say": "तो सपना पूरा करते हैं? कूलेक्स पर, आपके नाम का स्टोर।",
-   "cap": "To sapna poora karte hain? Koolex par, aapke naam ka store.",
-   "tone": "hope, smiling"
-  },
-  {
-   "say": "उसमें मिलता है कूलहग, और हर सेल पर आपकी कमाई।",
-   "cap": "Usme milta hai Koolhug, aur har sale par aapki kamai.",
-   "tone": "warm, clear"
-  },
-  {
-   "say": "और हिसाब? मम्मी की जगह, कूलेक्स रखेगा।",
-   "cap": "Aur hisaab? Mummy ki jagah, Koolex rakhega.",
-   "tone": "playful callback"
-  },
-  {
-   "say": "इस बार दस में से दस। कमेंट में लिखिए, स्टोर।",
-   "cap": "Is baar das mein se das. Comment mein likhiye, STORE.",
-   "tone": "smiling, proud"
+   "say": "किसी की दूरी कम करनी है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Kisi ki doori kam karni hai? Comment mein likhiye, STORE.",
+   "tone": "soft invitation"
   }
  ],
  "shots": [
@@ -82,97 +62,117 @@
    "lines": [
     0
    ],
-   "set": "essay"
+   "set": "road",
+   "cam": "track",
+   "do": [
+    "drive"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "dream"
+   "set": "road",
+   "cam": "top",
+   "do": []
   },
   {
    "lines": [
     2
    ],
-   "set": "named"
+   "set": "parcel",
+   "cam": "front",
+   "do": [
+    "open@1.3"
+   ],
+   "o": {
+    "closed": 1
+   },
+   "label": "TUMHARE LIYE",
+   "color": "pink"
   },
   {
    "lines": [
     3
    ],
-   "set": "people"
+   "set": "hero",
+   "cam": "left",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
   },
   {
    "lines": [
     4
    ],
-   "set": "mummy"
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
     5
    ],
-   "set": "grade"
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "open@0",
+    "flip@0.6"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
     6
    ],
-   "set": "later",
-   "text": "15 saal baad…"
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "10:12"
   },
   {
    "lines": [
     7
    ],
-   "set": "phone"
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
   },
   {
    "lines": [
     8
    ],
-   "set": "other"
-  },
-  {
-   "lines": [
-    9
-   ],
-   "set": "fresh"
-  },
-  {
-   "lines": [
-    10
-   ],
-   "set": "photo",
-   "color": "pink"
-  },
-  {
-   "lines": [
-    11
-   ],
-   "set": "book"
-  },
-  {
-   "lines": [
-    12
-   ],
-   "set": "cta"
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.6"
+   ]
   }
  ],
- "caption": "“Mera sapna hai ki meri apni dukaan ho.” 📒\n\nBachpan mein aapne kya likha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bachpan\n\nSapna poora karna hai? Comment STORE",
+ "caption": "Kise hug bhejne ka mann hai? 🤍\n\nTag kar dijiye, wo samajh jaayenge 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #longdistance\n\nHug pahunchana hai? Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.2,
-  "match": 0.905,
+  "name": "g:Achird",
+  "score": 9.05,
+  "match": 0.912,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural pauses and a nostalgic yet motivating tone; perfectly suited for an Instagram reel.",
-   "score": 9.2
+   "note": "Excellent clarity and professional warmth; it sounds like a high-quality studio recording, though a bit more conversational 'grit' would make it feel less like an ad and more like a friend.",
+   "score": 9.05
   },
-  "tempo": 1.102
+  "tempo": 1.0
  }
 }
