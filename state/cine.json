@@ -1,5 +1,6 @@
 {
  "done": [
+  "P01-Dukaan",
   "P01-Dukaan"
  ],
  "log": [
@@ -8,6 +9,17 @@
    "voice": "g:Iapetus",
    "voice_score": 8.99,
    "match": 0.859,
+   "look": {
+    "score": 8,
+    "defects": []
+   },
+   "delivered": true
+  },
+  {
+   "name": "P01-Dukaan",
+   "voice": "g:Achird",
+   "voice_score": 8.85,
+   "match": 0.834,
    "look": {
     "score": 8,
     "defects": []
