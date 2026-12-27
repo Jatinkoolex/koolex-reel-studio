@@ -1,0 +1,15 @@
+{
+ "name": "P90-Hoarding-Ya-Dost",
+ "voice": "aditya_hi_conversational",
+ "voice_score": 7.26,
+ "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
+ "match": 0.841,
+ "look": {
+  "score": 7,
+  "defects": [
+   "text partially cut off at top edge in frame 1"
+  ]
+ },
+ "seconds": 51.9,
+ "delivered": true
+}
