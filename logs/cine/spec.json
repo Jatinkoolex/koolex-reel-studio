@@ -1,60 +1,65 @@
 {
- "id": "P15",
- "name": "P03b-Naya-Saal",
+ "id": "P17",
+ "name": "P17-Ring-Light",
  "theme": "dusk",
- "mood": "warm",
- "style": "warm end-of-year reflection between friends, hopeful",
- "hold": 2.6,
+ "mood": "night",
+ "style": "intimate, late evening honesty between creators, soft humour, then light",
+ "hold": 2.8,
  "cast": [
-  "g:Achird",
   "g:Iapetus",
+  "g:Achird",
   "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, इस साल आपने कितनी रील्स बनाईं?",
-   "cap": "Creators, is saal aapne kitni reels banayi?",
-   "tone": "warm, curious"
+   "say": "रात के ग्यारह बजे। रिंग लाइट ऑन।",
+   "cap": "Raat ke gyaarah baje. Ring light on.",
+   "tone": "cinematic, quiet"
   },
   {
-   "say": "रात को एडिट। सुबह पोस्ट। फिर से वही।",
-   "cap": "Raat ko edit. Subah post. Phir se wahi.",
-   "tone": "understanding, a little tired"
+   "say": "दसवीं बार... वही लाइन।",
+   "cap": "Dasvi baar… wahi line.",
+   "tone": "tired smile"
   },
   {
-   "say": "कितने लोगों ने आपकी वजह से कुछ ख़रीदा?",
-   "cap": "Kitne logon ne aapki wajah se kuch khareeda?",
-   "tone": "gentle question"
+   "say": "किसी को नहीं दिखता, कि एक रील में पूरी शाम चली जाती है।",
+   "cap": "Kisi ko nahi dikhta, ki ek reel mein poori shaam chali jaati hai.",
+   "tone": "honest, tender"
   },
   {
-   "say": "और साल के अंत में... आपके पास क्या बचा?",
-   "cap": "Aur saal ke ant mein… aapke paas kya bacha?",
-   "tone": "honest pause"
+   "say": "सुबह तक... दिल ही दिल।",
+   "cap": "Subah tak… dil hi dil.",
+   "tone": "lifting, warm"
   },
   {
-   "say": "अगले साल, बस एक चीज़ बदलते हैं।",
-   "cap": "Agle saal, bas ek cheez badalte hain.",
-   "tone": "hope rising, smiling"
+   "say": "पर दिल से, लाइट का बिल नहीं भरता।",
+   "cap": "Par dil se, light ka bill nahi bharta.",
+   "tone": "dry little joke"
   },
   {
-   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स बनाएगा।",
-   "cap": "Aapke naam ka online store. Koolex banayega.",
-   "tone": "bright and friendly"
+   "say": "आपकी मेहनत, लाइक से ज़्यादा की हक़दार है।",
+   "cap": "Aapki mehnat, like se zyada ki haqdaar hai.",
+   "tone": "sincere, respectful"
   },
   {
-   "say": "उसमें मिलेगा कूलहग। और हर सेल पर, आप कमाएँगे।",
-   "cap": "Usme milega Koolhug. Aur har sale par, aap kamaayenge.",
-   "tone": "warm"
+   "say": "इसलिए कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है।",
+   "cap": "Isliye Koolex, creators ke naam ka store banata hai.",
+   "tone": "hopeful turn"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़ से।",
-   "cap": "Payment, delivery, support, hamari taraf se.",
+   "say": "हर सेल पर, आप कमाते हैं। चाहे कैमरा बंद हो।",
+   "cap": "Har sale par, aap kamaate hain. Chaahe camera band ho.",
+   "tone": "quiet pride"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम जागेंगे।",
+   "cap": "Payment, delivery, support, hum jaagenge.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "नया साल, नया बोर्ड। कमेंट में लिखिए, स्टोर।",
-   "cap": "Naya saal, naya board. Comment mein likhiye, STORE.",
-   "tone": "celebratory, smiling"
+   "say": "आप बस लाइट ऑन कीजिए। और कमेंट में लिखिए, स्टोर।",
+   "cap": "Aap bas light on kijiye. Aur comment mein likhiye, STORE.",
+   "tone": "warm invitation"
   }
  ],
  "shots": [
@@ -65,76 +70,89 @@
    "set": "studio",
    "cam": "front",
    "do": [
-    "rec@0",
-    "talk@0"
-   ]
+    "lights@1.1"
+   ],
+   "dark": 1
   },
   {
    "lines": [
     1
    ],
-   "set": "shop",
-   "cam": "front",
-   "do": [],
-   "sign": "2026",
-   "sign2": "2027"
+   "set": "studio",
+   "cam": "close",
+   "do": [
+    "rec@0",
+    "talk@0.2"
+   ]
   },
   {
    "lines": [
     2
    ],
-   "set": "shop",
-   "cam": "wide",
+   "set": "studio",
+   "cam": "left",
    "do": [
-    "open@0.1",
-    "crowd@0.7"
+    "sad@0.4"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "shop",
-   "cam": "side",
+   "set": "phone",
+   "cam": "front",
    "do": [
-    "leave@0.2"
-   ]
+    "reel",
+    "likes"
+   ],
+   "color": "purple"
   },
   {
    "lines": [
     4
    ],
-   "set": "shop",
-   "cam": "sign",
+   "set": "studio",
+   "cam": "low",
    "do": [
-    "flip@0.7"
+    "talk@0"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "phone",
-   "cam": "left",
-   "do": [
-    "store"
-   ],
-   "name": "Aapka Naam"
+   "set": "studio",
+   "cam": "close",
+   "do": []
   },
   {
    "lines": [
     6
    ],
-   "set": "hero",
-   "cam": "left",
+   "set": "shop",
+   "cam": "front",
    "do": [
-    "drop"
+    "open@0.1",
+    "flip@1.7"
    ],
-   "color": "purple"
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
     7
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "11:40"
+  },
+  {
+   "lines": [
+    8
    ],
    "set": "trio",
    "cam": "front",
@@ -144,30 +162,29 @@
   },
   {
    "lines": [
-    8
+    9
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.3"
+    "type@2.0"
    ]
   }
  ],
- "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE",
- "ver": "-v2",
+ "caption": "Raat 11 baje, ring light on 💡\n\nEk reel mein aapka kitna time jaata hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nMehnat ka hissa chahiye? Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 9.0,
-  "match": 0.926,
+  "score": 9.4,
+  "match": 0.885,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 10,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent pacing and natural pauses; it sounds like a genuine creator-to-creator conversation.",
-   "score": 9.0
+   "note": "Exceptionally natural emotional delivery with flawless Hinglish pronunciation, perfect breathwork, and intimate conversational pacing.",
+   "score": 9.4
   },
-  "tempo": 1.0
+  "tempo": 1.015
  }
 }
