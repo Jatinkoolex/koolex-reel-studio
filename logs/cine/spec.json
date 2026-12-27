@@ -1,64 +1,64 @@
 {
- "id": "P17",
- "name": "P17-Ring-Light",
- "theme": "dusk",
- "mood": "night",
- "style": "intimate, late evening honesty between creators, soft humour, then light",
+ "id": "P13",
+ "name": "P13-Name-Plate",
+ "theme": "mint",
+ "mood": "warm",
+ "style": "tender storyteller describing a house, a soft surprise",
  "hold": 2.8,
  "cast": [
-  "g:Iapetus",
   "g:Achird",
+  "g:Iapetus",
   "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "रात के ग्यारह बजे। रिंग लाइट ऑन।",
-   "cap": "Raat ke gyaarah baje. Ring light on.",
-   "tone": "cinematic, quiet"
+   "say": "क्रिएटर्स, एक घर दिखाता हूँ आपको।",
+   "cap": "Creators, ek ghar dikhaata hoon aapko.",
+   "tone": "inviting"
   },
   {
-   "say": "दसवीं बार... वही लाइन।",
-   "cap": "Dasvi baar… wahi line.",
-   "tone": "tired smile"
+   "say": "रंग आपने किया। फूल आपने लगाए।",
+   "cap": "Rang aapne kiya. Phool aapne lagaye.",
+   "tone": "fond"
   },
   {
-   "say": "किसी को नहीं दिखता, कि एक रील में पूरी शाम चली जाती है।",
-   "cap": "Kisi ko nahi dikhta, ki ek reel mein poori shaam chali jaati hai.",
-   "tone": "honest, tender"
+   "say": "रोज़ मेहमान भी, आप ही लाते हैं।",
+   "cap": "Roz mehmaan bhi, aap hi laate hain.",
+   "tone": "fond, light"
   },
   {
-   "say": "सुबह तक... दिल ही दिल।",
-   "cap": "Subah tak… dil hi dil.",
-   "tone": "lifting, warm"
+   "say": "बस, नेमप्लेट किसी और की है।",
+   "cap": "Bas, nameplate kisi aur ki hai.",
+   "tone": "quiet pause, tender"
   },
   {
-   "say": "पर दिल से, लाइट का बिल नहीं भरता।",
-   "cap": "Par dil se, light ka bill nahi bharta.",
-   "tone": "dry little joke"
+   "say": "आपकी हर रील, ऐसा ही एक घर है।",
+   "cap": "Aapki har reel, aisa hi ek ghar hai.",
+   "tone": "sincere"
   },
   {
-   "say": "आपकी मेहनत, लाइक से ज़्यादा की हक़दार है।",
-   "cap": "Aapki mehnat, like se zyada ki haqdaar hai.",
-   "tone": "sincere, respectful"
+   "say": "तो चलिए, नेमप्लेट बदलते हैं।",
+   "cap": "To chaliye, nameplate badalte hain.",
+   "tone": "smiling, hopeful"
   },
   {
-   "say": "इसलिए कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है।",
-   "cap": "Isliye Koolex, creators ke naam ka store banata hai.",
-   "tone": "hopeful turn"
+   "say": "आइए। अब ये स्टोर, आपका है।",
+   "cap": "Aaiye. Ab ye store, aapka hai.",
+   "tone": "welcoming, warm"
   },
   {
-   "say": "हर सेल पर, आप कमाते हैं। चाहे कैमरा बंद हो।",
-   "cap": "Har sale par, aap kamaate hain. Chaahe camera band ho.",
-   "tone": "quiet pride"
+   "say": "कूलेक्स क्रिएटर्स के लिए यही करता है। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex creators ke liye yahi karta hai. Har sale par, aapki kamai.",
+   "tone": "bright, friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम जागेंगे।",
-   "cap": "Payment, delivery, support, hum jaagenge.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, घर के काम हमारे।",
+   "cap": "Payment, delivery, support, ghar ke kaam hamare.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "आप बस लाइट ऑन कीजिए। और कमेंट में लिखिए, स्टोर।",
-   "cap": "Aap bas light on kijiye. Aur comment mein likhiye, STORE.",
+   "say": "अपनी नेमप्लेट चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apni nameplate chahiye? Comment mein likhiye, STORE.",
    "tone": "warm invitation"
   }
  ],
@@ -67,37 +67,40 @@
    "lines": [
     0
    ],
-   "set": "studio",
+   "set": "door",
    "cam": "front",
-   "do": [
-    "lights@1.1"
-   ],
-   "dark": 1
+   "do": [],
+   "sign": "KISI AUR KA GHAR"
   },
   {
    "lines": [
     1
    ],
-   "set": "studio",
-   "cam": "close",
-   "do": [
-    "rec@0",
-    "talk@0.2"
-   ]
+   "set": "door",
+   "cam": "low",
+   "do": []
   },
   {
    "lines": [
     2
    ],
-   "set": "studio",
+   "set": "door",
    "cam": "left",
    "do": [
-    "sad@0.4"
+    "knock@0.6"
    ]
   },
   {
    "lines": [
     3
+   ],
+   "set": "door",
+   "cam": "plate",
+   "do": []
+  },
+  {
+   "lines": [
+    4
    ],
    "set": "phone",
    "cam": "front",
@@ -105,57 +108,45 @@
     "reel",
     "likes"
    ],
-   "color": "purple"
-  },
-  {
-   "lines": [
-    4
-   ],
-   "set": "studio",
-   "cam": "low",
-   "do": [
-    "talk@0"
-   ]
+   "color": "grey"
   },
   {
    "lines": [
     5
    ],
-   "set": "studio",
-   "cam": "close",
-   "do": []
+   "set": "door",
+   "cam": "plate",
+   "do": [
+    "plate@0.6"
+   ]
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
+   "set": "door",
    "cam": "front",
    "do": [
-    "open@0.1",
-    "flip@1.7"
-   ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
+    "open@0.1"
+   ]
   },
   {
    "lines": [
     7
    ],
-   "set": "phone",
-   "cam": "close",
+   "set": "hero",
+   "cam": "front",
    "do": [
-    "order"
+    "drop"
    ],
-   "count": 3,
-   "clock": "11:40"
+   "color": "pink"
   },
   {
    "lines": [
     8
    ],
    "set": "trio",
-   "cam": "front",
+   "cam": "left",
    "do": [
     "show"
    ]
@@ -167,24 +158,24 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@2.0"
+    "type@1.4"
    ]
   }
  ],
- "caption": "Raat 11 baje, ring light on 💡\n\nEk reel mein aapka kitna time jaata hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nMehnat ka hissa chahiye? Comment STORE",
+ "caption": "Rang aapka, phool aapke… nameplate kisi aur ki? 🏡\n\nAapki nameplate par kya likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nApni nameplate? Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.4,
-  "match": 0.885,
+  "name": "g:Achird",
+  "score": 7.6,
+  "match": 0.935,
   "judge": {
-   "human": 9,
-   "warmth": 10,
-   "clarity": 10,
-   "energy": 9,
+   "human": 7,
+   "warmth": 8,
+   "clarity": 9,
+   "energy": 7,
    "wrong": [],
-   "note": "Exceptionally natural emotional delivery with flawless Hinglish pronunciation, perfect breathwork, and intimate conversational pacing.",
-   "score": 9.4
+   "note": "Clear enunciation and friendly warmth, though slight staccato pauses give away its AI origins.",
+   "score": 7.6
   },
-  "tempo": 1.015
+  "tempo": 1.0
  }
 }
