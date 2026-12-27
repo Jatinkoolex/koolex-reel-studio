@@ -1,103 +1,60 @@
 {
- "id": "P36",
- "name": "P36-Breaking-News",
- "theme": "lilac",
- "look": "news",
- "mood": "news",
- "style": "a parody of a loud Hindi news bulletin; big energy, perfect comic timing, never mean",
- "hold": 2.8,
+ "id": "P11",
+ "name": "P11-Door-Ka-Hug",
+ "theme": "night",
+ "mood": "night",
+ "style": "tender and quiet, about missing someone far away; sincere, never dramatic",
+ "hold": 2.6,
  "cast": [
-  {
-   "a": "Kore",
-   "b": "Puck"
-  },
-  {
-   "a": "Gacrux",
-   "b": "Achird"
-  },
-  {
-   "a": "Laomedeia",
-   "b": "Sadachbia"
-  }
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "who": "a",
-   "say": "ब्रेकिंग न्यूज़! एक क्रिएटर ने कमाल कर दिया।",
-   "cap": "Breaking news! Ek creator ne kamaal kar diya.",
-   "tone": "over-dramatic Hindi news anchor, urgent"
+   "say": "कुछ लोग... गले लगाने के लिए, बहुत दूर होते हैं।",
+   "cap": "Kuch log… gale lagaane ke liye, bahut door hote hain.",
+   "tone": "tender, soft smile"
   },
   {
-   "who": "a",
-   "say": "उसने अपना... स्टोर खोल लिया है!",
-   "cap": "Usne apna… store khol liya hai!",
-   "tone": "shocked, suspense before store"
+   "say": "कोई हॉस्टल में है। कोई दूसरे शहर में।",
+   "cap": "Koi hostel mein hai. Koi doosre shehar mein.",
+   "tone": "gentle"
   },
   {
-   "who": "a",
-   "say": "सीधे चलते हैं हमारे रिपोर्टर के पास।",
-   "cap": "Seedhe chalte hain hamare reporter ke paas.",
-   "tone": "urgent, professional"
+   "say": "तो किसी ने सोचा, हग को ही भेज देते हैं।",
+   "cap": "To kisi ne socha, hug ko hi bhej dete hain.",
+   "tone": "a lovely idea arriving"
   },
   {
-   "who": "b",
-   "say": "जी! मैं क्रिएटर के घर के बाहर हूँ। माहौल, एकदम शादी वाला है!",
-   "cap": "Ji! Main creator ke ghar ke bahar hoon. Maahaul, ekdam shaadi waala hai!",
-   "tone": "breathless field reporter, shouting over noise, happy"
+   "say": "ये है कूलहग। नरम सा, और साथ में गरम पानी की बॉटल।",
+   "cap": "Ye hai Koolhug. Naram sa, aur saath mein garam paani ki bottle.",
+   "tone": "cosy, warm"
   },
   {
-   "who": "a",
-   "say": "पर ये हुआ कैसे?",
-   "cap": "Par ye hua kaise?",
-   "tone": "demanding, leaning in"
+   "say": "क्रिएटर्स, अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
+   "cap": "Creators, ab sochiye, ye hug logon tak aap pahunchaayein.",
+   "tone": "inviting"
   },
   {
-   "who": "b",
-   "say": "सूत्रों के मुताबिक़, उसने बस एक शब्द लिखा था।",
-   "cap": "Sutron ke mutabik, usne bas ek shabd likha tha.",
-   "tone": "secretive, serious"
+   "say": "आपके नाम के स्टोर से।",
+   "cap": "Aapke naam ke store se.",
+   "tone": "quiet proud reveal"
   },
   {
-   "who": "a",
-   "say": "कौन सा शब्द?",
-   "cap": "Kaunsa shabd?",
-   "tone": "barely able to wait"
+   "say": "हर सेल पर, आप कमाते भी हैं।",
+   "cap": "Har sale par, aap kamaate bhi hain.",
+   "tone": "simple, warm"
   },
   {
-   "who": "b",
-   "say": "स्टोर। बाकी सब, कूलेक्स ने किया।",
-   "cap": "STORE. Baaki sab, Koolex ne kiya.",
-   "tone": "big reveal, then relaxed"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, कूलेक्स संभालता है।",
+   "cap": "Payment, delivery, support, Koolex sambhaalta hai.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "who": "b",
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स देखता है।",
-   "cap": "Payment, delivery, support, sab Koolex dekhta hai.",
-   "tone": "reporting facts, friendly"
-  },
-  {
-   "who": "a",
-   "say": "और हर सेल पर कमाई?",
-   "cap": "Aur har sale par kamai?",
-   "tone": "very interested now"
-  },
-  {
-   "who": "b",
-   "say": "क्रिएटर की!",
-   "cap": "Creator ki!",
-   "tone": "joyful"
-  },
-  {
-   "who": "a",
-   "say": "माफ़ कीजिए। मुझे भी एक कमेंट करना है।",
-   "cap": "Maaf kijiye. Mujhe bhi ek comment karna hai.",
-   "tone": "suddenly in a hurry, comic"
-  },
-  {
-   "who": "b",
-   "say": "हेलो? स्टूडियो? ...आप ही लिख दीजिए। कमेंट में, स्टोर।",
-   "cap": "Hello? Studio? …Aap hi likh dijiye. Comment mein, STORE.",
-   "tone": "confused, then smiling to the viewer"
+   "say": "किसी की दूरी कम करनी है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Kisi ki doori kam karni hai? Comment mein likhiye, STORE.",
+   "tone": "soft invitation"
   }
  ],
  "shots": [
@@ -105,98 +62,87 @@
    "lines": [
     0
    ],
-   "set": "news",
-   "cam": "front",
+   "set": "road",
+   "cam": "track",
    "do": [
-    "talk@0"
-   ]
+    "drive"
+   ],
+   "up": 3.2,
+   "zoom": 1.12
   },
   {
    "lines": [
     1
    ],
-   "set": "news",
-   "cam": "close",
-   "do": [
-    "talk@0",
-    "flip@1.0"
-   ],
-   "head": "CREATOR NE KHOLA STORE"
+   "set": "road",
+   "cam": "top",
+   "do": []
   },
   {
    "lines": [
     2
    ],
-   "set": "news",
-   "cam": "left",
+   "set": "parcel",
+   "cam": "front",
    "do": [
-    "talk@0"
+    "open@1.3"
    ],
-   "head": "CREATOR NE KHOLA STORE"
+   "o": {
+    "closed": 1
+   },
+   "label": "TUMHARE LIYE",
+   "color": "pink"
   },
   {
    "lines": [
     3
    ],
-   "set": "report",
-   "cam": "front",
+   "set": "hero",
+   "cam": "left",
    "do": [
-    "talk@0",
-    "party@1.4"
+    "drop"
    ],
-   "tag": "GROUND REPORT",
-   "head": "GHAR PAR JASHN"
+   "color": "pink"
   },
   {
    "lines": [
     4
    ],
-   "set": "news",
-   "cam": "close",
+   "set": "studio",
+   "cam": "front",
    "do": [
-    "talk@0",
-    "shock@0"
+    "rec@0",
+    "talk@0"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "report",
-   "cam": "close",
+   "set": "shop",
+   "cam": "sign",
    "do": [
-    "talk@0"
+    "open@0",
+    "flip@0.6"
    ],
-   "tag": "SUTRA",
-   "head": "SIRF EK SHABD!"
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
   },
   {
    "lines": [
     6
    ],
-   "set": "news",
-   "cam": "front",
+   "set": "phone",
+   "cam": "close",
    "do": [
-    "talk@0",
-    "shock@0"
-   ]
+    "order"
+   ],
+   "count": 3,
+   "clock": "10:12"
   },
   {
    "lines": [
     7
-   ],
-   "set": "report",
-   "cam": "front",
-   "do": [
-    "talk@0",
-    "party@0.1"
-   ],
-   "tag": "EXCLUSIVE",
-   "head": "WO SHABD: STORE"
-  },
-  {
-   "lines": [
-    8
    ],
    "set": "trio",
    "cam": "front",
@@ -206,64 +152,28 @@
   },
   {
    "lines": [
-    9
-   ],
-   "set": "news",
-   "cam": "close",
-   "do": [
-    "talk@0"
-   ],
-   "tag": "BADA SAWAAL",
-   "head": "KAMAI KISKI?"
-  },
-  {
-   "lines": [
-    10
-   ],
-   "set": "report",
-   "cam": "low",
-   "do": [
-    "talk@0",
-    "party@0"
-   ],
-   "tag": "JAWAB",
-   "head": "CREATOR KI!"
-  },
-  {
-   "lines": [
-    11
-   ],
-   "set": "news",
-   "cam": "front",
-   "do": [
-    "talk@0",
-    "leave@1.9"
-   ]
-  },
-  {
-   "lines": [
-    12
+    8
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@2.4"
+    "type@1.6"
    ]
   }
  ],
- "caption": "BREAKING: ek creator ne kamaal kar diya 📺\n\nKis creator dost ko ye khabar bhejni hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #breakingnews\n\nWo ek shabd: Comment STORE",
+ "caption": "Kise hug bhejne ka mann hai? 🤍\n\nTag kar dijiye, wo samajh jaayenge 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #longdistance\n\nHug pahunchana hai? Comment STORE",
  "voice": {
-  "name": "Gacrux+Achird",
-  "score": 9.35,
-  "match": 0.914,
+  "name": "g:Achird",
+  "score": 9.05,
+  "match": 0.898,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 10,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural pacing and great character distinction between the anchor and reporter roles.",
-   "score": 9.35
+   "note": "The delivery is very natural with great emotional resonance in the opening and a clear, professional shift to the business pitch.",
+   "score": 9.05
   },
   "tempo": 1.0
  }
