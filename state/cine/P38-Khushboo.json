@@ -1,0 +1,14 @@
+{
+ "name": "P38-Khushboo",
+ "voice": "g:Leda",
+ "voice_score": 9.05,
+ "note": "Excellent delivery with natural pacing and professional tone; perfectly suited for a high-end brand reel.",
+ "match": 0.919,
+ "look": {
+  "score": 7,
+  "defects": [],
+  "rationale": "The reel maintains consistent lighting and typography. Visual elements are centered and legible. No technical defects regarding text placement or frame integrity were observed."
+ },
+ "seconds": 37.3,
+ "delivered": true
+}
