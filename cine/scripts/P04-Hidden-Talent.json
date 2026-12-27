@@ -1,0 +1,197 @@
+{
+ "id": "P04",
+ "name": "P04-Hidden-Talent",
+ "theme": "mint",
+ "mood": "bright",
+ "style": "warm and encouraging, like a friend noticing something good about you",
+ "hold": 2.6,
+ "lines": [
+  {
+   "say": "आपमें एक टैलेंट है, जो आपके रिज़्यूमे में नहीं है।",
+   "cap": "Aapme ek talent hai, jo aapke resume mein nahi hai.",
+   "tone": "curious, warm, a small smile"
+  },
+  {
+   "say": "आप बस कहते हैं, अच्छा है।",
+   "cap": "Aap bas kehte hain, “achha hai”.",
+   "tone": "soft, simple"
+  },
+  {
+   "say": "और लोग... मान जाते हैं।",
+   "cap": "Aur log… maan jaate hain.",
+   "tone": "amazed, gentle pause"
+  },
+  {
+   "say": "यही भरोसा पाने के लिए, बड़े ब्रांड्स दिन रात ऐड चलाते हैं।",
+   "cap": "Yahi bharosa paane ke liye, bade brands din raat ad chalaate hain.",
+   "tone": "sharing an inside secret"
+  },
+  {
+   "say": "आप वही काम, एक स्टोरी में कर देते हैं।",
+   "cap": "Aap wahi kaam, ek story mein kar dete hain.",
+   "tone": "impressed, smiling"
+  },
+  {
+   "say": "तो सवाल ये है। इस टैलेंट का अपना पता क्यों नहीं है?",
+   "cap": "To sawaal ye hai. Is talent ka apna pata kyun nahi hai?",
+   "tone": "thoughtful question"
+  },
+  {
+   "say": "कूलेक्स वो पता बनाता है। आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex wo pata banata hai. Aapke naam ka online store.",
+   "tone": "bright reveal"
+  },
+  {
+   "say": "इसमें मिलता है कूलहग। नरम सा, गरम पानी की बॉटल के साथ।",
+   "cap": "Isme milta hai Koolhug. Naram sa, garam paani ki bottle ke saath.",
+   "tone": "tender, cosy"
+  },
+  {
+   "say": "हर सेल पर, आप कमाते हैं।",
+   "cap": "Har sale par, aap kamaate hain.",
+   "tone": "simple and warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
+   "cap": "Payment, delivery, support, hamare zimme.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "अपने टैलेंट का पता चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apne talent ka pata chahiye? Comment mein likhiye, STORE.",
+   "tone": "friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "bubbles",
+   "cam": "front",
+   "do": [
+    "one@0"
+   ],
+   "text": "Pata hai?",
+   "id": "b0",
+   "zoom": 0.72,
+   "up": 0.9
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "bubbles",
+   "cam": "close",
+   "do": [
+    "one"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "bubbles",
+   "cam": "wide",
+   "do": [
+    "many@0.3"
+   ],
+   "texts": [
+    "Le liya!",
+    "Mujhe bhi chahiye",
+    "Link?",
+    "Done!",
+    "Order kar diya"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "road",
+   "cam": "track",
+   "do": [
+    "drive"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "purple",
+   "handle": "aapki story"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [],
+   "sign": "...",
+   "sign2": "AAPKA STORE",
+   "move": "push"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "open",
+    "flip@1.7"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "hero",
+   "cam": "left",
+   "do": [
+    "drop"
+   ],
+   "color": "blue"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "10:20"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.4"
+   ]
+  }
+ ],
+ "caption": "Aapke resume mein ye talent likha hai? 🙂\n\nAapke kehne par sabse zyada log kya khareedte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #talent\n\nIs talent ka pata chahiye? Comment STORE"
+}

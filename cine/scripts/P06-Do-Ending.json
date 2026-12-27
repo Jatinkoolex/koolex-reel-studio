@@ -1,0 +1,174 @@
+{
+ "id": "P06",
+ "name": "P06-Do-Ending",
+ "theme": "peach",
+ "mood": "warm",
+ "style": "calm storyteller comparing two endings, tender and hopeful",
+ "hold": 2.6,
+ "lines": [
+  {
+   "say": "एक ही रील... दो एंडिंग।",
+   "cap": "Ek hi reel… do ending.",
+   "tone": "cinematic, intriguing"
+  },
+  {
+   "say": "आपने दिल से बनाई। लोगों को पसंद आई।",
+   "cap": "Aapne dil se banayi. Logon ko pasand aayi.",
+   "tone": "fond"
+  },
+  {
+   "say": "पहली एंडिंग। लोग लिंक मांगते हैं, आप भेज देते हैं।",
+   "cap": "Pehli ending. Log link maangte hain, aap bhej dete hain.",
+   "tone": "plain, matter of fact"
+  },
+  {
+   "say": "सामान बिकता है। और बात... वहीं ख़त्म।",
+   "cap": "Saamaan bikta hai. Aur baat… wahin khatam.",
+   "tone": "fading, a little sad"
+  },
+  {
+   "say": "दूसरी एंडिंग। वही लोग, वही रील...",
+   "cap": "Doosri ending. Wahi log, wahi reel…",
+   "tone": "hope rising"
+  },
+  {
+   "say": "पर इस बार, स्टोर आपके नाम का है।",
+   "cap": "par is baar, store aapke naam ka hai.",
+   "tone": "warm reveal, smiling"
+  },
+  {
+   "say": "और हर सेल पर, आप भी कमाते हैं।",
+   "cap": "Aur har sale par, aap bhi kamaate hain.",
+   "tone": "quiet pride"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स, यही दूसरी एंडिंग है।",
+   "cap": "Koolex Creators, yahi doosri ending hai.",
+   "tone": "bright and friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम संभालते हैं।",
+   "cap": "Payment, delivery, support, hum sambhaalte hain.",
+   "tone": "reassuring"
+  },
+  {
+   "say": "आपकी एंडिंग कौन सी होगी? कमेंट में लिखिए, स्टोर।",
+   "cap": "Aapki ending kaunsi hogi? Comment mein likhiye, STORE.",
+   "tone": "gentle question, smiling"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel"
+   ],
+   "color": "purple",
+   "handle": "aapki reel"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "likes"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "bubbles",
+   "cam": "wide",
+   "do": [
+    "many@0.4"
+   ],
+   "text": "Link?"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "road",
+   "cam": "track",
+   "do": [
+    "drive"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "shop",
+   "cam": "wide",
+   "do": [
+    "crowd"
+   ],
+   "o": {
+    "open": 1
+   },
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "shop",
+   "cam": "sign",
+   "do": [
+    "flip@0.5"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "8:15"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.4"
+   ]
+  }
+ ],
+ "caption": "Ek reel, do ending. 🎬\n\nAapko kaunsi pasand aayi, 1 ya 2? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nEnding 2? Comment STORE"
+}

@@ -9,7 +9,7 @@
   {
    "say": "आप एक दुकान में काम करते हैं...",
    "cap": "Aap ek dukaan mein kaam karte hain…",
-   "tone": "hushed and intriguing, sharing a secret, slow"
+   "tone": "intriguing, like sharing a secret, full voice"
   },
   {
    "say": "और शायद, आपको पता भी नहीं।",
@@ -29,7 +29,7 @@
   {
    "say": "और फिर... ख़रीद के चले जाते हैं।",
    "cap": "Aur phir… khareed ke chale jaate hain.",
-   "tone": "gently wistful, slower"
+   "tone": "gently wistful"
   },
   {
    "say": "बस एक चीज़ अजीब है। बोर्ड पर नाम, किसी और का है।",
@@ -44,7 +44,7 @@
   {
    "say": "पर बोर्ड पर नाम... आपका।",
    "cap": "par board par naam… aapka.",
-   "tone": "quiet proud reveal, smiling, pause before the last word"
+   "tone": "proud reveal, smiling, pause before the last word"
   },
   {
    "say": "कूलेक्स यही बनाता है। आपके नाम का ऑनलाइन स्टोर, जिसमें मिलता है कूलहग।",
@@ -215,5 +215,10 @@
    "move": "push"
   }
  ],
- "caption": "Aap roz ek dukaan mein kaam karte hain. Board par naam kiska hai?\n\nAgar board par aapka naam ho, to kya likhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #smallbusinessindia\n\nApna store dekhna hai? Comment STORE"
+ "caption": "Aap roz ek dukaan mein kaam karte hain. Board par naam kiska hai?\n\nAgar board par aapka naam ho, to kya likhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #smallbusinessindia\n\nApna store dekhna hai? Comment STORE",
+ "cast": [
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
+ ]
 }

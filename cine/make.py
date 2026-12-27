@@ -1,0 +1,76 @@
+"""Cine reel factory.
+  python make.py prep [scripts/X.json]   pick/write a script, audition voices, time every line, dry-run the 3D film -> work/
+  python shoot.py work/spec.json work/tab.json work/part_i.mp4 i n      (parallel)
+  python make.py finish                  join, score, mix, quality gate -> work/out/<name>.mp4 (only if it passes)"""
+import base64, glob, json, os, re, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); W = os.path.join(ROOT, 'work', 'cine'); sys.path.insert(0, HERE)
+STATE = os.path.join(ROOT, 'state', 'cine.json')
+run = lambda *a, **k: subprocess.run([str(x) for x in a], check=True, **k)
+dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
+# voices that won the audition; every film casts from here
+CAST = json.load(open(os.path.join(HERE, 'cast.json')))
+
+
+def state():
+    try: return json.load(open(STATE))
+    except Exception: return {'done': [], 'log': []}
+
+
+def prep(path=None):
+    import align, voice as v
+    os.makedirs(W, exist_ok=True); st = state()
+    if not path:
+        bank = [f for f in sorted(glob.glob(HERE + '/scripts/*.json')) if json.load(open(f))['name'] not in st['done']]
+        if bank: path = bank[0]
+        else:
+            import writer; path = writer.write(st)
+    spec = json.load(open(path)); text = ' '.join(l['say'] for l in spec['lines']); base = spec.get('style', '')
+    cast = spec.get('cast') or [CAST[(len(st['done']) + i) % len(CAST)] for i in range(3)]; takes = []
+    for i, n in enumerate(cast):
+        try:
+            w = v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
+            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); tab, ratio, per, heard = align.align(f, spec['lines']); j = v.judge(w, text)
+            sc = (j.get('score') or 6.5) + 12 * min(0, ratio - .86) + 4 * min(0, min(per) - .5) - .06 * max(0, tab[-1]['end'] - 50); takes.append((sc, f, tab, ratio, per, n, j)); print(n, round(sc, 2), 'match', ratio, per, json.dumps(j, ensure_ascii=False)[:300], flush=True)
+        except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
+    takes.sort(key=lambda t: -t[0])
+    if not takes or takes[0][3] < .72 or takes[0][0] < 5.5: raise SystemExit('no voice take is good enough, stopping')
+    sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.14, max(1.0, tab[-1]['end'] / 44))       # whole take gently tightened, never cut
+    run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
+    for r in tab: r['start'] = round(r['start'] / k, 3); r['end'] = round(r['end'] / k, 3)
+    spec['voice'] = dict(name=n, score=round(sc, 2), match=ratio, judge=j, tempo=round(k, 3)); json.dump(spec, open(W + '/spec.json', 'w'), ensure_ascii=False, indent=1); json.dump(tab, open(W + '/tab.json', 'w'), ensure_ascii=False)
+    run(sys.executable, HERE + '/shoot.py', W + '/spec.json', W + '/tab.json', W + '/sheet.jpg')
+    print('voice', n, 'length', tab[-1]['end'])
+
+
+QA = """These frames (in order) are from one animated Instagram reel. You are a strict art director. Reply JSON
+{"score": 1-10 overall polish, "defects": ["only real visible defects: important text cut off by the screen edge, text unreadable, blank or broken frame, objects clipping badly"]}."""
+
+
+def vision(sheet):
+    import voice as v
+    img = base64.b64encode(open(sheet, 'rb').read()).decode()
+    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash'):
+        for k in v.aw.all_keys():
+            try:
+                d = v.post(f'{v.GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': QA}, {'inline_data': {'mime_type': 'image/jpeg', 'data': img}}]}], 'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}, timeout=75)
+                return json.loads(d['candidates'][0]['content']['parts'][0]['text'])
+            except Exception as e: print('vision', m, v.err(e)[:120])
+    return None
+
+
+def finish():
+    import score
+    spec, tab = json.load(open(W + '/spec.json')), json.load(open(W + '/tab.json')); parts = sorted(glob.glob(W + '/part_*.mp4'), key=lambda f: int(re.findall(r'_(\d+)\.', f)[-1])); info = json.load(open(parts[0] + '.json')); T = info['total']
+    open(W + '/l.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts)); run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', 0, '-i', W + '/l.txt', '-c', 'copy', W + '/video.mp4')
+    assert abs(dur(W + '/video.mp4') - T) < .2, ('missing frames', dur(W + '/video.mp4'), T)
+    score.mix(W + '/voice.wav', info['sfx'], T, spec.get('mood', 'warm'), W + '/mix.wav', seed=len(spec['name'])); os.makedirs(W + '/out', exist_ok=True); out = f"{W}/out/{spec['name']}.mp4"
+    run('ffmpeg', '-v', 'error', '-y', '-i', W + '/video.mp4', '-i', W + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', 19, '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', 48000, '-movflags', '+faststart', '-shortest', out)
+    run('ffmpeg', '-v', 'error', '-y', '-i', out, '-vf', f'fps=18/{T},scale=300:-1,tile=6x3', '-frames:v', 1, W + '/final.jpg')
+    q = vision(W + '/final.jpg'); print('quality', q); ai = spec.get('ai'); bad = q and (q.get('score', 10) < (8 if ai else 6.5) or len(q.get('defects') or []) > (0 if ai else 3))
+    st = state(); st['done'].append(spec['name']); st['log'].append(dict(name=spec['name'], voice=spec['voice']['name'], voice_score=spec['voice']['score'], match=spec['voice']['match'], look=q, delivered=not (bad or (ai and not q)))); json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
+    if bad or (ai and not q): os.rename(out, out + '.rejected'); print('REJECTED by the quality gate')
+    else: open(W + '/ok.txt', 'w').write(out); print('OK', out, round(dur(out), 1))
+
+
+if __name__ == '__main__':
+    prep(*(a for a in sys.argv[2:] if a)) if sys.argv[1] == 'prep' else finish()

@@ -29,7 +29,7 @@
   {
    "say": "उससे पहले, रात के ग्यारह बजे, एक ऑर्डर आया।",
    "cap": "Usse pehle, raat ke gyaarah baje, ek order aaya.",
-   "tone": "hushed, late night"
+   "tone": "soft, late evening"
   },
   {
    "say": "और उससे भी पहले... उसने एक रील देखी थी।",
@@ -39,7 +39,7 @@
   {
    "say": "वो रील... आपकी थी।",
    "cap": "Wo reel… aapki thi.",
-   "tone": "slow quiet reveal, moved, smiling"
+   "tone": "gentle reveal, moved, smiling"
   },
   {
    "say": "सब कुछ आपसे शुरू हुआ। तो स्टोर भी, आपके नाम का होना चाहिए।",
@@ -197,5 +197,10 @@
    "move": "push"
   }
  ],
- "caption": "Ye kahani ulti chalti hai. End mein pata chalega, shuru kisne ki thi.\n\nAapko kab samajh aaya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelitfeelit\n\nAgli kahani aapse? Comment STORE"
+ "caption": "Ye kahani ulti chalti hai. End mein pata chalega, shuru kisne ki thi.\n\nAapko kab samajh aaya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelitfeelit\n\nAgli kahani aapse? Comment STORE",
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ]
 }
