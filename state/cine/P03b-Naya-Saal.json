@@ -1,11 +1,16 @@
 {
  "name": "P03b-Naya-Saal",
- "voice": "g:Achird",
- "voice_score": 9.2,
- "match": 0.911,
+ "voice": "g:Iapetus",
+ "voice_score": 9.0,
+ "note": "Excellent pacing and natural pauses; it sounds like a genuine creator-to-creator conversation.",
+ "match": 0.926,
  "look": {
   "score": 8,
-  "defects": []
+  "defects": [
+   "Text 'Aur saal ke-' is cut off by the screen edge in frame 6",
+   "Background text 'STORE' is cut off by the bottom edge in the final frames"
+  ]
  },
+ "seconds": 39.9,
  "delivered": true
 }
