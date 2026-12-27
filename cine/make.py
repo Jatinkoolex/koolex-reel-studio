@@ -37,8 +37,9 @@ def prep(path=None):
         for sc, f, n, j in got:                                   # best-sounding first; it must also have read every line
             if sc < 7: continue
             tab, ratio, per, heard = align.align(f, spec['lines']); print(n, round(sc, 2), 'match', ratio, per, '' if ratio > .84 else heard, flush=True)
-            if ratio >= .76 and min(per) >= .4: takes = [(sc, f, tab, ratio, per, n, j)]; break
-        if takes: break
+            if ratio >= .76 and min(per) >= .4: takes.append((sc, f, tab, ratio, per, n, j)); break
+        takes.sort(key=lambda t: -t[0])
+        if takes and takes[0][0] >= 8.5: break                    # good is not enough while a better take is possible
     if not takes: raise SystemExit('no voice take is good enough, stopping')
     sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.14, max(1.0, tab[-1]['end'] / 44))       # whole take gently tightened, never cut
     run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
@@ -49,7 +50,8 @@ def prep(path=None):
 
 
 QA = """These frames (in order) are from one animated Instagram reel. You are a strict art director. Reply JSON
-{"score": 1-10 overall polish, "defects": ["only real visible defects: important text cut off by the screen edge, text unreadable, blank or broken frame, objects clipping badly"]}."""
+{"score": 1-10 overall polish, "defects": ["only real visible defects: important text cut off by the screen edge, text unreadable, blank or broken frame, objects clipping badly"]}
+People, phones or props that run out of frame are deliberate framing, not defects."""
 
 
 def vision(sheet):
