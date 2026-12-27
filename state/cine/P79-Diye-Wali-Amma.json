@@ -1,10 +1,10 @@
 {
  "name": "P79-Diye-Wali-Amma",
  "voice": "manan_hi_conversational",
- "voice_score": 7.65,
- "note": "The pronunciation is flawless, but the rhythm is too uniform; it needs more conversational 'ups and downs' to feel like a real friend talking on a reel.",
- "match": 0.84,
+ "voice_score": 7.5,
+ "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
+ "match": 0.906,
  "look": null,
- "seconds": 47.9,
+ "seconds": 48.3,
  "delivered": true
 }
