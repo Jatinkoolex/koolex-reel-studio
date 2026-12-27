@@ -1,54 +1,54 @@
 {
- "id": "P71",
- "name": "P71-Kamai-Pakadiye",
+ "id": "P72",
+ "name": "P72-Patang-Aur-Dor",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "panja",
+ "engine": "patang",
  "at": 0.45,
- "mood": "chip",
+ "mood": "baraat",
  "style": "natural, warm, clear, like explaining to a friend across the table",
  "lines": [
   {
-   "say": "क्रिएटर्स, कमाई हर बार, हाथ से क्यों छूट जाती है?",
-   "cap": "Creators, kamai har baar, haath se kyun chhoot jaati hai?",
+   "say": "क्रिएटर्स, पतंग आपकी, तो डोर किसी और के हाथ क्यों?",
+   "cap": "Creators, patang aapki, to dor kisi aur ke haath kyun?",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील बनाते हैं। लोग देखते हैं, और सामान ख़रीदते हैं।",
-   "cap": "Aap reel banate hain. Log dekhte hain, aur saamaan khareedte hain.",
+   "say": "आपकी रील ऊँची उड़ती है। लोग देखते हैं, और सामान ख़रीदते हैं।",
+   "cap": "Aapki reel oonchi udti hai. Log dekhte hain, aur saamaan khareedte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पर पैसे जाते हैं, किसी और की दुकान में। आपके हिस्से, सिर्फ़ थैंक यू।",
-   "cap": "Par paise jaate hain, kisi aur ki dukaan mein. Aapke hisse, sirf thank you.",
+   "say": "पर कमाई की डोर, दुकान वाले के हाथ में। और आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Par kamai ki dor, dukaan waale ke haath mein. Aur aapko mila, sirf thank you.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इस बार, अपना स्टोर पकड़िए। आपके नाम का, ऑनलाइन स्टोर।",
-   "cap": "Is baar, apna store pakadiye. Aapke naam ka, online store.",
+   "say": "अब डोर अपने हाथ में लीजिए। अपने नाम के, ऑनलाइन स्टोर के साथ।",
+   "cap": "Ab dor apne haath mein lijiye. Apne naam ke, online store ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "इसे कूलेक्स बनाता है। हम एक इंडियन ब्रांड हैं।",
-   "cap": "Ise Koolex banata hai. Hum ek Indian brand hain.",
+   "say": "ये स्टोर कूलेक्स बनाता है, जो एक इंडियन ब्रांड है।",
+   "cap": "Ye store Koolex banata hai, jo ek Indian brand hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "और इसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Aur isme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "इसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Isme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप रील में स्टोर शेयर कीजिए। हर सेल पर, कमाई आपकी।",
-   "cap": "Aap reel mein store share kijiye. Har sale par, kamai aapki.",
+   "say": "आप रील में स्टोर शेयर कीजिए। और हर सेल पर, कमाई आपकी।",
+   "cap": "Aap reel mein store share kijiye. Aur har sale par, kamai aapki.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
-   "cap": "Payment, delivery, support, sab Koolex karta hai.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स सँभालता है।",
+   "cap": "Payment, delivery, support, sab Koolex sambhalta hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "अपना स्टोर पकड़ना है? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Apna store pakadna hai? Comment mein STORE likhiye. Hum aapko DM karenge.",
+   "say": "डोर अपने हाथ में चाहिए? कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Dor apne haath mein chahiye? Comment mein STORE likhiye. Hum aapko DM karenge.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
@@ -69,34 +69,67 @@
     0
    ],
    "sky": "day",
-   "pop": []
+   "pop": [
+    [
+     "kid:#7d88a8/#2b1a14",
+     850,
+     440,
+     1345
+    ],
+    [
+     "kite:REEL/aapki/#e0245e",
+     400,
+     480,
+     840,
+     0,
+     775,
+     1130
+    ]
+   ]
   },
   {
    "set": "pg",
    "lines": [
     1
    ],
-   "top": "Reel aapki",
-   "sky": "blue",
+   "top": "Reel oonchi udi",
+   "sky": "mint",
    "pop": [
     [
-     "phone:khali",
-     270,
-     560,
-     700
-    ],
-    [
      "girl:up",
-     540,
-     430,
-     705
+     230,
+     470,
+     1345
     ],
     [
      "kid:#ff6f91/#3a2016",
-     820,
-     430,
-     705,
-     0.55
+     560,
+     380,
+     1345,
+     0.45
+    ],
+    [
+     "kid:#4f8bff/#1d1410",
+     740,
+     380,
+     1345,
+     0.52
+    ],
+    [
+     "kid:#17b083/#2b1a14",
+     920,
+     380,
+     1345,
+     0.59
+    ],
+    [
+     "kite:REEL/aapki/#e0245e",
+     640,
+     540,
+     680,
+     0.05,
+     330,
+     1110
     ]
    ]
   },
@@ -105,27 +138,38 @@
    "lines": [
     2
    ],
-   "top": "Kamai kisi aur ki",
+   "top": "Dor kisi aur ki",
    "sky": "sad",
    "pop": [
     [
      "shop:KISI AUR KI",
-     690,
-     560,
-     700
+     760,
+     540,
+     1335
     ],
     [
      "girl:sad",
-     270,
-     450,
-     705
+     240,
+     470,
+     1345
     ],
     [
-     "card:Thank you//#e0245e",
-     290,
-     420,
-     350,
-     0.62
+     "kite:KAMAI//#ff8a1f",
+     760,
+     430,
+     660,
+     0.12,
+     760,
+     900
+    ],
+    [
+     "kite:Thank you//#7d88a8",
+     280,
+     430,
+     730,
+     0.6,
+     300,
+     1130
     ]
    ]
   },
@@ -134,15 +178,30 @@
    "lines": [
     3
    ],
-   "top": "Apna store pakadiye",
-   "sky": "mint",
+   "top": "Dor aapke haath",
+   "sky": "gold",
    "pop": [
     [
      "shop:AAPKA STORE/1",
-     540,
-     790,
      710,
-     0.25
+     640,
+     1335,
+     0.4
+    ],
+    [
+     "girl:up",
+     250,
+     480,
+     1345
+    ],
+    [
+     "kite:KAMAI/aapki/#12a77f",
+     330,
+     460,
+     680,
+     0.1,
+     345,
+     1100
     ]
    ]
   },
@@ -151,14 +210,23 @@
    "lines": [
     4
    ],
-   "top": "Kaun banata hai?",
-   "sky": "lilac",
+   "top": "Store kaun banata hai?",
+   "sky": "day",
    "pop": [
     [
-     "card:KOOLEX/Indian brand/#e0245e",
-     540,
-     820,
-     620
+     "kite:KOOLEX/Indian brand/#e0245e",
+     450,
+     760,
+     740,
+     0.05,
+     745,
+     1120
+    ],
+    [
+     "girl:up",
+     850,
+     450,
+     1345
     ]
    ]
   },
@@ -173,8 +241,8 @@
     [
      "toy:pink",
      540,
-     700,
-     720
+     880,
+     1350
     ]
    ]
   },
@@ -184,20 +252,35 @@
     6
    ],
    "top": "Har sale par kamai",
-   "sky": "day",
+   "sky": "eve",
    "pop": [
     [
      "phone:x",
-     280,
-     600,
-     705
+     240,
+     660,
+     1335
     ],
     [
      "coins:x",
-     720,
+     760,
      600,
-     700,
+     1345,
      0.5
+    ],
+    [
+     "girl:up",
+     470,
+     450,
+     1350
+    ],
+    [
+     "kite:KAMAI/aapki/#12a77f",
+     700,
+     460,
+     650,
+     0.55,
+     570,
+     1110
     ]
    ]
   },
@@ -206,29 +289,41 @@
    "lines": [
     7
    ],
-   "top": "Koolex karta hai",
-   "sky": "blue",
+   "top": "Koolex sambhalta hai",
+   "sky": "day",
    "pop": [
     [
-     "card:Payment//#17b083",
-     262,
-     370,
-     690,
-     0.1
-    ],
-    [
-     "card:Delivery//#ff8a1f",
+     "girl:up",
      540,
-     480,
      430,
-     0.32
+     1345
     ],
     [
-     "card:Support//#4f6bff",
-     818,
-     370,
-     690,
-     0.55
+     "kite:Payment//#17b083",
+     240,
+     430,
+     790,
+     0.02,
+     640,
+     1130
+    ],
+    [
+     "kite:Delivery//#ff8a1f",
+     540,
+     430,
+     620,
+     0.2,
+     640,
+     1130
+    ],
+    [
+     "kite:Support//#4f6bff",
+     840,
+     430,
+     790,
+     0.38,
+     640,
+     1130
     ]
    ]
   },
@@ -237,22 +332,32 @@
    "lines": [
     8
    ],
-   "top": "Kaun kar sakta hai?",
-   "sky": "lilac",
+   "top": "Kaun uda sakta hai?",
+   "sky": "mint",
    "pop": [
     [
-     "card:Followers/kitne bhi/#5b3df5",
-     335,
-     520,
-     470,
-     0.1
+     "girl:up",
+     540,
+     450,
+     1345
     ],
     [
-     "card:Account/public/#e0245e",
-     745,
-     520,
-     700,
-     0.55
+     "kite:Followers/kitne bhi/#5b3df5",
+     300,
+     540,
+     730,
+     0.02,
+     650,
+     1120
+    ],
+    [
+     "kite:Account/public/#e0245e",
+     780,
+     540,
+     730,
+     0.5,
+     650,
+     1120
     ]
    ]
   },
@@ -262,15 +367,22 @@
     9
    ],
    "top": "Comment kijiye",
-   "sky": "pink",
-   "pop": []
+   "sky": "gold",
+   "pop": [
+    [
+     "girl:up",
+     540,
+     440,
+     1345
+    ]
+   ]
   }
  ],
- "caption": "Kamai haath aate aate chhoot jaati hai? 🕹️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke saath aisa kitni baar hua hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #clawmachine\n\nApna store pakadiye: Comment STORE",
+ "caption": "Patang aapki, dor kisi aur ke haath? 🪁\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nIs Sankranti dor kiske haath mein hogi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #makarsankranti\n\nDor apne haath mein lijiye: Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
   "score": 8.5,
-  "match": 0.919,
+  "match": 0.908,
   "judge": {
    "score": null,
    "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
