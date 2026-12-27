@@ -1,0 +1,15 @@
+{
+ "name": "P04-Hidden-Talent",
+ "voice": "g:Achird",
+ "voice_score": 9.2,
+ "note": "Excellent conversational delivery with natural pauses and perfect Hinglish diction; sounds like a genuine creator-to-creator talk.",
+ "match": 0.881,
+ "look": {
+  "score": 7,
+  "defects": [
+   "text unreadable in second frame due to low contrast transition"
+  ]
+ },
+ "seconds": 42.7,
+ "delivered": true
+}
