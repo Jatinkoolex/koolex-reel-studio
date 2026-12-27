@@ -1,282 +1,272 @@
 {
- "id": "P50",
- "name": "P50-Reel-Ka-Hisaab",
+ "id": "P56",
+ "name": "P56-Zaroori-Soochna",
  "hold": 3.0,
  "cast": [
   "sunny_hi_reels",
   "sunny_hi_reels"
  ],
- "engine": "bill",
- "mood": "play",
- "style": "natural, warm, clear, like explaining to a friend across the table",
+ "engine": "flap",
+ "mood": "indie",
+ "style": "a warm, clear announcement spoken by a real person, relaxed and friendly",
  "lines": [
   {
-   "say": "क्रिएटर्स, ये है आपकी पिछली रील का पूरा हिसाब।",
-   "cap": "Creators, ye hai aapki pichhli reel ka poora hisaab.",
+   "say": "यात्रीगण ध्यान दें। ये सूचना, इंस्टाग्राम क्रिएटर्स के लिए है।",
+   "cap": "Yatrigan dhyaan dein. Ye soochna, Instagram creators ke liye hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपने आइडिया सोचा, शूट किया, और रात भर एडिट किया।",
-   "cap": "Aapne idea socha, shoot kiya, aur raat bhar edit kiya.",
+   "say": "आपकी रील देखकर लोग ख़रीदते हैं। पर उस सेल की कमाई, आपको नहीं मिलती।",
+   "cap": "Aapki reel dekhkar log khareedte hain. Par us sale ki kamai, aapko nahi milti.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आपकी रील देखकर, लोगों ने वो प्रोडक्ट ख़रीद लिया।",
-   "cap": "Aapki reel dekhkar, logon ne wo product khareed liya.",
+   "say": "कूलेक्स इसे बदल रहा है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex ise badal raha hai. Ye ek Indian brand hai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "लेकिन उस सेल का सारा पैसा, ब्रांड के पास गया। आपको मिला, सिर्फ़ थैंक यू।",
-   "cap": "Lekin us sale ka saara paisa, brand ke paas gaya. Aapko mila, sirf thank you.",
+   "say": "कूलेक्स का प्रोडक्ट है, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolex ka product hai, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "चलिए, इस बिल को बदलते हैं।",
-   "cap": "Chaliye, is bill ko badalte hain.",
+   "say": "कूलेक्स, आपके नाम का ऑनलाइन स्टोर बनाता है, जहाँ लोग कूलहग ख़रीद सकते हैं।",
+   "cap": "Koolex, aapke naam ka online store banata hai, jahan log Koolhug khareed sakte hain.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। और ये है हमारा प्रोडक्ट, कूलहग। एक सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolex, ek Indian brand hai. Aur ye hai hamara product, Koolhug. Ek soft toy, garam paani ki bottle ke saath.",
+   "say": "आपका काम, बस अपनी रील में स्टोर शेयर करना। हर सेल पर, आपकी कमाई।",
+   "cap": "Aapka kaam, bas apni reel mein store share karna. Har sale par, aapki kamai.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "हम क्रिएटर्स के लिए, उनके नाम का ऑनलाइन स्टोर बनाते हैं। जहाँ उनके फ़ॉलोअर्स, कूलहग ख़रीद सकते हैं।",
-   "cap": "Hum creators ke liye, unke naam ka online store banate hain. Jahan unke followers, Koolhug khareed sakte hain.",
+   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, कूलेक्स की ज़िम्मेदारी।",
+   "cap": "Payment, delivery aur customer support, Koolex ki zimmedari.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "आप अपनी रील में स्टोर शेयर कीजिए। जब भी कोई ख़रीदेगा, उस सेल से आप कमाएँगे।",
-   "cap": "Aap apni reel mein store share kijiye. Jab bhi koi khareedega, us sale se aap kamayenge.",
+   "say": "फ़ॉलोअर्स कितने भी हों, आ सकते हैं। बस अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Followers kitne bhi hon, aa sakte hain. Bas account, public hona chahiye.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   },
   {
-   "say": "पेमेंट, डिलीवरी और कस्टमर सपोर्ट, सब कूलेक्स करेगा।",
-   "cap": "Payment, delivery aur customer support, sab Koolex karega.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "फ़ॉलोअर्स कितने भी हों, चलेगा। बस आपका इंस्टाग्राम अकाउंट, पब्लिक होना चाहिए।",
-   "cap": "Followers kitne bhi hon, chalega. Bas aapka Instagram account, public hona chahiye.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "अपना स्टोर चाहिए? तो कमेंट में स्टोर लिखिए। पूरी जानकारी, हम आपको डी एम कर देंगे।",
-   "cap": "Apna store chahiye? To comment mein STORE likhiye. Poori jaankari, hum aapko DM kar denge.",
+   "say": "अपना स्टोर चाहिए? कमेंट में स्टोर लिखिए। पूरी जानकारी, आपको डी एम में मिलेगी।",
+   "cap": "Apna store chahiye? Comment mein STORE likhiye. Poori jaankari, aapko DM mein milegi.",
    "tone": "natural, warm, clear, like explaining to a friend across the table"
   }
  ],
  "shots": [
   {
-   "set": "row",
+   "set": "hook",
    "lines": [
     0
    ],
    "rows": [
-    {
-     "l": "REEL KA HISAAB",
-     "big": 1,
-     "h": 150
-    }
+    "",
+    [
+     "INSTAGRAM",
+     "#ffd21f"
+    ],
+    [
+     "CREATORS",
+     "#ffd21f"
+    ],
+    [
+     "DHYAAN DEIN",
+     "#ffd21f"
+    ],
+    ""
    ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     1
    ],
    "rows": [
-    {
-     "l": "Idea",
-     "r": "aapka",
-     "at": 0.1
-    },
-    {
-     "l": "Shoot",
-     "r": "aapka",
-     "at": 0.38
-    },
-    {
-     "l": "Editing",
-     "r": "aapki",
-     "at": 0.68
-    }
-   ],
-   "top": "MEHNAT AAPKI"
+    [
+     "LOG KHAREEDTE",
+     "#ffffff"
+    ],
+    [
+     "AAPKI REEL SE",
+     "#ffffff"
+    ],
+    "",
+    [
+     "AAPKI KAMAI:",
+     "#ffd21f"
+    ],
+    [
+     "ZERO",
+     "#ff5a5a"
+    ]
+   ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     2
    ],
+   "train": 1,
    "rows": [
-    {
-     "l": "Logon ne",
-     "r": "khareeda",
-     "at": 0.4
-    }
-   ],
-   "top": "LOGON NE KHAREEDA"
+    "",
+    [
+     "KOOLEX",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "INDIAN BRAND",
+     "#ffffff"
+    ],
+    ""
+   ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     3
    ],
+   "photo": "pink",
    "rows": [
-    {
-     "l": "Sale ka paisa",
-     "r": "brand ko",
-     "at": 0.2
-    },
-    {
-     "rule": 1,
-     "at": 0.5
-    },
-    {
-     "l": "AAPKO: THANK YOU",
-     "big": 1,
-     "mark": "BAS ITNA?",
-     "at": 0.68
-    }
+    "",
+    "",
+    "",
+    "",
+    ""
    ]
   },
   {
-   "set": "tear",
+   "set": "msg",
    "lines": [
     4
+   ],
+   "rows": [
+    [
+     "ONLINE STORE",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "STORE PAR:",
+     "#ffffff"
+    ],
+    [
+     "AAPKA NAAM",
+     "#5dff9b"
+    ],
+    ""
    ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     5
    ],
    "rows": [
-    {
-     "l": "Brand",
-     "r": "Koolex",
-     "at": 0.02
-    },
-    {
-     "img": "pink",
-     "at": 0.4
-    },
-    {
-     "l": "Product",
-     "r": "Koolhug",
-     "at": 0.62
-    }
+    [
+     "AAPKA KAAM:",
+     "#ffffff"
+    ],
+    [
+     "REEL + SHARE",
+     "#ffd21f"
+    ],
+    "",
+    [
+     "HAR SALE PAR",
+     "#ffffff"
+    ],
+    [
+     "KAMAI AAPKI",
+     "#5dff9b"
+    ]
    ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     6
    ],
    "rows": [
-    {
-     "rule": 1,
-     "at": 0
-    },
-    {
-     "l": "Online store",
-     "r": "aapke naam ka",
-     "at": 0.3
-    }
+    [
+     "KOOLEX KAREGA",
+     "#ffd21f"
+    ],
+    [
+     "PAYMENT    OK",
+     "#5dff9b"
+    ],
+    [
+     "DELIVERY   OK",
+     "#5dff9b"
+    ],
+    [
+     "SUPPORT    OK",
+     "#5dff9b"
+    ],
+    ""
    ]
   },
   {
-   "set": "row",
+   "set": "msg",
    "lines": [
     7
    ],
    "rows": [
-    {
-     "l": "Reel par share",
-     "r": "aap",
-     "at": 0.1
-    },
-    {
-     "l": "HAR SALE PAR",
-     "at": 0.5,
-     "h": 90
-    },
-    {
-     "l": "KAMAI AAPKI",
-     "big": 1,
-     "at": 0.75
-    }
+    [
+     "FOLLOWERS:",
+     "#ffffff"
+    ],
+    [
+     "KITNE BHI",
+     "#5dff9b"
+    ],
+    "",
+    [
+     "ACCOUNT:",
+     "#ffffff"
+    ],
+    [
+     "PUBLIC",
+     "#5dff9b"
+    ]
    ]
   },
   {
-   "set": "row",
+   "set": "cta",
    "lines": [
     8
    ],
    "rows": [
-    {
-     "l": "Payment",
-     "r": "Koolex",
-     "at": 0.02
-    },
-    {
-     "l": "Delivery",
-     "r": "Koolex",
-     "at": 0.22
-    },
-    {
-     "l": "Support",
-     "r": "Koolex",
-     "at": 0.42
-    }
-   ]
-  },
-  {
-   "set": "row",
-   "lines": [
-    9
-   ],
-   "rows": [
-    {
-     "l": "Followers",
-     "r": "kitne bhi",
-     "at": 0.05
-    },
-    {
-     "l": "Account",
-     "r": "public",
-     "at": 0.6
-    }
-   ]
-  },
-  {
-   "set": "row",
-   "lines": [
-    10
-   ],
-   "rows": [
-    {
-     "code": "COMMENT: STORE",
-     "at": 0.35
-    }
+    [
+     "COMMENT MEIN",
+     "#ffffff"
+    ],
+    "",
+    [
+     "S T O R E",
+     "#5dff9b"
+    ],
+    "",
+    [
+     "LIKHIYE",
+     "#ffffff"
+    ]
    ]
   }
  ],
- "caption": "Aapki reel se sale hui. Aapko kya mila? 🧾\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorearning\n\nApna store chahiye? Comment STORE",
+ "caption": "Zaroori soochna, Instagram creators ke liye 🚉\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #indianrailways\n\nApna store chahiye? Comment STORE",
  "voice": {
   "name": "sunny_hi_reels",
-  "score": 9.2,
-  "match": 0.843,
+  "score": 8.5,
+  "match": 0.923,
   "judge": {
-   "human": 9,
-   "warmth": 9,
-   "clarity": 10,
-   "energy": 9,
-   "wrong": [],
-   "note": "Excellent delivery; the pacing and conversational tone make it feel authentic and professional for the target audience.",
-   "score": 9.2
+   "score": null,
+   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.088
+  "tempo": 1.0
  }
 }
