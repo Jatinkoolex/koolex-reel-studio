@@ -1,215 +1,167 @@
 {
- "id": "P47",
- "name": "P47-Viral-Recipe",
- "engine": "rasoi",
- "mood": "play",
- "emoji": [
-  "1f4aa",
-  "1f602",
-  "1f4a1",
-  "1f3ac",
-  "1f525"
- ],
- "style": "a warm, witty Indian cooking show host",
+ "id": "P43",
+ "name": "P43-Nimantran",
+ "engine": "shaadi",
+ "mood": "baraat",
+ "style": "reading a wedding invitation card with great love and pride, festive, a little cheeky",
  "hold": 2.8,
  "cast": [
   "g:Sulafat",
-  "g:Achird",
-  "g:Leda"
+  "g:Vindemiatrix",
+  "g:Achird"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आज बनाएँगे... वायरल रील!",
-   "cap": "Creators, aaj banayenge… viral reel!",
-   "tone": "cheerful cooking show host"
+   "say": "क्रिएटर्स, आपके लिए एक निमंत्रण आया है।",
+   "cap": "Creators, aapke liye ek nimantran aaya hai.",
+   "tone": "festive, curious"
   },
   {
-   "say": "सबसे पहले, एक किलो मेहनत।",
-   "cap": "Sabse pehle, ek kilo mehnat.",
-   "tone": "cooking instruction, relishing"
+   "say": "बड़े हर्ष के साथ, सूचित किया जाता है...",
+   "cap": "Bade harsh ke saath, soochit kiya jaata hai…",
+   "tone": "reading a formal wedding card"
   },
   {
-   "say": "दो चम्मच ह्यूमर। और हुक, स्वाद अनुसार।",
-   "cap": "Do chammach humour. Aur hook, swaad anusaar.",
-   "tone": "playful"
+   "say": "कि आपकी मेहनत का रिश्ता... पक्का हो गया है।",
+   "cap": "Ki aapki mehnat ka rishta… pakka ho gaya hai.",
+   "tone": "proud, teasing pause"
   },
   {
-   "say": "अब धीमी आँच पर, रात भर एडिटिंग।",
-   "cap": "Ab dheemi aanch par, raat bhar editing.",
-   "tone": "slow, sleepy, funny"
+   "say": "आपके अपने स्टोर के साथ!",
+   "cap": "Aapke apne store ke saath!",
+   "tone": "joyful announcement"
   },
   {
-   "say": "तैयार! और सब चट कर गए।",
-   "cap": "Taiyaar! Aur sab chat kar gaye.",
-   "tone": "proud, then startled"
+   "say": "जिस पर नाम, सिर्फ़ आपका होगा।",
+   "cap": "Jis par naam, sirf aapka hoga.",
+   "tone": "tender"
   },
   {
-   "say": "आपके लिए बचा... थैंक यू।",
-   "cap": "Aapke liye bacha… thank you.",
-   "tone": "looking into an empty pan"
+   "say": "कमाई, हर सेल पर, आपके घर आएगी।",
+   "cap": "Kamai, har sale par, aapke ghar aayegi.",
+   "tone": "delighted"
   },
   {
-   "say": "इस बार डालिए, सीक्रेट इंग्रीडिएंट। अपना स्टोर।",
-   "cap": "Is baar daaliye, secret ingredient. Apna store.",
-   "tone": "chef leaning in with a secret"
+   "say": "मुख्य अतिथि, कूलहग।",
+   "cap": "Mukhya atithi, Koolhug.",
+   "tone": "announcing the chief guest"
   },
   {
-   "say": "परोसिए, कूलहग के साथ।",
-   "cap": "Parosiye, Koolhug ke saath.",
-   "tone": "warm, serving"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट का इंतज़ाम, कूलेक्स परिवार देखेगा।",
+   "cap": "Payment, delivery, support ka intezaam, Koolex parivaar dekhega.",
+   "tone": "assured, hospitable"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट के बर्तन, कूलेक्स धोएगा।",
-   "cap": "Payment, delivery, support ke bartan, Koolex dhoyega.",
-   "tone": "comic relief"
-  },
-  {
-   "say": "और हर सेल पर, पहला निवाला आपका।",
-   "cap": "Aur har sale par, pehla nivaala aapka.",
-   "tone": "loving, satisfied"
-  },
-  {
-   "say": "पूरी रेसिपी चाहिए? कमेंट में लिखिए, स्टोर।",
-   "cap": "Poori recipe chahiye? Comment mein likhiye, STORE.",
-   "tone": "smiling sign-off"
+   "say": "आने की ख़बर, कमेंट में ज़रूर दें। लिखिए, स्टोर।",
+   "cap": "Aane ki khabar, comment mein zaroor dein. Likhiye, STORE.",
+   "tone": "warm insistence, smiling"
   }
  ],
  "shots": [
   {
-   "set": "s",
+   "set": "hook",
    "lines": [
     0
    ]
   },
   {
-   "set": "s",
+   "set": "open",
    "lines": [
     1
    ],
-   "add": [
-    "1f4aa",
-    "1f4aa"
-   ],
-   "card": [
-    "1 kilo mehnat",
-    "taazi"
+   "l": [
+    "Bade harsh ke saath",
+    "Shubh Aarambh",
+    "soochit kiya jaata hai"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     2
    ],
-   "add": [
-    "1f602",
-    "1f602",
-    "1f4a1"
-   ],
-   "card": [
-    "2 chammach humour",
-    "hook swaad anusaar"
+   "l": [
+    "Aapki",
+    "Mehnat",
+    "ka rishta pakka!"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     3
    ],
-   "stir": 1,
-   "add": [
-    "1f3ac"
-   ],
-   "card": [
-    "Raat bhar editing",
-    "dheemi aanch par"
+   "shop": 1,
+   "l": [
+    "ke saath"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     4
    ],
-   "eat": 1,
-   "card": [
-    "Taiyaar!",
-    "garma garam"
+   "l": [
+    "Store par naam",
+    "Aapka",
+    "sirf aapka"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     5
    ],
-   "empty": 1,
-   "card": [
-    "Aapke liye bacha"
+   "l": [
+    "Har sale par",
+    "Kamai",
+    "aapke ghar"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     6
    ],
-   "gold": 1,
-   "card": [
-    "Secret ingredient",
-    "Koolex se"
+   "photo": "pink",
+   "l": [
+    "Mukhya Atithi: Koolhug"
    ]
   },
   {
-   "set": "s",
+   "set": "play",
    "lines": [
     7
    ],
-   "photo": "pink",
-   "card": [
-    "Koolhug",
-    "garam bhi, naram bhi"
-   ]
-  },
-  {
-   "set": "s",
-   "lines": [
-    8
+   "list": [
+    "Payment",
+    "Delivery",
+    "Support"
    ],
-   "list": 1,
-   "card": [
-    "Bartan: Koolex"
-   ]
-  },
-  {
-   "set": "s",
-   "lines": [
-    9
-   ],
-   "gold2": 1,
-   "card": [
-    "Har sale par",
-    "kamai aapki"
+   "l": [
+    "Intezaam: Koolex"
    ]
   },
   {
    "set": "cta",
    "lines": [
-    10
+    8
    ]
   }
  ],
- "caption": "Viral reel ki asli recipe 🍲\n\nAapki reel ka secret ingredient kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #recipe\n\nPoori recipe: Comment STORE",
+ "caption": "Bade harsh ke saath soochit kiya jaata hai… 💌\n\nKis creator dost ko ye card bhejna hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #invitation\n\nAane ki khabar: Comment STORE",
  "voice": {
-  "name": "g:Sulafat",
-  "score": 7.7,
-  "match": 0.818,
+  "name": "g:Achird",
+  "score": 8.45,
+  "match": 0.92,
   "judge": {
    "human": 8,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
-   "wrong": [
-    "कूलेक्स"
-   ],
-   "note": "Great energy and natural flow, but you missed the brand name 'Coolex' and replaced it with 'Coolhaug'—watch the script!",
-   "score": 7.7
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 7,
+   "wrong": [],
+   "note": "The diction is impeccable and the 'Z' in 'Zaroor' is perfectly pronounced, but the pacing is a bit too formal and measured for a high-energy Instagram reel.",
+   "score": 8.45
   },
   "tempo": 1.0
  }
