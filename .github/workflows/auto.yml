@@ -12,7 +12,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: auto-reels
+  group: auto-reels-${{ github.event.inputs.script || 'next' }}
   cancel-in-progress: false
 jobs:
   prep:
@@ -112,11 +112,20 @@ jobs:
       - name: Deliver
         run: |
           git config --global user.name "koolex-bot"; git config --global user.email "bot@koolex.in"
-          git add cine/scripts state/cine.json && git commit -qm "cine reel state" || true
+          git add cine/scripts state/cine && git commit -qm "cine reel state" || true
           for k in 1 2 3 4; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep 5; done
-          rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && git init -q
-          git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
-          git fetch -q --depth 1 o media && git checkout -q -b media FETCH_HEAD
-          mkdir -p logs/cine; for f in spec.json tab.json sheet.jpg final.jpg; do cp $GITHUB_WORKSPACE/work/cine/$f logs/cine/; done
-          if [ -f $GITHUB_WORKSPACE/work/cine/ok.txt ]; then f=$(cat $GITHUB_WORKSPACE/work/cine/ok.txt); d=$(basename "$f" | python3 -c "import re,sys;print(re.sub(r'^P(\d+)b?-', lambda m: 'C%d-' % (100+int(sys.argv[1])), input()))" "$(python3 -c "import json,os;print(int(json.load(open(os.environ['GITHUB_WORKSPACE']+'/work/cine/spec.json'))['id'][1:]))")"); cp "$f" "creators/$d"; [ "${{ github.ref_name }}" = main ] && { grep -qx "$d" creators/list.txt || echo "$d" >> creators/list.txt; } || true; fi   # Drive script only takes C<number>- names
-          git add -A && git commit -qm "cine reel" && for k in 1 2 3; do git push -q o HEAD:media && break; git pull -q --rebase o media; done
+          W=$GITHUB_WORKSPACE/work/cine
+          for try in 1 2 3 4 5 6; do          # start from the newest list every time, so parallel runs never clash
+            rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && git init -q
+            git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+            git fetch -q --depth 1 --filter=blob:none o media && git read-tree FETCH_HEAD
+            put() { git update-index --add --cacheinfo "100644,$(git hash-object -w "$1"),$2"; }
+            for f in spec.json tab.json sheet.jpg final.jpg; do put $W/$f logs/cine/$f; done
+            if [ -f $W/ok.txt ]; then
+              f=$(cat $W/ok.txt); d=$(python3 -c "import json;s=json.load(open('$W/spec.json'));print('C%d-%s%s.mp4'%(100+int(s['id'][1:]),s['name'].split('-',1)[1],s.get('ver','')))")   # the Drive script only takes C<number>- names
+              put "$f" "creators/$d"; git show FETCH_HEAD:creators/list.txt > /tmp/list.txt
+              [ "${{ github.ref_name }}" = main ] && { grep -qx "$d" /tmp/list.txt || echo "$d" >> /tmp/list.txt; }
+              put /tmp/list.txt creators/list.txt
+            fi
+            c=$(git commit-tree "$(git write-tree --missing-ok)" -p FETCH_HEAD -m "cine reel $d"); git push -q o $c:refs/heads/media && break; sleep $((RANDOM % 20 + 5))
+          done

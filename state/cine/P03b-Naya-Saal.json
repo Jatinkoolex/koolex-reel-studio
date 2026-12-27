@@ -1,0 +1,11 @@
+{
+ "name": "P03b-Naya-Saal",
+ "voice": "g:Achird",
+ "voice_score": 9.2,
+ "match": 0.911,
+ "look": {
+  "score": 8,
+  "defects": []
+ },
+ "delivered": true
+}

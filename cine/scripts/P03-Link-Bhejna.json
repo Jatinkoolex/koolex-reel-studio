@@ -42,8 +42,8 @@
    "tone": "curious, leaning in"
   },
   {
-   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
    "tone": "bright and friendly"
   },
   {
@@ -246,5 +246,6 @@
   "sunny_hi_reels",
   "g:Iapetus",
   "g:Achird"
- ]
+ ],
+ "ver": "-v2"
 }

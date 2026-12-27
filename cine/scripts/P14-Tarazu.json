@@ -1,0 +1,148 @@
+{
+ "id": "P14",
+ "name": "P14-Tarazu",
+ "theme": "night",
+ "mood": "night",
+ "style": "thoughtful, cinematic, quietly powerful; ends with lightness",
+ "hold": 2.8,
+ "cast": [
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, आज एक हिसाब करते हैं।",
+   "cap": "Creators, aaj ek hisaab karte hain.",
+   "tone": "calm, intriguing"
+  },
+  {
+   "say": "इस तरफ़ रखिए, आपकी मेहनत। स्क्रिप्ट, शूटिंग, रात की एडिटिंग।",
+   "cap": "Is taraf rakhiye, aapki mehnat. Script, shooting, raat ki editing.",
+   "tone": "respectful, measured"
+  },
+  {
+   "say": "और उस तरफ़... एक थैंक यू।",
+   "cap": "Aur us taraf… ek thank you.",
+   "tone": "light, pause before the last words"
+  },
+  {
+   "say": "बराबर लगा?",
+   "cap": "Barabar laga?",
+   "tone": "gentle question"
+  },
+  {
+   "say": "तो थैंक यू हटाते हैं... और रखते हैं, आपका अपना स्टोर।",
+   "cap": "To thank you hataate hain… aur rakhte hain, aapka apna store.",
+   "tone": "hope rising"
+  },
+  {
+   "say": "अब हुआ ना हिसाब बराबर?",
+   "cap": "Ab hua na hisaab barabar?",
+   "tone": "satisfied smile"
+  },
+  {
+   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "bright, friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़।",
+   "cap": "Payment, delivery, support, hamari taraf.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "अपना हिसाब बराबर करना है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna hisaab barabar karna hai? Comment mein likhiye, STORE.",
+   "tone": "kind invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "scale",
+   "cam": "front",
+   "do": []
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "scale",
+   "cam": "left",
+   "do": [
+    "weigh@0.5"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "scale",
+   "cam": "right",
+   "do": [
+    "thanks@1.2"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "scale",
+   "cam": "front",
+   "do": []
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "scale",
+   "cam": "low",
+   "do": [
+    "balance@2.2"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "scale",
+   "cam": "front",
+   "do": []
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.8"
+   ]
+  }
+ ],
+ "caption": "Ek taraf aapki mehnat. Doosri taraf? ⚖️\n\nAapka tarazu kaisa dikhta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #hardwork\n\nHisaab barabar karna hai? Comment STORE"
+}

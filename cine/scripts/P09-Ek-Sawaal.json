@@ -3,63 +3,88 @@
  "name": "P09-Ek-Sawaal",
  "theme": "mint",
  "mood": "bright",
- "style": "a helpful insider giving a friend one genuinely useful tip",
- "hold": 2.6,
+ "style": "a sharp, funny business chat; the creator is calm and polite, the brand person over-sweet",
+ "hold": 2.8,
  "cast": [
-  "g:Iapetus",
-  "sunny_hi_reels",
-  "g:Achird"
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Callirrhoe",
+   "b": "Sadachbia"
+  },
+  {
+   "a": "Despina",
+   "b": "Puck"
+  }
  ],
  "lines": [
   {
-   "say": "अगली बार कोई ब्रांड मैसेज करे, तो बस एक सवाल पूछिएगा।",
-   "cap": "Agli baar koi brand message kare, to bas ek sawaal poochiyega.",
-   "tone": "confident, sharing a useful tip"
+   "say": "हाय! आपकी रील्स कमाल की हैं। कोलैब करेंगे?",
+   "cap": "Hi! Aapki reels kamaal ki hain. Collab karenge?",
+   "tone": "over-sweet, salesy",
+   "who": "b"
   },
   {
-   "say": "रील आप बनाएँगे। ठीक है।",
-   "cap": "Reel aap banayenge. Theek hai.",
-   "tone": "matter of fact"
+   "say": "जी ज़रूर। क्या करना होगा?",
+   "cap": "Ji zaroor. Kya karna hoga?",
+   "tone": "pleasant, calm woman",
+   "who": "a"
   },
   {
-   "say": "प्रोडक्ट वो भेजेंगे। ये भी ठीक है।",
-   "cap": "Product wo bhejenge. Ye bhi theek hai.",
-   "tone": "matter of fact, light"
+   "say": "बस तीन रील, दो स्टोरी। बदले में, हमारा प्रोडक्ट।",
+   "cap": "Bas teen reel, do story. Badle mein, hamara product.",
+   "tone": "breezy, as if it is nothing",
+   "who": "b"
   },
   {
-   "say": "पर आपकी रील, महीनों तक देखी जाएगी।",
-   "cap": "Par aapki reel, mahino tak dekhi jaayegi.",
-   "tone": "thoughtful"
+   "say": "ठीक है। बस एक छोटा सा सवाल।",
+   "cap": "Theek hai. Bas ek chhota sa sawaal.",
+   "tone": "sweet, unhurried",
+   "who": "a"
   },
   {
-   "say": "तो पूछिए। मेरी रील से सेल हुई, तो मेरा हिस्सा कितना?",
-   "cap": "To poochiye. Meri reel se sale hui, to mera hissa kitna?",
-   "tone": "clear, calm, confident"
+   "say": "जी, पूछिए?",
+   "cap": "Ji, poochiye?",
+   "tone": "still smiling",
+   "who": "b"
   },
   {
-   "say": "जवाब जो भी आए... आपको अपनी क़ीमत पता होगी।",
-   "cap": "Jawaab jo bhi aaye… aapko apni keemat pata hogi.",
-   "tone": "warm, encouraging"
+   "say": "मेरी रील से सेल हुई, तो मेरा हिस्सा?",
+   "cap": "Meri reel se sale hui, to mera hissa?",
+   "tone": "clear, calm, confident",
+   "who": "a"
   },
   {
-   "say": "और अगर हिस्सा हर सेल पर चाहिए, तो कूलेक्स है।",
-   "cap": "Aur agar hissa har sale par chahiye, to Koolex hai.",
-   "tone": "friendly turn"
+   "say": "हेलो? हेलो? आवाज़ कट रही है...",
+   "cap": "Hello? Hello? Awaaz kat rahi hai…",
+   "tone": "pretending a bad line, comic panic",
+   "who": "b"
   },
   {
-   "say": "स्टोर आपके नाम का, उसमें कूलहग, और हर सेल पर आपकी कमाई।",
-   "cap": "Store aapke naam ka, usme Koolhug, aur har sale par aapki kamai.",
-   "tone": "bright and simple"
+   "say": "क्रिएटर्स, ये सवाल ज़रूर पूछिएगा।",
+   "cap": "Creators, ye sawaal zaroor poochiyega.",
+   "tone": "amused, to the viewer",
+   "who": "a"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारा काम।",
-   "cap": "Payment, delivery, support, hamara kaam.",
-   "tone": "relaxed, reassuring"
+   "say": "और हिस्सा हर सेल पर चाहिए, तो कूलेक्स पर, स्टोर आपके नाम का।",
+   "cap": "Aur hissa har sale par chahiye, to Koolex par, store aapke naam ka.",
+   "tone": "bright, friendly",
+   "who": "a"
   },
   {
-   "say": "ये रील किसी क्रिएटर दोस्त को भेजिए। और अपने लिए, कमेंट कीजिए, स्टोर।",
-   "cap": "Ye reel kisi creator dost ko bhejiye. Aur apne liye, comment kijiye, STORE.",
-   "tone": "kind, smiling"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे ज़िम्मे।",
+   "cap": "Payment, delivery, support, hamare zimme.",
+   "tone": "relaxed",
+   "who": "a"
+  },
+  {
+   "say": "यहाँ आवाज़ नहीं कटेगी। कमेंट कीजिए, स्टोर।",
+   "cap": "Yahan awaaz nahi kategi. Comment kijiye, STORE.",
+   "tone": "witty, smiling",
+   "who": "a"
   }
  ],
  "shots": [
@@ -67,125 +92,142 @@
    "lines": [
     0
    ],
-   "set": "phone",
+   "set": "two",
    "cam": "front",
    "do": [
-    "dm"
+    "b"
    ],
-   "name": "brand",
-   "msgs": [
-    {
-     "t": "Hi! Collab?",
-     "at": -1
+   "text": "Collab?",
+   "o": {
+    "a": {
+     "top": "#ff5c93",
+     "long": true,
+     "skin": "#e0a878"
     },
-    {
-     "t": "Ek product\nbhejenge",
-     "at": -1
+    "b": {
+     "top": "#2b3368",
+     "look": "suit",
+     "long": false,
+     "skin": "#a96b43"
     }
-   ]
+   }
   },
   {
    "lines": [
     1
    ],
-   "set": "phone",
-   "cam": "close",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "reel"
+    "a"
    ],
-   "color": "blue"
+   "text": "Ji zaroor!"
   },
   {
    "lines": [
     2
    ],
-   "set": "parcel",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "open@0.4"
+    "b"
    ],
-   "o": {
-    "closed": 1
-   },
-   "label": "COLLAB",
-   "color": "blue"
+   "text": "3 reel, 2 story"
   },
   {
    "lines": [
     3
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "likes",
-    "reel"
+    "a"
    ],
-   "id": "ph2",
-   "color": "blue"
+   "text": "Ek sawaal…"
   },
   {
    "lines": [
     4
    ],
-   "set": "bubbles",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "one@0.7"
+    "b"
    ],
-   "text": "Mera hissa?"
+   "text": "Ji?"
   },
   {
    "lines": [
     5
    ],
-   "set": "bubbles",
-   "cam": "low",
-   "do": []
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "a"
+   ],
+   "text": "Mera hissa?"
   },
   {
    "lines": [
     6
    ],
-   "set": "shop",
-   "cam": "front",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "open",
-    "flip@1.9"
+    "b"
    ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
+   "text": "Hello?? Hello??"
   },
   {
    "lines": [
     7
    ],
-   "set": "hero",
-   "cam": "left",
+   "set": "studio",
+   "cam": "close",
    "do": [
-    "drop"
+    "talk@0",
+    "rec@0.1"
    ],
-   "color": "pink"
+   "long": true,
+   "skin": "#e0a878",
+   "top": "#ff5c93"
   },
   {
    "lines": [
     8
    ],
-   "set": "trio",
+   "set": "shop",
    "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@2.4"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "top": "#ff5c93",
+   "long": true,
+   "skin": "#e0a878"
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "trio",
+   "cam": "left",
    "do": [
     "show"
    ]
   },
   {
    "lines": [
-    9
+    10
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@2.4"
+    "type@1.4"
    ]
   }
  ],
- "caption": "Ye ek sawaal save kar lijiye 📌\n\nAapne kabhi poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #brandcollab\n\nHar sale par hissa chahiye? Comment STORE"
+ "caption": "“Mera hissa?” … “Hello? Awaaz kat rahi hai” 📞😅\n\nYe sawaal kisne poocha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #brandcollab\n\nHar sale par hissa? Comment STORE"
 }

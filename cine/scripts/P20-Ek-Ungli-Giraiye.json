@@ -1,0 +1,169 @@
+{
+ "id": "P20",
+ "name": "P20-Ek-Ungli-Giraiye",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "hosting a fun game with friends, playful pauses, building to a surprise",
+ "hold": 2.8,
+ "cast": [
+  "sunny_hi_reels",
+  "g:Iapetus",
+  "g:Achird"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, एक गेम खेलते हैं। हाथ उठाइए।",
+   "cap": "Creators, ek game khelte hain. Haath uthaiye.",
+   "tone": "excited host"
+  },
+  {
+   "say": "एक उंगली गिराइए, अगर किसी ने पूछा हो, ये कहाँ से लिया?",
+   "cap": "Ek ungli giraiye, agar kisi ne poocha ho, ye kahan se liya?",
+   "tone": "playful"
+  },
+  {
+   "say": "एक और, अगर आपने तुरंत लिंक भेज दिया।",
+   "cap": "Ek aur, agar aapne turant link bhej diya.",
+   "tone": "knowing smile"
+  },
+  {
+   "say": "एक और, अगर उसने ख़रीद भी लिया।",
+   "cap": "Ek aur, agar usne khareed bhi liya.",
+   "tone": "teasing"
+  },
+  {
+   "say": "और एक... अगर आपको मिला, सिर्फ़ थैंक यू।",
+   "cap": "Aur ek… agar aapko mila, sirf thank you.",
+   "tone": "comic pause, soft"
+  },
+  {
+   "say": "अब देखिए, क्या बचा?",
+   "cap": "Ab dekhiye, kya bacha?",
+   "tone": "suspense"
+  },
+  {
+   "say": "थम्स अप! अपने स्टोर के लिए।",
+   "cap": "Thumbs up! Apne store ke liye.",
+   "tone": "delighted reveal"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "bright, friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे हाथ में।",
+   "cap": "Payment, delivery, support, hamare haath mein.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "कितनी उंगलियाँ गिरीं? और स्टोर चाहिए, तो लिखिए, स्टोर।",
+   "cap": "Kitni ungliyan giri? Aur store chahiye, to likhiye, STORE.",
+   "tone": "smiling invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "hand",
+   "cam": "front",
+   "do": [
+    "wave@0.4"
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "hand",
+   "cam": "close",
+   "do": [
+    "down1@1.2"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "hand",
+   "cam": "left",
+   "do": [
+    "down2@0.8"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "hand",
+   "cam": "close",
+   "do": [
+    "down3@0.8"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "hand",
+   "cam": "front",
+   "do": [
+    "down4@1.4"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "hand",
+   "cam": "low",
+   "do": []
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "hand",
+   "cam": "front",
+   "do": [
+    "thumb@0.05"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@1.8"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.0"
+   ]
+  }
+ ],
+ "caption": "Ek ungli giraiye agar… 🖐️\n\nAapki kitni giri? Number comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #putafingerdown\n\nThumbs up? Comment STORE"
+}

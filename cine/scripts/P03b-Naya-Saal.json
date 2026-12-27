@@ -12,8 +12,8 @@
  ],
  "lines": [
   {
-   "say": "इस साल आपने कितनी रील्स बनाईं?",
-   "cap": "Is saal aapne kitni reels banayi?",
+   "say": "क्रिएटर्स, इस साल आपने कितनी रील्स बनाईं?",
+   "cap": "Creators, is saal aapne kitni reels banayi?",
    "tone": "warm, curious"
   },
   {
@@ -62,13 +62,12 @@
    "lines": [
     0
    ],
-   "set": "phone",
+   "set": "studio",
    "cam": "front",
    "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "pink"
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
@@ -154,5 +153,6 @@
    ]
   }
  ],
- "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE"
+ "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE",
+ "ver": "-v2"
 }

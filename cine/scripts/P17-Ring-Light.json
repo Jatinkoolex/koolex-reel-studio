@@ -1,0 +1,175 @@
+{
+ "id": "P17",
+ "name": "P17-Ring-Light",
+ "theme": "dusk",
+ "mood": "night",
+ "style": "intimate, late evening honesty between creators, soft humour, then light",
+ "hold": 2.8,
+ "cast": [
+  "g:Iapetus",
+  "g:Achird",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "रात के ग्यारह बजे। रिंग लाइट ऑन।",
+   "cap": "Raat ke gyaarah baje. Ring light on.",
+   "tone": "cinematic, quiet"
+  },
+  {
+   "say": "दसवीं बार... वही लाइन।",
+   "cap": "Dasvi baar… wahi line.",
+   "tone": "tired smile"
+  },
+  {
+   "say": "किसी को नहीं दिखता, कि एक रील में पूरी शाम चली जाती है।",
+   "cap": "Kisi ko nahi dikhta, ki ek reel mein poori shaam chali jaati hai.",
+   "tone": "honest, tender"
+  },
+  {
+   "say": "सुबह तक... दिल ही दिल।",
+   "cap": "Subah tak… dil hi dil.",
+   "tone": "lifting, warm"
+  },
+  {
+   "say": "पर दिल से, लाइट का बिल नहीं भरता।",
+   "cap": "Par dil se, light ka bill nahi bharta.",
+   "tone": "dry little joke"
+  },
+  {
+   "say": "आपकी मेहनत, लाइक से ज़्यादा की हक़दार है।",
+   "cap": "Aapki mehnat, like se zyada ki haqdaar hai.",
+   "tone": "sincere, respectful"
+  },
+  {
+   "say": "इसलिए कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है।",
+   "cap": "Isliye Koolex, creators ke naam ka store banata hai.",
+   "tone": "hopeful turn"
+  },
+  {
+   "say": "हर सेल पर, आप कमाते हैं। चाहे कैमरा बंद हो।",
+   "cap": "Har sale par, aap kamaate hain. Chaahe camera band ho.",
+   "tone": "quiet pride"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम जागेंगे।",
+   "cap": "Payment, delivery, support, hum jaagenge.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "आप बस लाइट ऑन कीजिए। और कमेंट में लिखिए, स्टोर।",
+   "cap": "Aap bas light on kijiye. Aur comment mein likhiye, STORE.",
+   "tone": "warm invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "lights@1.1"
+   ],
+   "dark": 1
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "studio",
+   "cam": "close",
+   "do": [
+    "rec@0",
+    "talk@0.2"
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "studio",
+   "cam": "left",
+   "do": [
+    "sad@0.4"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "purple"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "studio",
+   "cam": "low",
+   "do": [
+    "talk@0"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "studio",
+   "cam": "close",
+   "do": []
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@1.7"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "order"
+   ],
+   "count": 3,
+   "clock": "11:40"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@2.0"
+   ]
+  }
+ ],
+ "caption": "Raat 11 baje, ring light on 💡\n\nEk reel mein aapka kitna time jaata hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nMehnat ka hissa chahiye? Comment STORE"
+}

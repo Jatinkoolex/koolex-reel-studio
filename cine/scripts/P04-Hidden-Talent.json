@@ -7,8 +7,8 @@
  "hold": 2.6,
  "lines": [
   {
-   "say": "आपमें एक टैलेंट है, जो आपके रिज़्यूमे में नहीं है।",
-   "cap": "Aapme ek talent hai, jo aapke resume mein nahi hai.",
+   "say": "क्रिएटर्स, आपमें एक टैलेंट है, जो रिज़्यूमे में नहीं है।",
+   "cap": "Creators, aapme ek talent hai, jo resume mein nahi hai.",
    "tone": "curious, warm, a small smile"
   },
   {
@@ -67,15 +67,12 @@
    "lines": [
     0
    ],
-   "set": "bubbles",
+   "set": "studio",
    "cam": "front",
    "do": [
-    "one@0"
-   ],
-   "text": "Pata hai?",
-   "id": "b0",
-   "zoom": 0.72,
-   "up": 0.9
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
@@ -85,7 +82,8 @@
    "cam": "close",
    "do": [
     "one"
-   ]
+   ],
+   "text": "Achha hai!"
   },
   {
    "lines": [

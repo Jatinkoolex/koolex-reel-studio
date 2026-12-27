@@ -1,0 +1,166 @@
+{
+ "id": "P13",
+ "name": "P13-Name-Plate",
+ "theme": "mint",
+ "mood": "warm",
+ "style": "tender storyteller describing a house, a soft surprise",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, एक घर दिखाता हूँ आपको।",
+   "cap": "Creators, ek ghar dikhaata hoon aapko.",
+   "tone": "inviting"
+  },
+  {
+   "say": "रंग आपने किया। फूल आपने लगाए।",
+   "cap": "Rang aapne kiya. Phool aapne lagaye.",
+   "tone": "fond"
+  },
+  {
+   "say": "रोज़ मेहमान भी, आप ही लाते हैं।",
+   "cap": "Roz mehmaan bhi, aap hi laate hain.",
+   "tone": "fond, light"
+  },
+  {
+   "say": "बस, नेमप्लेट किसी और की है।",
+   "cap": "Bas, nameplate kisi aur ki hai.",
+   "tone": "quiet pause, tender"
+  },
+  {
+   "say": "आपकी हर रील, ऐसा ही एक घर है।",
+   "cap": "Aapki har reel, aisa hi ek ghar hai.",
+   "tone": "sincere"
+  },
+  {
+   "say": "तो चलिए, नेमप्लेट बदलते हैं।",
+   "cap": "To chaliye, nameplate badalte hain.",
+   "tone": "smiling, hopeful"
+  },
+  {
+   "say": "आइए। अब ये स्टोर, आपका है।",
+   "cap": "Aaiye. Ab ye store, aapka hai.",
+   "tone": "welcoming, warm"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के लिए यही करता है। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex creators ke liye yahi karta hai. Har sale par, aapki kamai.",
+   "tone": "bright, friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, घर के काम हमारे।",
+   "cap": "Payment, delivery, support, ghar ke kaam hamare.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "अपनी नेमप्लेट चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apni nameplate chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "door",
+   "cam": "front",
+   "do": [],
+   "sign": "KISI AUR KA GHAR"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "door",
+   "cam": "low",
+   "do": []
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "door",
+   "cam": "left",
+   "do": [
+    "knock@0.6"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "door",
+   "cam": "plate",
+   "do": []
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "phone",
+   "cam": "front",
+   "do": [
+    "reel",
+    "likes"
+   ],
+   "color": "grey"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "door",
+   "cam": "plate",
+   "do": [
+    "plate@0.6"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "door",
+   "cam": "front",
+   "do": [
+    "open@0.1"
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "hero",
+   "cam": "front",
+   "do": [
+    "drop"
+   ],
+   "color": "pink"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.4"
+   ]
+  }
+ ],
+ "caption": "Rang aapka, phool aapke… nameplate kisi aur ki? 🏡\n\nAapki nameplate par kya likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #storytelling\n\nApni nameplate? Comment STORE"
+}

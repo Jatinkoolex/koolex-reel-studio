@@ -31,7 +31,7 @@ def shot(p, t, q=.93):
 def main():
     spec = json.load(open(sys.argv[1])); tab = est(spec) if sys.argv[2] == '-' else json.load(open(sys.argv[2])); out = sys.argv[3]
     with sync_playwright() as pw:
-        p = page(pw); info = p.evaluate('([s,t])=>start(s,t)', [spec, tab]); json.dump(info, open(out + '.json', 'w'))
+        p = page(pw); info = p.evaluate('([s,t,f])=>start(s,t,f)', [spec, tab, out.endswith('.jpg')]); json.dump(info, open(out + '.json', 'w'))
         if out.endswith('.jpg'):
             ts = [0.0] + [x for a, b in info['keys'] for x in (a + .42 * (b - a), a + .85 * (b - a))]
             if len(sys.argv) > 4: ts = [float(x) for x in sys.argv[4].split(',')]

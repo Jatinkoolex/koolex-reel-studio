@@ -4,7 +4,7 @@
   python make.py finish                  join, score, mix, quality gate -> work/out/<name>.mp4 (only if it passes)"""
 import base64, concurrent.futures as cf, glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); W = os.path.join(ROOT, 'work', 'cine'); sys.path.insert(0, HERE)
-STATE = os.path.join(ROOT, 'state', 'cine.json')
+STATE = os.path.join(ROOT, 'state', 'cine')
 run = lambda *a, **k: subprocess.run([str(x) for x in a], check=True, **k)
 dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 # voices that won the audition; every film casts from here
@@ -12,8 +12,8 @@ CAST = json.load(open(os.path.join(HERE, 'cast.json')))
 
 
 def state():
-    try: return json.load(open(STATE))
-    except Exception: return {'done': [], 'log': []}
+    d = [json.load(open(f)) for f in sorted(glob.glob(STATE + '/*.json'))]
+    return {'done': [x['name'] for x in d]}
 
 
 def prep(path=None):
@@ -29,8 +29,8 @@ def prep(path=None):
     def take(a):
         i, n = a
         try:
-            w = v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
-            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 7.5) - .06 * max(0, dur(f) - 52), f, n, j
+            w = v.gemini([(l['say'], l.get('tone') or base) for l in spec['lines']], n, [l['who'] for l in spec['lines']]) if isinstance(n, dict) else v.gemini([(l['say'], (l.get('tone') or base) + ', natural conversational pace') for l in spec['lines']], n[2:]) if n.startswith('g:') else v.sarvam(text, n, pace=spec.get('pace', 1.0), temp=.8)
+            f = f'{W}/take{i}.wav'; open(f, 'wb').write(w); j = v.judge(w, text); n = n if isinstance(n, str) else '+'.join(n.values()); print(n, json.dumps(j, ensure_ascii=False)[:300], flush=True); return (j.get('score') or 7.5) - .06 * max(0, dur(f) - 52), f, n, j
         except Exception as e: print(n, 'failed', str(e)[:300], flush=True)
     for r in range(3):                                            # up to three rounds of takes
         with cf.ThreadPoolExecutor(3) as ex: got = sorted([t for t in ex.map(take, [(i + 10 * r, n) for i, n in enumerate(cast)]) if t], key=lambda t: -t[0])
@@ -77,7 +77,7 @@ def finish():
     run('ffmpeg', '-v', 'error', '-y', '-i', W + '/video.mp4', '-i', W + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', 19, '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', 48000, '-movflags', '+faststart', '-shortest', out)
     run('ffmpeg', '-v', 'error', '-y', '-i', out, '-vf', f'fps=18/{T},scale=300:-1,tile=6x3', '-frames:v', 1, W + '/final.jpg')
     q = vision(W + '/final.jpg'); print('quality', q); ai = spec.get('ai'); bad = q and (q.get('score', 10) < (8 if ai else 6.5) or len(q.get('defects') or []) > (0 if ai else 3))
-    st = state(); st['done'].append(spec['name']); st['log'].append(dict(name=spec['name'], voice=spec['voice']['name'], voice_score=spec['voice']['score'], match=spec['voice']['match'], look=q, delivered=not (bad or (ai and not q)))); json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
+    os.makedirs(STATE, exist_ok=True); json.dump(dict(name=spec['name'], voice=spec['voice']['name'], voice_score=spec['voice']['score'], note=spec['voice']['judge'].get('note'), match=spec['voice']['match'], look=q, seconds=round(T, 1), delivered=not (bad or (ai and not q))), open(f"{STATE}/{spec['name']}.json", 'w'), ensure_ascii=False, indent=1)
     if bad or (ai and not q): os.rename(out, out + '.rejected'); print('REJECTED by the quality gate')
     else: open(W + '/ok.txt', 'w').write(out); print('OK', out, round(dur(out), 1))
 

@@ -47,8 +47,8 @@
    "tone": "proud reveal, smiling, pause before the last word"
   },
   {
-   "say": "कूलेक्स यही बनाता है। आपके नाम का ऑनलाइन स्टोर, जिसमें मिलता है कूलहग।",
-   "cap": "Koolex yahi banata hai. Aapke naam ka online store, jisme milta hai Koolhug.",
+   "say": "कूलेक्स, क्रिएटर्स के लिए यही बनाता है। आपके नाम का स्टोर, जिसमें मिलता है कूलहग।",
+   "cap": "Koolex, creators ke liye yahi banata hai. Aapke naam ka store, jisme milta hai Koolhug.",
    "tone": "bright and friendly"
   },
   {
@@ -220,5 +220,6 @@
   "g:Iapetus",
   "g:Achird",
   "sunny_hi_reels"
- ]
+ ],
+ "ver": "-v2"
 }

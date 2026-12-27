@@ -1,0 +1,151 @@
+{
+ "id": "P16",
+ "name": "P16-Aapka-Cake",
+ "theme": "peach",
+ "mood": "play",
+ "style": "warm storyteller, slightly amused at an unfair moment, then joyful",
+ "hold": 2.8,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus",
+  "sunny_hi_reels"
+ ],
+ "lines": [
+  {
+   "say": "क्रिएटर्स, इस केक को ध्यान से देखिए।",
+   "cap": "Creators, is cake ko dhyaan se dekhiye.",
+   "tone": "intriguing, smiling"
+  },
+  {
+   "say": "रेसिपी आपकी। मेहनत आपकी। क्रीम भी आपने लगाई।",
+   "cap": "Recipe aapki. Mehnat aapki. Cream bhi aapne lagayi.",
+   "tone": "proud, rhythmic"
+  },
+  {
+   "say": "फिर मेहमान आए।",
+   "cap": "Phir mehmaan aaye.",
+   "tone": "light, ominous fun"
+  },
+  {
+   "say": "और आपके हिस्से आया... ये।",
+   "cap": "Aur aapke hisse aaya… ye.",
+   "tone": "deadpan, long pause"
+  },
+  {
+   "say": "हर वायरल रील के साथ, कुछ ऐसा ही होता है।",
+   "cap": "Har viral reel ke saath, kuch aisa hi hota hai.",
+   "tone": "honest, softer"
+  },
+  {
+   "say": "तो क्यों ना, इस बार केक आपके घर कटे?",
+   "cap": "To kyun na, is baar cake aapke ghar kate?",
+   "tone": "idea lighting up"
+  },
+  {
+   "say": "कूलेक्स पर, स्टोर आपके नाम का। हर सेल में, आपका हिस्सा।",
+   "cap": "Koolex par, store aapke naam ka. Har sale mein, aapka hissa.",
+   "tone": "bright, friendly"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, बर्तन हम धो लेंगे।",
+   "cap": "Payment, delivery, support, bartan hum dho lenge.",
+   "tone": "relaxed, reassuring"
+  },
+  {
+   "say": "अपना हिस्सा चाहिए? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna hissa chahiye? Comment mein likhiye, STORE.",
+   "tone": "warm invitation"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "cake",
+   "cam": "front",
+   "do": []
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "cake",
+   "cam": "close",
+   "do": []
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "cake",
+   "cam": "left",
+   "do": [
+    "slice@0.2"
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "cake",
+   "cam": "front",
+   "do": [
+    "take@0"
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "studio",
+   "cam": "front",
+   "do": [
+    "likes@0.2",
+    "sad@1.4"
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "cake",
+   "cam": "close",
+   "do": [
+    "give@0.7"
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "left",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@1.3"
+   ]
+  }
+ ],
+ "caption": "Cake kisne banaya, kisne khaya? 🎂\n\nAapke saath aisa kab hua? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #relatable\n\nApna hissa chahiye? Comment STORE"
+}

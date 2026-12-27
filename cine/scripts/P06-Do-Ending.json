@@ -7,8 +7,8 @@
  "hold": 2.6,
  "lines": [
   {
-   "say": "एक ही रील... दो एंडिंग।",
-   "cap": "Ek hi reel… do ending.",
+   "say": "क्रिएटर्स... एक ही रील, दो एंडिंग।",
+   "cap": "Creators… ek hi reel, do ending.",
    "tone": "cinematic, intriguing"
   },
   {
@@ -62,13 +62,12 @@
    "lines": [
     0
    ],
-   "set": "phone",
+   "set": "studio",
    "cam": "front",
    "do": [
-    "reel"
-   ],
-   "color": "purple",
-   "handle": "aapki reel"
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
@@ -77,8 +76,10 @@
    "set": "phone",
    "cam": "close",
    "do": [
+    "reel",
     "likes"
-   ]
+   ],
+   "color": "purple"
   },
   {
    "lines": [

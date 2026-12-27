@@ -32,8 +32,8 @@
    "tone": "cosy, warm"
   },
   {
-   "say": "अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
-   "cap": "Ab sochiye, ye hug logon tak aap pahunchaayein.",
+   "say": "क्रिएटर्स, अब सोचिए, ये हग लोगों तक आप पहुँचाएँ।",
+   "cap": "Creators, ab sochiye, ye hug logon tak aap pahunchaayein.",
    "tone": "inviting"
   },
   {
@@ -106,14 +106,12 @@
    "lines": [
     4
    ],
-   "set": "phone",
+   "set": "studio",
    "cam": "front",
    "do": [
-    "reel",
-    "likes"
-   ],
-   "color": "pink",
-   "handle": "aapki reel"
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [

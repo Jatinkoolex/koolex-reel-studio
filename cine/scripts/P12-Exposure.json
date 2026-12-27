@@ -1,60 +1,84 @@
 {
  "id": "P12",
  "name": "P12-Exposure",
- "theme": "lilac",
+ "theme": "peach",
  "mood": "play",
- "style": "witty stand-up style observation, friendly not bitter",
- "hold": 2.6,
+ "style": "a funny doorstep conversation, natural comic timing, never mean",
+ "hold": 2.8,
  "cast": [
-  "sunny_hi_reels",
-  "g:Iapetus",
-  "g:Achird"
+  {
+   "a": "Achird",
+   "b": "Algenib"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Zubenelgenubi"
+  },
+  {
+   "a": "Achird",
+   "b": "Umbriel"
+  }
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स की दुनिया का सबसे मीठा शब्द... एक्सपोज़र।",
-   "cap": "Creators ki duniya ka sabse meetha shabd… exposure.",
-   "tone": "dry wit, comic pause"
+   "say": "भैया, इस महीने का हिसाब?",
+   "cap": "Bhaiya, is mahine ka hisaab?",
+   "tone": "polite milkman, everyday tone",
+   "who": "b"
   },
   {
-   "say": "दूधवाले भैया, इस महीने एक्सपोज़र ले लीजिए।",
-   "cap": "“Doodhwale bhaiya, is mahine exposure le lijiye.”",
-   "tone": "acting it out, comic"
+   "say": "जी... इस बार, एक्सपोज़र ले लीजिए।",
+   "cap": "Ji… is baar, exposure le lijiye.",
+   "tone": "trying to sound confident",
+   "who": "a"
   },
   {
-   "say": "देखा? कहीं नहीं चलता।",
-   "cap": "Dekha? Kahin nahi chalta.",
-   "tone": "deadpan, tiny laugh"
+   "say": "एक्सपोज़र? वो कितने लीटर होता है?",
+   "cap": "Exposure? Wo kitne litre hota hai?",
+   "tone": "genuinely confused",
+   "who": "b"
   },
   {
-   "say": "पर रील के बदले, अक्सर यही मिलता है।",
-   "cap": "Par reel ke badle, aksar yahi milta hai.",
-   "tone": "honest, softer"
+   "say": "नहीं मतलब... मैं आपकी स्टोरी डाल दूँगा।",
+   "cap": "Nahi matlab… main aapki story daal dunga.",
+   "tone": "explaining eagerly",
+   "who": "a"
   },
   {
-   "say": "अब एक दूसरा शब्द सुनिए। अपना स्टोर।",
-   "cap": "Ab ek doosra shabd suniye. Apna store.",
-   "tone": "brightening, smiling"
+   "say": "स्टोरी से मेरी भैंस चारा खा लेगी?",
+   "cap": "Story se meri bhains chaara kha legi?",
+   "tone": "deadpan, dead serious",
+   "who": "b"
   },
   {
-   "say": "कूलेक्स बनाता है, आपके नाम से। हर सेल पर आप कमाते हैं।",
-   "cap": "Koolex banata hai, aapke naam se. Har sale par aap kamaate hain.",
-   "tone": "bright and friendly"
+   "say": "अजीब लगा ना? पर क्रिएटर्स को, रोज़ यही मिलता है।",
+   "cap": "Ajeeb laga na? Par creators ko, roz yahi milta hai.",
+   "tone": "turning to the viewer, warm and honest",
+   "who": "a"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हम देखेंगे।",
-   "cap": "Payment, delivery, support, hum dekhenge.",
-   "tone": "relaxed, reassuring"
+   "say": "इसलिए कूलेक्स, क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Isliye Koolex, creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "tone": "bright, friendly",
+   "who": "a"
   },
   {
-   "say": "कौन सा शब्द ज़्यादा मीठा लगा?",
-   "cap": "Kaunsa shabd zyada meetha laga?",
-   "tone": "teasing question"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, वो उनका काम।",
+   "cap": "Payment, delivery, support, wo unka kaam.",
+   "tone": "relaxed",
+   "who": "a"
   },
   {
-   "say": "दूसरा वाला? कमेंट में लिखिए, स्टोर।",
-   "cap": "Doosra wala? Comment mein likhiye, STORE.",
-   "tone": "smiling invitation"
+   "say": "भैया... मेरा भी बन जाएगा?",
+   "cap": "Bhaiya… mera bhi ban jaayega?",
+   "tone": "hopeful, sweet",
+   "who": "b"
+  },
+  {
+   "say": "पब्लिक इंस्टाग्राम है? तो कमेंट में लिखिए, स्टोर।",
+   "cap": "Public Instagram hai? To comment mein likhiye, STORE.",
+   "tone": "laughing warmly",
+   "who": "a"
   }
  ],
  "shots": [
@@ -62,116 +86,130 @@
    "lines": [
     0
    ],
-   "set": "bubbles",
+   "set": "door",
    "cam": "front",
    "do": [
-    "one@0"
+    "knock@0",
+    "open@0.9"
    ],
-   "text": "Exposure!"
+   "sign": "CREATOR KA GHAR",
+   "top": "#ffc24b",
+   "long": false
   },
   {
    "lines": [
     1
    ],
-   "set": "phone",
-   "cam": "front",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "dm"
+    "a"
    ],
-   "name": "Doodhwale bhaiya",
-   "msgs": [
-    {
-     "t": "Hisaab?",
-     "at": 0.1
+   "text": "Exposure lijiye!",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
     },
-    {
-     "t": "Exposure\nchalega?",
-     "me": 1,
-     "at": 1.2
-    },
-    {
-     "t": "…",
-     "at": 2.3
+    "b": {
+     "top": "#f4f6ff",
+     "long": false,
+     "skin": "#8d5535",
+     "look": "",
+     "can": 1
     }
-   ]
+   }
   },
   {
    "lines": [
     2
    ],
-   "set": "phone",
-   "cam": "close",
-   "do": []
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Kitne litre?"
   },
   {
    "lines": [
     3
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "two",
+   "cam": "a",
    "do": [
-    "likes",
-    "reel"
+    "a"
    ],
-   "color": "purple"
+   "text": "Story daal dunga"
   },
   {
    "lines": [
     4
    ],
-   "set": "shop",
+   "set": "two",
    "cam": "front",
    "do": [
-    "open@0",
-    "flip@1.7"
+    "b"
    ],
-   "sign": "EXPOSURE",
-   "sign2": "AAPKA STORE"
+   "text": "Bhains khaayegi?"
   },
   {
    "lines": [
     5
    ],
-   "set": "phone",
-   "cam": "front",
+   "set": "studio",
+   "cam": "close",
    "do": [
-    "store"
+    "talk@0"
    ],
-   "id": "ph2",
-   "name": "Aapka Naam"
+   "long": false,
+   "top": "#ffc24b"
   },
   {
    "lines": [
     6
    ],
-   "set": "trio",
+   "set": "phone",
    "cam": "left",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam",
+   "long": false,
+   "top": "#ffc24b"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "trio",
+   "cam": "front",
    "do": [
     "show"
    ]
   },
   {
    "lines": [
-    7
+    8
    ],
-   "set": "bubbles",
-   "cam": "low",
+   "set": "two",
+   "cam": "b",
    "do": [
-    "one@0.2"
+    "b"
    ],
-   "id": "b2",
-   "text": "Apna store"
+   "text": "Mera bhi?"
   },
   {
    "lines": [
-    8
+    9
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@0.9"
+    "type@1.6"
    ]
   }
  ],
- "caption": "Doodhwale bhaiya ko exposure offer kiya 😅\n\nAapko exposure mein kya kya mila hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nApna store chahiye? Comment STORE"
+ "caption": "Exposure kitne litre hota hai? 🥛😅\n\nAapko exposure mein kya mila hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorlife\n\nApna store chahiye? Comment STORE"
 }

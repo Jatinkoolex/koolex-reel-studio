@@ -1,0 +1,246 @@
+{
+ "id": "P18",
+ "name": "P18-Interview",
+ "theme": "dusk",
+ "mood": "night",
+ "style": "a job interview that slowly becomes funny and then kind; natural, underplayed",
+ "hold": 2.8,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Erinome"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Kore"
+  },
+  {
+   "a": "Achird",
+   "b": "Despina"
+  }
+ ],
+ "lines": [
+  {
+   "say": "तो... आप करते क्या हैं?",
+   "cap": "To… aap karte kya hain?",
+   "tone": "professional interviewer, curious",
+   "who": "b"
+  },
+  {
+   "say": "मैं एक चीज़ दिखाता हूँ... और लोग ख़रीद लेते हैं।",
+   "cap": "Main ek cheez dikhaata hoon… aur log khareed lete hain.",
+   "tone": "honest, shy pride",
+   "who": "a"
+  },
+  {
+   "say": "अरे वाह! ये तो सेल्स का काम हुआ।",
+   "cap": "Arre waah! Ye to sales ka kaam hua.",
+   "tone": "impressed",
+   "who": "b"
+  },
+  {
+   "say": "हाँ... कह सकते हैं।",
+   "cap": "Haan… keh sakte hain.",
+   "tone": "modest little laugh",
+   "who": "a"
+  },
+  {
+   "say": "फिर तो कमीशन, अच्छा मिलता होगा?",
+   "cap": "Phir to commission, achha milta hoga?",
+   "tone": "assuming, cheerful",
+   "who": "b"
+  },
+  {
+   "say": "जी... एक प्रोडक्ट मिलता है।",
+   "cap": "Ji… ek product milta hai.",
+   "tone": "small voice, pause first",
+   "who": "a"
+  },
+  {
+   "say": "...बस?",
+   "cap": "…Bas?",
+   "tone": "stunned, quiet",
+   "who": "b"
+  },
+  {
+   "say": "देखिए, आपको नौकरी की नहीं, अपने स्टोर की ज़रूरत है।",
+   "cap": "Dekhiye, aapko naukri ki nahi, apne store ki zaroorat hai.",
+   "tone": "sincere, kind",
+   "who": "b"
+  },
+  {
+   "say": "कूलेक्स क्रिएटर्स के लिए बनाता है। आपके नाम से। हर सेल पर, आपकी कमाई।",
+   "cap": "Koolex creators ke liye banata hai. Aapke naam se. Har sale par, aapki kamai.",
+   "tone": "warm, clear",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, सब वही देखते हैं।",
+   "cap": "Payment, delivery, support, sab wahi dekhte hain.",
+   "tone": "reassuring",
+   "who": "b"
+  },
+  {
+   "say": "अप्लाई कहाँ करना है?",
+   "cap": "Apply kahan karna hai?",
+   "tone": "excited",
+   "who": "a"
+  },
+  {
+   "say": "कमेंट में लिखिए, स्टोर।",
+   "cap": "Comment mein likhiye, STORE.",
+   "tone": "smiling",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "b"
+   ],
+   "text": "Aap karte kya hain?",
+   "o": {
+    "a": {
+     "top": "#ffc24b",
+     "long": false,
+     "skin": "#c98a5e"
+    },
+    "b": {
+     "top": "#2b3368",
+     "look": "suit",
+     "long": true,
+     "skin": "#c98a5e"
+    }
+   }
+  },
+  {
+   "lines": [
+    1
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Log khareed lete hain"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Arre waah!"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Haan…"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Commission?"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Ek product…"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "set": "two",
+   "cam": "front",
+   "do": [
+    "b"
+   ],
+   "text": "Bas??"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "set": "two",
+   "cam": "b",
+   "do": [
+    "b"
+   ],
+   "text": "Apna store!"
+  },
+  {
+   "lines": [
+    8
+   ],
+   "set": "shop",
+   "cam": "front",
+   "do": [
+    "open@0.1",
+    "flip@2.2"
+   ],
+   "sign": "STORE",
+   "sign2": "AAPKA STORE",
+   "top": "#ffc24b",
+   "long": false
+  },
+  {
+   "lines": [
+    9
+   ],
+   "set": "trio",
+   "cam": "front",
+   "do": [
+    "show"
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "set": "two",
+   "cam": "a",
+   "do": [
+    "a"
+   ],
+   "text": "Apply kahan?"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "set": "store",
+   "cam": "front",
+   "do": [
+    "type@0.4"
+   ]
+  }
+ ],
+ "caption": "Interview mein sach bol diya 😅\n\nAap apna kaam kaise samjhaate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #interview\n\nApply karna hai? Comment STORE"
+}

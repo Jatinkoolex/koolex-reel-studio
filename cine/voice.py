@@ -52,15 +52,15 @@ def gemini_models():
     return []
 
 
-def gemini(parts, voice):
+def gemini(parts, voice, who=None):
     """parts = [(text, style), ...]: one continuous take, each line with its own direction"""
     last = ''
     for m in ('gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'):
         for k in aw.all_keys():
             try:
                 d = post(GB[:-7] + 'interactions', {
-                    'model': m, 'input': [{'type': 'user_input', 'content': [{'type': 'text', 'text': t, 'annotations': [{'type': 'speech_metadata', 'style': st}]} for t, st in parts]}],
-                    'response_format': {'type': 'audio'}, 'generation_config': {'speech_config': [{'voice': voice}]}}, {'x-goog-api-key': k}, 120)
+                    'model': m, 'input': [{'type': 'user_input', 'content': [{'type': 'text', 'text': t, 'annotations': [{'type': 'speech_metadata', 'style': st, **({'speaker': who[i]} if who else {})}]} for i, (t, st) in enumerate(parts)]}],
+                    'response_format': {'type': 'audio'}, 'generation_config': {'speech_config': {'speakers': [{'speaker': k, 'voice': x} for k, x in voice.items()]} if who else [{'voice': voice}]}}, {'x-goog-api-key': k}, 120)
                 a = [c['data'] for x in d['steps'] if x.get('type') == 'model_output' for c in x['content'] if c.get('type') == 'audio']
                 return join([base64.b64decode(x) for x in a]) if len(a) > 1 else base64.b64decode(a[0])
             except Exception as e:
