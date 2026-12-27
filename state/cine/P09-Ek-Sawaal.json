@@ -1,0 +1,16 @@
+{
+ "name": "P09-Ek-Sawaal",
+ "voice": "Leda+Puck",
+ "voice_score": 9.0,
+ "note": "Excellent conversational flow and realistic acting on the 'call drop' part; very professional delivery.",
+ "match": 0.901,
+ "look": {
+  "score": 7,
+  "defects": [
+   "important text cut off by the screen edge",
+   "objects clipping badly"
+  ]
+ },
+ "seconds": 35.2,
+ "delivered": true
+}
