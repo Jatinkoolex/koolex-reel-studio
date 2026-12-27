@@ -530,3 +530,15 @@ w(88,'Ret-Ka-Ghar',[
 ("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('r','Koi bhi creator',fol=1,boards=[.05,.5])),
 ("इस बार रेत का नहीं, अपना स्टोर बनाइए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar ret ka nahi, apna store banaiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('r','Comment kijiye',own=1,surf=1,joy=1,girl='up',gx=170,set='cta'))],
 "Wo roz ghar banati thi. Roz lehar use mita deti… 🌊"+CAP+"Aapki pichhli brand deal kitne din chali? 👇\n\n"+H+"#kahani\n\nIs baar apna store: Comment STORE",engine='ret',cast=['rehan_hi_social','rehan_hi_social'],at=.55,mood='lehar',style="Warm, calm storyteller, natural and unhurried")
+
+w(89,'Khula-Pinjra',[
+("पिंजरे का दरवाज़ा खुला था। फिर भी, चिड़िया उड़ी नहीं।","Pinjre ka darwaza khula tha. Phir bhi, chidiya udi nahi.",V('p',cage=1)),
+("रोज़ आसमान देखती। पंख खोलती, और फिर, रुक जाती।","Roz aasmaan dekhti. Pankh kholti, aur phir, ruk jaati.",V('p',cage=1,**{'try':[.3]},sad=1)),
+("पास जाकर देखा, तो सलाखें लोहे की थीं ही नहीं। वो शब्दों की थीं।","Paas jaakar dekha, to salaakhein lohe ki thi hi nahi. Wo shabdon ki thi.",V('p',cage=1,words=.56,sad=1)),
+("मेरे फ़ॉलोअर्स कम हैं। मुझे बिज़नेस नहीं आता। सामान कौन भेजेगा?","Mere followers kam hain. Mujhe business nahi aata. Saamaan kaun bhejega?",V('p',bars=1,read=[0,.36,.68])),
+("क्रिएटर्स, क्या आप भी, इन्हीं सलाखों के पीछे हैं?","Creators, kya aap bhi, inhi salaakhon ke peeche hain?",V('p',bars=1,big=['Kya AAP bhi?',.2])),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं। और हर सेल पर, कमाई आपकी।","Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain. Aur har sale par, kamai aapki.",V('p','Har sale par kamai',('card:KOOLEX/Indian brand/#e0245e',540,480,690,.04),store=1,rise=.34,tape=1)),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो। बिज़नेस हम देखते हैं, आप बस स्टोर शेयर कीजिए। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।","Followers kitne bhi hon, bas account public ho. Business hum dekhte hain, aap bas store share kijiye. Payment, delivery aur support, hamara kaam.",V('p','Har doubt ka jawaab',store=1,tape=1,tear=[.05,.38,.72])),
+("स्टोर में मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Store mein milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('p','Koolhug',('toy:pink',540,900,1375),store=1,dim=1)),
+("दरवाज़ा खुला है। इस बार उड़िए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Darwaza khula hai. Is baar udiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('p','Is baar udiye',store=1,free=1,set='cta'))],
+"Pinjre ka darwaza khula tha. Phir bhi chidiya udi nahi. Kyun? 🕊️"+CAP+"Aapko kaunsi baat rok rahi hai? 👇\n\n"+H+"#kahani\n\nIs baar udiye: Comment STORE",engine='pinjra',cast=['manan_hi_conversational','manan_hi_conversational'],at=.5,mood='pinjra',style="Warm, gentle storyteller, natural and unhurried")
