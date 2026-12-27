@@ -1,65 +1,60 @@
 {
- "id": "P20",
- "name": "P20-Ek-Ungli-Giraiye",
- "theme": "lilac",
- "mood": "play",
- "style": "hosting a fun game with friends, playful pauses, building to a surprise",
+ "id": "P14",
+ "name": "P14-Tarazu",
+ "theme": "night",
+ "mood": "night",
+ "style": "thoughtful, cinematic, quietly powerful; ends with lightness",
  "hold": 2.8,
  "cast": [
-  "sunny_hi_reels",
   "g:Iapetus",
-  "g:Achird"
+  "g:Achird",
+  "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, एक गेम खेलते हैं। हाथ उठाइए।",
-   "cap": "Creators, ek game khelte hain. Haath uthaiye.",
-   "tone": "excited host"
+   "say": "क्रिएटर्स, आज एक हिसाब करते हैं।",
+   "cap": "Creators, aaj ek hisaab karte hain.",
+   "tone": "calm, intriguing"
   },
   {
-   "say": "एक उंगली गिराइए, अगर किसी ने पूछा हो, ये कहाँ से लिया?",
-   "cap": "Ek ungli giraiye, agar kisi ne poocha ho, ye kahan se liya?",
-   "tone": "playful"
+   "say": "इस तरफ़ रखिए, आपकी मेहनत। स्क्रिप्ट, शूटिंग, रात की एडिटिंग।",
+   "cap": "Is taraf rakhiye, aapki mehnat. Script, shooting, raat ki editing.",
+   "tone": "respectful, measured"
   },
   {
-   "say": "एक और, अगर आपने तुरंत लिंक भेज दिया।",
-   "cap": "Ek aur, agar aapne turant link bhej diya.",
-   "tone": "knowing smile"
+   "say": "और उस तरफ़... एक थैंक यू।",
+   "cap": "Aur us taraf… ek thank you.",
+   "tone": "light, pause before the last words"
   },
   {
-   "say": "एक और, अगर उसने ख़रीद भी लिया।",
-   "cap": "Ek aur, agar usne khareed bhi liya.",
-   "tone": "teasing"
+   "say": "बराबर लगा?",
+   "cap": "Barabar laga?",
+   "tone": "gentle question"
   },
   {
-   "say": "और एक... अगर आपको मिला, सिर्फ़ थैंक यू।",
-   "cap": "Aur ek… agar aapko mila, sirf thank you.",
-   "tone": "comic pause, soft"
+   "say": "तो थैंक यू हटाते हैं... और रखते हैं, आपका अपना स्टोर।",
+   "cap": "To thank you hataate hain… aur rakhte hain, aapka apna store.",
+   "tone": "hope rising"
   },
   {
-   "say": "अब देखिए, क्या बचा?",
-   "cap": "Ab dekhiye, kya bacha?",
-   "tone": "suspense"
+   "say": "अब हुआ ना हिसाब बराबर?",
+   "cap": "Ab hua na hisaab barabar?",
+   "tone": "satisfied smile"
   },
   {
-   "say": "थम्स अप! अपने स्टोर के लिए।",
-   "cap": "Thumbs up! Apne store ke liye.",
-   "tone": "delighted reveal"
-  },
-  {
-   "say": "कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex creators ke naam ka store banata hai. Har sale par, aap kamaate hain.",
+   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
    "tone": "bright, friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारे हाथ में।",
-   "cap": "Payment, delivery, support, hamare haath mein.",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़।",
+   "cap": "Payment, delivery, support, hamari taraf.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "कितनी उंगलियाँ गिरीं? और स्टोर चाहिए, तो लिखिए, स्टोर।",
-   "cap": "Kitni ungliyan giri? Aur store chahiye, to likhiye, STORE.",
-   "tone": "smiling invitation"
+   "say": "अपना हिसाब बराबर करना है? कमेंट में लिखिए, स्टोर।",
+   "cap": "Apna hisaab barabar karna hai? Comment mein likhiye, STORE.",
+   "tone": "kind invitation"
   }
  ],
  "shots": [
@@ -67,86 +62,70 @@
    "lines": [
     0
    ],
-   "set": "hand",
+   "set": "scale",
    "cam": "front",
-   "do": [
-    "wave@0.4"
-   ]
+   "do": []
   },
   {
    "lines": [
     1
    ],
-   "set": "hand",
-   "cam": "close",
+   "set": "scale",
+   "cam": "left",
    "do": [
-    "down1@1.2"
+    "weigh@0.5"
    ]
   },
   {
    "lines": [
     2
    ],
-   "set": "hand",
-   "cam": "left",
+   "set": "scale",
+   "cam": "right",
    "do": [
-    "down2@0.8"
+    "thanks@1.2"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "hand",
-   "cam": "close",
-   "do": [
-    "down3@0.8"
-   ]
+   "set": "scale",
+   "cam": "front",
+   "do": []
   },
   {
    "lines": [
     4
    ],
-   "set": "hand",
-   "cam": "front",
+   "set": "scale",
+   "cam": "low",
    "do": [
-    "down4@1.4"
+    "balance@2.2"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "hand",
-   "cam": "low",
+   "set": "scale",
+   "cam": "front",
    "do": []
   },
   {
    "lines": [
     6
    ],
-   "set": "hand",
+   "set": "phone",
    "cam": "front",
    "do": [
-    "thumb@0.05"
-   ]
+    "store"
+   ],
+   "name": "Aapka Naam"
   },
   {
    "lines": [
     7
-   ],
-   "set": "shop",
-   "cam": "front",
-   "do": [
-    "open@0.1",
-    "flip@1.8"
-   ],
-   "sign": "STORE",
-   "sign2": "AAPKA STORE"
-  },
-  {
-   "lines": [
-    8
    ],
    "set": "trio",
    "cam": "front",
@@ -156,28 +135,28 @@
   },
   {
    "lines": [
-    9
+    8
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type@2.0"
+    "type@1.8"
    ]
   }
  ],
- "caption": "Ek ungli giraiye agar… 🖐️\n\nAapki kitni giri? Number comment kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #putafingerdown\n\nThumbs up? Comment STORE",
+ "caption": "Ek taraf aapki mehnat. Doosri taraf? ⚖️\n\nAapka tarazu kaisa dikhta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #hardwork\n\nHisaab barabar karna hai? Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 9.0,
-  "match": 0.901,
+  "score": 9.2,
+  "match": 0.854,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 9,
+   "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Fantastic conversational reel tone with perfect pacing, natural pauses, and engaging energy throughout.",
-   "score": 9.0
+   "note": "Excellent natural conversational flow and tone, sounding convincingly like a real creator talking directly to their audience.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
