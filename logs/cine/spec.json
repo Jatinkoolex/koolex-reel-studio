@@ -1,60 +1,60 @@
 {
- "id": "P14",
- "name": "P14-Tarazu",
- "theme": "night",
- "mood": "night",
- "style": "thoughtful, cinematic, quietly powerful; ends with lightness",
- "hold": 2.8,
+ "id": "P15",
+ "name": "P03b-Naya-Saal",
+ "theme": "dusk",
+ "mood": "warm",
+ "style": "warm end-of-year reflection between friends, hopeful",
+ "hold": 2.6,
  "cast": [
-  "g:Iapetus",
   "g:Achird",
+  "g:Iapetus",
   "sunny_hi_reels"
  ],
  "lines": [
   {
-   "say": "क्रिएटर्स, आज एक हिसाब करते हैं।",
-   "cap": "Creators, aaj ek hisaab karte hain.",
-   "tone": "calm, intriguing"
+   "say": "क्रिएटर्स, इस साल आपने कितनी रील्स बनाईं?",
+   "cap": "Creators, is saal aapne kitni reels banayi?",
+   "tone": "warm, curious"
   },
   {
-   "say": "इस तरफ़ रखिए, आपकी मेहनत। स्क्रिप्ट, शूटिंग, रात की एडिटिंग।",
-   "cap": "Is taraf rakhiye, aapki mehnat. Script, shooting, raat ki editing.",
-   "tone": "respectful, measured"
+   "say": "रात को एडिट। सुबह पोस्ट। फिर से वही।",
+   "cap": "Raat ko edit. Subah post. Phir se wahi.",
+   "tone": "understanding, a little tired"
   },
   {
-   "say": "और उस तरफ़... एक थैंक यू।",
-   "cap": "Aur us taraf… ek thank you.",
-   "tone": "light, pause before the last words"
-  },
-  {
-   "say": "बराबर लगा?",
-   "cap": "Barabar laga?",
+   "say": "कितने लोगों ने आपकी वजह से कुछ ख़रीदा?",
+   "cap": "Kitne logon ne aapki wajah se kuch khareeda?",
    "tone": "gentle question"
   },
   {
-   "say": "तो थैंक यू हटाते हैं... और रखते हैं, आपका अपना स्टोर।",
-   "cap": "To thank you hataate hain… aur rakhte hain, aapka apna store.",
-   "tone": "hope rising"
+   "say": "और साल के अंत में... आपके पास क्या बचा?",
+   "cap": "Aur saal ke ant mein… aapke paas kya bacha?",
+   "tone": "honest pause"
   },
   {
-   "say": "अब हुआ ना हिसाब बराबर?",
-   "cap": "Ab hua na hisaab barabar?",
-   "tone": "satisfied smile"
+   "say": "अगले साल, बस एक चीज़ बदलते हैं।",
+   "cap": "Agle saal, bas ek cheez badalte hain.",
+   "tone": "hope rising, smiling"
   },
   {
-   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
-   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
-   "tone": "bright, friendly"
+   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स बनाएगा।",
+   "cap": "Aapke naam ka online store. Koolex banayega.",
+   "tone": "bright and friendly"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़।",
-   "cap": "Payment, delivery, support, hamari taraf.",
+   "say": "उसमें मिलेगा कूलहग। और हर सेल पर, आप कमाएँगे।",
+   "cap": "Usme milega Koolhug. Aur har sale par, aap kamaayenge.",
+   "tone": "warm"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट, हमारी तरफ़ से।",
+   "cap": "Payment, delivery, support, hamari taraf se.",
    "tone": "relaxed, reassuring"
   },
   {
-   "say": "अपना हिसाब बराबर करना है? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna hisaab barabar karna hai? Comment mein likhiye, STORE.",
-   "tone": "kind invitation"
+   "say": "नया साल, नया बोर्ड। कमेंट में लिखिए, स्टोर।",
+   "cap": "Naya saal, naya board. Comment mein likhiye, STORE.",
+   "tone": "celebratory, smiling"
   }
  ],
  "shots": [
@@ -62,66 +62,75 @@
    "lines": [
     0
    ],
-   "set": "scale",
+   "set": "studio",
    "cam": "front",
-   "do": []
+   "do": [
+    "rec@0",
+    "talk@0"
+   ]
   },
   {
    "lines": [
     1
    ],
-   "set": "scale",
-   "cam": "left",
-   "do": [
-    "weigh@0.5"
-   ]
+   "set": "shop",
+   "cam": "front",
+   "do": [],
+   "sign": "2026",
+   "sign2": "2027"
   },
   {
    "lines": [
     2
    ],
-   "set": "scale",
-   "cam": "right",
+   "set": "shop",
+   "cam": "wide",
    "do": [
-    "thanks@1.2"
+    "open@0.1",
+    "crowd@0.7"
    ]
   },
   {
    "lines": [
     3
    ],
-   "set": "scale",
-   "cam": "front",
-   "do": []
+   "set": "shop",
+   "cam": "side",
+   "do": [
+    "leave@0.2"
+   ]
   },
   {
    "lines": [
     4
    ],
-   "set": "scale",
-   "cam": "low",
+   "set": "shop",
+   "cam": "sign",
    "do": [
-    "balance@2.2"
+    "flip@0.7"
    ]
   },
   {
    "lines": [
     5
    ],
-   "set": "scale",
-   "cam": "front",
-   "do": []
+   "set": "phone",
+   "cam": "left",
+   "do": [
+    "store"
+   ],
+   "name": "Aapka Naam"
   },
   {
    "lines": [
     6
    ],
-   "set": "phone",
-   "cam": "front",
+   "set": "hero",
+   "cam": "left",
    "do": [
-    "store"
+    "drop"
    ],
-   "name": "Aapka Naam"
+   "color": "purple"
   },
   {
    "lines": [
@@ -140,23 +149,24 @@
    "set": "store",
    "cam": "front",
    "do": [
-    "type@1.8"
+    "type@1.3"
    ]
   }
  ],
- "caption": "Ek taraf aapki mehnat. Doosri taraf? ⚖️\n\nAapka tarazu kaisa dikhta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #hardwork\n\nHisaab barabar karna hai? Comment STORE",
+ "caption": "2026 mein kitni reels banayi? 🎆\n\n2027 mein kya badalna chahte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nNaya saal, apna store. Comment STORE",
+ "ver": "-v2",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.854,
+  "name": "g:Iapetus",
+  "score": 9.0,
+  "match": 0.926,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent natural conversational flow and tone, sounding convincingly like a real creator talking directly to their audience.",
-   "score": 9.2
+   "note": "Excellent pacing and natural pauses; it sounds like a genuine creator-to-creator conversation.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
