@@ -1,75 +1,65 @@
 {
- "id": "P01",
- "name": "P01-Dukaan",
- "theme": "night",
- "mood": "night",
- "style": "a quiet, intriguing story told at night; first line almost like sharing a secret, a slow reveal at \"board par naam, aapka\", then warm and light",
+ "id": "P03",
+ "name": "P03-Link-Bhejna",
+ "theme": "lilac",
+ "mood": "play",
+ "style": "playful and witty, like teasing a close friend; deadpan pause before \"link bhejna\" and before \"ek heart emoji\", smile in the voice",
  "hold": 2.6,
  "lines": [
   {
-   "say": "आप एक दुकान में काम करते हैं...",
-   "cap": "Aap ek dukaan mein kaam karte hain…",
-   "tone": "intriguing, like sharing a secret, full voice"
+   "say": "इंस्टाग्राम की सबसे महंगी लाइन, पता है कौन सी है?",
+   "cap": "Instagram ki sabse mehngi line, pata hai kaunsi hai?",
+   "tone": "teasing, playful question to a friend"
   },
   {
-   "say": "और शायद, आपको पता भी नहीं।",
-   "cap": "aur shayad, aapko pata bhi nahi.",
-   "tone": "softer, a small knowing pause"
+   "say": "लिंक भेजना।",
+   "cap": "“Link bhejna.”",
+   "tone": "deadpan, dry humour"
   },
   {
-   "say": "हर रोज़ शटर आप उठाते हैं। एक नई रील के साथ।",
-   "cap": "Har roz shutter aap uthaate hain. Ek nayi reel ke saath.",
-   "tone": "warm, storytelling"
+   "say": "आपने कुछ पहना, कुछ यूज़ किया... और मैसेज आने लगे।",
+   "cap": "Aapne kuch pehna, kuch use kiya… aur message aane lage.",
+   "tone": "chatty, amused"
   },
   {
-   "say": "लोग आपकी वजह से आते हैं। आप पर भरोसा करते हैं।",
-   "cap": "Log aapki wajah se aate hain. Aap par bharosa karte hain.",
-   "tone": "warm, fond"
+   "say": "आपने लिंक भेज दिया। सबको। प्यार से।",
+   "cap": "Aapne link bhej diya. Sabko. Pyaar se.",
+   "tone": "fond, unhurried"
   },
   {
-   "say": "और फिर... ख़रीद के चले जाते हैं।",
-   "cap": "Aur phir… khareed ke chale jaate hain.",
-   "tone": "gently wistful"
+   "say": "उन्होंने ख़रीदा। दुकान किसी और की चली।",
+   "cap": "Unhone khareeda. Dukaan kisi aur ki chali.",
+   "tone": "wry, matter of fact"
   },
   {
-   "say": "बस एक चीज़ अजीब है। बोर्ड पर नाम, किसी और का है।",
-   "cap": "Bas ek cheez ajeeb hai. Board par naam, kisi aur ka hai.",
+   "say": "और आपको मिला... एक हार्ट इमोजी।",
+   "cap": "Aur aapko mila… ek heart emoji.",
+   "tone": "deadpan with a long pause before the last words, then a tiny laugh"
+  },
+  {
+   "say": "अब सोचिए, वो लिंक, आपके अपने स्टोर का हो तो?",
+   "cap": "Ab sochiye, wo link, aapke apne store ka ho to?",
    "tone": "curious, leaning in"
   },
   {
-   "say": "अब ज़रा सोचिए। वही दुकान, वही लोग...",
-   "cap": "Ab zara sochiye. Wahi dukaan, wahi log…",
-   "tone": "thoughtful, building up"
-  },
-  {
-   "say": "पर बोर्ड पर नाम... आपका।",
-   "cap": "par board par naam… aapka.",
-   "tone": "proud reveal, smiling, pause before the last word"
-  },
-  {
-   "say": "कूलेक्स यही बनाता है। आपके नाम का ऑनलाइन स्टोर, जिसमें मिलता है कूलहग।",
-   "cap": "Koolex yahi banata hai. Aapke naam ka online store, jisme milta hai Koolhug.",
+   "say": "कूलेक्स आपके नाम का स्टोर बनाता है। हर सेल पर, आप कमाते हैं।",
+   "cap": "Koolex aapke naam ka store banata hai. Har sale par, aap kamaate hain.",
    "tone": "bright and friendly"
   },
   {
-   "say": "हर सेल पर, आप कमाते हैं।",
-   "cap": "Har sale par, aap kamaate hain.",
-   "tone": "simple and warm"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट... वो हम पर छोड़ दीजिए।",
+   "cap": "Payment, delivery, support… wo hum par chhod dijiye.",
+   "tone": "relaxed, reassuring"
   },
   {
-   "say": "पेमेंट, डिलीवरी, कस्टमर के सवाल, वो सब हमारी ज़िम्मेदारी।",
-   "cap": "Payment, delivery, customer ke sawaal, wo sab hamari zimmedari.",
-   "tone": "reassuring, relaxed"
+   "say": "तो अगली बार कोई बोले, लिंक भेजना...",
+   "cap": "To agli baar koi bole, link bhejna…",
+   "tone": "playful, setting up a joke"
   },
   {
-   "say": "आप बस वही कीजिए, जो रोज़ करते हैं।",
-   "cap": "Aap bas wahi kijiye, jo roz karte hain.",
-   "tone": "light and encouraging"
-  },
-  {
-   "say": "अपना बोर्ड देखना है? कमेंट में लिखिए, स्टोर।",
-   "cap": "Apna board dekhna hai? Comment mein likhiye, STORE.",
-   "tone": "friendly invitation, smiling"
+   "say": "मुस्कुरा के, अपना वाला भेजिएगा। कमेंट कीजिए, स्टोर।",
+   "cap": "muskura ke, apna wala bhejiyega. Comment kijiye, STORE.",
+   "tone": "smiling, warm invitation"
   }
  ],
  "shots": [
@@ -77,39 +67,83 @@
    "lines": [
     0
    ],
-   "set": "shop",
-   "sign": "KISI AUR KA STORE",
-   "sign2": "AAPKA STORE",
+   "set": "phone",
    "cam": "front",
+   "do": [
+    "dm"
+   ],
+   "t": "",
+   "name": "follower",
+   "msgs": [
+    {
+     "t": "Hiii",
+     "at": -1
+    },
+    {
+     "t": "Ye kahan se\nliya aapne?",
+     "at": -1
+    },
+    {
+     "t": "…",
+     "at": 1.7
+    }
+   ],
+   "long": true,
    "move": "push"
   },
   {
    "lines": [
     1
    ],
-   "set": "shop",
-   "cam": "low",
-   "move": "orbit"
-  },
-  {
-   "lines": [
-    2
-   ],
-   "set": "shop",
+   "set": "bubbles",
    "cam": "front",
+   "text": "Link bhejna",
    "do": [
-    "open"
+    "one"
    ],
    "move": "push"
   },
   {
    "lines": [
-    3
+    2
    ],
-   "set": "shop",
+   "set": "bubbles",
    "cam": "wide",
    "do": [
-    "crowd"
+    "many@0.5"
+   ],
+   "move": "pull"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "set": "phone",
+   "cam": "close",
+   "do": [
+    "dm"
+   ],
+   "name": "follower",
+   "msgs": [
+    {
+     "t": "Link bhejna",
+     "at": 0.1
+    },
+    {
+     "t": "Ye lo",
+     "me": 1,
+     "at": 0.6
+    },
+    {
+     "t": "Aapko bhi",
+     "me": 1,
+     "at": 1.1
+    },
+    {
+     "t": "Aur aapko bhi",
+     "me": 1,
+     "at": 1.6
+    }
    ],
    "move": "orbit"
   },
@@ -118,20 +152,32 @@
     4
    ],
    "set": "shop",
-   "cam": "side",
+   "cam": "wide",
+   "o": {
+    "open": 1
+   },
+   "sign": "KISI AUR KA STORE",
+   "sign2": "AAPKA STORE",
    "do": [
-    "leave"
+    "crowd"
    ],
-   "move": "pull"
+   "move": "orbit"
   },
   {
    "lines": [
     5
    ],
-   "set": "shop",
-   "cam": "sign",
+   "set": "phone",
+   "cam": "front",
    "do": [
-    "sign"
+    "heart"
+   ],
+   "hat": 1.15,
+   "msgs": [
+    {
+     "t": "Le liya, mast hai!",
+     "at": 0.1
+    }
    ],
    "move": "push"
   },
@@ -140,48 +186,27 @@
     6
    ],
    "set": "shop",
-   "cam": "low",
-   "move": "orbitL"
-  },
-  {
-   "lines": [
-    7
-   ],
-   "set": "shop",
    "cam": "sign",
    "do": [
-    "flip@0.55"
+    "flip@1.3"
    ],
    "move": "pull"
   },
   {
    "lines": [
-    8
+    7
    ],
    "set": "phone",
-   "cam": "front",
+   "cam": "left",
    "do": [
     "store"
    ],
    "name": "Aapka Naam",
-   "move": "push"
-  },
-  {
-   "lines": [
-    9
-   ],
-   "set": "phone",
-   "cam": "close",
-   "do": [
-    "order"
-   ],
-   "count": 3,
-   "clock": "9:41",
    "move": "orbit"
   },
   {
    "lines": [
-    10
+    8
    ],
    "set": "trio",
    "cam": "front",
@@ -192,48 +217,49 @@
   },
   {
    "lines": [
-    11
+    9
    ],
-   "set": "phone",
-   "cam": "left",
+   "set": "bubbles",
+   "id": "b2",
+   "text": "Link bhejna",
+   "long": false,
+   "cam": "low",
    "do": [
-    "reel",
-    "likes"
+    "one@1.0"
    ],
-   "color": "blue",
-   "move": "push"
+   "move": "orbitL"
   },
   {
    "lines": [
-    12
+    10
    ],
    "set": "store",
    "cam": "front",
    "do": [
-    "type"
+    "type@1.6"
    ],
    "move": "push"
   }
  ],
- "caption": "Aap roz ek dukaan mein kaam karte hain. Board par naam kiska hai?\n\nAgar board par aapka naam ho, to kya likhenge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #smallbusinessindia\n\nApna store dekhna hai? Comment STORE",
+ "caption": "“Link bhejna” 🙂\n\nAaj tak kitni baar bheja hai? Sach bataiyega 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #relatablereels\n\nApna wala link chahiye? Comment STORE",
  "cast": [
+  "sunny_hi_reels",
   "g:Iapetus",
-  "g:Achird",
-  "sunny_hi_reels"
+  "g:Achird"
  ],
  "voice": {
-  "name": "g:Achird",
-  "score": 8.85,
-  "match": 0.834,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.928,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 9,
-   "energy": 8,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Exceptional, natural conversational delivery with flawless pronunciation and realistic pauses.",
-   "score": 8.85
+   "note": "Excellent conversational delivery with natural pauses and a persuasive tone perfect for social media marketing.",
+   "score": 9.2
   },
-  "tempo": 1.108
+  "tempo": 1.0
  }
 }
