@@ -477,3 +477,17 @@ w(84,'Suraj-Ki-Chhutti',[
 ("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('s','Koi bhi creator',r=-252.5,sun=[540,600,120,'happy'],pub=[.12,.5])),
 ("इस बार, अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar, apne liye chamakiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('s','Comment kijiye',r=-450,own=1,crowd=1,set='cta'))],
 "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴"+CAP+"Aap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n"+H+"#kahani\n\nApne liye chamakiye: Comment STORE",engine='suraj',cast=['sunny_hi_reels','sunny_hi_reels'],at=.52,mood='play',style="Warm, lightly amused storyteller, natural and unhurried")
+
+w(85,'Gullak-Mein-Kya-Tha',[
+("एक गुल्लक थी, जो पाँच साल में भर गई।","Ek gullak thi, jo paanch saal mein bhar gayi.",V('g',old=1,night=1,drop=1,girl='x')),
+("हर रात एक लड़की, अपनी मेहनत उसमें डाल देती। बारिश में भी, और सर्दी में भी।","Har raat ek ladki, apni mehnat usme daal deti. Baarish mein bhi, aur sardi mein bhi.",V('g',old=1,night=1,drop=1,years=1,girl='x')),
+("फिर एक दिन माँ ने कहा, चलो, आज इसे तोड़कर देखते हैं।","Phir ek din maa ne kaha, chalo, aaj ise todkar dekhte hain.",V('g',old=1,girl='up',maa=1,say=[['Aaj ise todte hain!',715,770,.4,1]])),
+("गुल्लक टूटी। और उसमें से, एक भी सिक्का नहीं निकला।","Gullak tooti. Aur usme se, ek bhi sikka nahi nikla.",V('g',old=1,girl='sad',maa=2,smash=.16,big=['Ek bhi sikka nahi!',.6])),
+("सिर्फ़ पर्चियाँ निकलीं। और हर पर्ची पर लिखा था, थैंक यू।","Sirf parchiyan nikli. Aur har parchi par likha tha, thank you.",V('g',girl='sad',maa=2,slips=1,zoom=.08)),
+("क्रिएटर्स, ये गुल्लक आपकी रील्स की है। सामान बिकता है, पर कमाई किसी और के पास जाती है।","Creators, ye gullak aapki reels ki hai. Saamaan bikta hai, par kamai kisi aur ke paas jaati hai.",V('g',girl='sad',gx=230,pile=1,other=1,big=['Creators ki gullak',.03])),
+("कूलेक्स, एक इंडियन ब्रांड है। हम आपको नई गुल्लक देते हैं। आपके नाम का, ऑनलाइन स्टोर।","Koolex, ek Indian brand hai. Hum aapko nayi gullak dete hain. Aapke naam ka, online store.",V('g','Aapka online store',('card:KOOLEX/Indian brand/#e0245e',540,470,690,.05),girl='x',gx=165,neu=1,fresh=.42)),
+("उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।","Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",V('g','Koolhug',('toy:purple',540,900,1375),neu=1,dim=1)),
+("आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।","Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",V('g','Har sale par kamai',girl='up',gx=165,neu=1,fill=[.06,.8],turn=.5,c1=1080,pots=[.57,.67,.78])),
+("फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।","Followers kitne bhi hon, bas account public ho.",V('g','Koi bhi creator',cx=2160,pub=[.1,.5])),
+("इस बार गुल्लक में, सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।","Is baar gullak mein, sikke aane dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",V('g','Comment kijiye',girl='up',gx=165,maa=2,neu=1,fill=[.8,1],set='cta'))],
+"5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺"+CAP+"Aapki gullak mein kya nikalta? 👇\n\n"+H+"#kahani\n\nNayi gullak: Comment STORE",engine='gullak',cast=['manan_hi_conversational','manan_hi_conversational'],at=.52,mood='maa',style="Warm, gentle storyteller, natural and unhurried")

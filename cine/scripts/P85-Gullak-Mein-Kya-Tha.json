@@ -1,0 +1,255 @@
+{
+ "id": "P85",
+ "name": "P85-Gullak-Mein-Kya-Tha",
+ "hold": 3.0,
+ "cast": [
+  "manan_hi_conversational",
+  "manan_hi_conversational"
+ ],
+ "engine": "gullak",
+ "at": 0.52,
+ "mood": "maa",
+ "style": "Warm, gentle storyteller, natural and unhurried",
+ "lines": [
+  {
+   "say": "एक गुल्लक थी, जो पाँच साल में भर गई।",
+   "cap": "Ek gullak thi, jo paanch saal mein bhar gayi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "हर रात एक लड़की, अपनी मेहनत उसमें डाल देती। बारिश में भी, और सर्दी में भी।",
+   "cap": "Har raat ek ladki, apni mehnat usme daal deti. Baarish mein bhi, aur sardi mein bhi.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फिर एक दिन माँ ने कहा, चलो, आज इसे तोड़कर देखते हैं।",
+   "cap": "Phir ek din maa ne kaha, chalo, aaj ise todkar dekhte hain.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "गुल्लक टूटी। और उसमें से, एक भी सिक्का नहीं निकला।",
+   "cap": "Gullak tooti. Aur usme se, ek bhi sikka nahi nikla.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "सिर्फ़ पर्चियाँ निकलीं। और हर पर्ची पर लिखा था, थैंक यू।",
+   "cap": "Sirf parchiyan nikli. Aur har parchi par likha tha, thank you.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "क्रिएटर्स, ये गुल्लक आपकी रील्स की है। सामान बिकता है, पर कमाई किसी और के पास जाती है।",
+   "cap": "Creators, ye gullak aapki reels ki hai. Saamaan bikta hai, par kamai kisi aur ke paas jaati hai.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपको नई गुल्लक देते हैं। आपके नाम का, ऑनलाइन स्टोर।",
+   "cap": "Koolex, ek Indian brand hai. Hum aapko nayi gullak dete hain. Aapke naam ka, online store.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
+   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, bas account public ho.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  },
+  {
+   "say": "इस बार गुल्लक में, सिक्के आने दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
+   "cap": "Is baar gullak mein, sikke aane dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",
+   "tone": "natural, warm, clear, like explaining to a friend across the table"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "girl": "x"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "night": 1,
+   "drop": 1,
+   "years": 1,
+   "girl": "x"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "girl": "up",
+   "maa": 1,
+   "say": [
+    [
+     "Aaj ise todte hain!",
+     715,
+     770,
+     0.4,
+     1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "g",
+   "pop": [],
+   "old": 1,
+   "girl": "sad",
+   "maa": 2,
+   "smash": 0.16,
+   "big": [
+    "Ek bhi sikka nahi!",
+    0.6
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "g",
+   "pop": [],
+   "girl": "sad",
+   "maa": 2,
+   "slips": 1,
+   "zoom": 0.08
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "g",
+   "pop": [],
+   "girl": "sad",
+   "gx": 230,
+   "pile": 1,
+   "other": 1,
+   "big": [
+    "Creators ki gullak",
+    0.03
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "g",
+   "top": "Aapka online store",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     470,
+     690,
+     0.05
+    ]
+   ],
+   "girl": "x",
+   "gx": 165,
+   "neu": 1,
+   "fresh": 0.42
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "g",
+   "top": "Koolhug",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375
+    ]
+   ],
+   "neu": 1,
+   "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "g",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "girl": "up",
+   "gx": 165,
+   "neu": 1,
+   "fill": [
+    0.06,
+    0.8
+   ],
+   "turn": 0.5,
+   "c1": 1080,
+   "pots": [
+    0.57,
+    0.67,
+    0.78
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "g",
+   "top": "Koi bhi creator",
+   "pop": [],
+   "cx": 2160,
+   "pub": [
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    10
+   ],
+   "sky": "g",
+   "top": "Comment kijiye",
+   "pop": [],
+   "girl": "up",
+   "gx": 165,
+   "maa": 2,
+   "neu": 1,
+   "fill": [
+    0.8,
+    1
+   ]
+  }
+ ],
+ "caption": "5 saal gullak bhari. Tooti, to ek sikka nahi nikla… 🥺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki gullak mein kya nikalta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nNayi gullak: Comment STORE"
+}
