@@ -1,10 +1,10 @@
 {
  "name": "P89-Khula-Pinjra",
- "voice": "manan_hi_conversational",
- "voice_score": 7.5,
- "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
- "match": 0.776,
+ "voice": "g:Achird",
+ "voice_score": 8.64,
+ "note": "Great pacing and emotional tone, sounds like a real person talking to a friend.",
+ "match": 0.91,
  "look": null,
- "seconds": 47,
+ "seconds": 56.2,
  "delivered": true
 }
