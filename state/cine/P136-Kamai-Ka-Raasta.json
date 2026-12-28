@@ -1,0 +1,13 @@
+{
+ "name": "P136-Kamai-Ka-Raasta",
+ "voice": "Achird+Gacrux",
+ "voice_score": 9.0,
+ "note": "Excellent delivery with a creative GPS-style interaction; the male voice sounds very natural while the female voice perfectly mimics a navigation system.",
+ "match": 0.886,
+ "look": {
+  "score": 9,
+  "defects": []
+ },
+ "seconds": 43.4,
+ "delivered": true
+}
