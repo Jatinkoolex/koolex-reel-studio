@@ -1,59 +1,54 @@
 {
- "id": "P103",
- "name": "P103-Pehla-Dhakka",
+ "id": "P104",
+ "name": "P104-Shak-Kijiye",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "domino",
- "at": 0.46,
- "mood": "domino",
+ "engine": "scanner",
+ "at": 0.2,
+ "mood": "scanner",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक रील क्या क्या कर सकती है? ज़रा देखिए।",
-   "cap": "Ek reel kya kya kar sakti hai? Zara dekhiye.",
+   "say": "एक अनजान ब्रांड कहे, आपका अपना स्टोर बना देंगे। शक होगा ना?",
+   "cap": "Ek anjaan brand kahe, aapka apna store bana denge. Shak hoga na?",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "रील से व्यू। व्यू से भरोसा। और भरोसे से ऑर्डर।",
-   "cap": "Reel se view. View se bharosa. Aur bharose se order.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "ऑर्डर से कमाई भी हुई। पर वो किसी और की तरफ़ लुढ़क गई।",
-   "cap": "Order se kamai bhi hui. Par wo kisi aur ki taraf ludhak gayi.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
-  },
-  {
-   "say": "क्रिएटर्स, पहला धक्का आपका था। तो कमाई भी आपकी होनी चाहिए।",
-   "cap": "Creators, pehla dhakka aapka tha. To kamai bhi aapki honi chahiye.",
+   "say": "होना भी चाहिए। इसलिए क्रिएटर्स, हमें अच्छे से जाँचिए।",
+   "cap": "Hona bhi chahiye. Isliye creators, humein achhe se jaanchiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम बस दिशा बदलते हैं। आपके नाम के ऑनलाइन स्टोर की तरफ़।",
-   "cap": "Koolex ek Indian brand hai. Hum bas disha badalte hain. Aapke naam ke online store ki taraf.",
+   "say": "हम कौन हैं? कूलेक्स। इंडियन ब्रांड। कूलेक्स डॉट इन पर ख़ुद देख लीजिए।",
+   "cap": "Hum kaun hain? Koolex. Indian brand. koolex.in par khud dekh lijiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "बिकेगा क्या? कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Bikega kya? Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "say": "काम कौन करेगा? पेमेंट, डिलीवरी और सपोर्ट, सब हम।",
+   "cap": "Kaam kaun karega? Payment, delivery aur support, sab hum.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
+   "say": "आपको क्या मिलेगा? आपके नाम का ऑनलाइन स्टोर। और हर सेल पर कमाई।",
+   "cap": "Aapko kya milega? Aapke naam ka online store. Aur har sale par kamai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कौन जुड़ सकता है? फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।",
+   "cap": "Kaun jud sakta hai? Followers kitne bhi hon. Bas account public ho.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब अगला धक्का आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab agla dhakka aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "जाँच पूरी। कमेंट में स्टोर लिखिए। हम डी एम करेंगे, वहाँ भी सब पूछिए।",
+   "cap": "Jaanch poori. Comment mein STORE likhiye. Hum DM karenge, wahan bhi sab poochiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -65,8 +60,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "chain": 2,
-   "poke": 0.9
+   "alarm": 1,
+   "c": "#e8354a"
   },
   {
    "set": "v",
@@ -75,12 +70,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "chain": 1,
-   "falls": [
-    0.02,
-    0.3,
-    0.55,
-    0.84
+   "wait": 1,
+   "c": "#e8354a",
+   "big": [
+    "Humein jaanchiye!",
+    0.42,
+    "#17905a"
    ]
   },
   {
@@ -90,12 +85,21 @@
    ],
    "sky": "s",
    "pop": [],
-   "chain": 1,
-   "roll": 0.42,
-   "big": [
-    "Kamai!",
-    0.1,
-    "#c07f00"
+   "bag": 1,
+   "x": "id",
+   "num": "1",
+   "c": "#3a57e8",
+   "q": "Hum kaun hain?",
+   "ok": 0.19,
+   "res": [
+    [
+     "text",
+     0.19,
+     540,
+     "KOOLEX",
+     "Indian brand  |  koolex.in",
+     "#e8354a"
+    ]
    ]
   },
   {
@@ -104,19 +108,22 @@
     3
    ],
    "sky": "s",
-   "pop": [],
-   "chain": 2,
-   "poke": 0.12,
-   "wig": 1,
-   "girl": 1,
-   "bg": [
-    "#ffd0b0",
-    "#fff0c9"
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.9
+    ]
    ],
-   "big": [
-    "Pehla dhakka AAPKA!",
-    0.2
-   ]
+   "bag": 1,
+   "x": "toy",
+   "num": "2",
+   "c": "#e07a16",
+   "q": "Bikega kya?",
+   "ok": 0.24,
+   "dim": 0.26
   },
   {
    "set": "v",
@@ -125,13 +132,38 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#a9e4ff",
-    "#e9fbff"
-   ],
-   "turn": 0.42,
-   "rise": 0.62,
-   "top": "Koolex: Indian brand"
+   "bag": 1,
+   "x": "gear",
+   "num": "3",
+   "c": "#7a45d8",
+   "q": "Kaam kaun karega?",
+   "ok": 0.76,
+   "res": [
+    [
+     "box",
+     0.32,
+     200,
+     "Payment",
+     "",
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.47,
+     540,
+     "Delivery",
+     "",
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.62,
+     880,
+     "Support",
+     "",
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -139,22 +171,29 @@
     5
    ],
    "sky": "s",
-   "pop": [
+   "pop": [],
+   "bag": 1,
+   "x": "shop",
+   "num": "4",
+   "c": "#17905a",
+   "q": "Aapko kya milega?",
+   "ok": 0.28,
+   "res": [
     [
-     "toy:purple",
-     540,
-     900,
-     1375,
-     0.05
+     "shop",
+     0.28,
+     280
+    ],
+    [
+     "text",
+     0.66,
+     770,
+     "Kamai",
+     "har sale par",
+     "#17905a",
+     460
     ]
-   ],
-   "bg": [
-    "#a9e4ff",
-    "#e9fbff"
-   ],
-   "store": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   ]
   },
   {
    "set": "v",
@@ -163,104 +202,61 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#c8f5d8",
-    "#f3ffe9"
-   ],
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "drop": [
+   "bag": 1,
+   "x": "log",
+   "num": "5",
+   "c": "#e8354a",
+   "q": "Kaun jud sakta hai?",
+   "ok": 0.3,
+   "res": [
     [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8",
-     310,
-     340
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16",
-     310,
-     340
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8",
-     310,
-     340
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    7
-   ],
-   "sky": "s",
-   "pop": [],
-   "bg": [
-    "#ffe3b0",
-    "#fff6dc"
-   ],
-   "top": "Koi bhi creator",
-   "drop": [
-    [
+     "text",
+     0.3,
+     290,
      "Followers",
      "kitne bhi",
-     0.03,
-     285,
      "#7a45d8",
-     440,
-     420
+     460
     ],
     [
+     "text",
+     0.62,
+     790,
      "Account",
      "public ho",
-     0.5,
-     795,
-     "#e8354a",
-     440,
-     420
+     "#3a57e8",
+     460
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    7
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#cdbcff",
-    "#ffe3f1"
-   ],
-   "store": 1,
-   "sw": 620,
+   "shopout": 1,
+   "nobag": 1,
+   "pass": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Ek reel girti hai… aur phir sab kuch hil jaata hai 🎯\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel ne sabse bada kya kiya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #satisfying\n\nPehla dhakka aapka: Comment STORE",
+ "caption": "Shak kijiye. Phir jaanchiye. 🛄\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka sabse bada sawaal kya hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #sachkya\n\nJaanch poori: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 8.6,
-  "match": 0.874,
+  "name": "g:Iapetus",
+  "score": 8.55,
+  "match": 0.888,
   "judge": {
-   "human": 8,
+   "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 8,
-   "wrong": [],
-   "note": "Great pacing and clear articulation, sounds like a friendly and engaging ad.",
-   "score": 8.6
+   "wrong": [
+    "कूलेक्स"
+   ],
+   "note": "The pacing is crisp, but 'कूलेक्स' pronunciation could be slightly punchier for brand recall.",
+   "score": 8.55
   },
   "tempo": 1.0
  }
