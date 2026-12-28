@@ -35,3 +35,16 @@ film(92, 'Shatranj-Ka-Raaz', 'shatranj', 'shatranj', [
  (FO, 'offer', dict(cam=[.5, 2.5, 2.35, 560], top='Koi bhi creator', pc=[['pawns', 'Followers', 'kitne bhi', .04, 285, '#7a45d8'], ['queen', 'Account', 'public ho', .5, 795, '#d32440', 300]])),
  (('अब चाल आपकी।' + END[0], 'Ab chaal aapki.' + END[1]), 'cta', dict(store=1, cta2=1, cam=[.5, 2.5, 2.35, 560], top='Comment kijiye', set='cta'))],
  'Shatranj ka sabse khaas mohra raja nahi hota. Phir kaun? ♟️👑', 'Aap khud ko kaunsa mohra maante hain?', '#shatranj', 'Ab chaal aapki')
+V3 = [[0, 200, 330], [1, 880, 350]]
+film(93, 'Khaali-Frame', 'gallery', 'gallery', [
+ (('इस म्यूज़ियम की सबसे क़ीमती तस्वीर ख़ाली है।', 'Is museum ki sabse keemti tasveer khaali hai.'), 'hook', dict(cam=[540, .86, 60], cam2=[540, .9, 60], vis=V3)),
+ (('बाक़ी दीवारों पर मशहूर चीज़ें हैं। जूते, जूस, बैग।', 'Baaki deewaron par mashhoor cheezein hain. Joote, juice, bag.'), 'story', dict(cam=[1000, 1.0], path=[[0, 1000, 1.0], [.06, 1700, 1.05], [.52, 1700, 1.28], [.68, 2300, 1.28], [.82, 2900, 1.28]], lit=[.1, .7, .84])),
+ (('इन्हें मशहूर किया क्रिएटर्स की रील ने। पर उनका नाम कहीं नहीं लिखा।', 'Inhe mashhoor kiya creators ki reel ne. Par unka naam kahin nahi likha.'), 'sting', dict(cam=[2900, 1.28], path=[[0, 2900, 1.28], [.02, 2300, 1.0], [.5, 2300, 1.2]], blank=.62, big=['Creator ka naam?', .55])),
+ (('इसीलिए वो फ़्रेम ख़ाली है। ज़रा पास आइए। इसमें कौन दिखता है?', 'Isiliye wo frame khaali hai. Zara paas aaiye. Isme kaun dikhta hai?'), 'story', dict(main=1, cam=[1000, .95], cam2=[540, 1.12], go=.6, drop=.62, vis=V3)),
+ (('आप। क्रिएटर्स, ये जगह हमेशा से आपकी थी।', 'Aap. Creators, ye jagah hamesha se aapki thi.'), 'you', dict(main=2, cam=[540, 1.12], cam2=[540, 1.0], turn=.04, vis=[[0, 170, 330], [1, 910, 350]], big=['Ye frame AAPKA hai!', .3])),
+ (KX, 'offer', dict(main=3, rise=.5, cam=[540, 1.0], top='Koolex: Indian brand', vis=[[0, 90, 300], [1, 990, 300]], face=1)),
+ (KH, 'offer', dict(cam=[4200, 1.0], toy=1, top='Koolhug')),
+ (EA, 'offer', dict(cam=[5900, 1.0], cam2=[6100, 1.0], top='Har sale par kamai', wall=[['Payment', 'hum karenge', .57, 200, 226], ['Delivery', 'hum karenge', .68, 540, 226], ['Support', 'hum karenge', .79, 880, 226]])),
+ (FO, 'offer', dict(cam=[7600, 1.0], cam2=[7680, 1.0], top='Koi bhi creator', wall=[['Followers', 'kitne bhi', .04, 292, 350], ['Account', 'public ho', .5, 788, 350]])),
+ (('अब नाम आपका।' + END[0], 'Ab naam aapka.' + END[1]), 'cta', dict(main=4, cam=[540, .82, 84], cam2=[540, .84, 84], face=1, vis=[[0, 90, 300], [1, 990, 300]], top='Comment kijiye', set='cta'))],
+ 'Museum ki sabse keemti tasveer khaali kyun hai? 🖼️', 'Aapki tasveer ke neeche kya likha hona chahiye?', '#museum', 'Ab naam aapka')
