@@ -1,97 +1,60 @@
 {
- "id": "P148",
- "name": "P148-Log-Kya-Kahenge",
+ "id": "P147",
+ "name": "P147-Ek-Aam-Ya-Poora-Ped",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Leda"
-  },
-  {
-   "a": "Puck",
-   "b": "Leda"
-  },
-  {
-   "a": "Achird",
-   "b": "Gacrux"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "kabootar",
- "at": 0.55,
- "mood": "kabootar",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "engine": "aam",
+ "at": 0.3,
+ "mood": "aam",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "अपना स्टोर खोल तो लूँ, पर लोग क्या कहेंगे?",
-   "cap": "Apna store khol to loon, par log kya kahenge?",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
+   "say": "एक आम चाहिए, या आम का पूरा पेड़? सोचकर बताइए।",
+   "cap": "Ek aam chahiye, ya aam ka poora ped? Sochkar bataiye.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "लोग तो तब भी बोले थे, जब आपने पहली रील डाली थी।",
-   "cap": "Log to tab bhi bole the, jab aapne pehli reel daali thi.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
+   "say": "क्रिएटर्स, ब्रांड डील एक आम जैसी है। मीठी ज़रूर है, पर खाई और ख़त्म।",
+   "cap": "Creators, brand deal ek aam jaisi hai. Meethi zaroor hai, par khaayi aur khatam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "हाँ! और अब वही लोग मुझसे एडिटिंग सीखते हैं।",
-   "cap": "Haan! Aur ab wahi log mujhse editing seekhte hain.",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
+   "say": "फिर अगले आम का इंतज़ार, और पता नहीं वो कब आएगा।",
+   "cap": "Phir agle aam ka intezaar, aur pata nahi wo kab aayega.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "बस! क्रिएटर्स को अपने दिल की सुननी चाहिए।",
-   "cap": "Bas! Creators ko apne dil ki sunni chahiye.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
+   "say": "पर वही गुठली अगर बो दी जाए, तो पूरा पेड़ आपके नाम का होता है।",
+   "cap": "Par wahi guthli agar bo di jaaye, to poora ped aapke naam ka hota hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर मेरे नाम का स्टोर बनाएगा कौन?",
-   "cap": "Par mere naam ka store banayega kaun?",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
+   "say": "कूलेक्स वही पेड़ लगाता है, यानी आपके नाम का ऑनलाइन स्टोर। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex wahi ped lagaata hai, yaani aapke naam ka online store. Ye ek Indian brand hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलेक्स। वो एक इंडियन ब्रांड है, जो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Koolex. Wo ek Indian brand hai, jo creators ke naam ka online store banata hai.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "और उसमें बिकता क्या है?",
-   "cap": "Aur usme bikta kya hai?",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट भी मैं ही करूँ?",
-   "cap": "Payment, delivery aur support bhi main hi karoon?",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
-  },
-  {
-   "say": "नहीं, वो कूलेक्स करेगा। और हर सेल पर कमाई आपकी।",
-   "cap": "Nahi, wo Koolex karega. Aur har sale par kamai aapki.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
-  },
-  {
-   "say": "फ़ॉलोअर्स कितने चाहिए?",
-   "cap": "Followers kitne chahiye?",
-   "tone": "a shy but funny young man talking to a close friend, natural",
-   "who": "a"
-  },
-  {
-   "say": "कितने भी हों, बस अकाउंट पब्लिक हो। अब उड़ान भरिए! कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा।",
-   "cap": "Kitne bhi hon, bas account public ho. Ab udaan bhariye! Comment mein STORE likhiye, DM Koolex karega.",
-   "tone": "a wise, playful and warm young woman, natural and encouraging",
-   "who": "b"
+   "say": "आपने पेड़ चुना? तो स्टोर कमेंट कीजिए, हम डी एम में बात करेंगे।",
+   "cap": "Aapne ped chuna? To STORE comment kijiye, hum DM mein baat karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [
@@ -101,10 +64,7 @@
     0
    ],
    "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "mb": "think"
+   "pop": []
   },
   {
    "set": "v",
@@ -113,31 +73,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "think",
-   "crowd": [
-    [
-     "Ye kya hai?",
-     0.1,
-     250,
-     440,
-     -0.06
-    ],
-    [
-     "Time waste!",
-     0.3,
-     790,
-     480,
-     0.05
-    ],
-    [
-     "Hahaha",
-     0.5,
-     480,
-     620,
-     -0.03
-    ]
-   ]
+   "eat": 0.5
   },
   {
    "set": "v",
@@ -146,25 +82,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "wow",
-   "crowd": [
-    [
-     "Sikhaiye na",
-     0.35,
-     300,
-     470,
-     -0.05
-    ],
-    [
-     "Kaise kiya?",
-     0.55,
-     770,
-     530,
-     0.05
-    ]
-   ]
+   "pages": 1,
+   "sad": 1
   },
   {
    "set": "v",
@@ -173,17 +92,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "smile",
-   "show": [
-    [
-     "text",
-     0.3,
-     "Dil ki suniye",
-     540,
-     "#e0407a"
-    ]
-   ]
+   "grow": 0.3
   },
   {
    "set": "v",
@@ -192,8 +101,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think"
+   "shopq": 0.44,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -201,12 +110,19 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "shop": 460,
-   "open": 0.12,
-   "top": "Koolex: Indian brand"
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -215,11 +131,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "on": 1,
-   "shop": 460,
-   "top": "Store mein kya?"
+   "own": 1,
+   "shopq": -9,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -227,125 +165,53 @@
     7
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:pink",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
-   "who": "b",
-   "on": 1,
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "on": 1,
-   "show": [
+   "own": 1,
+   "shopq": -9,
+   "top": "Koi bhi creator",
+   "slots": [
     [
-     "box",
+     "Followers",
+     "kitne bhi",
      0.04,
-     "Payment",
-     210,
-     "#3a57e8"
+     285,
+     "#7a45d8",
+     440
     ],
     [
-     "box",
-     0.2,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.42,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "on": 1,
-   "show": [
-    [
-     "text",
-     0.05,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
-    ],
-    [
-     "coins",
-     0.48
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "think",
-   "on": 1,
-   "show": [
-    [
-     "text",
-     0.1,
-     "Followers?",
-     540,
-     "#5d6b7e"
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    11
+    8
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "mb": "wow",
-   "on": 1,
-   "fly": 1,
-   "top": "Udaan bhariye"
+   "own": 1,
+   "shopq": -9,
+   "top": "Ped chuna?"
   }
  ],
- "caption": "Log kya kahenge? Do kabootaron ki baat 🕊️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nPehli reel par logon ne aapse kya kaha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #logkyakahenge\n\nAb udaan: Comment STORE",
+ "caption": "Ek aam chahiye, ya aam ka poora ped? 🥭\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kya chunenge: aam ya ped? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #aam\n\nPed chuna: Comment STORE",
  "voice": {
-  "name": "Achird+Gacrux",
+  "name": "g:Achird",
   "score": 9.0,
-  "match": 0.883,
+  "match": 0.895,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional conversational delivery with natural pauses, realistic chuckles, and clear, engaging tone ideal for an Instagram reel.",
+   "note": "Exceptional, highly natural and engaging Hinglish voice-over with realistic cadence and flawless clarity.",
    "score": 9.0
   },
   "tempo": 1.0
