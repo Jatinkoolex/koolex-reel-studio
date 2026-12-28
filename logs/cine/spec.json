@@ -1,97 +1,60 @@
 {
- "id": "P136",
- "name": "P136-Kamai-Ka-Raasta",
+ "id": "P135",
+ "name": "P135-Baaja-Aapka-Lifaafa-Kiska",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Leda"
-  },
-  {
-   "a": "Achird",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Puck",
-   "b": "Leda"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "gps",
+ "engine": "band",
  "at": 0.5,
- "mood": "gps",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "mood": "band",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "मुझे मेरी कमाई तक जाना है। रास्ता बताइए।",
-   "cap": "Mujhe meri kamai tak jaana hai. Raasta bataiye.",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
+   "say": "बाजा आपने बजाया। लिफ़ाफ़ा कोई और क्यों ले गया?",
+   "cap": "Baaja aapne bajaya. Lifaafa koi aur kyun le gaya?",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "रास्ता ढूँढ रहे हैं। आगे फ़्री का काम है, कृपया वहाँ मत मुड़िए।",
-   "cap": "Raasta dhoondh rahe hain. Aage free ka kaam hai, kripya wahan mat mudiye.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
+   "say": "हर शादी में आप पूरी जान लगाकर बजाते हैं, और सारे लोग झूम उठते हैं।",
+   "cap": "Har shaadi mein aap poori jaan lagakar bajaate hain, aur saare log jhoom uthte hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर सारे क्रिएटर्स तो वहीं जा रहे हैं!",
-   "cap": "Par saare creators to wahin ja rahe hain!",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
+   "say": "फिर लिफ़ाफ़ा किसी और की जेब में जाता है, और आपको मिलता है बस थैंक यू।",
+   "cap": "Phir lifaafa kisi aur ki jeb mein jaata hai, aur aapko milta hai bas thank you.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "उस रास्ते पर सिर्फ़ थैंक यू मिलता है। कृपया यू टर्न लीजिए।",
-   "cap": "Us raaste par sirf thank you milta hai. Kripya U-turn lijiye.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
+   "say": "क्रिएटर्स, आपकी हर रील ऐसा ही एक बाजा है। अब बैंड भी अपना बनाइए।",
+   "cap": "Creators, aapki har reel aisa hi ek baaja hai. Ab band bhi apna banaiye.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "तो फिर सही रास्ता कौनसा है?",
-   "cap": "To phir sahi raasta kaunsa hai?",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "सीधा आपके अपने स्टोर तक। कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
-   "cap": "Seedha aapke apne store tak. Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "वहाँ बिकता क्या है?",
-   "cap": "Wahan bikta kya hai?",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "और पेमेंट, डिलीवरी, सपोर्ट?",
-   "cap": "Aur payment, delivery, support?",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
-  },
-  {
-   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
-   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
-  },
-  {
-   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
-   "cap": "Par mere followers to kam hain.",
-   "tone": "a friendly, slightly impatient young man driving, funny and natural",
-   "who": "a"
-  },
-  {
-   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
-   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
-   "who": "b"
+   "say": "अब लिफ़ाफ़ा भी आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab lifaafa bhi aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [
@@ -102,7 +65,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a"
+   "play": 1
   },
   {
    "set": "v",
@@ -111,17 +74,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "think",
-   "pin": [
-    "FREE",
-    "KA KAAM"
-   ],
-   "turn": [
-    "o",
-    "Raasta dhoondh rahe",
-    0.02,
-    "#2f6bf0"
+   "play": 1,
+   "count": [
+    [
+     "Poori jaan!",
+     0.2,
+     "#7a45d8"
+    ],
+    [
+     "Sab jhoom uthe",
+     0.6,
+     "#17905a"
+    ]
    ]
   },
   {
@@ -131,13 +95,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "bad": 1,
-   "pin": [
-    "FREE",
-    "KA KAAM"
-   ]
+   "env": 0.12,
+   "sad": 1,
+   "note": 0.74
   },
   {
    "set": "v",
@@ -146,20 +106,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "sad",
-   "bad": 1,
-   "pin": [
-    "SIRF",
-    "THANK YOU",
-    "#5d6b7e"
-   ],
-   "uq": 0.62,
-   "turn": [
-    "u",
-    "U-turn lijiye",
-    0.56,
-    "#e8354a"
+   "play": 1,
+   "big": [
+    "Band bhi apna!",
+    0.62,
+    "#e0407a"
    ]
   },
   {
@@ -169,8 +120,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think"
+   "shopq": 0.24,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -178,13 +129,19 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "ok": 1,
-   "shop": 470,
-   "open": 0.14,
-   "top": "Koolex: Indian brand"
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -193,11 +150,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "ok": 1,
-   "shop": 470,
-   "top": "Store mein kya?"
+   "own": 1,
+   "shopq": -9,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -205,124 +184,54 @@
     7
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
-   "who": "b",
-   "ok": 1,
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "ok": 1,
-   "show": [
+   "own": 1,
+   "shopq": -9,
+   "top": "Koi bhi creator",
+   "slots": [
     [
-     "box",
+     "Followers",
+     "kitne bhi",
      0.04,
-     "Payment",
-     210,
-     "#3a57e8"
+     285,
+     "#7a45d8",
+     440
     ],
     [
-     "box",
-     0.3,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.58,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "ok": 1,
-   "show": [
-    [
-     "text",
-     0.03,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
-    ],
-    [
-     "coins",
-     0.46
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "ok": 1,
-   "show": [
-    [
-     "text",
-     0.2,
-     "Followers kam?",
-     540,
-     "#5d6b7e"
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    11
+    8
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "ok": 1,
+   "own": 1,
+   "shopq": -9,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Map se poocha: meri kamai ka raasta kaunsa hai? 🗺️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kitni baar free ke kaam par mud chuke hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #navigation\n\nSahi raasta: Comment STORE",
+ "caption": "Baaja aapka. Lifaafa kiska? 🎺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka lifaafa abhi kiski jeb mein hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bandbaaja\n\nLifaafa aapka: Comment STORE",
  "voice": {
-  "name": "Achird+Gacrux",
-  "score": 9.0,
-  "match": 0.886,
+  "name": "g:Iapetus",
+  "score": 8.85,
+  "match": 0.908,
   "judge": {
    "human": 9,
-   "warmth": 8,
-   "clarity": 10,
-   "energy": 9,
+   "warmth": 9,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with a creative GPS-style interaction; the male voice sounds very natural while the female voice perfectly mimics a navigation system.",
-   "score": 9.0
+   "note": "Excellent natural delivery with conversational warmth, authentic pauses, and crisp Hinglish pronunciation perfectly tailored for a reel.",
+   "score": 8.85
   },
   "tempo": 1.0
  }
