@@ -1,60 +1,60 @@
 {
- "id": "P112",
- "name": "P112-Dakiya-Aaya",
+ "id": "P115",
+ "name": "P115-Haathi-Aur-Rassi",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "dakiya",
- "at": 0.5,
- "mood": "dakiya",
- "style": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs",
+ "engine": "haathi",
+ "at": 0.36,
+ "mood": "haathi",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "डाकिया रोज़ आता है, पर आपके घर कभी नहीं रुकता।",
-   "cap": "Dakiya roz aata hai, par aapke ghar kabhi nahi rukta.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "ये हाथी पेड़ उखाड़ सकता है। पर ये पतली रस्सी नहीं तोड़ता।",
+   "cap": "Ye haathi ped ukhaad sakta hai. Par ye patli rassi nahi todta.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "उसके पास वो पार्सल हैं, जो लोगों ने आपकी रील देखकर मँगाए।",
-   "cap": "Uske paas wo parcel hain, jo logon ne aapki reel dekhkar mangaye.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "क्योंकि बचपन में इसने कोशिश की थी, और तब रस्सी नहीं टूटी।",
+   "cap": "Kyunki bachpan mein isne koshish ki thi, aur tab rassi nahi tooti.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "और उनकी कमाई? वो भी किसी और के घर पहुँच जाती है।",
-   "cap": "Aur unki kamai? Wo bhi kisi aur ke ghar pahunch jaati hai.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "आज ये इतना बड़ा है, पर कोशिश करना भूल गया।",
+   "cap": "Aaj ye itna bada hai, par koshish karna bhool gaya.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "पर आज वो आपके दरवाज़े पर रुका। क्रिएटर्स, आपके लिए एक चिट्ठी आई है।",
-   "cap": "Par aaj wo aapke darwaze par ruka. Creators, aapke liye ek chitthi aayi hai.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "क्रिएटर्स, आपकी रस्सी ये सोच है, कि कमाई सिर्फ़ ब्रांड डील से होगी।",
+   "cap": "Creators, aapki rassi ye soch hai, ki kamai sirf brand deal se hogi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "उसमें लिखा है, हम कूलेक्स हैं, एक इंडियन ब्रांड। और हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Usme likha hai, hum Koolex hain, ek Indian brand. Aur hum aapke naam ka online store banate hain.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "इसे तोड़ दीजिए। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Ise tod dijiye. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
    "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
    "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "इस चिट्ठी का जवाब दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Is chitthi ka jawaab dijiye. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "अब चलिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab chaliye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
  "shots": [
@@ -65,8 +65,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "pass": 1,
-   "ride": 1
+   "rope": 1,
+   "down": 1,
+   "ex": 430
   },
   {
    "set": "v",
@@ -75,18 +76,14 @@
    ],
    "sky": "s",
    "pop": [],
-   "ride": 1,
-   "pass": 1,
-   "give": [
-    0.08,
-    0.3,
-    0.52,
-    0.74
-   ],
+   "rope": 1,
+   "baby": 1,
+   "tug": 1,
+   "sad": 1,
    "big": [
-    "Aapki reel dekhkar!",
-    0.55,
-    "#7a45d8"
+    "Bachpan mein",
+    0.05,
+    "#8a5a2c"
    ]
   },
   {
@@ -96,14 +93,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "ride": 1,
-   "empty": 1,
-   "pass": 1,
-   "big": [
-    "Kamai kisi aur ki",
-    0.45,
-    "#5d6b7e"
-   ]
+   "rope": 1,
+   "sad": 1,
+   "down": 1,
+   "ex": 430
   },
   {
    "set": "v",
@@ -112,10 +105,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "stop": 0.2,
-   "empty": 1,
-   "wave": 1,
-   "env": 0.6
+   "rope": 1,
+   "down": 1,
+   "ex": 430,
+   "tagq": 0.55,
+   "big": [
+    "Aapki rassi kya hai?",
+    0.1,
+    "#7a45d8"
+   ]
   },
   {
    "set": "v",
@@ -124,9 +122,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "empty": 1,
-   "env": -1,
-   "open": 0.06
+   "rope": 1,
+   "snap": 0.1,
+   "shop": 0.62,
+   "ex": 430,
+   "tagq": -9,
+   "s": 0.86,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -143,7 +145,10 @@
      0.05
     ]
    ],
-   "shopat": -1,
+   "own": 1,
+   "shop": -9,
+   "s": 0.78,
+   "ex": 500,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -154,8 +159,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopat": -1,
+   "own": 1,
+   "walk": 1,
+   "up": 1,
    "flow": 1,
+   "shop": -9,
+   "s": 0.78,
+   "ex": 500,
    "top": "Har sale par kamai",
    "slots": [
     [
@@ -188,8 +198,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopat": -1,
-   "wave": 1,
+   "own": 1,
+   "walk": 1,
+   "up": 1,
+   "shop": -9,
+   "s": 0.78,
+   "ex": 500,
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -217,24 +231,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopat": -1,
-   "wave": 1,
+   "own": 1,
+   "up": 1,
+   "shop": -9,
+   "s": 0.72,
+   "ex": 500,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Dakiya aaj aapke darwaze par ruka hai 📮\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko aakhri chitthi kab mili thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dakiya\n\nChitthi ka jawaab: Comment STORE",
- "ver": "-v2",
+ "caption": "Itna bada haathi, aur itni patli rassi. 🐘\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki rassi kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #haathi\n\nRassi todiye: Comment STORE",
  "voice": {
   "name": "g:Achird",
   "score": 9.2,
-  "match": 0.894,
+  "match": 0.865,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Spot-on delivery with great conversational cadence.",
+   "note": "Solid delivery with great conversational tone and clear pronunciations.",
    "score": 9.2
   },
   "tempo": 1.0
