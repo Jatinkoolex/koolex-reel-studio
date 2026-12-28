@@ -1,0 +1,15 @@
+{
+ "name": "P141-Chhoti-Mirchi-Poora-Asar",
+ "voice": "g:Iapetus",
+ "voice_score": 9.2,
+ "note": "Exceptionally natural narration with realistic chuckles, conversational phrasing, and pitch-perfect clarity for an Instagram reel.",
+ "match": 0.875,
+ "look": {
+  "score": 8,
+  "defects": [
+   "text cut off by top screen edge in frame 5"
+  ]
+ },
+ "seconds": 46.0,
+ "delivered": true
+}
