@@ -42,7 +42,9 @@ def prep(path=None):
         if takes and takes[0][0] >= 8.5: break                    # good is not enough while a better take is possible
     if not takes: raise SystemExit('no voice take is good enough, stopping')
     sc, f, tab, ratio, per, n, j = takes[0]; k = min(1.03, max(1.0, tab[-1]['end'] / 50))       # whole take gently tightened, never cut
-    run('ffmpeg', '-v', 'error', '-y', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
+    lead = max(0, tab[0]['start'] - .12)                         # the hook starts at once: only the silence before the first word goes
+    for r in tab: r['start'] = round(max(0, r['start'] - lead), 3); r['end'] = round(r['end'] - lead, 3)
+    run('ffmpeg', '-v', 'error', '-y', '-ss', f'{lead:.3f}', '-i', f, '-af', f'atempo={k:.3f}', '-ar', 48000, '-ac', 1, W + '/voice.wav')
     for r in tab: r['start'] = round(r['start'] / k, 3); r['end'] = round(r['end'] / k, 3)
     spec['voice'] = dict(name=n, score=round(sc, 2), match=ratio, judge=j, tempo=round(k, 3)); json.dump(spec, open(W + '/spec.json', 'w'), ensure_ascii=False, indent=1); json.dump(tab, open(W + '/tab.json', 'w'), ensure_ascii=False)
     run(sys.executable, HERE + '/shoot.py', W + '/spec.json', W + '/tab.json', W + '/sheet.jpg')
