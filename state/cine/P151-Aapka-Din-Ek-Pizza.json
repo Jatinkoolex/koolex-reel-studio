@@ -1,0 +1,13 @@
+{
+ "name": "P151-Aapka-Din-Ek-Pizza",
+ "voice": "g:Iapetus",
+ "voice_score": 9.2,
+ "note": "Exceptional Hinglish delivery with perfectly natural conversational pacing, friendly warmth, and clear articulation.",
+ "match": 0.891,
+ "look": {
+  "score": 8,
+  "defects": []
+ },
+ "seconds": 44.8,
+ "delivered": true
+}
