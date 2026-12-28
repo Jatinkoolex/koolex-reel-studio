@@ -539,7 +539,7 @@ film(131, 'Jugnu-Ki-Roshni', 'jugnu', 'jugnu', [
  (('अब अपने लिए चमकिए।' + END[0], 'Ab apne liye chamakiye.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
  'Jugnu ne roshni di. Dukaan kisi aur ki chamki. ✨', 'Aapki roshni abhi kiske kaam aa rahi hai?', '#jugnu', 'Ab apne liye chamakiye', at=.5, tone=D)
 film(132, 'Kamai-Ka-Moza', 'moza', 'moza', [
- (('मेहनत का मोज़ा मिल गया। कमाई का मोज़ा कहाँ गया?', 'Mehnat ka moza mil gaya. Kamai ka moza kahan gaya?'), 'hook', dict(m='line')),
+ (('कपड़े धोए, तो मेहनत का मोज़ा मिल गया। पर कमाई का मोज़ा गायब है!', 'Kapde dhoye, to mehnat ka moza mil gaya. Par kamai ka moza gayab hai!'), 'hook', dict(m='line')),
  (('आप रील बनाते हैं, एडिट करते हैं, और दिन भर मेहनत करते हैं।', 'Aap reel banate hain, edit karte hain, aur din bhar mehnat karte hain.'), 'story', dict(m='drum', count=[['Reel', .04, '#e0407a'], ['Edit', .34, '#17905a'], ['Mehnat!', .64, '#3a57e8']])),
  (('फिर पता चलता है कि कमाई वाला मोज़ा किसी और की रस्सी पर सूख रहा है।', 'Phir pata chalta hai ki kamai wala moza kisi aur ki rassi par sookh raha hai.'), 'sting', dict(m='pados', find=.34)),
  (('क्रिएटर्स, मेहनत और कमाई एक जोड़ी है। इन्हें साथ रहना चाहिए।', 'Creators, mehnat aur kamai ek jodi hai. Inhe saath rehna chahiye.'), 'you', dict(m='jodi', jodi=.26)),
