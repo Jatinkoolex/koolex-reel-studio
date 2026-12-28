@@ -1,0 +1,333 @@
+{
+ "id": "P163",
+ "name": "P163-Mujhe-Kyun-Chunenge",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Charon"
+  },
+  {
+   "a": "Leda",
+   "b": "Iapetus"
+  },
+  {
+   "a": "Kore",
+   "b": "Charon"
+  }
+ ],
+ "engine": "saahi",
+ "at": 0.35,
+ "mood": "saahi",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "कूलेक्स मुझे ही क्यों चुनेगा? मुझमें ख़ास क्या है?",
+   "cap": "Koolex mujhe hi kyun chunega? Mujhme khaas kya hai?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "ये मैं बताता हूँ। पहले अपनी रील दिखाइए।",
+   "cap": "Ye main bataata hoon. Pehle apni reel dikhaiye.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "ये लीजिए। पर मेरे फ़ॉलोअर्स तो आप गिनेंगे ना?",
+   "cap": "Ye lijiye. Par mere followers to aap ginenge na?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं। कूलेक्स क्रिएटर्स का कॉन्टेंट देखता है, फ़ॉलोअर्स नहीं गिनता।",
+   "cap": "Nahi. Koolex creators ka content dekhta hai, followers nahi ginta.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "सच? और चुने जाने पर मिलता क्या है?",
+   "cap": "Sach? Aur chune jaane par milta kya hai?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स एक इंडियन ब्रांड है, वही इसे बनाता है।",
+   "cap": "Aapke naam ka online store. Koolex ek Indian brand hai, wahi ise banata hai.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "और उस स्टोर में क्या होगा?",
+   "cap": "Aur us store mein kya hoga?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट मुझे सँभालना होगा?",
+   "cap": "Aur payment, delivery, support mujhe sambhalna hoga?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। आप बस शेयर कीजिए, हर सेल पर कमाई आपकी।",
+   "cap": "Wo sab Koolex karega. Aap bas share kijiye, har sale par kamai aapki.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "तो फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "To followers kitne chahiye?",
+   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "अभी तो कहा, गिनती नहीं! बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा।",
+   "cap": "Abhi to kaha, ginti nahi! Bas account public ho. Comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "reel": 0.5,
+   "show": [
+    [
+     "text",
+     0.45,
+     "Reel dikhaiye",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "reel": -1,
+   "lens": 1,
+   "show": [
+    [
+     "text",
+     0.35,
+     "Ginenge?",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "reel": -1,
+   "pass": 0.22,
+   "show": [
+    [
+     "text",
+     0.62,
+     "Ginti nahi",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "smile",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.35,
+     "Milta kya hai?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 430,
+   "open": 0.06,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 430,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.26,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.42,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.52
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Ginti nahi, content"
+  }
+ ],
+ "caption": "Koolex mujhe hi kyun chunega? 🦔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki sabse khaas reel kis baare mein hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #contentmatters\n\nGinti nahi, content: Comment STORE"
+}
