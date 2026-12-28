@@ -575,3 +575,29 @@ film(134, 'Girgit-Ka-Apna-Rang', 'girgit', 'girgit', [
  (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=FL)),
  (('अपना रंग, अपना स्टोर।' + END[0], 'Apna rang, apna store.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
  'Har brand ke liye naya rang? 🦎', 'Aapko ab tak sabse ajeeb brief kya mila hai?', '#girgit', 'Apna rang, apna store', at=.5, tone=D)
+film(135, 'Baaja-Aapka-Lifaafa-Kiska', 'band', 'band', [
+ (('बाजा आपने बजाया। लिफ़ाफ़ा कोई और क्यों ले गया?', 'Baaja aapne bajaya. Lifaafa koi aur kyun le gaya?'), 'hook', dict(play=1)),
+ (('हर शादी में आप पूरी जान लगाकर बजाते हैं, और सारे लोग झूम उठते हैं।', 'Har shaadi mein aap poori jaan lagakar bajaate hain, aur saare log jhoom uthte hain.'), 'story', dict(play=1, count=[['Poori jaan!', .2, '#7a45d8'], ['Sab jhoom uthe', .6, '#17905a']])),
+ (('फिर लिफ़ाफ़ा किसी और की जेब में जाता है, और आपको मिलता है बस थैंक यू।', 'Phir lifaafa kisi aur ki jeb mein jaata hai, aur aapko milta hai bas thank you.'), 'sting', dict(env=.12, sad=1, note=.74)),
+ (('क्रिएटर्स, आपकी हर रील ऐसा ही एक बाजा है। अब बैंड भी अपना बनाइए।', 'Creators, aapki har reel aisa hi ek baaja hai. Ab band bhi apna banaiye.'), 'you', dict(play=1, big=['Band bhi apna!', .62, '#e0407a'])),
+ (('कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(shopq=.24, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, shopq=-9, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=FL)),
+ (('अब लिफ़ाफ़ा भी आपका।' + END[0], 'Ab lifaafa bhi aapka.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Baaja aapka. Lifaafa kiska? 🎺', 'Aapka lifaafa abhi kiski jeb mein hai?', '#bandbaaja', 'Lifaafa aapka', at=.5, tone=D)
+film(136, 'Kamai-Ka-Raasta', 'gps', 'gps', [
+ (('मुझे मेरी कमाई तक जाना है। रास्ता बताइए।', 'Mujhe meri kamai tak jaana hai. Raasta bataiye.'), 'hook', dict(who='a')),
+ (('रास्ता ढूँढ रहे हैं। आगे फ़्री का काम है, कृपया वहाँ मत मुड़िए।', 'Raasta dhoondh rahe hain. Aage free ka kaam hai, kripya wahan mat mudiye.'), 'story', dict(who='b', ma='think', pin=['FREE', 'KA KAAM'], turn=['o', 'Raasta dhoondh rahe', .02, '#2f6bf0'])),
+ (('पर सारे क्रिएटर्स तो वहीं जा रहे हैं!', 'Par saare creators to wahin ja rahe hain!'), 'story', dict(who='a', ma='wow', bad=1, pin=['FREE', 'KA KAAM'])),
+ (('उस रास्ते पर सिर्फ़ थैंक यू मिलता है। कृपया यू टर्न लीजिए।', 'Us raaste par sirf thank you milta hai. Kripya U-turn lijiye.'), 'sting', dict(who='b', ma='sad', bad=1, pin=['SIRF', 'THANK YOU', '#5d6b7e'], uq=.62, turn=['u', 'U-turn lijiye', .56, '#e8354a'])),
+ (('तो फिर सही रास्ता कौनसा है?', 'To phir sahi raasta kaunsa hai?'), 'you', dict(who='a', ma='think')),
+ (('सीधा आपके अपने स्टोर तक। कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।', 'Seedha aapke apne store tak. Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.'), 'offer', dict(who='b', ma='wow', ok=1, shop=470, open=.14, top='Koolex: Indian brand')),
+ (('वहाँ बिकता क्या है?', 'Wahan bikta kya hai?'), 'you', dict(who='a', ma='think', ok=1, shop=470, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', ok=1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1375, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट?', 'Aur payment, delivery, support?'), 'you', dict(who='a', ma='think', ok=1, show=[['box', .04, 'Payment', 210, '#3a57e8'], ['box', .3, 'Delivery', 540, '#e07a16'], ['box', .58, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।', 'Wo sab Koolex dekhega. Aur har sale par kamai creator ki.'), 'offer', dict(who='b', ma='wow', ok=1, show=[['text', .03, 'Sab Koolex karega', 540, '#7a45d8'], ['coins', .46]])),
+ (('पर मेरे फ़ॉलोअर्स तो कम हैं।', 'Par mere followers to kam hain.'), 'you', dict(who='a', ma='sad', ok=1, show=[['text', .2, 'Followers kam?', 540, '#5d6b7e']])),
+ (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='b', ma='wow', ok=1, top='Comment kijiye', set='cta'))],
+ 'Map se poocha: meri kamai ka raasta kaunsa hai? 🗺️', 'Aap kitni baar free ke kaam par mud chuke hain?', '#navigation', 'Sahi raasta', at=.5, who='abababababab',
+ tone=dict(a='a friendly, slightly impatient young man driving, funny and natural', b='a calm, polite navigation voice with dry humour, warm and human, natural'), cast=[dict(a='Achird', b='Leda'), dict(a='Achird', b='Gacrux'), dict(a='Puck', b='Leda')])
