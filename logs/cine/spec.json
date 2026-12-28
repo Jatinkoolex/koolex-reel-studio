@@ -1,90 +1,102 @@
 {
- "id": "P140",
- "name": "P140-Raat-Do-Baje-Fridge",
+ "id": "P138",
+ "name": "P138-Aankhon-Ka-Test",
  "hold": 3.0,
  "cast": [
   {
-   "a": "Gacrux",
-   "b": "Achird"
+   "a": "Iapetus",
+   "b": "Leda"
   },
   {
-   "a": "Leda",
-   "b": "Achird"
+   "a": "Achird",
+   "b": "Leda"
   },
   {
-   "a": "Gacrux",
-   "b": "Puck"
+   "a": "Charon",
+   "b": "Leda"
   }
  ],
- "engine": "fridge",
+ "engine": "chashma",
  "at": 0.5,
- "mood": "fridge",
+ "mood": "chashma",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "रात के दो बजे फिर आ गए? अंदर कुछ नहीं है।",
-   "cap": "Raat ke do baje phir aa gaye? Andar kuch nahi hai.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "say": "क्रिएटर्स को एक लाइन कभी साफ़ नहीं दिखती। ज़रा पढ़िए।",
+   "cap": "Creators ko ek line kabhi saaf nahi dikhti. Zara padhiye.",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   },
   {
-   "say": "रात भर रील एडिट की है। कुछ तो होगा?",
-   "cap": "Raat bhar reel edit ki hai. Kuch to hoga?",
-   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "say": "काम। मेहनत। रील। पर आख़िरी लाइन धुंधली है।",
+   "cap": "Kaam. Mehnat. Reel. Par aakhri line dhundhli hai.",
+   "tone": "a cheerful young woman creator, expressive and natural",
    "who": "b"
   },
   {
-   "say": "सिर्फ़ थैंक यू पड़े हैं। बिल्कुल आपकी कमाई की तरह।",
-   "cap": "Sirf thank you pade hain. Bilkul aapki kamai ki tarah.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "say": "वहाँ कमाई लिखा है।",
+   "cap": "Wahan kamai likha hai.",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   },
   {
-   "say": "हर क्रिएटर का यही हाल है। अब क्या करें?",
-   "cap": "Har creator ka yahi haal hai. Ab kya karein?",
-   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "say": "कमाई? मुझे तो हर जगह थैंक यू दिखता है!",
+   "cap": "Kamai? Mujhe to har jagah thank you dikhta hai!",
+   "tone": "a cheerful young woman creator, expressive and natural",
    "who": "b"
   },
   {
-   "say": "अपना स्टोर खोलिए! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
-   "cap": "Apna store kholiye! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "say": "ये चश्मा लगाइए। अब क्या दिख रहा है?",
+   "cap": "Ye chashma lagaiye. Ab kya dikh raha hai?",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   },
   {
-   "say": "उसमें बिकता क्या है?",
-   "cap": "Usme bikta kya hai?",
-   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "say": "एस, टी, ओ, आर, ई। स्टोर!",
+   "cap": "S, T, O, R, E. Store!",
+   "tone": "a cheerful young woman creator, expressive and natural",
+   "who": "b"
+  },
+  {
+   "say": "बिल्कुल! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Bilkul! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a kind, witty older optician, calm and warm, natural",
+   "who": "a"
+  },
+  {
+   "say": "और उसमें बिकता क्या है?",
+   "cap": "Aur usme bikta kya hai?",
+   "tone": "a cheerful young woman creator, expressive and natural",
    "who": "b"
   },
   {
    "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   },
   {
-   "say": "और पेमेंट, डिलीवरी, सपोर्ट? मैं तो अभी भूखा हूँ!",
-   "cap": "Aur payment, delivery, support? Main to abhi bhookha hoon!",
-   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "say": "पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?",
+   "cap": "Payment, delivery aur support kaun dekhega?",
+   "tone": "a cheerful young woman creator, expressive and natural",
    "who": "b"
   },
   {
    "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
    "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   },
   {
    "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
    "cap": "Par mere followers to kam hain.",
-   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "tone": "a cheerful young woman creator, expressive and natural",
    "who": "b"
   },
   {
    "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
    "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "tone": "a kind, witty older optician, calm and warm, natural",
    "who": "a"
   }
  ],
@@ -97,8 +109,7 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "think",
-   "mb": "sad"
+   "mb": "think"
   },
   {
    "set": "v",
@@ -109,7 +120,12 @@
    "pop": [],
    "who": "b",
    "mb": "think",
-   "opn": 0.5
+   "rd": [
+    0.02,
+    0.2,
+    0.42,
+    0.62
+   ]
   },
   {
    "set": "v",
@@ -119,9 +135,8 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "sad",
-   "mb": "sad",
-   "door": 1
+   "mb": "wow",
+   "clear": 1
   },
   {
    "set": "v",
@@ -133,7 +148,7 @@
    "who": "b",
    "mb": "sad",
    "ma": "think",
-   "door": 1
+   "chart": "ty"
   },
   {
    "set": "v",
@@ -143,11 +158,9 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "wow",
    "mb": "wow",
-   "door": 1,
-   "open": 0.1,
-   "top": "Koolex: Indian brand"
+   "chart": 2,
+   "wear": 0.2
   },
   {
    "set": "v",
@@ -157,10 +170,17 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "think",
-   "door": 1,
-   "on": 1,
-   "top": "Store mein kya?"
+   "mb": "wow",
+   "ma": "wow",
+   "gl": 1,
+   "chart": 2,
+   "rd": [
+    0.02,
+    0.17,
+    0.33,
+    0.48,
+    0.63
+   ]
   },
   {
    "set": "v",
@@ -168,20 +188,13 @@
     6
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:pink",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
+   "pop": [],
    "who": "a",
-   "door": 1,
-   "on": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   "mb": "wow",
+   "gl": 1,
+   "chart": 0,
+   "shop": 520,
+   "open": 0.1
   },
   {
    "set": "v",
@@ -191,27 +204,60 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "sad",
-   "door": 1,
-   "on": 1,
+   "mb": "think",
+   "gl": 1,
+   "chart": 0,
+   "shop": 520
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "a",
+   "gl": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "gl": 1,
+   "chart": 0,
    "show": [
     [
      "box",
-     0.03,
+     0.04,
      "Payment",
      210,
      "#3a57e8"
     ],
     [
      "box",
-     0.18,
+     0.24,
      "Delivery",
      540,
      "#e07a16"
     ],
     [
      "box",
-     0.34,
+     0.46,
      "Support",
      870,
      "#7a45d8"
@@ -221,15 +267,14 @@
   {
    "set": "v",
    "lines": [
-    8
+    10
    ],
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "wow",
    "mb": "wow",
-   "door": 1,
-   "on": 1,
+   "gl": 1,
+   "chart": 0,
    "show": [
     [
      "text",
@@ -247,14 +292,14 @@
   {
    "set": "v",
    "lines": [
-    9
+    11
    ],
    "sky": "s",
    "pop": [],
    "who": "b",
    "mb": "think",
-   "door": 1,
-   "on": 1,
+   "gl": 1,
+   "chart": 0,
    "show": [
     [
      "text",
@@ -268,31 +313,30 @@
   {
    "set": "cta",
    "lines": [
-    10
+    12
    ],
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "wow",
    "mb": "wow",
-   "door": 1,
-   "on": 1,
+   "gl": 1,
+   "chart": 0,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Raat ke 2 baje fridge ne sach bol diya 😭\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap raat ko kitne baje tak edit karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #latenight\n\nAb andar kuch hoga: Comment STORE",
+ "caption": "Aakhri line creators ko kabhi nahi dikhti 👓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko aakhri line kya dikh rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #eyetest\n\nAb saaf dikh raha hai: Comment STORE",
  "voice": {
-  "name": "Gacrux+Achird",
-  "score": 8.65,
+  "name": "Charon+Leda",
+  "score": 9.0,
   "match": 0.893,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 9,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational tone between both voice actors with natural pacing, clear diction, and great dynamic rhythm for a reel.",
-   "score": 8.65
+   "note": "Exceptional conversational dynamic between both speakers with natural timing, clear diction, and convincing reel-style reel delivery.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
