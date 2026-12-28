@@ -1,49 +1,49 @@
 {
- "id": "P86",
- "name": "P86-Race-Usne-Jeeti",
+ "id": "P87",
+ "name": "P87-Khilone-Baat-Karte-Hain",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "daud",
- "at": 0.52,
- "mood": "daud",
+ "engine": "khilone",
+ "at": 0.62,
+ "mood": "khilone",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "रेस उसने जीती। पर ट्रॉफ़ी किसी और को मिली।",
-   "cap": "Race usne jeeti. Par trophy kisi aur ko mili.",
+   "say": "रात को दुकान बंद होते ही, खिलौने बातें करते हैं।",
+   "cap": "Raat ko dukaan band hote hi, khilone baatein karte hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "सबको पीछे छोड़कर, फ़िनिश लाइन उसने पार की।",
-   "cap": "Sabko peeche chhodkar, finish line usne paar ki.",
+   "say": "पिंक बोला, आज मैं एक रील में आया! सबने पूछा, कहाँ मिलेगा?",
+   "cap": "Pink bola, aaj main ek reel mein aaya! Sabne poocha, kahan milega?",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "पर भीड़ ने जो नाम पुकारा, वो उसका नहीं था।",
-   "cap": "Par bheed ne jo naam pukaara, wo uska nahi tha.",
+   "say": "पर्पल बोला, फिर? पिंक बोला, फिर कुछ नहीं। उस क्रिएटर की अपनी दुकान ही नहीं थी।",
+   "cap": "Purple bola, phir? Pink bola, phir kuch nahi. Us creator ki apni dukaan hi nahi thi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "वो पलटी, तो सबने देखा। जर्सी पर किसी और का नाम था।",
-   "cap": "Wo palti, to sabne dekha. Jersey par kisi aur ka naam tha.",
+   "say": "तभी सब चुप हो गए। और आपकी तरफ़ देखा।",
+   "cap": "Tabhi sab chup ho gaye. Aur aapki taraf dekha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, दौड़ती आपकी रील है। जीतता किसी और का ब्रांड।",
-   "cap": "Creators, daudti aapki reel hai. Jeetta kisi aur ka brand.",
+   "say": "क्रिएटर्स, लोग पूछते आपसे हैं, और ख़रीदते किसी और से।",
+   "cap": "Creators, log poochte aapse hain, aur khareedte kisi aur se.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपके नाम की जर्सी देते हैं। आपका अपना ऑनलाइन स्टोर।",
-   "cap": "Koolex ek Indian brand hai. Hum aapko aapke naam ki jersey dete hain. Aapka apna online store.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "और ये हैं कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Aur ye hain Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अगली रेस अपने नाम से। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Agli race apne naam se. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब कहिए, मेरे स्टोर पर मिलेगा। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab kahiye, mere store par milega. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,102 +68,133 @@
    "lines": [
     0
    ],
-   "sky": "r",
-   "pop": [],
-   "run": "hook"
+   "sky": "k",
+   "pop": []
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "run": 1,
-   "tape": 0.72
+   "talk": [
+    [
+     "pink",
+     "Main reel mein aaya!",
+     0.1,
+     0.56
+    ],
+    [
+     "pink",
+     "Sabne poocha:|kahan milega?",
+     0.58,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "shout": 1,
-   "jump": 1
+   "talk": [
+    [
+     "purple",
+     "Phir?",
+     0.1,
+     0.3
+    ],
+    [
+     "pink",
+     "Phir kuch nahi…",
+     0.33,
+     0.58
+    ],
+    [
+     "pink",
+     "Uski apni dukaan|hi nahi thi!",
+     0.6,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "r",
+   "sky": "k",
    "pop": [],
-   "turnr": 0.12
+   "look": 0.42
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "r",
+   "sky": "k",
+   "top": "Roz ka sawaal",
    "pop": [],
-   "lose": 1,
-   "big": [
-    "Reel aapki, jeet unki",
-    0.04
-   ]
+   "ask": 1,
+   "fnd": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "r",
-   "top": "Ab naam aapka",
+   "sky": "k",
+   "top": "Ab aapki dukaan",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
-     480,
+     470,
      690,
      0.05
     ]
    ],
-   "jersey": 0.4,
-   "rise": 0.72
+   "on": 0.46,
+   "store": 1
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:pink",
+     "card:Soft toy +/garam bottle/#7a45d8",
      540,
-     900,
-     1375
+     470,
+     720,
+     0.3
     ]
    ],
-   "dim": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Har sale par kamai",
    "pop": [],
-   "run": 1,
+   "lit": 1,
+   "store": 2,
    "flow": 1,
-   "team": [
-    0.5,
-    0.6,
-    0.69
+   "tags": [
+    0.57,
+    0.67,
+    0.78
    ]
   },
   {
@@ -171,11 +202,11 @@
    "lines": [
     8
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Koi bhi creator",
    "pop": [],
-   "run": 1,
-   "pub": [
+   "lit": 1,
+   "hang": [
     0.05,
     0.5
    ]
@@ -185,28 +216,29 @@
    "lines": [
     9
    ],
-   "sky": "r",
+   "sky": "k",
    "top": "Comment kijiye",
    "pop": [],
-   "win": 1,
-   "jump": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   }
  ],
- "caption": "Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki jersey par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam se daudiye: Comment STORE",
+ "caption": "Raat ko dukaan band hote hi, khilone baatein karte hain… 🌙🧸\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nFollowers aapse sabse zyada kya poochte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nMere store par milega: Comment STORE",
  "ver": "-v2",
  "voice": {
   "name": "g:Achird",
-  "score": 8.53,
-  "match": 0.881,
+  "score": 9.0,
+  "match": 0.904,
   "judge": {
-   "human": 8,
-   "warmth": 9,
+   "human": 9,
+   "warmth": 8,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Great pacing and emotional tone, sounds like a professional commercial.",
-   "score": 8.6
+   "note": "Excellent conversational flow with natural pauses; the transition from the toy story to the business pitch is seamless and engaging.",
+   "score": 9.0
   },
-  "tempo": 1.03
+  "tempo": 1.01
  }
 }
