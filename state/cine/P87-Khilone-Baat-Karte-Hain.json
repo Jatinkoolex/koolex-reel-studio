@@ -1,10 +1,10 @@
 {
  "name": "P87-Khilone-Baat-Karte-Hain",
- "voice": "g:Iapetus",
- "voice_score": 8.01,
- "note": "Great pacing and natural pauses, sounds like a real person narrating.",
- "match": 0.9,
+ "voice": "g:Achird",
+ "voice_score": 9.0,
+ "note": "Excellent conversational flow with natural pauses; the transition from the toy story to the business pitch is seamless and engaging.",
+ "match": 0.904,
  "look": null,
- "seconds": 56.0,
+ "seconds": 52.9,
  "delivered": true
 }
