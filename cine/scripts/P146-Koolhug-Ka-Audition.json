@@ -1,0 +1,324 @@
+{
+ "id": "P146",
+ "name": "P146-Koolhug-Ka-Audition",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Puck"
+  }
+ ],
+ "engine": "audition",
+ "at": 0.5,
+ "mood": "audition",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "क्रिएटर्स की रील के लिए ऑडिशन शुरू! अपना नाम बताइए।",
+   "cap": "Creators ki reel ke liye audition shuru! Apna naam bataiye.",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग! सॉफ़्ट टॉय हूँ, गरम पानी की बोतल के साथ आता हूँ।",
+   "cap": "Koolhug! Soft toy hoon, garam paani ki bottle ke saath aata hoon.",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  },
+  {
+   "say": "कुकिंग वाली रील में क्या करेंगे?",
+   "cap": "Cooking wali reel mein kya karenge?",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "शेफ़ के पास बैठकर तारीफ़ करूँगा!",
+   "cap": "Chef ke paas baithkar taareef karunga!",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  },
+  {
+   "say": "और ट्रैवल, गेमिंग या पढ़ाई वाली रील में?",
+   "cap": "Aur travel, gaming ya padhai wali reel mein?",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "सफ़र में साथी, गेम में चीयर, और पढ़ाई में हग!",
+   "cap": "Safar mein saathi, game mein cheer, aur padhai mein hug!",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  },
+  {
+   "say": "वाह! पर इसमें क्रिएटर को क्या मिलेगा?",
+   "cap": "Waah! Par isme creator ko kya milega?",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "अपने नाम का ऑनलाइन स्टोर, और हर सेल पर कमाई! ये कूलेक्स बनाता है, जो एक इंडियन ब्रांड है।",
+   "cap": "Apne naam ka online store, aur har sale par kamai! Ye Koolex banata hai, jo ek Indian brand hai.",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  },
+  {
+   "say": "फिर पेमेंट, डिलीवरी, सपोर्ट कौन करेगा?",
+   "cap": "Phir payment, delivery, support kaun karega?",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "सब कूलेक्स। क्रिएटर बस रील बनाए।",
+   "cap": "Sab Koolex. Creator bas reel banaye.",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  },
+  {
+   "say": "सिलेक्टेड! बस ये बताइए, फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Selected! Bas ye bataiye, followers kitne chahiye?",
+   "tone": "a cheerful film director at an audition, warm and funny, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। स्टोर कमेंट कीजिए, और कूलेक्स का डी एम आएगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. STORE comment kijiye, aur Koolex ka DM aayega.",
+   "tone": "a cute, cheerful soft toy character, sweet and lively but natural, not squeaky",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "clap": 0.1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "big2": [
+    [
+     "Koolhug",
+     0.02,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "tk": "TAKE 2"
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "tk": "TAKE 2",
+   "props": [
+    [
+     "chef",
+     0.04
+    ]
+   ],
+   "big2": [
+    [
+     "Cooking",
+     0.06,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "tk": "TAKE 3",
+   "props": [
+    [
+     "chef",
+     -1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "tk": "TAKE 3",
+   "props": [
+    [
+     "sun",
+     0.02
+    ],
+    [
+     "game",
+     0.36
+    ],
+    [
+     "study",
+     0.68
+    ]
+   ],
+   "big2": [
+    [
+     "Travel",
+     0.02,
+     "#17905a"
+    ],
+    [
+     "Gaming",
+     0.36,
+     "#7a45d8"
+    ],
+    [
+     "Padhai",
+     0.68,
+     "#c2255c"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "tk": "TAKE 4"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "tk": "TAKE 4",
+   "shop": 500,
+   "open": 0.1,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "tk": "TAKE 5",
+   "shop": 500,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.3,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.5,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "tk": "TAKE 5",
+   "shop": 500,
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "tk": "FINAL",
+   "stamp": 0.08
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "tk": "FINAL",
+   "top": "Aapki baari"
+  }
+ ],
+ "caption": "Koolhug ne har tarah ki reel ke liye audition diya 🎬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kis tarah ki reels banate hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #audition\n\nAb aapki baari: Comment STORE"
+}
