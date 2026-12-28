@@ -1,10 +1,10 @@
 {
  "name": "P82-Darzi-Ka-Coat",
- "voice": "ritu_hi_reels",
- "voice_score": 7.5,
- "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
- "match": 0.871,
+ "voice": "g:Iapetus",
+ "voice_score": 8.83,
+ "note": "Excellent storytelling and transition to the pitch; sounds like a professional voice-over artist.",
+ "match": 0.902,
  "look": null,
- "seconds": 48.4,
+ "seconds": 55.7,
  "delivered": true
 }
