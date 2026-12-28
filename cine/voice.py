@@ -77,7 +77,7 @@ def gemini_say(parts, voice, who=None):
     for m in ('gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'):
         for k in aw.all_keys():
             try:
-                d = post(f'{GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': tx}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': sc}}, timeout=170)
+                d = post(f'{GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': tx}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': sc}}, timeout=80)
                 b = b''.join(base64.b64decode(p['inlineData']['data']) for p in d['candidates'][0]['content']['parts'] if 'inlineData' in p); print('voice model', m, voice, flush=True)
                 if b[:4] == b'RIFF': return b
                 f = io.BytesIO(); w = wave.open(f, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b); w.close(); return f.getvalue()
