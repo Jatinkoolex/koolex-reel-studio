@@ -8,12 +8,12 @@
    "b": "Gacrux"
   },
   {
-   "a": "Kore",
-   "b": "Gacrux"
+   "a": "Leda",
+   "b": "Sulafat"
   },
   {
-   "a": "Leda",
-   "b": "Achird"
+   "a": "Kore",
+   "b": "Gacrux"
   }
  ],
  "engine": "aaina",
@@ -28,8 +28,8 @@
    "who": "a"
   },
   {
-   "say": "आप। रात के दो बज रहे हैं। और आप अभी भी एडिट कर रही हैं।",
-   "cap": "Aap. Raat ke do baj rahe hain. Aur aap abhi bhi edit kar rahi hain.",
+   "say": "आप। रात के दो बजे भी एडिट कर रही हैं।",
+   "cap": "Aap. Raat ke do baje bhi edit kar rahi hain.",
    "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
    "who": "b"
   },
