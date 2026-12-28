@@ -114,17 +114,7 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "ma": "think",
-   "zoom": "b",
-   "show": [
-    [
-     "text",
-     0.2,
-     "Pehli reel?",
-     540,
-     "#7a45d8"
-    ]
-   ]
+   "ma": "think"
   },
   {
    "set": "v",
@@ -185,7 +175,6 @@
    "who": "a",
    "ma": "sad",
    "mb": "smile",
-   "zoom": "a",
    "show": [
     [
      "box",
@@ -226,7 +215,6 @@
    "who": "a",
    "ma": "think",
    "on": 1,
-   "zoom": "a",
    "show": [
     [
      "box",
@@ -319,15 +307,7 @@
    "ma": "wow",
    "mb": "smile",
    "on": 1,
-   "zoom": "a",
    "show": [
-    [
-     "text",
-     0.02,
-     "Garam paani!",
-     540,
-     "#0f8a80"
-    ],
     [
      "text",
      0.55,

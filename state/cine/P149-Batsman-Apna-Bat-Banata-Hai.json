@@ -5,9 +5,11 @@
  "note": "Exceptional, natural Hinglish delivery with great clarity and engaging reel-ready pacing.",
  "match": 0.86,
  "look": {
-  "score": 8,
-  "defects": []
+  "score": 0,
+  "defects": [
+   "washed out pieces [9]"
+  ]
  },
  "seconds": 41.4,
- "delivered": true
+ "delivered": false
 }
