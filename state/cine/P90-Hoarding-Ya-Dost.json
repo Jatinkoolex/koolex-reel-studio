@@ -1,15 +1,16 @@
 {
  "name": "P90-Hoarding-Ya-Dost",
- "voice": "aditya_hi_conversational",
- "voice_score": 7.26,
+ "voice": "g:Iapetus",
+ "voice_score": 8.5,
  "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
- "match": 0.841,
+ "match": 0.891,
  "look": {
   "score": 7,
   "defects": [
-   "text partially cut off at top edge in frame 1"
-  ]
+   "important text cut off by the screen edge in frame 12"
+  ],
+  "rationale": "The animation maintains a consistent illustrative style and vibrant color palette. Visual hierarchy is generally effective, though margin safety for text elements is inconsistent in later frames."
  },
- "seconds": 51.9,
+ "seconds": 53,
  "delivered": true
 }
