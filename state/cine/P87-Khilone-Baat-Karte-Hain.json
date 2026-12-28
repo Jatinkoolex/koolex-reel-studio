@@ -1,10 +1,10 @@
 {
  "name": "P87-Khilone-Baat-Karte-Hain",
- "voice": "ritu_hi_reels",
- "voice_score": 8.18,
- "note": "The delivery is exceptionally clear and professional, but it sounds a bit too much like a polished advertisement; it needs more conversational 'thehraav' and casual warmth to feel like a real friend talking.",
- "match": 0.877,
+ "voice": "g:Iapetus",
+ "voice_score": 8.01,
+ "note": "Great pacing and natural pauses, sounds like a real person narrating.",
+ "match": 0.9,
  "look": null,
- "seconds": 48.8,
+ "seconds": 56.0,
  "delivered": true
 }
