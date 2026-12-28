@@ -1,65 +1,60 @@
 {
- "id": "P96",
- "name": "P96-Ek-Percent-Battery",
+ "id": "P97",
+ "name": "P97-Sach-Ya-Jhooth",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "ekpercent",
- "at": 0.24,
- "mood": "ekpercent",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "engine": "signal",
+ "at": 0.3,
+ "mood": "signal",
+ "style": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting",
  "lines": [
   {
-   "say": "मैं आपका फ़ोन हूँ। मेरी बैटरी एक परसेंट बची है।",
-   "cap": "Main aapka phone hoon. Meri battery ek percent bachi hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+   "say": "क्रिएटर्स, सच या झूठ? गाड़ी सिर्फ़ सच पर चलेगी।",
+   "cap": "Creators, sach ya jhooth? Gaadi sirf sach par chalegi.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "जाने से पहले एक राज़ बता दूँ। मैंने आपकी हर रील देखी है।",
-   "cap": "Jaane se pehle ek raaz bata doon. Maine aapki har reel dekhi hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "say": "कमाने के लिए लाखों फ़ॉलोअर्स चाहिए। झूठ। कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
+   "cap": "Kamaane ke liye laakhon followers chahiye. Jhooth. Kitne bhi chalenge. Bas account public ho.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "बत्तीस बार रीटेक। फिर भी आपने हार नहीं मानी।",
-   "cap": "Battees baar retake. Phir bhi aapne haar nahi maani.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "say": "अपनी दुकान खोलना मुश्किल है। झूठ। हम आपके नाम का ऑनलाइन स्टोर बना देते हैं।",
+   "cap": "Apni dukaan kholna mushkil hai. Jhooth. Hum aapke naam ka online store bana dete hain.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "और लोग रोज़ पूछते हैं। ये कहाँ से लिया?",
-   "cap": "Aur log roz poochte hain. Ye kahan se liya?",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+   "say": "हम यानी कूलेक्स। एक इंडियन ब्रांड। बिल्कुल सच।",
+   "cap": "Hum yaani Koolex. Ek Indian brand. Bilkul sach.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "क्रिएटर्स, भरोसा वो आप पर करते हैं। तो दुकान भी आपकी होनी चाहिए।",
-   "cap": "Creators, bharosa wo aap par karte hain. To dukaan bhi aapki honi chahiye.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+   "say": "स्टोर में मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Koolex ek Indian brand hai. Wo aapke naam ka online store banata hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "पैकिंग और डिलीवरी आपको करनी होगी। झूठ। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Packing aur delivery aapko karni hogi. Jhooth. Payment, delivery aur support hamara kaam.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "आप बस शेयर करेंगे। और हर सेल पर कमाएँगे। ये भी सच।",
+   "cap": "Aap bas share karenge. Aur har sale par kamaayenge. Ye bhi sach.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट उनका काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support unka kaam.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "आख़िरी सवाल। अपना स्टोर आपको मिल सकता है? सौ परसेंट सच।",
+   "cap": "Aakhri sawaal. Apna store aapko mil sakta hai? Sau percent sach.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
-  },
-  {
-   "say": "कमेंट में स्टोर लिखिए, वो डी एम करेंगे। और हाँ, चार्जर लगा दीजिए।",
-   "cap": "Comment mein STORE likhiye, wo DM karenge. Aur haan, charger laga dijiye.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+   "say": "कमेंट में स्टोर लिखिए। हम डी एम करेंगे।",
+   "cap": "Comment mein STORE likhiye. Hum DM karenge.",
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   }
  ],
  "shots": [
@@ -70,13 +65,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#27a9ee",
-    "#45b8f5"
-   ],
-   "face": "worry",
-   "low": 1,
-   "hs": 1.02
+   "drive": 0.5,
+   "nosign": 1
   },
   {
    "set": "v",
@@ -85,17 +75,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#8a5cff",
-    "#9a70ff"
+   "sign": [
+    "Laakhon followers",
+    "chahiye"
    ],
-   "face": "whisper",
-   "low": 1,
-   "grid": 1,
-   "hs": 0.95,
-   "big": [
-    "Ek raaz...",
-    0.06
+   "stop": 0.3,
+   "v": 0.44,
+   "go": 0.6,
+   "card": [
+    "Kitne bhi chalenge",
+    "bas account public ho"
    ]
   },
   {
@@ -105,20 +94,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#ff7f66",
-    "#ff927c"
+   "sign": [
+    "Dukaan kholna",
+    "mushkil hai"
    ],
-   "face": "happy",
-   "low": 1,
-   "screen": "takes",
-   "scr": [
-    "#2b2a5c",
-    "#4a3f9c"
-   ],
-   "big": [
-    "Haar nahi maani!",
-    0.6
+   "stop": 0.24,
+   "v": 0.38,
+   "go": 0.5,
+   "card": [
+    "Hum bana dete hain",
+    "aapke naam ka online store"
    ]
   },
   {
@@ -128,39 +113,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#2fc4b2",
-    "#48d0bf"
+   "sign": [
+    "Koolex ek",
+    "Indian brand hai"
    ],
-   "face": "wow",
-   "low": 1,
-   "hs": 0.92,
-   "ask": [
-    [
-     "Link?",
-     250,
-     480,
-     0.12
-    ],
-    [
-     "Kahan milega?",
-     740,
-     400,
-     0.26
-    ],
-    [
-     "Ye kahan se liya?",
-     330,
-     640,
-     0.5,
-     "#e8354a"
-    ],
-    [
-     "Mujhe bhi!",
-     850,
-     600,
-     0.7
-    ]
+   "stop": 0.3,
+   "v": 0.68,
+   "go": 0.76,
+   "ok": 1,
+   "card": [
+    "Bilkul sach!",
+    ""
    ]
   },
   {
@@ -169,16 +132,19 @@
     4
    ],
    "sky": "s",
-   "pop": [],
-   "bg": [
-    "#ff8fb8",
-    "#ffa3c6"
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375,
+     0.05
+    ]
    ],
-   "face": "love",
-   "low": 1,
-   "hx": 305,
-   "hs": 0.86,
-   "flip": 0.62
+   "drive": 0.35,
+   "nosign": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -187,15 +153,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#ffc81f",
-    "#ffd54a"
+   "sign": [
+    "Delivery aapko",
+    "karni hogi"
    ],
-   "face": "happy",
-   "nohero": 1,
-   "store": 1,
-   "open": 0.03,
-   "top": "Koolex: Indian brand"
+   "stop": 0.26,
+   "v": 0.42,
+   "go": 0.54,
+   "lit": [
+    [
+     "Payment",
+     0.54,
+     192,
+     "#1c56b8"
+    ],
+    [
+     "Delivery",
+     0.66,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     0.78,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -203,21 +187,20 @@
     6
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:blue",
-     540,
-     920,
-     1385,
-     0.05
-    ]
+   "pop": [],
+   "sign": [
+    "Har sale par",
+    "kamai aapki"
    ],
-   "bg": [
-    "#ffd9ec",
-    "#ffe6f3"
-   ],
-   "nohero": 1,
-   "top": "Koolhug"
+   "stop": 0.3,
+   "v": 0.76,
+   "go": 0.82,
+   "ok": 1,
+   "flow": 1,
+   "card": [
+    "Kamai aapki!",
+    ""
+   ]
   },
   {
    "set": "v",
@@ -226,114 +209,48 @@
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#2fb878",
-    "#45c58a"
+   "sign": [
+    "Apna store",
+    "mil sakta hai?"
    ],
-   "face": "happy",
-   "low": 1,
-   "flow": 1,
-   "hs": 0.86,
-   "top": "Har sale par kamai",
-   "tiles": [
-    [
-     "Payment",
-     "Koolex",
-     0.57,
-     190,
-     520,
-     "#4c6dff"
-    ],
-    [
-     "Delivery",
-     "Koolex",
-     0.68,
-     540,
-     520,
-     "#ff7a1f"
-    ],
-    [
-     "Support",
-     "Koolex",
-     0.79,
-     890,
-     520,
-     "#8a4be0"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
-   "pop": [],
-   "bg": [
-    "#ffb52e",
-    "#ffc352"
-   ],
-   "face": "wow",
-   "low": 1,
-   "hs": 0.8,
-   "top": "Koi bhi creator",
-   "tiles": [
-    [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     560,
-     "#8a4be0",
-     440
-    ],
-    [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     560,
-     "#e8354a",
-     440
-    ]
+   "stop": 0.26,
+   "v": 0.68,
+   "go": 0.76,
+   "ok": 1,
+   "card": [
+    "100% sach!",
+    ""
    ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    8
    ],
    "sky": "s",
    "pop": [],
-   "bg": [
-    "#8a5cff",
-    "#9a70ff"
-   ],
-   "face": "happy",
-   "low": 1,
-   "hx": 800,
-   "hs": 0.8,
    "store": 1,
-   "nogirl": 1,
-   "sx": 300,
-   "sw": 520,
-   "plug": 0.8,
+   "sc": 0.84,
+   "drive": 0.3,
+   "nosign": 1,
+   "cx": 250,
+   "cs": 0.72,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aapke phone ki battery 1% hai. Aur use ek raaz batana hai 🪫\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka phone aapke baare mein kya bataata? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #1percent\n\nCharger baad mein: Comment STORE",
+ "caption": "Sach ya jhooth? Creators, khel kar dekhiye 🚦\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke kitne jawaab sahi hue? Number likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #sachyajhooth\n\nAakhri signal: Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.911,
+  "score": 8.75,
+  "match": 0.89,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Solid pacing, natural Hinglish tone, great emotional connection.",
-   "score": 9.2
+   "note": "Engaging delivery, good pacing, sounds authentic and energetic.",
+   "score": 8.75
   },
   "tempo": 1.0
  }
