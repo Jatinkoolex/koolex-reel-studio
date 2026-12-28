@@ -1,109 +1,109 @@
 {
- "id": "P107",
- "name": "P107-Aaina-Bolta-Hai",
+ "id": "P109",
+ "name": "P109-Exposure-Ka-Bhoot",
  "hold": 3.0,
  "cast": [
   {
    "a": "Leda",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Leda",
-   "b": "Sulafat"
+   "b": "Achird"
   },
   {
    "a": "Kore",
-   "b": "Gacrux"
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Iapetus"
   }
  ],
- "engine": "aaina",
+ "engine": "bhoot",
  "at": 0.2,
- "mood": "aaina",
+ "mood": "bhoot",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "आईना, आईना, बताओ। सबसे मेहनती क्रिएटर कौन?",
-   "cap": "Aaina, aaina, batao. Sabse mehnati creator kaun?",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
-   "who": "a"
-  },
-  {
-   "say": "आप। रात के दो बजे भी एडिट कर रही हैं।",
-   "cap": "Aap. Raat ke do baje bhi edit kar rahi hain.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "say": "मैं एक्सपोज़र का भूत हूँ! पैसे नहीं, सिर्फ़ एक्सपोज़र दूँगा!",
+   "cap": "Main exposure ka bhoot hoon! Paise nahi, sirf exposure doonga!",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
    "who": "b"
   },
   {
-   "say": "और सबसे ज़्यादा कमाता कौन है?",
-   "cap": "Aur sabse zyada kamaata kaun hai?",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "say": "अरे, आप फिर आ गए?",
+   "cap": "Arre, aap phir aa gaye?",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
    "who": "a"
   },
   {
-   "say": "वो, जिसका सामान आपकी रील से बिकता है।",
-   "cap": "Wo, jiska saamaan aapki reel se bikta hai.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "say": "मैं तो हर डी एम में आता हूँ। फ़्री में रील बना दो।",
+   "cap": "Main to har DM mein aata hoon. Free mein reel bana do.",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
    "who": "b"
   },
   {
-   "say": "ये तो ग़लत बात है।",
-   "cap": "Ye to galat baat hai.",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "say": "और एक्सपोज़र से बिजली का बिल भरता है क्या?",
+   "cap": "Aur exposure se bijli ka bill bharta hai kya?",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
    "who": "a"
   },
   {
-   "say": "तो अपना स्टोर खोलिए। कूलेक्स इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "To apna store kholiye. Koolex Indian brand hai. Wo aapke naam ka online store banata hai.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "say": "नहीं। इसीलिए तो अंधेरा है।",
+   "cap": "Nahi. Isiliye to andhera hai.",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
    "who": "b"
   },
   {
-   "say": "उसमें बिकेगा क्या?",
-   "cap": "Usme bikega kya?",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "say": "तो सुनिए। कूलेक्स इंडियन ब्रांड है। वो क्रिएटर के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To suniye. Koolex Indian brand hai. Wo creator ke naam ka online store banata hai.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
    "who": "a"
+  },
+  {
+   "say": "स्टोर? उसमें क्या बिकता है?",
+   "cap": "Store? Usme kya bikta hai?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
   },
   {
    "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
-   "who": "b"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट। ये सब मुझसे नहीं होगा।",
-   "cap": "Payment, delivery, support. Ye sab mujhse nahi hoga.",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
    "who": "a"
   },
   {
-   "say": "वो सब कूलेक्स करता है। आप बस शेयर कीजिए। हर सेल पर कमाई आपकी।",
-   "cap": "Wo sab Koolex karta hai. Aap bas share kijiye. Har sale par kamai aapki.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "say": "और पैसे किसे मिलते हैं?",
+   "cap": "Aur paise kise milte hain?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
    "who": "b"
+  },
+  {
+   "say": "हर सेल पर क्रिएटर को। पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Har sale par creator ko. Payment, delivery, support, sab Koolex karta hai.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
   },
   {
    "say": "फ़ॉलोअर्स कम हों, तो भी?",
    "cap": "Followers kam hon, to bhi?",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
-   "who": "a"
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
   },
   {
    "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
    "cap": "Kitne bhi chalenge. Bas account public ho.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
-   "who": "b"
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
   },
   {
-   "say": "आईना, आईना, अब मैं क्या करूँ?",
-   "cap": "Aaina, aaina, ab main kya karun?",
-   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
-   "who": "a"
+   "say": "मैं भी क्रिएटर बनूँगा! क्या करना है?",
+   "cap": "Main bhi creator banunga! Kya karna hai?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
   },
   {
    "say": "कमेंट में स्टोर लिखिए। कूलेक्स आपको डी एम करेगा।",
    "cap": "Comment mein STORE likhiye. Koolex aapko DM karega.",
-   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
-   "who": "b"
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
   }
  ],
  "shots": [
@@ -114,8 +114,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think"
+   "who": "b",
+   "mb": "boo",
+   "ma": "wow"
   },
   {
    "set": "v",
@@ -124,17 +125,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "show": [
-    [
-     "text",
-     0.16,
-     "Raat ke 2 baje",
-     540,
-     "#3a57e8"
-    ]
-   ]
+   "who": "a",
+   "ma": "think"
   },
   {
    "set": "v",
@@ -143,9 +135,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "smile",
-   "mb": "think"
+   "who": "b",
+   "mb": "boo",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Free mein reel?",
+     540,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -154,13 +154,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "sad",
-   "ma": "wow",
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
    "show": [
     [
-     "reel",
-     0.2
+     "text",
+     0.4,
+     "Bijli ka bill?",
+     540,
+     "#e07a16"
     ]
    ]
   },
@@ -171,15 +174,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "mb": "smile",
-   "show": [
-    [
-     "reel",
-     -1
-    ]
-   ]
+   "who": "b",
+   "mb": "sad",
+   "ma": "smile"
   },
   {
    "set": "v",
@@ -188,11 +185,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "lit": 1,
+   "who": "a",
+   "on": 0.18,
    "ma": "wow",
-   "shop": 470,
-   "open": 0.12,
+   "shop": 440,
+   "open": 0.3,
    "top": "Koolex: Indian brand"
   },
   {
@@ -202,10 +199,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "lit": 1,
-   "ma": "think",
-   "shop": 470,
+   "who": "b",
+   "on": -1,
+   "shop": 440,
    "top": "Store mein kya?"
   },
   {
@@ -216,15 +212,15 @@
    "sky": "s",
    "pop": [
     [
-     "toy:purple",
+     "toy:blue",
      540,
      900,
      1375,
      0.02
     ]
    ],
-   "who": "b",
-   "lit": 1,
+   "who": "a",
+   "on": -1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -235,30 +231,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "lit": 1,
-   "ma": "sad",
+   "who": "b",
+   "on": -1,
+   "ma": "wow",
    "show": [
     [
-     "box",
-     0.02,
-     "Payment",
-     210,
-     "#3a57e8"
-    ],
-    [
-     "box",
+     "text",
      0.2,
-     "Delivery",
+     "Paise kise?",
      540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.36,
-     "Support",
-     870,
-     "#7a45d8"
+     "#5d6b7e"
     ]
    ]
   },
@@ -269,20 +251,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "lit": 1,
+   "who": "a",
+   "on": -1,
    "ma": "wow",
    "show": [
     [
-     "text",
-     0.04,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
+     "coins",
+     0.02
     ],
     [
-     "coins",
-     0.6
+     "text",
+     0.44,
+     "Baaki sab Koolex",
+     540,
+     "#7a45d8"
     ]
    ]
   },
@@ -293,9 +275,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "lit": 1,
-   "ma": "think",
+   "who": "b",
+   "on": -1,
+   "mb": "sad",
    "show": [
     [
      "text",
@@ -313,8 +295,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "lit": 1,
+   "who": "a",
+   "on": -1,
    "show": [
     [
      "log",
@@ -329,9 +311,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "lit": 1,
-   "ma": "smile"
+   "who": "b",
+   "on": -1,
+   "ma": "wow"
   },
   {
    "set": "cta",
@@ -340,25 +322,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "lit": 1,
-   "ma": "wow",
+   "who": "a",
+   "on": -1,
+   "ma": "smile",
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aaina, aaina, batao: sabse mehnati creator kaun? 🪞\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka aaina aapse kya kehta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #aaina\n\nAaine ne sach bol diya: Comment STORE",
+ "caption": "Exposure ka bhoot aapke DM mein bhi aata hai? 👻\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nIs bhoot ne aapko aakhri baar kya kaha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bhoot\n\nBhoot bhagaane ka mantra: Comment STORE",
  "voice": {
-  "name": "Leda+Sulafat",
-  "score": 8.75,
-  "match": 0.917,
+  "name": "Leda+Achird",
+  "score": 9.0,
+  "match": 0.793,
   "judge": {
-   "human": 8,
-   "warmth": 9,
+   "human": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Good emotional tone and pacing, sounds natural and engaging.",
-   "score": 8.75
+   "note": "Solid pacing, natural Hinglish delivery with great comic timing.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
