@@ -1,10 +1,10 @@
 {
  "name": "P80-Chidiya-Aur-Beej",
- "voice": "ishita_hi_social",
- "voice_score": 7.45,
- "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er",
- "match": 0.78,
+ "voice": "g:Iapetus",
+ "voice_score": 8.73,
+ "note": "Engaging storytelling pacing with professional narration quality.",
+ "match": 0.904,
  "look": null,
- "seconds": 49.2,
+ "seconds": 60.6,
  "delivered": true
 }
