@@ -1,70 +1,65 @@
 {
- "id": "P90",
- "name": "P90-Hoarding-Ya-Dost",
+ "id": "P84",
+ "name": "P84-Suraj-Ki-Chhutti",
  "hold": 3.0,
  "cast": [
-  "aditya_hi_conversational",
-  "aditya_hi_conversational"
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "comic",
- "at": 0.55,
- "mood": "comic",
- "style": "Warm, lively storyteller, natural and unhurried",
+ "engine": "suraj",
+ "at": 0.52,
+ "mood": "play",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "बड़े हॉर्डिंग से, कुछ नहीं बिका। दोस्त की एक बात से, सब बिक गया।",
-   "cap": "Bade hoarding se, kuch nahi bika. Dost ki ek baat se, sab bik gaya.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "एक दिन सूरज ने अचानक छुट्टी ले ली।",
+   "cap": "Ek din suraj ne achanak chhutti le li.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "हज़ारों लोग, उस हॉर्डिंग के नीचे से निकले। किसी ने, ऊपर देखा तक नहीं।",
-   "cap": "Hazaaron log, us hoarding ke neeche se nikle. Kisi ne, upar dekha tak nahi.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "गाँव में कोई उठा ही नहीं। मुर्गा सोता रहा, और दुकान बंद रही।",
+   "cap": "Gaon mein koi utha hi nahi. Murga sota raha, aur dukaan band rahi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "उसी सड़क पर, एक लड़की ने अपनी दोस्त से कहा, ये बहुत अच्छा है।",
-   "cap": "Usi sadak par, ek ladki ne apni dost se kaha, ye bahut achha hai.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "सेठ जी भागे आए। सूरज जी, आप चमकते हैं, तभी तो मेरी दुकान चलती है!",
+   "cap": "Seth ji bhaage aaye. Suraj ji, aap chamakte hain, tabhi to meri dukaan chalti hai!",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "दोस्त ने अपनी दोस्त को बताया। उसने, अपनी दोस्त को। और शाम तक, पूरा शहर वही ढूँढ रहा था।",
-   "cap": "Dost ne apni dost ko bataya. Usne, apni dost ko. Aur shaam tak, poora shehar wahi dhoondh raha tha.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "सूरज ने पूछा, और मेरा हिस्सा? सेठ जी बोले, थैंक यू!",
+   "cap": "Suraj ne poocha, aur mera hissa? Seth ji bole, thank you!",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, वो लड़की आप हैं। फ़ॉलोअर्स आप पर, दोस्त जैसा भरोसा करते हैं।",
-   "cap": "Creators, wo ladki aap hain. Followers aap par, dost jaisa bharosa karte hain.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "क्रिएटर्स, वो सूरज आप हैं। चमकते आप हैं, दुकान किसी और की चलती है।",
+   "cap": "Creators, wo suraj aap hain. Chamakte aap hain, dukaan kisi aur ki chalti hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "पर उस भरोसे से, दुकान किसी और की चलती है।",
-   "cap": "Par us bharose se, dukaan kisi aur ki chalti hai.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "कूलेक्स, एक इंडियन ब्रांड है। हम आपके नाम का, ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex, ek Indian brand hai. Hum aapke naam ka, online store banate hain.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "उसमें मिलता है हमारा कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai hamara Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "आप बस स्टोर शेयर कीजिए। अब हर सेल पर, कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट, हमारा काम।",
-   "cap": "Aap bas store share kijiye. Ab har sale par, kamai aapki. Payment, delivery aur support, hamara kaam.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, bas account public ho.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
-  },
-  {
-   "say": "अगली बार दोस्तों को, अपनी दुकान का पता दीजिए। कमेंट में स्टोर लिखिए, हम आपको डी एम करेंगे।",
-   "cap": "Agli baar doston ko, apni dukaan ka pata dijiye. Comment mein STORE likhiye, hum aapko DM karenge.",
-   "tone": "natural, warm, clear, like explaining to a friend across the table"
+   "say": "अब अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab apne liye chamakiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
  "shots": [
@@ -73,33 +68,64 @@
    "lines": [
     0
    ],
-   "sky": "c",
-   "pop": []
+   "sky": "s",
+   "pop": [],
+   "r": 0,
+   "dy": 190,
+   "l": 0,
+   "sun": [
+    540,
+    890,
+    150,
+    "sleep"
+   ]
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "c",
+   "sky": "s",
+   "top": "Subah ke 11 baje…",
    "pop": [],
-   "ad": 1
+   "r": 20,
+   "r1": -12,
+   "l": 0,
+   "moon": 1,
+   "doodh": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "c",
+   "sky": "s",
    "pop": [],
-   "two": 1,
+   "r": 0,
+   "l": 0,
+   "l1": 0.12,
+   "sun": [
+    700,
+    620,
+    150,
+    "ask"
+   ],
+   "wake": 1,
+   "seth": 1,
+   "doodh": 1,
    "say": [
     [
-     "Ye bahut|achha hai!",
-     560,
+     "Suraj ji! Uthiye!",
+     330,
      850,
-     0.56,
-     1,
+     0.24,
+     0.55
+    ],
+    [
+     "Meri dukaan!",
+     330,
+     850,
+     0.6,
      1
     ]
    ]
@@ -109,58 +135,81 @@
    "lines": [
     3
    ],
-   "sky": "c",
+   "sky": "s",
    "pop": [],
-   "grid": 1
+   "r": 0,
+   "l": 0.12,
+   "l1": 0.2,
+   "sun": [
+    700,
+    620,
+    190,
+    "ask"
+   ],
+   "flat": 1,
+   "seth": 1,
+   "doodh": 1,
+   "say": [
+    [
+     "Mera hissa?",
+     330,
+     430,
+     0.16,
+     0.6
+    ],
+    [
+     "Thank you!",
+     330,
+     850,
+     0.66,
+     1,
+     "#e0245e"
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "c",
+   "sky": "s",
    "pop": [],
-   "grid": 2,
-   "big": [
-    "Wo ladki AAP hain!",
-    0.16
-   ]
+   "r": 36,
+   "l": 0.2,
+   "ring": 0.14
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "c",
-   "top": "Bharosa aapka…",
-   "pop": [],
-   "unki": 1
+   "sky": "s",
+   "top": "Ab aapki dukaan",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     300,
+     480,
+     700,
+     0.1
+    ]
+   ],
+   "r": -88,
+   "sun": [
+    850,
+    610,
+    105,
+    "happy"
+   ],
+   "own": 1,
+   "rise": 0.5
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "c",
-   "top": "Dukaan bhi aapki!",
-   "pop": [
-    [
-     "card:KOOLEX/Indian brand/#e0245e",
-     540,
-     505,
-     700,
-     0.05
-    ]
-   ],
-   "store": 1,
-   "rise": 0.46
-  },
-  {
-   "set": "v",
-   "lines": [
-    7
-   ],
-   "sky": "c",
+   "sky": "s",
    "top": "Koolhug",
    "pop": [
     [
@@ -170,93 +219,83 @@
      1375
     ]
    ],
-   "store": 1,
+   "r": -88,
+   "own": 1,
    "dim": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "r": -88,
+   "r1": -171,
+   "turn": 0.5,
+   "own": 1,
+   "sun": [
+    540,
+    575,
+    105,
+    "happy"
+   ],
+   "flow": 1,
+   "houses": [
+    0.58,
+    0.68,
+    0.78
+   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "c",
-   "top": "Har sale par kamai",
-   "pop": [],
-   "first": 1,
-   "flow": 1,
-   "panels": [
-    [
-     "Payment",
-     "hum karenge",
-     "#8ff0c0",
-     "#a9f7d0",
-     0.57,
-     "pay"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     "#ffc27a",
-     "#ffd096",
-     0.67,
-     "del"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     "#a9c4ff",
-     "#bdd2ff",
-     0.78,
-     "sup"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "c",
+   "sky": "s",
    "top": "Koi bhi creator",
    "pop": [],
-   "panels": [
-    [
-     "Followers",
-     "kitne bhi",
-     "#d9bcff",
-     "#e4ceff",
-     0.03,
-     "fol"
-    ],
-    [
-     "Account",
-     "public ho",
-     "#ff9dbb",
-     "#ffb1c9",
-     0.5,
-     "pub"
-    ]
+   "r": -252.5,
+   "sun": [
+    540,
+    600,
+    120,
+    "happy"
+   ],
+   "pub": [
+    0.12,
+    0.5
    ]
   },
   {
    "set": "cta",
    "lines": [
-    10
+    9
    ],
-   "sky": "c",
+   "sky": "s",
    "top": "Comment kijiye",
    "pop": [],
-   "store": 1
+   "r": -450,
+   "own": 1,
+   "crowd": 1
   }
  ],
- "caption": "Bada hoarding ya dost ki baat? Aap kispar bharosa karte hain? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapne kis creator ke kehne par kuch khareeda hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #comic\n\nApni dukaan ka pata: Comment STORE",
+ "caption": "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne liye chamakiye: Comment STORE",
+ "ver": "-v2",
  "voice": {
-  "name": "aditya_hi_conversational",
-  "score": 7.26,
-  "match": 0.841,
+  "name": "g:Achird",
+  "score": 8.51,
+  "match": 0.867,
   "judge": {
-   "score": null,
-   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+   "human": 9,
+   "warmth": 8,
+   "clarity": 9,
+   "energy": 8,
+   "wrong": [],
+   "note": "Excellent delivery with a natural, conversational flow that perfectly captures the storytelling vibe of an Instagram reel.",
+   "score": 8.65
   },
-  "tempo": 1.14
+  "tempo": 1.03
  }
 }
