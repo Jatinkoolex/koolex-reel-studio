@@ -476,3 +476,25 @@ film(126, 'Rassa-Kashi', 'rassa', 'rassa', [
  (FO, 'offer', dict(own=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
  (('चलिए, साथ में खींचते हैं।' + END[0], 'Chaliye, saath mein kheenchte hain.' + END[1]), 'cta', dict(own=1, top='Comment kijiye', set='cta'))],
  'Ek taraf aap akele. Doosri taraf poori team. 💪', 'Aapko sabse zyada kaun kheenchta hai: free kaam, late payment ya thank you?', '#rassakashi', 'Team mein aaiye', at=.5, tone=D)
+film(127, 'Machhli-Kiski-Tokri-Mein', 'talaab', 'talaab', [
+ (('मछली आपने पकड़ी। फिर टोकरी किसी और की क्यों भरी?', 'Machhli aapne pakdi. Phir tokri kisi aur ki kyun bhari?'), 'hook', dict(fish=1, n=3)),
+ (('आप रोज़ रील डालते हैं, इंतज़ार करते हैं, और लोग खिंचे चले आते हैं।', 'Aap roz reel daalte hain, intezaar karte hain, aur log khinche chale aate hain.'), 'story', dict(cast=1, n0=0, count=[['Reel daali', .04, '#7a45d8'], ['Intezaar', .38, '#3a57e8'], ['Log aaye!', .7, '#17905a']])),
+ (('पर हर मछली सीधा किसी और की टोकरी में चली जाती है।', 'Par har machhli seedha kisi aur ki tokri mein chali jaati hai.'), 'sting', dict(fish=1, sad=1, n=1, note=.6)),
+ (('क्रिएटर्स, रील भी आपकी है और मेहनत भी। अब टोकरी भी अपनी रखिए।', 'Creators, reel bhi aapki hai aur mehnat bhi. Ab tokri bhi apni rakhiye.'), 'you', dict(n0=6, away=.62, big=['Tokri bhi apni!', .62, '#7a45d8'])),
+ (('कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(nob=1, shopq=.24, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, shopq=-9, fish=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('अगली मछली आपकी टोकरी में।' + END[0], 'Agli machhli aapki tokri mein.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Reel aapki. Machhli kiski? 🎣', 'Aapki reel ne aaj kya pakda?', '#fishing', 'Tokri apni', at=.5, tone=D)
+film(128, 'Ganna-Aapka-Juice-Kiska', 'ganna', 'ganna', [
+ (('गन्ना आपका था, मेहनत भी आपकी। तो जूस किसने पिया?', 'Ganna aapka tha, mehnat bhi aapki. To juice kisne piya?'), 'hook', dict(run=1, cup=1, f0=.3, f1=.6)),
+ (('आप आइडिया देते हैं, रात भर एडिट करते हैं, और अपना पूरा रस निकाल देते हैं।', 'Aap idea dete hain, raat bhar edit karte hain, aur apna poora ras nikaal dete hain.'), 'story', dict(run=1, cup=1, f0=.1, f1=.95, count=[['Idea', .04, '#7a45d8'], ['Raat bhar edit', .3, '#3a57e8'], ['Poora ras!', .68, '#2f9e57']])),
+ (('फिर जूस किसी और के गिलास में जाता है, और आपको मिलता है बस थैंक यू।', 'Phir juice kisi aur ke glass mein jaata hai, aur aapko milta hai bas thank you.'), 'sting', dict(cup=1, slide=.18, note=.74)),
+ (('क्रिएटर्स, अगला गिलास आपके नाम का होना चाहिए।', 'Creators, agla glass aapke naam ka hona chahiye.'), 'you', dict(run=1, cup=2, f0=0, f1=.95, big=['Agla glass aapka!', .4, '#e0407a'])),
+ (('इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(nomach=1, shopq=.28, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, nomach=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, nomach=1, shopq=-9, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, nomach=1, shopq=-9, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('अब रस भी आपका।' + END[0], 'Ab ras bhi aapka.' + END[1]), 'cta', dict(own=1, nomach=1, shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Ganna aapka. Juice kiska? 🥤', 'Aapka juice abhi kaun pi raha hai?', '#ganna', 'Agla glass aapka', at=.5, tone=D)
