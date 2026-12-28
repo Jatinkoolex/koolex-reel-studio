@@ -24,12 +24,26 @@ def page(pw):
     p.goto(f'http://127.0.0.1:{s.server_address[1]}/cine/index.html'); p.wait_for_function('window.ok'); return p
 
 
+BEAT = [time.time()]
+
+
+def watchdog(limit=75):
+    """The browser sometimes freezes on a cloud machine. No new frame for `limit` seconds: start this part again (at most 5 times)."""
+    def look():
+        while time.time() - BEAT[0] < limit: time.sleep(3)
+        n = int(os.environ.get('SHOOT_TRY', '0')); print('FROZEN, starting again', n + 1, flush=True); subprocess.run(['pkill', '-9', '-P', str(os.getpid())])
+        if n >= 5: os._exit(1)
+        os.environ['SHOOT_TRY'] = str(n + 1); os.execv(sys.executable, [sys.executable, '-u'] + sys.argv)
+    threading.Thread(target=look, daemon=True).start()
+
+
 def shot(p, t, q=.93):
+    BEAT[0] = time.time()
     return base64.b64decode(p.evaluate('([t,q])=>frame(t,q)', [t, q]).split(',', 1)[1])
 
 
 def main():
-    spec = json.load(open(sys.argv[1])); tab = est(spec) if sys.argv[2] == '-' else json.load(open(sys.argv[2])); out = sys.argv[3]
+    watchdog(); spec = json.load(open(sys.argv[1])); tab = est(spec) if sys.argv[2] == '-' else json.load(open(sys.argv[2])); out = sys.argv[3]
     with sync_playwright() as pw:
         p = page(pw); info = p.evaluate('([s,t,f])=>start(s,t,f)', [spec, tab, out.endswith('.jpg')]); json.dump(info, open(out + '.json', 'w'))
         if out.endswith('.jpg'):
@@ -44,7 +58,7 @@ def main():
         for f in range(a, b):
             ff.stdin.write(shot(p, f / 30, .95))
             if f % 60 == 0: print(f - a, '/', b - a, flush=True)
-        ff.stdin.close(); assert ff.wait() == 0
+        ff.stdin.close(); BEAT[0] = time.time() + 300; assert ff.wait() == 0
 
 
 main()
