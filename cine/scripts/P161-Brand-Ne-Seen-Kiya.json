@@ -1,0 +1,341 @@
+{
+ "id": "P161",
+ "name": "P161-Brand-Ne-Seen-Kiya",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Charon"
+  },
+  {
+   "a": "Achird",
+   "b": "Charon"
+  },
+  {
+   "a": "Puck",
+   "b": "Iapetus"
+  }
+ ],
+ "engine": "bandar",
+ "at": 0.5,
+ "mood": "bandar",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "ब्रांड ने मेरा मैसेज सीन किया, पर जवाब नहीं दिया!",
+   "cap": "Brand ne mera message seen kiya, par jawaab nahi diya!",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "अच्छा? कब भेजा था?",
+   "cap": "Achha? Kab bheja tha?",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "तीन हफ़्ते पहले। तब से इसी डाल पर बैठा हूँ।",
+   "cap": "Teen hafte pehle. Tab se isi daal par baitha hoon.",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "क्रिएटर्स दूसरों के जवाब का इंतज़ार क्यों करते हैं? अपना स्टोर खोलिए।",
+   "cap": "Creators doosron ke jawaab ka intezaar kyun karte hain? Apna store kholiye.",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "कहीं आप फिर से मेरा दिल तो नहीं माँग रहे?",
+   "cap": "Kahin aap phir se mera dil to nahi maang rahe?",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "अरे नहीं! कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Arre nahi! Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें बिकता क्या है? केले?",
+   "cap": "Aur usme bikta kya hai? Kele?",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग! सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug! Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट कौन करेगा?",
+   "cap": "Aur payment, delivery, support kaun karega?",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स। आप बस शेयर कीजिए, हर सेल पर कमाई आपकी।",
+   "cap": "Wo sab Koolex. Aap bas share kijiye, har sale par kamai aapki.",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a dramatic, impatient and very funny young man complaining to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। सीन का इंतज़ार छोड़िए, कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Seen ka intezaar chhodiye, comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, deep-voiced and dryly funny friend, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "phone": 1,
+   "seen": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "sad",
+   "phone": 1,
+   "seen": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Kab?",
+     540,
+     "#18935a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "wow",
+   "phone": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.05,
+     "3 hafte",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Intezaar kyun?",
+     540,
+     "#e07a16"
+    ],
+    [
+     "text",
+     0.62,
+     "Apna store",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
+   "dil": 0.45,
+   "show": [
+    [
+     "text",
+     0.3,
+     "Phir se dil?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 430,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 430,
+   "top": "Kele?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.28,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.46,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.52
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Intezaar khatam"
+  }
+ ],
+ "caption": "Brand ne seen karke chhod diya? 🐒\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nSabse lamba seen kitne din ka mila hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #seenzone\n\nIntezaar khatam: Comment STORE"
+}

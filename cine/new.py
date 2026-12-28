@@ -912,3 +912,29 @@ film(160, 'Har-Mahine-Zero-Se', 'pahaad', 'pahaad', [
  (FO, 'offer', dict(shopq=-9, top='Koi bhi creator', slots=FL)),
  (('अगली चढ़ाई अपने नाम से शुरू कीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Agli chadhai apne naam se shuru kijiye. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, top='Ab apne naam se', set='cta'))],
  'Mahine ki 1 taareekh, aur phir zero? 🐐', 'Aapka mahina kaisa gaya: chadhai ya phisal?', '#zerosestart', 'Ab apne naam se', at=.35, tone=D)
+film(161, 'Brand-Ne-Seen-Kiya', 'bandar', 'bandar', [
+ (('ब्रांड ने मेरा मैसेज सीन किया, पर जवाब नहीं दिया!', 'Brand ne mera message seen kiya, par jawaab nahi diya!'), 'hook', dict(who='a', ma='sad', mb='think', phone=1, seen=1)),
+ (('अच्छा? कब भेजा था?', 'Achha? Kab bheja tha?'), 'story', dict(who='b', ma='sad', phone=1, seen=1, show=[['text', .2, 'Kab?', 540, '#18935a']])),
+ (('तीन हफ़्ते पहले। तब से इसी डाल पर बैठा हूँ।', 'Teen hafte pehle. Tab se isi daal par baitha hoon.'), 'story', dict(who='a', ma='sad', mb='wow', phone=1, zoom='a', show=[['text', .05, '3 hafte', 540, '#e8354a']])),
+ (('क्रिएटर्स दूसरों के जवाब का इंतज़ार क्यों करते हैं? अपना स्टोर खोलिए।', 'Creators doosron ke jawaab ka intezaar kyun karte hain? Apna store kholiye.'), 'you', dict(who='b', ma='think', show=[['text', .1, 'Intezaar kyun?', 540, '#e07a16'], ['text', .62, 'Apna store', 540, '#7a45d8']])),
+ (('कहीं आप फिर से मेरा दिल तो नहीं माँग रहे?', 'Kahin aap phir se mera dil to nahi maang rahe?'), 'you', dict(who='a', ma='think', mb='smile', dil=.45, show=[['text', .3, 'Phir se dil?', 540, '#e0407a']])),
+ (('अरे नहीं! कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Arre nahi! Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=430, open=.3, top='Koolex: Indian brand')),
+ (('और उसमें बिकता क्या है? केले?', 'Aur usme bikta kya hai? Kele?'), 'you', dict(who='a', ma='think', on=1, shop=430, top='Kele?')),
+ (('कूलहग! सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug! Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट कौन करेगा?', 'Aur payment, delivery, support kaun karega?'), 'you', dict(who='a', ma='sad', on=1, show=[['box', .1, 'Payment', 210, '#3a57e8'], ['box', .28, 'Delivery', 540, '#e07a16'], ['box', .46, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स। आप बस शेयर कीजिए, हर सेल पर कमाई आपकी।', 'Wo sab Koolex. Aap bas share kijiye, har sale par kamai aapki.'), 'offer', dict(who='b', ma='wow', on=1, show=[['text', .04, 'Sab Koolex karega', 540, '#7a45d8'], ['coins', .52]])),
+ (('फ़ॉलोअर्स कितने चाहिए?', 'Followers kitne chahiye?'), 'you', dict(who='a', ma='think', on=1, zoom='a', show=[['text', .1, 'Followers?', 540, '#3a57e8']])),
+ (('कितने भी, बस अकाउंट पब्लिक हो। सीन का इंतज़ार छोड़िए, कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।', 'Kitne bhi, bas account public ho. Seen ka intezaar chhodiye, comment mein STORE likhiye. DM Koolex karega.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Intezaar khatam', set='cta'))],
+ 'Brand ne seen karke chhod diya? 🐒', 'Sabse lamba seen kitne din ka mila hai?', '#seenzone', 'Intezaar khatam', at=.5, who='abababababab',
+ tone=dict(a='a dramatic, impatient and very funny young man complaining to a friend, natural', b='a calm, deep-voiced and dryly funny friend, natural'), cast=[dict(a='Puck', b='Charon'), dict(a='Achird', b='Charon'), dict(a='Puck', b='Iapetus')])
+film(162, 'Din-Mein-Naukri-Raat-Ko-Reels', 'billi', 'billi', [
+ (('दिन में नौकरी, रात को रील्स। क्रिएटर्स, ये कहानी आपकी है?', 'Din mein naukri, raat ko reels. Creators, ye kahani aapki hai?'), 'hook', dict()),
+ (('सुबह नौ से छह लैपटॉप के सामने, और फिर रात ग्यारह बजे तक एडिटिंग।', 'Subah 9 se 6 laptop ke saamne, aur phir raat 11 baje tak editing.'), 'story', dict(shift=1)),
+ (('यानी काम दो हैं, पर कमाई सिर्फ़ एक से आती है।', 'Yaani kaam do hain, par kamai sirf ek se aati hai.'), 'sting', dict(jars=1, big=['Kaam 2, kamai 1', .5, '#e8354a'])),
+ (('नौकरी मत छोड़िए। बस अपनी रील्स को भी कमाई से जोड़ दीजिए।', 'Naukri mat chhodiye. Bas apni reels ko bhi kamai se jod dijiye.'), 'you', dict(plug=.55, big=['Naukri mat chhodiye', .06, '#2f6fe0'])),
+ (KX, 'offer', dict(shopq=.36, sky=3, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=0, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, sky=2, top='Koi bhi creator', slots=FL)),
+ (('ऑफ़िस का टाइम वही, बस एक कमेंट ज़्यादा। स्टोर लिखिए, हम डी एम करेंगे।', 'Office ka time wahi, bas ek comment zyada. STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=3, top='Bas ek comment', set='cta'))],
+ 'Din mein naukri, raat ko reels? 🐱', 'Aap reels kitne baje edit karte hain?', '#workinglife', 'Naukri ke saath', at=.4, tone=D)
