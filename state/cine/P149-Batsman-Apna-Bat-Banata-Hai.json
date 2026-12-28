@@ -1,15 +1,13 @@
 {
  "name": "P149-Batsman-Apna-Bat-Banata-Hai",
- "voice": "g:Achird",
- "voice_score": 9.2,
- "note": "Exceptional, natural Hinglish delivery with great clarity and engaging reel-ready pacing.",
- "match": 0.86,
+ "voice": "g:Iapetus",
+ "voice_score": 9.0,
+ "note": "Exceptional conversational delivery with natural pauses and warm engagement, perfect for an Instagram reel.",
+ "match": 0.904,
  "look": {
-  "score": 0,
-  "defects": [
-   "washed out pieces [9]"
-  ]
+  "score": 9,
+  "defects": []
  },
- "seconds": 41.4,
- "delivered": false
+ "seconds": 40.8,
+ "delivered": true
 }
