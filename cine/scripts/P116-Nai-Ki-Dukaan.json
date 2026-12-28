@@ -1,0 +1,314 @@
+{
+ "id": "P116",
+ "name": "P116-Nai-Ki-Dukaan",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Iapetus",
+   "b": "Achird"
+  },
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Charon",
+   "b": "Achird"
+  }
+ ],
+ "engine": "nai",
+ "at": 0.5,
+ "mood": "nai",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "आपकी रील देखकर कल तीन लोग मेरी दुकान पर आए।",
+   "cap": "Aapki reel dekhkar kal teen log meri dukaan par aaye.",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "अरे वाह! तो आपकी कमाई बढ़ गई?",
+   "cap": "Arre waah! To aapki kamai badh gayi?",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  },
+  {
+   "say": "हाँ जी। और आपको क्या मिला?",
+   "cap": "Haan ji. Aur aapko kya mila?",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "मुझे तो आपका थैंक यू मिला।",
+   "cap": "Mujhe to aapka thank you mila.",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  },
+  {
+   "say": "मेहनत आपकी और कमाई मेरी? ये तो ग़लत बात है।",
+   "cap": "Mehnat aapki aur kamai meri? Ye to galat baat hai.",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "इसीलिए अब मेरा ऑनलाइन स्टोर बनेगा। कूलेक्स इंडियन ब्रांड है। वो क्रिएटर्स के नाम का स्टोर बनाता है।",
+   "cap": "Isiliye ab mera online store banega. Koolex Indian brand hai. Wo creators ke naam ka store banata hai.",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  },
+  {
+   "say": "उसमें कैंची बिकेगी क्या?",
+   "cap": "Usme kainchi bikegi kya?",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Nahi, Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी कौन देखेगा?",
+   "cap": "Aur payment, delivery kaun dekhega?",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "सपोर्ट भी कूलेक्स देखता है। और हर सेल पर कमाई मेरी।",
+   "cap": "Support bhi Koolex dekhta hai. Aur har sale par kamai meri.",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  },
+  {
+   "say": "मेरा बेटा भी क्रिएटर है, पर फ़ॉलोअर्स कम हैं।",
+   "cap": "Mera beta bhi creator hai, par followers kam hain.",
+   "tone": "a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "show": [
+    [
+     "text",
+     0.02,
+     "3 naye customer",
+     540,
+     "#17905a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "show": [
+    [
+     "text",
+     0.45,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "show": [
+    [
+     "text",
+     0.02,
+     "Mehnat aapki",
+     540,
+     "#e07a16"
+    ],
+    [
+     "text",
+     0.34,
+     "Kamai meri?",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 450,
+   "open": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "shop": 450,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.08
+    ]
+   ],
+   "who": "b",
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "box",
+     0.08,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.3,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.5,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.52
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "show": [
+    [
+     "text",
+     0.55,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Nai ki dukaan par sabse sachchi baatein hoti hain 💈\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel ne kiski dukaan chalayi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #naikidukaan\n\nApni dukaan: Comment STORE"
+}
