@@ -1,0 +1,366 @@
+{
+ "id": "P122",
+ "name": "P122-Maths-Ka-Sawaal",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Iapetus",
+   "b": "Leda"
+  },
+  {
+   "a": "Charon",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Erinome"
+  }
+ ],
+ "engine": "class",
+ "at": 0.3,
+ "mood": "class",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "रील देखकर दस लोगों ने बोतल ख़रीदी। क्रिएटर को क्या मिला?",
+   "cap": "Reel dekhkar das logon ne bottle khareedi. Creator ko kya mila?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "सर, दस थैंक यू!",
+   "cap": "Sir, das thank you!",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "ग़लत जवाब! दुकानदार को पैसे मिले, तो क्रिएटर को क्यों नहीं?",
+   "cap": "Galat jawaab! Dukaandaar ko paise mile, to creator ko kyun nahi?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "सर, क्योंकि वो दुकान उसकी अपनी नहीं थी।",
+   "cap": "Sir, kyunki wo dukaan uski apni nahi thi.",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "शाबाश! तो इसका हल क्या है?",
+   "cap": "Shaabaash! To iska hal kya hai?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "अपना ऑनलाइन स्टोर। कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है, और वो एक इंडियन ब्रांड है।",
+   "cap": "Apna online store. Koolex creators ke naam ka store banata hai, aur wo ek Indian brand hai.",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "उस स्टोर में बिकता क्या है?",
+   "cap": "Us store mein bikta kya hai?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट कौन करेगा?",
+   "cap": "Aur payment, delivery, support kaun karega?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा, सर। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Wo sab Koolex karega, sir. Aur har sale par kamai creator ki.",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "और अगर फ़ॉलोअर्स कम हों?",
+   "cap": "Aur agar followers kam hon?",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो।",
+   "cap": "Kitne bhi chalenge, bas account public ho.",
+   "tone": "a bright young Indian woman in a coaching class, confident, amused, natural",
+   "who": "b"
+  },
+  {
+   "say": "पूरे नंबर! अब कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Poore number! Ab comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a warm, witty Indian maths teacher, playful, clear, natural",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "think",
+   "chalk": [
+    [
+     "10 order = ?",
+     -1,
+     420,
+     120
+    ],
+    [
+     "10 THANK YOU",
+     0.3,
+     610,
+     108,
+     "#ffd84d"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "sad",
+   "cross": 0.06,
+   "chalk": [
+    [
+     "10 order = ?",
+     -1,
+     420,
+     120
+    ],
+    [
+     "10 THANK YOU",
+     -1,
+     610,
+     108,
+     "#ffd84d"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "wow",
+   "chalk": [
+    [
+     "Dukaan uski",
+     0.25,
+     430,
+     120
+    ],
+    [
+     "apni nahi thi",
+     0.5,
+     600,
+     120,
+     "#ffb0b8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "chalk": [
+    [
+     "Hal = ?",
+     0.4,
+     510,
+     170
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.08,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "chalk": [
+    [
+     "Payment",
+     0.06,
+     370,
+     92
+    ],
+    [
+     "Delivery",
+     0.28,
+     500,
+     92
+    ],
+    [
+     "Support",
+     0.48,
+     630,
+     92
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "chalk": [
+    [
+     "Kaam = Koolex",
+     0.08,
+     420,
+     116
+    ],
+    [
+     "Kamai = Creator",
+     0.6,
+     600,
+     116,
+     "#ffd84d"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "chalk": [
+    [
+     "Followers kam?",
+     0.3,
+     510,
+     124
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "chalk": [
+    [
+     "Kitne bhi chalenge",
+     0.03,
+     420,
+     104
+    ],
+    [
+     "Account public ho",
+     0.5,
+     600,
+     104,
+     "#ffd84d"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Maths ka sabse aasaan sawaal, jiska jawaab sab galat dete hain 📐\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapne kya jawaab socha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #maths\n\nSahi jawaab: Comment STORE"
+}

@@ -395,3 +395,30 @@ film(120, 'Dadaji-Aur-Influencer', 'dadaji', 'dadaji', [
  (('तो सब क्रिएटर्स सुनिए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'To sab creators suniye! Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='a', ma='wow', mb='wow', top='Comment kijiye', set='cta'))],
  'Dadaji ne influencer ko influenza samajh liya 😂', 'Aapke ghar mein sabse pehle kisko samjhaana pada tha?', '#dadaji', 'Dadaji ka aadesh', at=.32, who='ababababababa',
  tone=dict(a='a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural', b='a young Indian woman talking to her grandfather, affectionate, amused, natural'), cast=[dict(a='Charon', b='Leda'), dict(a='Algenib', b='Leda'), dict(a='Iapetus', b='Leda')])
+film(121, 'Stage-Aapka-Ticket-Kiska', 'concert', 'concert', [
+ (('स्टेज भी आपका, गाना भी आपका। पर टिकट के पैसे किसके?', 'Stage bhi aapka, gaana bhi aapka. Par ticket ke paise kiske?'), 'hook', dict(cheer=1)),
+ (('आप रील बनाते हैं, लोग तालियाँ बजाते हैं, और फिर सामान ख़रीदते हैं।', 'Aap reel banate hain, log taaliyan bajaate hain, aur phir saamaan khareedte hain.'), 'story', dict(cheer=1, gx=420, thief=.6, count=[['Reel', .02, '#7a45d8'], ['Taaliyan', .33, '#e0508a'], ['Order', .68, '#17905a']])),
+ (('शो ख़त्म होता है, और आपके हाथ में बचता है बस एक थैंक यू।', 'Show khatam hota hai, aur aapke haath mein bachta hai bas ek thank you.'), 'sting', dict(dark=1, note=.72)),
+ (('क्रिएटर्स, अगला शो आपके अपने नाम का होना चाहिए।', 'Creators, agla show aapke apne naam ka hona chahiye.'), 'you', dict(lit=.12, sign='AAPKA SHOW')),
+ (('इसके लिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Iske liye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(own=1, shopq=.3, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, shopq=-9, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('स्टेज तैयार है।' + END[0], 'Stage taiyaar hai.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Stage aapka. Ticket ke paise kiske? 🎤', 'Aapka agla show kis naam ka hoga?', '#stage', 'Stage taiyaar', at=.4, tone=D)
+film(122, 'Maths-Ka-Sawaal', 'class', 'class', [
+ (('रील देखकर दस लोगों ने बोतल ख़रीदी। क्रिएटर को क्या मिला?', 'Reel dekhkar das logon ne bottle khareedi. Creator ko kya mila?'), 'hook', dict(who='a', mb='think')),
+ (('सर, दस थैंक यू!', 'Sir, das thank you!'), 'story', dict(who='b', mb='wow', ma='think', chalk=[['10 order = ?', -1, 420, 120], ['10 THANK YOU', .3, 610, 108, '#ffd84d']])),
+ (('ग़लत जवाब! दुकानदार को पैसे मिले, तो क्रिएटर को क्यों नहीं?', 'Galat jawaab! Dukaandaar ko paise mile, to creator ko kyun nahi?'), 'sting', dict(who='a', ma='sad', mb='sad', cross=.06, chalk=[['10 order = ?', -1, 420, 120], ['10 THANK YOU', -1, 610, 108, '#ffd84d']])),
+ (('सर, क्योंकि वो दुकान उसकी अपनी नहीं थी।', 'Sir, kyunki wo dukaan uski apni nahi thi.'), 'story', dict(who='b', mb='sad', ma='wow', chalk=[['Dukaan uski', .25, 430, 120], ['apni nahi thi', .5, 600, 120, '#ffb0b8']])),
+ (('शाबाश! तो इसका हल क्या है?', 'Shaabaash! To iska hal kya hai?'), 'story', dict(who='a', ma='wow', chalk=[['Hal = ?', .4, 510, 170]])),
+ (('अपना ऑनलाइन स्टोर। कूलेक्स क्रिएटर्स के नाम का स्टोर बनाता है, और वो एक इंडियन ब्रांड है।', 'Apna online store. Koolex creators ke naam ka store banata hai, aur wo ek Indian brand hai.'), 'offer', dict(who='b', ma='wow', shop=440, open=.08, top='Koolex: Indian brand')),
+ (('उस स्टोर में बिकता क्या है?', 'Us store mein bikta kya hai?'), 'you', dict(who='a', ma='think', shop=440, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1375, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट कौन करेगा?', 'Aur payment, delivery, support kaun karega?'), 'you', dict(who='a', ma='think', chalk=[['Payment', .06, 370, 92], ['Delivery', .28, 500, 92], ['Support', .48, 630, 92]])),
+ (('वो सब कूलेक्स करेगा, सर। और हर सेल पर कमाई क्रिएटर की।', 'Wo sab Koolex karega, sir. Aur har sale par kamai creator ki.'), 'offer', dict(who='b', ma='wow', chalk=[['Kaam = Koolex', .08, 420, 116], ['Kamai = Creator', .6, 600, 116, '#ffd84d']])),
+ (('और अगर फ़ॉलोअर्स कम हों?', 'Aur agar followers kam hon?'), 'you', dict(who='a', ma='think', chalk=[['Followers kam?', .3, 510, 124]])),
+ (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो।', 'Kitne bhi chalenge, bas account public ho.'), 'offer', dict(who='b', chalk=[['Kitne bhi chalenge', .03, 420, 104], ['Account public ho', .5, 600, 104, '#ffd84d']])),
+ (('पूरे नंबर! अब कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Poore number! Ab comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='a', ma='wow', mb='wow', top='Comment kijiye', set='cta'))],
+ 'Maths ka sabse aasaan sawaal, jiska jawaab sab galat dete hain 📐', 'Aapne kya jawaab socha tha?', '#maths', 'Sahi jawaab', at=.3, who='ababababababa',
+ tone=dict(a='a warm, witty Indian maths teacher, playful, clear, natural', b='a bright young Indian woman in a coaching class, confident, amused, natural'), cast=[dict(a='Iapetus', b='Leda'), dict(a='Charon', b='Leda'), dict(a='Achird', b='Erinome')])
