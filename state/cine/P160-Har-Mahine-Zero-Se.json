@@ -1,0 +1,15 @@
+{
+ "name": "P160-Har-Mahine-Zero-Se",
+ "voice": "g:Achird",
+ "voice_score": 9.2,
+ "note": "Excellent delivery with natural pacing and emotional resonance; the Hinglish flow is perfect for the target audience.",
+ "match": 0.826,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Character clipping over store sign text in frame 12 makes 'AAPKA' unreadable"
+  ]
+ },
+ "seconds": 48.0,
+ "delivered": true
+}
