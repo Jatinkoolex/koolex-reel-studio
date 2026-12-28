@@ -1,0 +1,334 @@
+{
+ "id": "P152",
+ "name": "P152-Do-Alien-Aur-Creator",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  }
+ ],
+ "engine": "alien",
+ "at": 0.5,
+ "mood": "alien",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "ये इंसान रोज़ फ़ोन के सामने नाचता क्यों है?",
+   "cap": "Ye insaan roz phone ke saamne naachta kyun hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "इसे क्रिएटर कहते हैं। ये अपनी रील से सबको ख़ुश करता है।",
+   "cap": "Ise creator kehte hain. Ye apni reel se sabko khush karta hai.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "और बदले में इसे क्या मिलता है?",
+   "cap": "Aur badle mein ise kya milta hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "लाल लाल दिल। और कभी कभी थैंक यू।",
+   "cap": "Laal laal dil. Aur kabhi kabhi thank you.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "दिल से ये खाना ख़रीद सकता है?",
+   "cap": "Dil se ye khaana khareed sakta hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "नहीं। इसीलिए एक इंडियन ब्रांड, कूलेक्स, क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi. Isiliye ek Indian brand, Koolex, creators ke naam ka online store banata hai.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "उसमें बिकता क्या है?",
+   "cap": "Usme bikta kya hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "इतना प्यारा! अब बेचारा पेमेंट और डिलीवरी भी करेगा?",
+   "cap": "Itna pyaara! Ab bechaara payment aur delivery bhi karega?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, वो सब कूलेक्स करता है, सपोर्ट भी। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Nahi, wo sab Koolex karta hai, support bhi. Aur har sale par kamai creator ki.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। इंसानो, कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Insaano, comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
+   "holo": 1,
+   "dance": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "dance": 1,
+   "show": [
+    [
+     "text",
+     0.08,
+     "Creator",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "holo": "stay",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Badle mein?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "hearts": 1,
+   "show": [
+    [
+     "text",
+     0.62,
+     "Thank you",
+     540,
+     "#5d6b8c"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "sad",
+   "holo": "stay",
+   "girl": "girl:x",
+   "show": [
+    [
+     "text",
+     0.25,
+     "Dil = khaana?",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "shop": 470,
+   "open": 0.5,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "shop": 470,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "smile",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "box",
+     0.42,
+     "Payment",
+     330,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.62,
+     "Delivery",
+     750,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "text",
+     0.06,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "shop": 470,
+   "top": "Insaano, suniye!"
+  }
+ ],
+ "caption": "Do aliens ne ek creator ko dekha. Phir ye hua 👽\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko badle mein kya milta hai: dil ya thank you? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #alien\n\nInsaano, suniye: Comment STORE"
+}
