@@ -175,9 +175,9 @@
    "sky": "s",
    "pop": [],
    "tower": 1,
-   "fall": 0.3,
+   "fall": 0.02,
    "store": 1,
-   "rise": 0.48,
+   "rise": 0.26,
    "top": "Koolex: Indian brand"
   },
   {
@@ -207,7 +207,7 @@
    "sky": "s",
    "pop": [],
    "px": 700,
-   "small": 1,
+   "heap": 2,
    "top": "Har sale par kamai",
    "grow": [
     [

@@ -54,9 +54,9 @@ film(94, 'Cheenti-Ka-Pahaad', 'cheenti', 'cheenti', [
  (('ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।', 'Zara upar dekhiye. Isne kya kya utha rakha hai.'), 'story', dict(tower=1, plain=1, climb=[[0, 0], [.1, 1000], [.62, 40]])),
  (('आइडिया। शूट। एडिट। और रात भर की जाग।', 'Idea. Shoot. Edit. Aur raat bhar ki jaag.'), 'sting', dict(tower=1, tags=[.03, .2, .36, .54], climb=[[0, 40], [.18, 300], [.34, 620], [.52, 900], [.8, 1120]])),
  (('क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।', 'Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.'), 'you', dict(tower=1, climb=[[0, 1120], [.02, 0]], look=.3, big=['Ye cheenti AAP hain!', .3])),
- (KX, 'offer', dict(tower=1, fall=.3, store=1, rise=.48, top='Koolex: Indian brand')),
+ (KX, 'offer', dict(tower=1, fall=.02, store=1, rise=.26, top='Koolex: Indian brand')),
  (KH, 'offer', dict(store=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1375, .06]])),
- (EA, 'offer', dict(px=700, small=1, top='Har sale par kamai', grow=[[196, 'mushroom', .57, 'Payment', 'hum karenge', '#17905a'], [540, 'mushroom', .68, 'Delivery', 'hum karenge', '#e8740c'], [884, 'mushroom', .79, 'Support', 'hum karenge', '#4c6dff']])),
+ (EA, 'offer', dict(px=700, heap=2, top='Har sale par kamai', grow=[[196, 'mushroom', .57, 'Payment', 'hum karenge', '#17905a'], [540, 'mushroom', .68, 'Delivery', 'hum karenge', '#e8740c'], [884, 'mushroom', .79, 'Support', 'hum karenge', '#4c6dff']])),
  (FO, 'offer', dict(px=1200, small=1, top='Koi bhi creator', grow=[[290, 'daisy', .04, 'Followers', 'kitne bhi', '#7a45d8'], [790, 'daisy', .5, 'Account', 'public ho', '#d3224a']])),
  (('अब ढेर आपका।' + END[0], 'Ab dher aapka.' + END[1]), 'cta', dict(store=1, cta2=1, pals=1, top='Comment kijiye', set='cta'))],
  'Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜', 'Aap roz kya kya uthaate hain? Idea, shoot, edit?', '#cheenti', 'Ab dher aapka')
