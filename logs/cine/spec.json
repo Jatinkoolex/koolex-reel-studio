@@ -1,60 +1,60 @@
 {
- "id": "P110",
- "name": "P110-Aap-So-Jaaiye",
+ "id": "P114",
+ "name": "P114-Captain-Bol-Raha-Hoon",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "lori",
+ "engine": "vimaan",
  "at": 0.5,
- "mood": "lori",
- "style": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear",
+ "mood": "vimaan",
+ "style": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear",
  "lines": [
   {
-   "say": "आप सो जाइए। आपकी रील अभी जाग रही है।",
-   "cap": "Aap so jaaiye. Aapki reel abhi jaag rahi hai.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "मैं आपका कैप्टन बोल रहा हूँ। आपकी रील उड़ान भर चुकी है।",
+   "cap": "Main aapka captain bol raha hoon. Aapki reel udaan bhar chuki hai.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
-   "say": "रात के तीन बजे, कोई उसे देख रहा है। कोई सेव कर रहा है। कोई उसे देखकर कुछ ख़रीद रहा है।",
-   "cap": "Raat ke teen baje, koi use dekh raha hai. Koi save kar raha hai. Koi use dekhkar kuch khareed raha hai.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "बाहर देखिए। व्यूज़, लाइक और शेयर, सब दिख रहे हैं।",
+   "cap": "Baahar dekhiye. Views, likes aur shares, sab dikh rahe hain.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
-   "say": "सुबह हुई। और आपके पास क्या आया? बस एक थैंक यू।",
-   "cap": "Subah hui. Aur aapke paas kya aaya? Bas ek thank you.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "बस एक सूचना है। आपकी कमाई किसी और की फ़्लाइट में चली गई है।",
+   "cap": "Bas ek soochna hai. Aapki kamai kisi aur ki flight mein chali gayi hai.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
-   "say": "क्रिएटर्स, आपकी रील रात भर काम करती है। अब वो आपके लिए काम करे।",
-   "cap": "Creators, aapki reel raat bhar kaam karti hai. Ab wo aapke liye kaam kare.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "क्रिएटर्स, घबराइए मत। हम रास्ता बदल रहे हैं।",
+   "cap": "Creators, ghabraiye mat. Hum raasta badal rahe hain.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपके नाम के ऑनलाइन स्टोर तक ले जाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapko aapke naam ke online store tak le jaate hain.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
    "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
    "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
    "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
    "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
    "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   },
   {
-   "say": "सोने से पहले, बस एक काम। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Sone se pehle, bas ek kaam. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "Very soft, calm bedtime voice, like a gentle lullaby told to a tired friend, warm, slow, close to the microphone, but clear"
+   "say": "आपकी मंज़िल आ गई है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Aapki manzil aa gayi hai. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
   }
  ],
  "shots": [
@@ -65,7 +65,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "fly": 1
+   "ding": 1
   },
   {
    "set": "v",
@@ -74,26 +74,27 @@
    ],
    "sky": "s",
    "pop": [],
-   "fly": 1,
-   "count": [
+   "low": 1,
+   "pops": [
     [
-     "Raat 3 baje",
-     0.03,
-     "#3a57e8"
-    ],
-    [
-     "Dekha",
-     0.28,
+     "Views",
+     0.3,
+     230,
+     480,
      "#7a45d8"
     ],
     [
-     "Save kiya",
-     0.48,
-     "#e0508a"
+     "Likes",
+     0.44,
+     560,
+     660,
+     "#e8354a"
     ],
     [
-     "Khareeda",
-     0.72,
+     "Shares",
+     0.58,
+     850,
+     450,
      "#17905a"
     ]
    ]
@@ -105,9 +106,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "dawn": 0.02,
-   "wake": 1,
-   "note": 0.72
+   "other": 0.3
   },
   {
    "set": "v",
@@ -116,10 +115,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "fly": 1,
+   "bank": 0.45,
+   "dusk": 1,
    "big": [
-    "Ab AAPKE liye!",
-    0.6,
+    "Raasta badal rahe hain",
+    0.5,
     "#7a45d8"
    ]
   },
@@ -130,7 +130,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "dream": 0.4,
+   "own": 1,
+   "dusk": 1,
+   "land": 0.42,
    "top": "Koolex: Indian brand"
   },
   {
@@ -141,13 +143,15 @@
    "sky": "s",
    "pop": [
     [
-     "toy:pink",
+     "toy:blue",
      540,
      900,
      1385,
      0.05
     ]
    ],
+   "ground": 1,
+   "dusk": 1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -158,8 +162,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "toy": 1,
-   "fly": 2,
+   "ground": 1,
+   "dusk": 1,
+   "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
     [
@@ -192,8 +197,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "toy": 1,
-   "fly": 1,
+   "ground": 1,
+   "dusk": 1,
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -221,23 +226,23 @@
    ],
    "sky": "s",
    "pop": [],
-   "toy": 1,
-   "fly": 2,
+   "ground": 1,
+   "dusk": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aap so jaaiye. Aapki reel jaag rahi hai. 🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap raat ko kitne baje sote hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #goodnight\n\nShubh raatri: Comment STORE",
+ "caption": "Namaskaar. Main aapka captain bol raha hoon. ✈️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel kahan tak udi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #captain\n\nBoarding shuru: Comment STORE",
  "voice": {
-  "name": "g:Achird",
+  "name": "g:Iapetus",
   "score": 8.75,
-  "match": 0.889,
+  "match": 0.903,
   "judge": {
    "human": 8,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Great pacing and friendly, perfect for a reel.",
+   "note": "A clear, engaging aviation-themed promo delivery with great pacing and a warm Indian tone.",
    "score": 8.75
   },
   "tempo": 1.0
