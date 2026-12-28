@@ -197,6 +197,7 @@
    "pop": [],
    "who": "a",
    "ma": "think",
+   "zoom": "a",
    "show": [
     [
      "text",
@@ -216,7 +217,7 @@
    "pop": [],
    "who": "b",
    "ma": "wow",
-   "shop": 470,
+   "shop": 450,
    "open": 0.3,
    "top": "Koolex: Indian brand"
   },
@@ -230,7 +231,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
-   "shop": 470,
+   "shop": 450,
    "top": "Store mein kya?"
   },
   {
@@ -263,6 +264,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
+   "zoom": "a",
    "show": [
     [
      "text",
@@ -295,6 +297,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
+   "zoom": "a",
    "show": [
     [
      "text",
@@ -322,16 +325,16 @@
  "caption": "Store banane ke 99 steps? Ya sirf 1? 📄\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko sabse mushkil step kaunsa lagta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #easysteps\n\n99 nahi, sirf 1: Comment STORE",
  "voice": {
   "name": "Achird+Leda",
-  "score": 9.0,
-  "match": 0.878,
+  "score": 8.55,
+  "match": 0.884,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 9,
    "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Fantastic dual-voice conversational delivery with natural pauses, realistic cadence, and engaging reel-ready dynamics.",
-   "score": 9.0
+   "note": "Fantastic dual-speaker dynamic with clear Hinglish articulation and high-energy reel timing.",
+   "score": 8.55
   },
   "tempo": 1.0
  }
