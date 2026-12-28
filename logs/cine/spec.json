@@ -1,60 +1,97 @@
 {
- "id": "P151",
- "name": "P151-Aapka-Din-Ek-Pizza",
+ "id": "P152",
+ "name": "P152-Do-Alien-Aur-Creator",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  }
  ],
- "engine": "pizza",
- "at": 0.3,
- "mood": "pizza",
- "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "engine": "alien",
+ "at": 0.5,
+ "mood": "alien",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "क्रिएटर्स, आपका दिन एक पिज़्ज़ा है। किसके हिस्से क्या आया?",
-   "cap": "Creators, aapka din ek pizza hai. Kiske hisse kya aaya?",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "ये इंसान रोज़ फ़ोन के सामने नाचता क्यों है?",
+   "cap": "Ye insaan roz phone ke saamne naachta kyun hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
   },
   {
-   "say": "एक स्लाइस शूटिंग ले गई, दो स्लाइस एडिटिंग, और एक कमेंट्स के जवाब।",
-   "cap": "Ek slice shooting le gayi, do slice editing, aur ek comments ke jawaab.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "इसे क्रिएटर कहते हैं। ये अपनी रील से सबको ख़ुश करता है।",
+   "cap": "Ise creator kehte hain. Ye apni reel se sabko khush karta hai.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
   },
   {
-   "say": "बाक़ी घर और काम ले गए। नींद को बस किनारा मिला।",
-   "cap": "Baaki ghar aur kaam le gaye. Neend ko bas kinaara mila.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "और बदले में इसे क्या मिलता है?",
+   "cap": "Aur badle mein ise kya milta hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
   },
   {
-   "say": "अब कोई कहे कि अपना स्टोर भी चलाइए, तो उसके लिए स्लाइस कहाँ से आएगी?",
-   "cap": "Ab koi kahe ki apna store bhi chalaiye, to uske liye slice kahan se aayegi?",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "लाल लाल दिल। और कभी कभी थैंक यू।",
+   "cap": "Laal laal dil. Aur kabhi kabhi thank you.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
   },
   {
-   "say": "कहीं से नहीं, क्योंकि स्टोर कूलेक्स चलाता है। ये इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Kahin se nahi, kyunki store Koolex chalaata hai. Ye Indian brand aapke naam ka online store banata hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "दिल से ये खाना ख़रीद सकता है?",
+   "cap": "Dil se ye khaana khareed sakta hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "नहीं। इसीलिए एक इंडियन ब्रांड, कूलेक्स, क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi. Isiliye ek Indian brand, Koolex, creators ke naam ka online store banata hai.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "उसमें बिकता क्या है?",
+   "cap": "Usme bikta kya hai?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
   },
   {
-   "say": "आपसे बस एक कमेंट जितना वक़्त चाहिए। स्टोर लिख दीजिए, हम डी एम करेंगे।",
-   "cap": "Aapse bas ek comment jitna waqt chahiye. STORE likh dijiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "इतना प्यारा! अब बेचारा पेमेंट और डिलीवरी भी करेगा?",
+   "cap": "Itna pyaara! Ab bechaara payment aur delivery bhi karega?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, वो सब कूलेक्स करता है, सपोर्ट भी। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Nahi, wo sab Koolex karta hai, support bhi. Aur har sale par kamai creator ki.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a curious, puzzled and very funny young visitor from another planet talking to a friend, natural human voice",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। इंसानो, कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Insaano, comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, clever and playful guide explaining humans to a friend, natural human voice",
+   "who": "b"
   }
  ],
  "shots": [
@@ -64,7 +101,12 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
+   "holo": 1,
+   "dance": 1
   },
   {
    "set": "v",
@@ -73,30 +115,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "take": [
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "dance": 1,
+   "show": [
     [
-     0,
-     0.1,
-     "Shooting",
-     "#e8354a"
-    ],
-    [
-     1,
-     0.42,
-     "Editing",
-     "#7a45d8"
-    ],
-    [
-     2,
-     0.5,
-     "Editing",
-     "#7a45d8"
-    ],
-    [
-     3,
-     0.7,
-     "Comments",
-     "#3a57e8"
+     "text",
+     0.08,
+     "Creator",
+     540,
+     "#e0407a"
     ]
    ]
   },
@@ -107,31 +136,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "from": 4,
-   "take": [
+   "who": "a",
+   "ma": "think",
+   "holo": "stay",
+   "show": [
     [
-     4,
+     "text",
      0.1,
-     "Ghar",
-     "#e07a16"
-    ],
-    [
-     5,
-     0.16,
-     "Ghar",
-     "#e07a16"
-    ],
-    [
-     6,
-     0.3,
-     "Kaam",
-     "#18935a"
-    ],
-    [
-     7,
-     0.62,
-     "Neend",
-     "#5d6b8c"
+     "Badle mein?",
+     540,
+     "#3a57e8"
     ]
    ]
   },
@@ -142,11 +156,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "empty": 1,
-   "big": [
-    "Store ka time?",
-    0.4,
-    "#e8354a"
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "hearts": 1,
+   "show": [
+    [
+     "text",
+     0.62,
+     "Thank you",
+     540,
+     "#5d6b8c"
+    ]
    ]
   },
   {
@@ -156,8 +177,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": 0.1,
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "sad",
+   "mb": "sad",
+   "holo": "stay",
+   "girl": "girl:x",
+   "show": [
+    [
+     "text",
+     0.25,
+     "Dil = khaana?",
+     540,
+     "#e8354a"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -165,18 +198,13 @@
     5
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:pink",
-     540,
-     940,
-     1385,
-     0.05
-    ]
-   ],
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "holo": "stay",
+   "shop": 470,
+   "open": 0.5,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -185,32 +213,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
-    [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8"
-    ]
-   ]
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -218,51 +225,123 @@
     7
    ],
    "sky": "s",
-   "pop": [],
-   "shopq": -9,
-   "top": "Koi bhi creator",
-   "slots": [
+   "pop": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "shop": 470,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "smile",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "box",
+     0.42,
+     "Payment",
+     330,
+     "#3a57e8"
     ],
     [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "box",
+     0.62,
+     "Delivery",
+     750,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "text",
+     0.06,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    11
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "top": "Bas ek comment"
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "shop": 470,
+   "top": "Insaano, suniye!"
   }
  ],
- "caption": "Aapka din ek pizza hai. Aapke hisse kya aaya? 🍕\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke din ki sabse badi slice kaun le jaata hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #pizza\n\nBas ek comment: Comment STORE",
+ "caption": "Do aliens ne ek creator ko dekha. Phir ye hua 👽\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko badle mein kya milta hai: dil ya thank you? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #alien\n\nInsaano, suniye: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
+  "name": "Achird+Leda",
   "score": 9.2,
-  "match": 0.891,
+  "match": 0.903,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional Hinglish delivery with perfectly natural conversational pacing, friendly warmth, and clear articulation.",
+   "note": "Excellent dual-voice dynamic with crisp Hinglish diction and energetic reel-ready pacing.",
    "score": 9.2
   },
   "tempo": 1.0
