@@ -1,39 +1,39 @@
 {
- "id": "P95",
- "name": "P95-Reel-Kitni-Door-Gayi",
+ "id": "P93",
+ "name": "P93-Khaali-Frame",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "safar",
+ "engine": "gallery",
  "at": 0.5,
- "mood": "safar",
+ "mood": "gallery",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "आपकी एक रील कितनी दूर जाती है? चलिए देखते हैं।",
-   "cap": "Aapki ek reel kitni door jaati hai? Chaliye dekhte hain.",
+   "say": "इस म्यूज़ियम की सबसे क़ीमती तस्वीर ख़ाली है।",
+   "cap": "Is museum ki sabse keemti tasveer khaali hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "आपके कमरे से निकली। गली में पहुँची। फिर पूरे शहर में।",
-   "cap": "Aapke kamre se nikli. Gali mein pahunchi. Phir poore sheher mein.",
+   "say": "बाक़ी दीवारों पर मशहूर चीज़ें हैं। जूते, जूस, बैग।",
+   "cap": "Baaki deewaron par mashhoor cheezein hain. Joote, juice, bag.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "किसी ने पहाड़ों में देखी। किसी ने समंदर किनारे। सबने दिल भेजा।",
-   "cap": "Kisi ne pahaadon mein dekhi. Kisi ne samundar kinaare. Sabne dil bheja.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "रील इतनी दूर गई। पर कमाई घर तक नहीं लौटी।",
-   "cap": "Reel itni door gayi. Par kamai ghar tak nahi lauti.",
+   "say": "इन्हें मशहूर किया क्रिएटर्स की रील ने। पर उनका नाम कहीं नहीं लिखा।",
+   "cap": "Inhe mashhoor kiya creators ki reel ne. Par unka naam kahin nahi likha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, पहुँच आपकी है। बस घर तक का रास्ता बाक़ी है।",
-   "cap": "Creators, pahunch aapki hai. Bas ghar tak ka raasta baaki hai.",
+   "say": "इसीलिए वो फ़्रेम ख़ाली है। ज़रा पास आइए। इसमें कौन दिखता है?",
+   "cap": "Isiliye wo frame khaali hai. Zara paas aaiye. Isme kaun dikhta hai?",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "आप। क्रिएटर्स, ये जगह हमेशा से आपकी थी।",
+   "cap": "Aap. Creators, ye jagah hamesha se aapki thi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब कमाई घर आएगी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab kamai ghar aayegi. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब नाम आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab naam aapka. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -70,10 +70,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "cam": [
+    540,
+    0.86,
+    60
+   ],
+   "cam2": [
+    540,
+    0.9,
+    60
+   ],
+   "vis": [
     [
      0,
-     0
+     200,
+     330
+    ],
+    [
+     1,
+     880,
+     350
     ]
    ]
   },
@@ -84,40 +100,41 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "cam": [
+    1000,
+    1.0
+   ],
+   "path": [
     [
      0,
-     0
+     1000,
+     1.0
     ],
     [
-     0.04,
-     1
+     0.06,
+     1700,
+     1.05
     ],
     [
-     0.36,
-     2
+     0.52,
+     1700,
+     1.28
     ],
     [
      0.68,
-     3
+     2300,
+     1.28
+    ],
+    [
+     0.82,
+     2900,
+     1.28
     ]
    ],
-   "tags": [
-    [
-     "Aapka kamra",
-     0.16,
-     0.34
-    ],
-    [
-     "Aapki gali",
-     0.46,
-     0.66
-    ],
-    [
-     "Poora sheher",
-     0.8,
-     1.2
-    ]
+   "lit": [
+    0.1,
+    0.7,
+    0.84
    ]
   },
   {
@@ -127,25 +144,31 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "cam": [
+    2900,
+    1.28
+   ],
+   "path": [
     [
      0,
-     3
+     2900,
+     1.28
     ],
     [
      0.02,
-     4,
-     1.1
-    ]
-   ],
-   "ping": 0.25,
-   "pin": "Aap yahan",
-   "tags": [
+     2300,
+     1.0
+    ],
     [
-     "Itni door!",
-     0.3,
+     0.5,
+     2300,
      1.2
     ]
+   ],
+   "blank": 0.62,
+   "big": [
+    "Creator ka naam?",
+    0.55
    ]
   },
   {
@@ -155,17 +178,28 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "main": 1,
+   "cam": [
+    1000,
+    0.95
+   ],
+   "cam2": [
+    540,
+    1.12
+   ],
+   "go": 0.6,
+   "drop": 0.62,
+   "vis": [
     [
      0,
-     4
+     200,
+     330
+    ],
+    [
+     1,
+     880,
+     350
     ]
-   ],
-   "ping": -1,
-   "pin": "Aap yahan",
-   "big": [
-    "Kamai kahan gayi?",
-    0.5
    ]
   },
   {
@@ -175,19 +209,32 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "main": 2,
+   "cam": [
+    540,
+    1.12
+   ],
+   "cam2": [
+    540,
+    1.0
+   ],
+   "turn": 0.04,
+   "vis": [
     [
      0,
-     4
+     170,
+     330
     ],
     [
-     0.3,
-     0,
-     2.6
+     1,
+     910,
+     350
     ]
    ],
-   "ping": -1,
-   "pin": "Aap yahan"
+   "big": [
+    "Ye frame AAPKA hai!",
+    0.3
+   ]
   },
   {
    "set": "v",
@@ -196,15 +243,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "main": 3,
+   "rise": 0.5,
+   "cam": [
+    540,
+    1.0
+   ],
+   "top": "Koolex: Indian brand",
+   "vis": [
     [
      0,
-     0
+     90,
+     300
+    ],
+    [
+     1,
+     990,
+     300
     ]
    ],
-   "shop": 1,
-   "open": 0.3,
-   "top": "Koolex: Indian brand"
+   "face": 1
   },
   {
    "set": "v",
@@ -212,23 +270,12 @@
     6
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1375,
-     0.06
-    ]
+   "pop": [],
+   "cam": [
+    4200,
+    1.0
    ],
-   "z": [
-    [
-     0,
-     0
-    ]
-   ],
-   "shop": 1,
-   "dim": 1,
+   "toy": 1,
    "top": "Koolhug"
   },
   {
@@ -238,39 +285,37 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
-    [
-     0,
-     4
-    ],
-    [
-     0.42,
-     2,
-     0.9
-    ]
+   "cam": [
+    5900,
+    1.0
    ],
-   "home": 1,
-   "pin": "Aapka ghar",
-   "ground": 400,
+   "cam2": [
+    6100,
+    1.0
+   ],
+   "coin": 0.47,
    "top": "Har sale par kamai",
-   "lit": [
+   "wall": [
     [
-     0.6,
      "Payment",
      "hum karenge",
-     "#17905a"
+     0.57,
+     200,
+     226
     ],
     [
-     0.7,
      "Delivery",
      "hum karenge",
-     "#d2700f"
+     0.68,
+     540,
+     226
     ],
     [
-     0.8,
      "Support",
      "hum karenge",
-     "#4c6dff"
+     0.79,
+     880,
+     226
     ]
    ]
   },
@@ -281,33 +326,29 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     3,
-     0.8
-    ]
+   "cam": [
+    7600,
+    1.0
    ],
-   "ground": 400,
+   "cam2": [
+    7680,
+    1.0
+   ],
    "top": "Koi bhi creator",
-   "signs": [
+   "wall": [
     [
      "Followers",
      "kitne bhi",
-     0.1,
-     285,
-     "#7a45d8"
+     0.04,
+     292,
+     350
     ],
     [
      "Account",
      "public ho",
      0.5,
-     795,
-     "#d3224a"
+     788,
+     350
     ]
    ]
   },
@@ -318,34 +359,46 @@
    ],
    "sky": "s",
    "pop": [],
-   "z": [
+   "main": 4,
+   "cam": [
+    540,
+    0.82,
+    84
+   ],
+   "cam2": [
+    540,
+    0.84,
+    84
+   ],
+   "face": 1,
+   "vis": [
     [
      0,
-     3
+     90,
+     300
     ],
     [
-     0,
-     2,
-     0.8
+     1,
+     990,
+     300
     ]
    ],
-   "ground": 600,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aapki ek reel kitni door jaati hai? 📱🌍\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel sabse door kahan dekhi gayi? Sheher ka naam likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelsindia\n\nAb kamai ghar tak: Comment STORE",
+ "caption": "Museum ki sabse keemti tasveer khaali kyun hai? 🖼️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki tasveer ke neeche kya likha hona chahiye? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #museum\n\nAb naam aapka: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.05,
-  "match": 0.91,
+  "name": "g:Achird",
+  "score": 8.42,
+  "match": 0.884,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Engaging delivery with great warmth and clarity, sounds very natural and relatable.",
-   "score": 9.2
+   "note": "Great pacing and natural delivery.",
+   "score": 8.6
   },
   "tempo": 1.03
  }
