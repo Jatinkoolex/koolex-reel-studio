@@ -1,0 +1,321 @@
+{
+ "id": "P106",
+ "name": "P106-Mehnat-Machine",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "vending",
+ "at": 0.46,
+ "mood": "vending",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "इस मशीन में मेहनत डालिए। देखिए, क्या निकलता है।",
+   "cap": "Is machine mein mehnat daaliye. Dekhiye, kya nikalta hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "एक रील डाली। थैंक यू निकला।",
+   "cap": "Ek reel daali. Thank you nikla.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "दस रील डालीं। दस थैंक यू निकले। और तीन दिल।",
+   "cap": "Das reel daali. Das thank you nikle. Aur teen dil.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "क्रिएटर्स, मशीन ख़राब नहीं है। बस, ये मशीन किसी और की है।",
+   "cap": "Creators, machine kharaab nahi hai. Bas, ye machine kisi aur ki hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपकी अपनी मशीन देते हैं। आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex ek Indian brand hai. Hum aapko aapki apni machine dete hain. Aapke naam ka online store.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब अपनी मशीन चलाइए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab apni machine chalaiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "girl": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "girl": 1,
+   "in": [
+    0.08
+   ],
+   "out": [
+    [
+     "ty",
+     0.5,
+     620,
+     -0.08
+    ]
+   ],
+   "count": [
+    [
+     "1 reel",
+     0.06,
+     "#7a45d8"
+    ],
+    [
+     "1 thank you",
+     0.52,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "girl": 1,
+   "in": [
+    0.02,
+    0.08,
+    0.14,
+    0.2,
+    0.26
+   ],
+   "out": [
+    [
+     "ty",
+     0.36,
+     420,
+     -0.2
+    ],
+    [
+     "ty",
+     0.41,
+     760,
+     0.16
+    ],
+    [
+     "ty",
+     0.46,
+     590,
+     0.05
+    ],
+    [
+     "ty",
+     0.51,
+     890,
+     -0.12
+    ],
+    [
+     "ty",
+     0.56,
+     500,
+     0.22
+    ],
+    [
+     "ty",
+     0.6,
+     700,
+     -0.24
+    ],
+    [
+     "heart",
+     0.8,
+     610,
+     0.06
+    ]
+   ],
+   "count": [
+    [
+     "10 reels",
+     0.03,
+     "#7a45d8"
+    ],
+    [
+     "10 thank you",
+     0.4,
+     "#e8354a"
+    ],
+    [
+     "aur 3 dil",
+     0.8,
+     "#e0508a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "girl": 1,
+   "sign": 0.6,
+   "out": [
+    [
+     "ty",
+     -9,
+     420,
+     -0.2
+    ],
+    [
+     "ty",
+     -9,
+     890,
+     -0.12
+    ],
+    [
+     "ty",
+     -9,
+     620,
+     0.1
+    ]
+   ],
+   "big": [
+    "Kisi aur ki machine!",
+    0.64,
+    "#46527a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "swap": 0.32,
+   "girl": 2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "girl": 2,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "girl": 2,
+   "top": "Koi bhi creator",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "girl": 2,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Mehnat daali. Thank you nikla. 🎰\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki machine se aaj kya nikla? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #thankyou\n\nApni machine: Comment STORE"
+}

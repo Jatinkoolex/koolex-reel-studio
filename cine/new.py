@@ -192,3 +192,29 @@ film(104, 'Shak-Kijiye', 'scanner', 'scanner', [
  (('कौन जुड़ सकता है? फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।', 'Kaun jud sakta hai? Followers kitne bhi hon. Bas account public ho.'), 'offer', dict(bag=1, x='log', num='5', c='#e8354a', q='Kaun jud sakta hai?', ok=.3, res=[['text', .3, 290, 'Followers', 'kitne bhi', '#7a45d8', 460], ['text', .62, 790, 'Account', 'public ho', '#3a57e8', 460]])),
  (('जाँच पूरी। कमेंट में स्टोर लिखिए। हम डी एम करेंगे, वहाँ भी सब पूछिए।', 'Jaanch poori. Comment mein STORE likhiye. Hum DM karenge, wahan bhi sab poochiye.'), 'cta', dict(shopout=1, nobag=1, **{'pass': 1}, top='Comment kijiye', set='cta'))],
  'Shak kijiye. Phir jaanchiye. 🛄', 'Aapka sabse bada sawaal kya hai? Yahin poochiye', '#sachkya', 'Jaanch poori', at=.2)
+film(105, 'Do-Mummy', 'balcony', 'balcony', [
+ (('सुनिए, आपकी बेटी दिन भर फ़ोन पर क्या करती है?', 'Suniye, aapki beti din bhar phone par kya karti hai?'), 'hook', dict(who='a', ma='think')),
+ (('रील बनाती है। क्रिएटर है।', 'Reel banati hai. Creator hai.'), 'story', dict(who='b', ma='wow', show=[['text', .4, 'CREATOR hai!', 540, '#7a45d8']])),
+ (('अच्छा? तो कुछ कमाती भी है?', 'Achha? To kuch kamaati bhi hai?'), 'story', dict(who='a', ma='think', mb='think')),
+ (('लोग उसकी रील देखकर सामान ख़रीदते हैं। और उसे मिलता है, थैंक यू।', 'Log uski reel dekhkar saamaan khareedte hain. Aur use milta hai, thank you.'), 'sting', dict(who='b', mb='sad', ma='wow', show=[['reel', .04], ['text', .78, 'THANK YOU', 540, '#7a8299']])),
+ (('थैंक यू से घर चलता है क्या?', 'Thank you se ghar chalta hai kya?'), 'sting', dict(who='a', ma='wow', mb='sad', show=[['text', -1, 'THANK YOU', 540, '#7a8299']])),
+ (('इसीलिए अब उसके नाम का ऑनलाइन स्टोर बनेगा। कूलेक्स बनाता है। इंडियन ब्रांड है।', 'Isiliye ab uske naam ka online store banega. Koolex banata hai. Indian brand hai.'), 'offer', dict(who='b', ma='wow', shop=470, open=.22, top='Koolex: Indian brand')),
+ (('और उसमें बिकता क्या है?', 'Aur usme bikta kya hai?'), 'you', dict(who='a', ma='think', shop=470, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1375, .02]])),
+ (('पेमेंट, डिलीवरी, सपोर्ट? वो सब?', 'Payment, delivery, support? Wo sab?'), 'you', dict(who='a', ma='think', show=[['box', .02, 'Payment', 210, '#3a57e8'], ['box', .24, 'Delivery', 540, '#e07a16'], ['box', .44, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स का। और हर सेल पर कमाई बेटी की।', 'Wo sab Koolex ka. Aur har sale par kamai beti ki.'), 'offer', dict(who='b', ma='wow', show=[['coins', .36]])),
+ (('मेरा बेटा भी रील बनाता है। पर फ़ॉलोअर्स कम हैं।', 'Mera beta bhi reel banata hai. Par followers kam hain.'), 'you', dict(who='a', ma='sad', show=[['text', .6, 'Followers kam hain', 540, '#5d6b7e']])),
+ (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो। उससे कहिए, कमेंट में स्टोर लिखे। वो डी एम करेंगे।', 'Kitne bhi chalenge, bas account public ho. Usse kahiye, comment mein STORE likhe. Wo DM karenge.'), 'cta', dict(who='b', ma='wow', top='Comment kijiye', set='cta'))],
+ 'Do mummy, ek balcony aur ek bada sawaal 😄', 'Aapki mummy aapke kaam ko kya bolti hain?', '#mummy', 'Mummy ko bhi bataiye', at=.56, who='abababababab',
+ tone=dict(a='middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural', b='middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural'), cast=[dict(a='Gacrux', b='Sulafat'), dict(a='Gacrux', b='Erinome'), dict(a='Kore', b='Gacrux')])
+film(106, 'Mehnat-Machine', 'vending', 'vending', [
+ (('इस मशीन में मेहनत डालिए। देखिए, क्या निकलता है।', 'Is machine mein mehnat daaliye. Dekhiye, kya nikalta hai.'), 'hook', dict(girl=1)),
+ (('एक रील डाली। थैंक यू निकला।', 'Ek reel daali. Thank you nikla.'), 'story', dict(girl=1, **{'in': [.08]}, out=[['ty', .5, 620, -.08]], count=[['1 reel', .06, '#7a45d8'], ['1 thank you', .52, '#e8354a']])),
+ (('दस रील डालीं। दस थैंक यू निकले। और तीन दिल।', 'Das reel daali. Das thank you nikle. Aur teen dil.'), 'story', dict(girl=1, **{'in': [.02, .08, .14, .2, .26]}, out=[['ty', .36, 420, -.2], ['ty', .41, 760, .16], ['ty', .46, 590, .05], ['ty', .51, 890, -.12], ['ty', .56, 500, .22], ['ty', .6, 700, -.24], ['heart', .8, 610, .06]], count=[['10 reels', .03, '#7a45d8'], ['10 thank you', .4, '#e8354a'], ['aur 3 dil', .8, '#e0508a']])),
+ (('क्रिएटर्स, मशीन ख़राब नहीं है। बस, ये मशीन किसी और की है।', 'Creators, machine kharaab nahi hai. Bas, ye machine kisi aur ki hai.'), 'sting', dict(girl=1, sign=.6, out=[['ty', -9, 420, -.2], ['ty', -9, 890, -.12], ['ty', -9, 620, .1]], big=['Kisi aur ki machine!', .64, '#46527a'])),
+ (('कूलेक्स एक इंडियन ब्रांड है। हम आपको आपकी अपनी मशीन देते हैं। आपके नाम का ऑनलाइन स्टोर।', 'Koolex ek Indian brand hai. Hum aapko aapki apni machine dete hain. Aapke naam ka online store.'), 'offer', dict(swap=.32, girl=2, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, girl=2, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, girl=2, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('अब अपनी मशीन चलाइए।' + END[0], 'Ab apni machine chalaiye.' + END[1]), 'cta', dict(own=1, girl=2, top='Comment kijiye', set='cta'))],
+ 'Mehnat daali. Thank you nikla. 🎰', 'Aapki machine se aaj kya nikla?', '#thankyou', 'Apni machine', at=.46)

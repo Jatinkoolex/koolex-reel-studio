@@ -1,0 +1,307 @@
+{
+ "id": "P105",
+ "name": "P105-Do-Mummy",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Gacrux",
+   "b": "Sulafat"
+  },
+  {
+   "a": "Gacrux",
+   "b": "Erinome"
+  },
+  {
+   "a": "Kore",
+   "b": "Gacrux"
+  }
+ ],
+ "engine": "balcony",
+ "at": 0.56,
+ "mood": "balcony",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "सुनिए, आपकी बेटी दिन भर फ़ोन पर क्या करती है?",
+   "cap": "Suniye, aapki beti din bhar phone par kya karti hai?",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "रील बनाती है। क्रिएटर है।",
+   "cap": "Reel banati hai. Creator hai.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा? तो कुछ कमाती भी है?",
+   "cap": "Achha? To kuch kamaati bhi hai?",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "लोग उसकी रील देखकर सामान ख़रीदते हैं। और उसे मिलता है, थैंक यू।",
+   "cap": "Log uski reel dekhkar saamaan khareedte hain. Aur use milta hai, thank you.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  },
+  {
+   "say": "थैंक यू से घर चलता है क्या?",
+   "cap": "Thank you se ghar chalta hai kya?",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "इसीलिए अब उसके नाम का ऑनलाइन स्टोर बनेगा। कूलेक्स बनाता है। इंडियन ब्रांड है।",
+   "cap": "Isiliye ab uske naam ka online store banega. Koolex banata hai. Indian brand hai.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें बिकता क्या है?",
+   "cap": "Aur usme bikta kya hai?",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट? वो सब?",
+   "cap": "Payment, delivery, support? Wo sab?",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स का। और हर सेल पर कमाई बेटी की।",
+   "cap": "Wo sab Koolex ka. Aur har sale par kamai beti ki.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  },
+  {
+   "say": "मेरा बेटा भी रील बनाता है। पर फ़ॉलोअर्स कम हैं।",
+   "cap": "Mera beta bhi reel banata hai. Par followers kam hain.",
+   "tone": "middle-aged Indian mother gossiping on the balcony, curious, warm, playful, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। उससे कहिए, कमेंट में स्टोर लिखे। वो डी एम करेंगे।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Usse kahiye, comment mein STORE likhe. Wo DM karenge.",
+   "tone": "middle-aged Indian mother, proud of her daughter, warm and matter of fact, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.4,
+     "CREATOR hai!",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "wow",
+   "show": [
+    [
+     "reel",
+     0.04
+    ],
+    [
+     "text",
+     0.78,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "sad",
+   "show": [
+    [
+     "text",
+     -1,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 470,
+   "open": 0.22,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "shop": 470,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "box",
+     0.02,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.24,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.44,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "show": [
+    [
+     "coins",
+     0.36
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "show": [
+    [
+     "text",
+     0.6,
+     "Followers kam hain",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Do mummy, ek balcony aur ek bada sawaal 😄\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki mummy aapke kaam ko kya bolti hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mummy\n\nMummy ko bhi bataiye: Comment STORE"
+}
