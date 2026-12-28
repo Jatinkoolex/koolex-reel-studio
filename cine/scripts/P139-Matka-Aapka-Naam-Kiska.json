@@ -1,0 +1,218 @@
+{
+ "id": "P139",
+ "name": "P139-Matka-Aapka-Naam-Kiska",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "matka",
+ "at": 0.5,
+ "mood": "matka",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "lines": [
+  {
+   "say": "मटका आपने बनाया। फिर उस पर नाम किसी और का क्यों है?",
+   "cap": "Matka aapne banaya. Phir us par naam kisi aur ka kyun hai?",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आपकी हर रील भी ऐसे ही बनती है, धीरे धीरे, अपने हाथों से, पूरे प्यार से।",
+   "cap": "Aapki har reel bhi aise hi banti hai, dheere dheere, apne haathon se, poore pyaar se.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फिर उस पर किसी और का ठप्पा लगता है, और आपको मिलता है बस थैंक यू।",
+   "cap": "Phir us par kisi aur ka thappa lagta hai, aur aapko milta hai bas thank you.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "क्रिएटर्स, जो आपने बनाया है, उस पर नाम भी आपका होना चाहिए।",
+   "cap": "Creators, jo aapne banaya hai, us par naam bhi aapka hona chahiye.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "अगला मटका आपके नाम का। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Agla matka aapke naam ka. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "lab": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "mould": 1,
+   "q0": 0,
+   "q1": 1,
+   "big": [
+    "Aapki reel",
+    0.1,
+    "#7a45d8"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "stamp": 0.26,
+   "note": 0.72
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "paint": 1,
+   "write": 0.46,
+   "big": [
+    "Naam bhi aapka!",
+    0.56,
+    "#e0407a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "shopq": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "top": "Koi bhi creator",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Matka aapka. Naam kiska? 🏺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki banayi cheez par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #handmade\n\nNaam bhi aapka: Comment STORE"
+}
