@@ -1,39 +1,34 @@
 {
- "id": "P135",
- "name": "P135-Baaja-Aapka-Lifaafa-Kiska",
+ "id": "P137",
+ "name": "P137-Puzzle-Ka-Gayab-Tukda",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "band",
+ "engine": "puzzle",
  "at": 0.5,
- "mood": "band",
+ "mood": "puzzle",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "बाजा आपने बजाया। लिफ़ाफ़ा कोई और क्यों ले गया?",
-   "cap": "Baaja aapne bajaya. Lifaafa koi aur kyun le gaya?",
+   "say": "इस पज़ल का एक टुकड़ा हमेशा गायब रहता है। बताइए कौनसा?",
+   "cap": "Is puzzle ka ek tukda hamesha gayab rehta hai. Bataiye kaunsa?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "हर शादी में आप पूरी जान लगाकर बजाते हैं, और सारे लोग झूम उठते हैं।",
-   "cap": "Har shaadi mein aap poori jaan lagakar bajaate hain, aur saare log jhoom uthte hain.",
+   "say": "क्रिएटर्स के पास आइडिया है, एडिट है, रील है, और हज़ारों व्यूज़ भी हैं।",
+   "cap": "Creators ke paas idea hai, edit hai, reel hai, aur hazaaron views bhi hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "फिर लिफ़ाफ़ा किसी और की जेब में जाता है, और आपको मिलता है बस थैंक यू।",
-   "cap": "Phir lifaafa kisi aur ki jeb mein jaata hai, aur aapko milta hai bas thank you.",
+   "say": "पर बीच वाला टुकड़ा, यानी कमाई, किसी और की जेब में पड़ा रहता है।",
+   "cap": "Par beech wala tukda, yaani kamai, kisi aur ki jeb mein pada rehta hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स, आपकी हर रील ऐसा ही एक बाजा है। अब बैंड भी अपना बनाइए।",
-   "cap": "Creators, aapki har reel aisa hi ek baaja hai. Ab band bhi apna banaiye.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
-  },
-  {
-   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
-   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "say": "वो टुकड़ा है आपके अपने नाम का ऑनलाइन स्टोर, और वो बनाता है कूलेक्स। ये एक इंडियन ब्रांड है।",
+   "cap": "Wo tukda hai aapke apne naam ka online store, aur wo banata hai Koolex. Ye ek Indian brand hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +47,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अब लिफ़ाफ़ा भी आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab lifaafa bhi aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब आपकी पज़ल पूरी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab aapki puzzle poori. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -64,8 +59,7 @@
     0
    ],
    "sky": "s",
-   "pop": [],
-   "play": 1
+   "pop": []
   },
   {
    "set": "v",
@@ -74,19 +68,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "play": 1,
-   "count": [
-    [
-     "Poori jaan!",
-     0.2,
-     "#7a45d8"
-    ],
-    [
-     "Sab jhoom uthe",
-     0.6,
-     "#17905a"
-    ]
-   ]
+   "join": 1
   },
   {
    "set": "v",
@@ -95,9 +77,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "env": 0.12,
-   "sad": 1,
-   "note": 0.74
+   "away": 0.36,
+   "sad": 1
   },
   {
    "set": "v",
@@ -106,12 +87,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "play": 1,
-   "big": [
-    "Band bhi apna!",
-    0.62,
-    "#e0407a"
-   ]
+   "fit": 0.2,
+   "flip": 0.52,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -119,19 +97,9 @@
     4
    ],
    "sky": "s",
-   "pop": [],
-   "shopq": 0.24,
-   "top": "Koolex: Indian brand"
-  },
-  {
-   "set": "v",
-   "lines": [
-    5
-   ],
-   "sky": "s",
    "pop": [
     [
-     "toy:pink",
+     "toy:purple",
      540,
      900,
      1385,
@@ -139,19 +107,17 @@
     ]
    ],
    "own": 1,
-   "shopq": -9,
    "dim": 1,
    "top": "Koolhug"
   },
   {
    "set": "v",
    "lines": [
-    6
+    5
    ],
    "sky": "s",
    "pop": [],
    "own": 1,
-   "shopq": -9,
    "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
@@ -181,12 +147,11 @@
   {
    "set": "v",
    "lines": [
-    7
+    6
    ],
    "sky": "s",
    "pop": [],
    "own": 1,
-   "shopq": -9,
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -210,28 +175,27 @@
   {
    "set": "cta",
    "lines": [
-    8
+    7
    ],
    "sky": "s",
    "pop": [],
    "own": 1,
-   "shopq": -9,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Baaja aapka. Lifaafa kiska? 🎺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka lifaafa abhi kiski jeb mein hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bandbaaja\n\nLifaafa aapka: Comment STORE",
+ "caption": "Is puzzle ka ek tukda hamesha gayab rehta hai 🧩\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki puzzle ka kaunsa tukda gayab hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #puzzle\n\nPuzzle poori: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 8.85,
-  "match": 0.908,
+  "name": "g:Achird",
+  "score": 9.2,
+  "match": 0.904,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 9,
-   "energy": 8,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent natural delivery with conversational warmth, authentic pauses, and crisp Hinglish pronunciation perfectly tailored for a reel.",
-   "score": 8.85
+   "note": "An exceptionally clean, natural, and warm conversational voice-over perfectly suited for an engaging Instagram reel.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
