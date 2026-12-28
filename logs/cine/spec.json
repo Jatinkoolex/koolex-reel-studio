@@ -1,40 +1,45 @@
 {
- "id": "P84",
- "name": "P84-Suraj-Ki-Chhutti",
+ "id": "P90",
+ "name": "P90-Hoarding-Ya-Dost",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "suraj",
- "at": 0.52,
- "mood": "play",
+ "engine": "comic",
+ "at": 0.55,
+ "mood": "comic",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक दिन सूरज ने अचानक छुट्टी ले ली।",
-   "cap": "Ek din suraj ne achanak chhutti le li.",
+   "say": "बड़े हॉर्डिंग से कुछ नहीं बिका। दोस्त की एक बात से सब बिक गया।",
+   "cap": "Bade hoarding se kuch nahi bika. Dost ki ek baat se sab bik gaya.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "गाँव में कोई उठा ही नहीं। मुर्गा सोता रहा, और दुकान बंद रही।",
-   "cap": "Gaon mein koi utha hi nahi. Murga sota raha, aur dukaan band rahi.",
+   "say": "हज़ारों लोग निकले। किसी ने ऊपर देखा तक नहीं।",
+   "cap": "Hazaaron log nikle. Kisi ne upar dekha tak nahi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "सेठ जी भागे आए। सूरज जी, आप चमकते हैं, तभी तो मेरी दुकान चलती है!",
-   "cap": "Seth ji bhaage aaye. Suraj ji, aap chamakte hain, tabhi to meri dukaan chalti hai!",
+   "say": "वहीं एक लड़की ने कहा, ये अच्छा है।",
+   "cap": "Wahin ek ladki ne kaha, ye achha hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "सूरज ने पूछा, और मेरा हिस्सा? सेठ जी बोले, थैंक यू!",
-   "cap": "Suraj ne poocha, aur mera hissa? Seth ji bole, thank you!",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+   "say": "बात दोस्त से दोस्त तक गई। शाम तक पूरा शहर वही ढूँढ रहा था।",
+   "cap": "Baat dost se dost tak gayi. Shaam tak poora shehar wahi dhoondh raha tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "क्रिएटर्स, वो सूरज आप हैं। चमकते आप हैं, दुकान किसी और की चलती है।",
-   "cap": "Creators, wo suraj aap hain. Chamakte aap hain, dukaan kisi aur ki chalti hai.",
+   "say": "क्रिएटर्स, वो लड़की आप हैं। भरोसा आप पर है।",
+   "cap": "Creators, wo ladki aap hain. Bharosa aap par hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "पर दुकान किसी और की चलती है।",
+   "cap": "Par dukaan kisi aur ki chalti hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
    "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
@@ -57,8 +62,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab apne liye chamakiye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब अपनी दुकान का पता दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab apni dukaan ka pata dijiye. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,64 +73,33 @@
    "lines": [
     0
    ],
-   "sky": "s",
-   "pop": [],
-   "r": 0,
-   "dy": 190,
-   "l": 0,
-   "sun": [
-    540,
-    890,
-    150,
-    "sleep"
-   ]
+   "sky": "c",
+   "pop": []
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "s",
-   "top": "Subah ke 11 baje…",
+   "sky": "c",
    "pop": [],
-   "r": 20,
-   "r1": -12,
-   "l": 0,
-   "moon": 1,
-   "doodh": 1
+   "ad": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "s",
+   "sky": "c",
    "pop": [],
-   "r": 0,
-   "l": 0,
-   "l1": 0.12,
-   "sun": [
-    700,
-    620,
-    150,
-    "ask"
-   ],
-   "wake": 1,
-   "seth": 1,
-   "doodh": 1,
+   "two": 1,
    "say": [
     [
-     "Suraj ji! Uthiye!",
-     330,
+     "Ye bahut|achha hai!",
+     560,
      850,
-     0.24,
-     0.55
-    ],
-    [
-     "Meri dukaan!",
-     330,
-     850,
-     0.6,
+     0.56,
+     1,
      1
     ]
    ]
@@ -135,81 +109,58 @@
    "lines": [
     3
    ],
-   "sky": "s",
+   "sky": "c",
    "pop": [],
-   "r": 0,
-   "l": 0.12,
-   "l1": 0.2,
-   "sun": [
-    700,
-    620,
-    190,
-    "ask"
-   ],
-   "flat": 1,
-   "seth": 1,
-   "doodh": 1,
-   "say": [
-    [
-     "Mera hissa?",
-     330,
-     430,
-     0.16,
-     0.6
-    ],
-    [
-     "Thank you!",
-     330,
-     850,
-     0.66,
-     1,
-     "#e0245e"
-    ]
-   ]
+   "grid": 1
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "s",
+   "sky": "c",
    "pop": [],
-   "r": 36,
-   "l": 0.2,
-   "ring": 0.14
+   "grid": 2,
+   "big": [
+    "Wo ladki AAP hain!",
+    0.16
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "s",
-   "top": "Ab aapki dukaan",
-   "pop": [
-    [
-     "card:KOOLEX/Indian brand/#e0245e",
-     300,
-     480,
-     700,
-     0.1
-    ]
-   ],
-   "r": -88,
-   "sun": [
-    850,
-    610,
-    105,
-    "happy"
-   ],
-   "own": 1,
-   "rise": 0.5
+   "sky": "c",
+   "top": "Bharosa aapka…",
+   "pop": [],
+   "unki": 1
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "s",
+   "sky": "c",
+   "top": "Dukaan bhi aapki!",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     505,
+     700,
+     0.05
+    ]
+   ],
+   "store": 1,
+   "rise": 0.46
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "c",
    "top": "Koolhug",
    "pop": [
     [
@@ -219,83 +170,94 @@
      1375
     ]
    ],
-   "r": -88,
-   "own": 1,
+   "store": 1,
    "dim": 1
-  },
-  {
-   "set": "v",
-   "lines": [
-    7
-   ],
-   "sky": "s",
-   "top": "Har sale par kamai",
-   "pop": [],
-   "r": -88,
-   "r1": -171,
-   "turn": 0.5,
-   "own": 1,
-   "sun": [
-    540,
-    575,
-    105,
-    "happy"
-   ],
-   "flow": 1,
-   "houses": [
-    0.58,
-    0.68,
-    0.78
-   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "s",
+   "sky": "c",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "first": 1,
+   "flow": 1,
+   "panels": [
+    [
+     "Payment",
+     "hum karenge",
+     "#8ff0c0",
+     "#a9f7d0",
+     0.57,
+     "pay"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     "#ffc27a",
+     "#ffd096",
+     0.67,
+     "del"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     "#a9c4ff",
+     "#bdd2ff",
+     0.78,
+     "sup"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "c",
    "top": "Koi bhi creator",
    "pop": [],
-   "r": -252.5,
-   "sun": [
-    540,
-    600,
-    120,
-    "happy"
-   ],
-   "pub": [
-    0.12,
-    0.5
+   "panels": [
+    [
+     "Followers",
+     "kitne bhi",
+     "#d9bcff",
+     "#e4ceff",
+     0.03,
+     "fol"
+    ],
+    [
+     "Account",
+     "public ho",
+     "#ff9dbb",
+     "#ffb1c9",
+     0.5,
+     "pub"
+    ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    9
+    10
    ],
-   "sky": "s",
+   "sky": "c",
    "top": "Comment kijiye",
    "pop": [],
-   "r": -450,
-   "own": 1,
-   "crowd": 1
+   "store": 1
   }
  ],
- "caption": "Ek din suraj ne chhutti le li. Phir jo hua… ☀️😴\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap ek din post na karein, to kiski dukaan band ho jaayegi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne liye chamakiye: Comment STORE",
+ "caption": "Bada hoarding ya dost ki baat? Aap kispar bharosa karte hain? 🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapne kis creator ke kehne par kuch khareeda hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #comic\n\nApni dukaan ka pata: Comment STORE",
  "ver": "-v2",
  "voice": {
-  "name": "g:Achird",
-  "score": 8.51,
-  "match": 0.867,
+  "name": "g:Iapetus",
+  "score": 8.5,
+  "match": 0.891,
   "judge": {
-   "human": 9,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
-   "wrong": [],
-   "note": "Excellent delivery with a natural, conversational flow that perfectly captures the storytelling vibe of an Instagram reel.",
-   "score": 8.65
+   "score": null,
+   "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
   },
-  "tempo": 1.03
+  "tempo": 1.001
  }
 }
