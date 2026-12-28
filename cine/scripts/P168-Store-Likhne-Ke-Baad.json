@@ -1,0 +1,345 @@
+{
+ "id": "P168",
+ "name": "P168-Store-Likhne-Ke-Baad",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  }
+ ],
+ "engine": "mendhak",
+ "at": 0.35,
+ "mood": "mendhak",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "कमेंट में स्टोर लिखने के बाद, आख़िर होता क्या है?",
+   "cap": "Comment mein STORE likhne ke baad, aakhir hota kya hai?",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "पहले ये बताइए, आप क्रिएटर हैं?",
+   "cap": "Pehle ye bataiye, aap creator hain?",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  },
+  {
+   "say": "और क्या! दिन भर रील बनाता हूँ, टर्र टर्र करके।",
+   "cap": "Aur kya! Din bhar reel banata hoon, tarr tarr karke.",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "तो सुनिए। आपने कमेंट किया, फिर कूलेक्स की टीम आपको डी एम में सारी जानकारी देती है।",
+   "cap": "To suniye. Aapne comment kiya, phir Koolex ki team aapko DM mein saari jaankari deti hai.",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  },
+  {
+   "say": "ये कूलेक्स है कौन?",
+   "cap": "Ye Koolex hai kaun?",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "एक इंडियन ब्रांड। उनका कूलहग एक सॉफ़्ट टॉय है, गरम पानी की बोतल के साथ।",
+   "cap": "Ek Indian brand. Unka Koolhug ek soft toy hai, garam paani ki bottle ke saath.",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा! और उसके बाद?",
+   "cap": "Achha! Aur uske baad?",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "फिर आपके नाम का ऑनलाइन स्टोर, और हर सेल पर कमाई आपकी।",
+   "cap": "Phir aapke naam ka online store, aur har sale par kamai aapki.",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट भी मुझे ही करना है?",
+   "cap": "Payment, delivery, support bhi mujhe hi karna hai?",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, वो कूलेक्स का काम है। आप बस शेयर कीजिए।",
+   "cap": "Nahi, wo Koolex ka kaam hai. Aap bas share kijiye.",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur followers kitne chahiye?",
+   "tone": "a curious, lively and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी हों, बस अकाउंट पब्लिक हो। लिखिए स्टोर, बाक़ी बात डी एम में।",
+   "cap": "Kitne bhi hon, bas account public ho. Likhiye STORE, baaki baat DM mein.",
+   "tone": "a warm, clever, cheerful woman explaining to a friend, natural and clear",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Aap creator hain?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.55,
+     "Tarr tarr!",
+     540,
+     "#18935a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "smile",
+   "step": [
+    [
+     1,
+     0.16,
+     "Aapka comment",
+     "#e0407a",
+     390
+    ],
+    [
+     2,
+     0.5,
+     "Koolex ka DM",
+     "#3a57e8",
+     570
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Koolex kaun?",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1385,
+     0.25
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Phir?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "shop": 460,
+   "open": 0.05,
+   "step": [
+    [
+     3,
+     0.1,
+     "Aapka store",
+     "#7a45d8",
+     390
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.02,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.38,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Wo Koolex karega",
+     540,
+     "#18935a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Kitne bhi followers"
+  }
+ ],
+ "caption": "Comment mein STORE likhne ke baad hota kya hai? 🐸\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka aur koi sawaal hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #sawaaljawaab\n\nBaaki baat DM mein: Comment STORE"
+}
