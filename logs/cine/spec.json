@@ -1,39 +1,39 @@
 {
- "id": "P160",
- "name": "P160-Har-Mahine-Zero-Se",
+ "id": "P162",
+ "name": "P162-Din-Mein-Naukri-Raat-Ko-Reels",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "pahaad",
- "at": 0.35,
- "mood": "pahaad",
+ "engine": "billi",
+ "at": 0.4,
+ "mood": "billi",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "महीने की एक तारीख़, और क्रिएटर्स फिर ज़ीरो पर।",
-   "cap": "Mahine ki 1 taareekh, aur creators phir zero par.",
+   "say": "दिन में नौकरी, रात को रील्स। क्रिएटर्स, ये कहानी आपकी है?",
+   "cap": "Din mein naukri, raat ko reels. Creators, ye kahani aapki hai?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पूरा महीना चढ़ाई की। रील बनाई, डील ढूँढी, और चोटी दिखने ही लगी थी।",
-   "cap": "Poora mahina chadhai ki. Reel banayi, deal dhoondhi, aur choti dikhne hi lagi thi.",
+   "say": "सुबह नौ से छह लैपटॉप के सामने, और फिर रात ग्यारह बजे तक एडिटिंग।",
+   "cap": "Subah 9 se 6 laptop ke saamne, aur phir raat 11 baje tak editing.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "फिर महीना बदला, और आप फिसलकर सीधा नीचे।",
-   "cap": "Phir mahina badla, aur aap phisalkar seedha neeche.",
+   "say": "यानी काम दो हैं, पर कमाई सिर्फ़ एक से आती है।",
+   "cap": "Yaani kaam do hain, par kamai sirf ek se aati hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्योंकि डील ख़त्म, तो कमाई भी ख़त्म। अपना कुछ बना ही नहीं था।",
-   "cap": "Kyunki deal khatam, to kamai bhi khatam. Apna kuch bana hi nahi tha.",
+   "say": "नौकरी मत छोड़िए। बस अपनी रील्स को भी कमाई से जोड़ दीजिए।",
+   "cap": "Naukri mat chhodiye. Bas apni reels ko bhi kamai se jod dijiye.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अपना वो है, जो आपके नाम का हो। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Apna wo hai, jo aapke naam ka ho. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अगली चढ़ाई अपने नाम से शुरू कीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Agli chadhai apne naam se shuru kijiye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "ऑफ़िस का टाइम वही, बस एक कमेंट ज़्यादा। स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Office ka time wahi, bas ek comment zyada. STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -73,7 +73,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "climb": 1
+   "shift": 1
   },
   {
    "set": "v",
@@ -82,7 +82,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "slide": 0.3
+   "jars": 1,
+   "big": [
+    "Kaam 2, kamai 1",
+    0.5,
+    "#e8354a"
+   ]
   },
   {
    "set": "v",
@@ -91,11 +96,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "gone": 0.14,
+   "plug": 0.55,
    "big": [
-    "Apna kya?",
-    0.62,
-    "#e8354a"
+    "Naukri mat chhodiye",
+    0.06,
+    "#2f6fe0"
    ]
   },
   {
@@ -103,9 +108,9 @@
    "lines": [
     4
    ],
-   "sky": "s",
+   "sky": 3,
    "pop": [],
-   "shopq": 0.04,
+   "shopq": 0.36,
    "top": "Koolex: Indian brand"
   },
   {
@@ -113,10 +118,10 @@
    "lines": [
     5
    ],
-   "sky": "s",
+   "sky": 1,
    "pop": [
     [
-     "toy:pink",
+     "toy:blue",
      540,
      940,
      1385,
@@ -132,7 +137,7 @@
    "lines": [
     6
    ],
-   "sky": "s",
+   "sky": 0,
    "pop": [],
    "shopq": -9,
    "flow": 1,
@@ -166,7 +171,7 @@
    "lines": [
     7
    ],
-   "sky": "s",
+   "sky": 2,
    "pop": [],
    "shopq": -9,
    "top": "Koi bhi creator",
@@ -194,25 +199,25 @@
    "lines": [
     8
    ],
-   "sky": "s",
+   "sky": 3,
    "pop": [],
    "shopq": -9,
-   "top": "Ab apne naam se"
+   "top": "Bas ek comment"
   }
  ],
- "caption": "Mahine ki 1 taareekh, aur phir zero? 🐐\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka mahina kaisa gaya: chadhai ya phisal? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #zerosestart\n\nAb apne naam se: Comment STORE",
+ "caption": "Din mein naukri, raat ko reels? 🐱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap reels kitne baje edit karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #workinglife\n\nNaukri ke saath: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.826,
+  "name": "g:Iapetus",
+  "score": 9.05,
+  "match": 0.865,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural pacing and emotional resonance; the Hinglish flow is perfect for the target audience.",
-   "score": 9.2
+   "note": "Excellent delivery with natural pauses and a relatable tone; no errors found in the script execution.",
+   "score": 9.05
   },
   "tempo": 1.0
  }
