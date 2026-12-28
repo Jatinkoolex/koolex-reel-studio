@@ -1,60 +1,97 @@
 {
- "id": "P157",
- "name": "P157-Har-Saal-Wahi-Resolution",
+ "id": "P158",
+ "name": "P158-Followers-Ko-Kya-Milega",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Puck",
+   "b": "Charon"
+  },
+  {
+   "a": "Achird",
+   "b": "Charon"
+  },
+  {
+   "a": "Puck",
+   "b": "Iapetus"
+  }
  ],
- "engine": "panda",
- "at": 0.42,
- "mood": "panda",
- "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "engine": "khargosh",
+ "at": 0.45,
+ "mood": "khargosh",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "क्रिएटर्स, हर न्यू ईयर पर वही रेज़ोल्यूशन: इस साल रील्स से कमाई होगी!",
-   "cap": "Creators, har New Year wahi resolution: reels se kamai hogi!",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मैं स्टोर खोल लूँ, पर मेरे फ़ॉलोअर्स को क्या मिलेगा?",
+   "cap": "Main store khol loon, par mere followers ko kya milega?",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
   },
   {
-   "say": "दो हज़ार पच्चीस में लिखा था। दो हज़ार छब्बीस में भी लिखा था।",
-   "cap": "2025 mein likha tha. 2026 mein bhi likha tha.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "डिस्काउंट। और कितना मिलेगा, ये आप ख़ुद तय करते हैं।",
+   "cap": "Discount. Aur kitna milega, ye aap khud tay karte hain.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
   },
   {
-   "say": "और हर बार जनवरी ख़त्म होते होते वो काग़ज़ कूड़ेदान में चला गया।",
-   "cap": "Aur har baar January khatam hote hote wo kaagaz kudedaan mein chala gaya.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "सच? मतलब उन्हें लगेगा कि मैं उनके लिए कुछ लाया हूँ!",
+   "cap": "Sach? Matlab unhe lagega ki main unke liye kuch laaya hoon!",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
   },
   {
-   "say": "ग़लती आपकी नहीं थी। इरादा तो था, बस कोई रास्ता नहीं था।",
-   "cap": "Galti aapki nahi thi. Iraada to tha, bas koi raasta nahi tha.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "बिल्कुल। क्रिएटर्स की पसंद पर लोग भरोसा करते हैं।",
+   "cap": "Bilkul. Creators ki pasand par log bharosa karte hain.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
   },
   {
-   "say": "इस बार रास्ता है। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Is baar raasta hai. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "पर स्टोर बनाता कौन है?",
+   "cap": "Par store banata kaun hai?",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex. Ek Indian brand, jo aapke naam ka online store banata hai.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
   },
   {
-   "say": "इस बार रेज़ोल्यूशन मत लिखिए, कमेंट में स्टोर लिखिए। हम डी एम करेंगे। हैप्पी न्यू ईयर!",
-   "cap": "Is baar resolution mat likhiye, comment mein STORE likhiye. Hum DM karenge. Happy New Year!",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मैं तेज़ भागता हूँ, पर पेमेंट, डिलीवरी, सपोर्ट मुझसे नहीं होगा!",
+   "cap": "Main tez bhaagta hoon, par payment, delivery, support mujhse nahi hoga!",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। बाक़ी कूलेक्स करेगा, और हर सेल पर कमाई आपकी।",
+   "cap": "Aap bas share kijiye. Baaki Koolex karega, aur har sale par kamai aapki.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a quick, excitable and funny young man talking to an old friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। इस बार सो मत जाइएगा! कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Is baar so mat jaiyega! Comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "who": "b"
   }
  ],
  "shots": [
@@ -64,7 +101,10 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile"
   },
   {
    "set": "v",
@@ -73,18 +113,23 @@
    ],
    "sky": "s",
    "pop": [],
-   "years": [
+   "who": "b",
+   "ma": "wow",
+   "gift": 0.05,
+   "show": [
     [
-     "2025",
-     0.06,
-     290,
-     -0.06
+     "text",
+     0.02,
+     "Discount",
+     540,
+     "#18935a"
     ],
     [
-     "2026",
-     0.54,
-     790,
-     0.06
+     "text",
+     0.42,
+     "Kitna? Aap tay karein",
+     540,
+     "#7a45d8"
     ]
    ]
   },
@@ -95,8 +140,19 @@
    ],
    "sky": "s",
    "pop": [],
-   "bin": 0.5,
-   "gl": 1
+   "who": "a",
+   "ma": "wow",
+   "gift": -1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Unke liye tohfa",
+     540,
+     "#e0407a"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -105,11 +161,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "road": 1,
-   "big": [
-    "Raasta?",
-    0.55,
-    "#e8354a"
+   "who": "b",
+   "ma": "smile",
+   "mb": "smile",
+   "gift": -1,
+   "show": [
+    [
+     "text",
+     0.3,
+     "Bharosa",
+     540,
+     "#3a57e8"
+    ]
    ]
   },
   {
@@ -119,8 +182,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": 0.06,
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.2,
+     "Kaun banata hai?",
+     540,
+     "#e07a16"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -128,18 +200,12 @@
     5
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:grey",
-     540,
-     940,
-     1385,
-     0.05
-    ]
-   ],
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.35,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -148,32 +214,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
-    [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8"
-    ]
-   ]
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 440,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -181,52 +226,125 @@
     7
    ],
    "sky": "s",
-   "pop": [],
-   "shopq": -9,
-   "top": "Koi bhi creator",
-   "slots": [
+   "pop": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.3,
+     "Payment",
+     210,
+     "#3a57e8"
     ],
     [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "box",
+     0.44,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.58,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.05,
+     "Baaki Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.56
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    11
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "top": "2027 alag hoga"
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Is baar soiye mat"
   }
  ],
- "caption": "Har saal wahi resolution? 🐼 2027 alag hoga\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka 2027 ka resolution kya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nResolution nahi, STORE likhiye: Comment STORE",
+ "caption": "Mere followers ko kya milega? Kachhue ne bataya 🐢\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apne followers ko kitna discount denge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kachhuaaurkhargosh\n\nIs baar soiye mat: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.42,
-  "match": 0.834,
+  "name": "Puck+Charon",
+  "score": 9.0,
+  "match": 0.882,
   "judge": {
-   "human": 9.5,
+   "human": 9,
    "warmth": 9,
-   "clarity": 10,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery; the conversational pacing and natural breaths make it highly relatable for an Instagram audience.",
-   "score": 9.42
+   "note": "Excellent dual-voice conversational delivery with crisp articulation and dynamic reel energy.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
