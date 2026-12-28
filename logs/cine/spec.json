@@ -1,103 +1,60 @@
 {
- "id": "P120",
- "name": "P120-Dadaji-Aur-Influencer",
+ "id": "P118",
+ "name": "P118-Tota-Card-Nikalega",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Charon",
-   "b": "Leda"
-  },
-  {
-   "a": "Algenib",
-   "b": "Leda"
-  },
-  {
-   "a": "Iapetus",
-   "b": "Leda"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "dadaji",
- "at": 0.32,
- "mood": "dadaji",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "engine": "tota",
+ "at": 0.5,
+ "mood": "tota",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "क्या? बेटी, तुम्हें इन्फ़्लुएंज़ा हो गया है?",
-   "cap": "Kya? Beti, tumhe influenza ho gaya hai?",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
+   "say": "ये तोता आपका कल बता सकता है। चलिए, एक कार्ड निकालते हैं।",
+   "cap": "Ye tota aapka kal bata sakta hai. Chaliye, ek card nikaalte hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "इन्फ़्लुएंज़ा नहीं दादाजी, इन्फ़्लुएंसर! मतलब, मैं क्रिएटर हूँ।",
-   "cap": "Influenza nahi Dadaji, influencer! Matlab, main creator hoon.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
+   "say": "पहला कार्ड कहता है, आप बहुत मेहनती हैं।",
+   "cap": "Pehla card kehta hai, aap bahut mehnati hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अच्छा, अच्छा। तो इससे कमाई क्या होती है?",
-   "cap": "Achha, achha. To isse kamai kya hoti hai?",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
+   "say": "दूसरा कार्ड कहता है, आपकी मेहनत से किसी और की दुकान चल रही है।",
+   "cap": "Doosra card kehta hai, aapki mehnat se kisi aur ki dukaan chal rahi hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "लोग मेरी रील देखकर सामान ख़रीदते हैं, और मुझे थैंक यू बोलते हैं।",
-   "cap": "Log meri reel dekhkar saamaan khareedte hain, aur mujhe thank you bolte hain.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
+   "say": "क्रिएटर्स, अब तीसरा कार्ड ध्यान से देखिए। इसपर आपका नाम लिखा है।",
+   "cap": "Creators, ab teesra card dhyaan se dekhiye. Ispar aapka naam likha hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "सिर्फ़ थैंक यू? ये तो सच में बीमारी है!",
-   "cap": "Sirf thank you? Ye to sach mein bimaari hai!",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
+   "say": "ये कूलेक्स है, एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Ye Koolex hai, ek Indian brand, jo aapke naam ka online store banata hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "इसीलिए अब कूलेक्स मेरे नाम का ऑनलाइन स्टोर बनाएगा। वो एक इंडियन ब्रांड है।",
-   "cap": "Isiliye ab Koolex mere naam ka online store banayega. Wo ek Indian brand hai.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "तो स्टोर में दवाई बिकेगी?",
-   "cap": "To store mein dawai bikegi?",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "नहीं दादाजी, कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Nahi Dadaji, Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "और पेमेंट, डिलीवरी कौन करेगा?",
-   "cap": "Aur payment, delivery kaun karega?",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
-  },
-  {
-   "say": "वो सब कूलेक्स करेगा, सपोर्ट भी। और हर सेल पर कमाई मेरी।",
-   "cap": "Wo sab Koolex karega, support bhi. Aur har sale par kamai meri.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
-  },
-  {
-   "say": "फ़ॉलोअर्स कम हों, तो भी?",
-   "cap": "Followers kam hon, to bhi?",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
-  },
-  {
-   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो।",
-   "cap": "Kitne bhi chalenge, bas account public ho.",
-   "tone": "a young Indian woman talking to her grandfather, affectionate, amused, natural",
-   "who": "b"
-  },
-  {
-   "say": "तो सब क्रिएटर्स सुनिए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
-   "cap": "To sab creators suniye! Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural",
-   "who": "a"
+   "say": "आख़िरी कार्ड आपके हाथ में है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Aakhri card aapke haath mein hai. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [
@@ -108,9 +65,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "think"
+   "wig": 1,
+   "card": [
+    "Aapka kal",
+    "kaisa hoga?",
+    "#7a45d8",
+    -9,
+    "q",
+    7
+   ]
   },
   {
    "set": "v",
@@ -119,16 +82,14 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "think",
-   "show": [
-    [
-     "text",
-     0.3,
-     "INFLUENCER!",
-     540,
-     "#7a45d8"
-    ]
+   "hop": 1,
+   "card": [
+    "Aap mehnati hain",
+    "Card 1",
+    "#17905a",
+    0.1,
+    "star",
+    0
    ]
   },
   {
@@ -138,8 +99,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think"
+   "used": 1,
+   "hop": 1,
+   "card": [
+    "Dukaan kisi aur ki",
+    "Card 2",
+    "#5f6a8c",
+    0.08,
+    "other",
+    1
+   ]
   },
   {
    "set": "v",
@@ -148,20 +117,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "sad",
-   "show": [
-    [
-     "reel",
-     0.06
-    ],
-    [
-     "text",
-     0.7,
-     "THANK YOU",
-     540,
-     "#7a8299"
-    ]
+   "used": 2,
+   "hop": 1,
+   "flap": 1,
+   "card": [
+    "Aapke naam ka!",
+    "Card 3",
+    "#e0407a",
+    0.3,
+    "shop",
+    2
    ]
   },
   {
@@ -171,18 +136,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "wow",
-   "show": [
-    [
-     "text",
-     0.45,
-     "Sach mein bimaari!",
-     540,
-     "#e8354a"
-    ]
-   ]
+   "used": 3,
+   "stay": 1,
+   "card": [
+    "KOOLEX",
+    "",
+    "#d32440",
+    -9,
+    "shop",
+    7
+   ],
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -190,12 +154,19 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "shop": 450,
-   "open": 0.3,
-   "top": "Koolex: Indian brand"
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "used": 3,
+   "shopat": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -204,10 +175,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "shop": 450,
-   "top": "Store mein kya?"
+   "used": 3,
+   "shopat": 1,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -215,136 +209,56 @@
     7
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1375,
-     0.12
-    ]
-   ],
-   "who": "b",
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "show": [
+   "used": 3,
+   "shopat": 1,
+   "top": "Koi bhi creator",
+   "slots": [
     [
-     "box",
-     0.08,
-     "Payment",
-     210,
-     "#3a57e8"
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
     ],
     [
-     "box",
-     0.3,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
+     "Account",
+     "public ho",
      0.5,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "show": [
-    [
-     "text",
-     0.03,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
-    ],
-    [
-     "coins",
-     0.52
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "think",
-   "show": [
-    [
-     "text",
-     0.1,
-     "Followers kam?",
-     540,
-     "#5d6b7e"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    11
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "show": [
-    [
-     "log",
-     0.03
+     795,
+     "#3a57e8",
+     440
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    12
+    8
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "wow",
+   "used": 3,
+   "shopat": 1,
+   "flap": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Dadaji ne influencer ko influenza samajh liya 😂\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ghar mein sabse pehle kisko samjhaana pada tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dadaji\n\nDadaji ka aadesh: Comment STORE",
+ "caption": "Tota card nikalega 🦜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka pehla card kya kehta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #tota\n\nAakhri card: Comment STORE",
  "voice": {
-  "name": "Algenib+Leda",
-  "score": 8.54,
-  "match": 0.884,
+  "name": "g:Achird",
+  "score": 8.75,
+  "match": 0.886,
   "judge": {
-   "human": 9,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "human": 8,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent character work; the grandfather's voice adds great authenticity and the pacing feels like a genuine conversation.",
-   "score": 8.65
+   "note": "Great delivery, engaging tone, perfectly suited for an Instagram reel.",
+   "score": 8.75
   },
-  "tempo": 1.03
+  "tempo": 1.0
  }
 }
