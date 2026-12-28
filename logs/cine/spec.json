@@ -1,39 +1,39 @@
 {
- "id": "P131",
- "name": "P131-Jugnu-Ki-Roshni",
+ "id": "P132",
+ "name": "P132-Kamai-Ka-Moza",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "jugnu",
+ "engine": "moza",
  "at": 0.5,
- "mood": "jugnu",
+ "mood": "moza",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "जुगनू सारी रात चमका। रोशनी किसकी दुकान पर हुई?",
-   "cap": "Jugnu saari raat chamka. Roshni kiski dukaan par hui?",
+   "say": "मेहनत का मोज़ा मिल गया। कमाई का मोज़ा कहाँ गया?",
+   "cap": "Mehnat ka moza mil gaya. Kamai ka moza kahan gaya?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "आप भी रोज़ अपनी रील से हज़ारों लोगों की रात रोशन करते हैं।",
-   "cap": "Aap bhi roz apni reel se hazaaron logon ki raat roshan karte hain.",
+   "say": "आप रील बनाते हैं, एडिट करते हैं, और दिन भर मेहनत करते हैं।",
+   "cap": "Aap reel banate hain, edit karte hain, aur din bhar mehnat karte hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर उस रोशनी से चमकती है किसी और की दुकान, और आपको मिलता है सिर्फ़ थैंक यू।",
-   "cap": "Par us roshni se chamakti hai kisi aur ki dukaan, aur aapko milta hai sirf thank you.",
+   "say": "फिर पता चलता है कि कमाई वाला मोज़ा किसी और की रस्सी पर सूख रहा है।",
+   "cap": "Phir pata chalta hai ki kamai wala moza kisi aur ki rassi par sookh raha hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स, सोचिए अगर यही रोशनी आपके अपने नाम पर चमके।",
-   "cap": "Creators, sochiye agar yahi roshni aapke apne naam par chamke.",
+   "say": "क्रिएटर्स, मेहनत और कमाई एक जोड़ी है। इन्हें साथ रहना चाहिए।",
+   "cap": "Creators, mehnat aur kamai ek jodi hai. Inhe saath rehna chahiye.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
-   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "say": "इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अब अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab apne liye chamakiye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब जोड़ी पूरी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab jodi poori. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -65,11 +65,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "bug": [
-    520,
-    1040,
-    1.7
-   ]
+   "m": "line"
   },
   {
    "set": "v",
@@ -78,21 +74,22 @@
    ],
    "sky": "s",
    "pop": [],
-   "bug": [
-    520,
-    1040,
-    1.5
-   ],
+   "m": "drum",
    "count": [
     [
-     "Aapki reel",
-     0.1,
-     "#7a45d8"
+     "Reel",
+     0.04,
+     "#e0407a"
     ],
     [
-     "Hazaaron log",
-     0.46,
+     "Edit",
+     0.34,
      "#17905a"
+    ],
+    [
+     "Mehnat!",
+     0.64,
+     "#3a57e8"
     ]
    ]
   },
@@ -103,15 +100,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "bug": [
-    250,
-    1240,
-    1,
-    "sad",
-    0.5
-   ],
-   "lit": 0.2,
-   "note": 0.74
+   "m": "pados",
+   "find": 0.34
   },
   {
    "set": "v",
@@ -120,12 +110,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "form": 0.3,
-   "big": [
-    "Aapke naam par!",
-    0.66,
-    "#e0407a"
-   ]
+   "m": "jodi",
+   "jodi": 0.26
   },
   {
    "set": "v",
@@ -134,8 +120,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "formed": 1,
-   "shopq": 0.24,
+   "shopq": 0.28,
    "top": "Koolex: Indian brand"
   },
   {
@@ -146,7 +131,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:pink",
+     "toy:purple",
      540,
      900,
      1385,
@@ -167,6 +152,7 @@
    "pop": [],
    "own": 1,
    "shopq": -9,
+   "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
     [
@@ -233,19 +219,19 @@
    "top": "Comment kijiye"
   }
  ],
- "caption": "Jugnu ne roshni di. Dukaan kisi aur ki chamki. ✨\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki roshni abhi kiske kaam aa rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jugnu\n\nAb apne liye chamakiye: Comment STORE",
+ "caption": "Mehnat wala moza mil gaya. Kamai wala? 🧦\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ghar mein kitne moze akele hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #socks\n\nJodi poori: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 8.75,
-  "match": 0.891,
+  "name": "g:Iapetus",
+  "score": 8.0,
+  "match": 0.929,
   "judge": {
    "human": 8,
-   "warmth": 9,
-   "clarity": 10,
-   "energy": 9,
+   "warmth": 7,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Natural delivery with good pacing and friendly tone, sounds like a real ad.",
-   "score": 8.75
+   "note": "Delivery has a slight robotic inflection, but overall quite natural.",
+   "score": 8.0
   },
   "tempo": 1.0
  }
