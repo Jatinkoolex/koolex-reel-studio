@@ -1,44 +1,44 @@
 {
- "id": "P93",
- "name": "P93-Khaali-Frame",
+ "id": "P96",
+ "name": "P96-Ek-Percent-Battery",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "gallery",
- "at": 0.5,
- "mood": "gallery",
+ "engine": "ekpercent",
+ "at": 0.24,
+ "mood": "ekpercent",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "इस म्यूज़ियम की सबसे क़ीमती तस्वीर ख़ाली है।",
-   "cap": "Is museum ki sabse keemti tasveer khaali hai.",
+   "say": "मैं आपका फ़ोन हूँ। मेरी बैटरी एक परसेंट बची है।",
+   "cap": "Main aapka phone hoon. Meri battery ek percent bachi hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "बाक़ी दीवारों पर मशहूर चीज़ें हैं। जूते, जूस, बैग।",
-   "cap": "Baaki deewaron par mashhoor cheezein hain. Joote, juice, bag.",
+   "say": "जाने से पहले एक राज़ बता दूँ। मैंने आपकी हर रील देखी है।",
+   "cap": "Jaane se pehle ek raaz bata doon. Maine aapki har reel dekhi hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "इन्हें मशहूर किया क्रिएटर्स की रील ने। पर उनका नाम कहीं नहीं लिखा।",
-   "cap": "Inhe mashhoor kiya creators ki reel ne. Par unka naam kahin nahi likha.",
+   "say": "बत्तीस बार रीटेक। फिर भी आपने हार नहीं मानी।",
+   "cap": "Battees baar retake. Phir bhi aapne haar nahi maani.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "और लोग रोज़ पूछते हैं। ये कहाँ से लिया?",
+   "cap": "Aur log roz poochte hain. Ye kahan se liya?",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "इसीलिए वो फ़्रेम ख़ाली है। ज़रा पास आइए। इसमें कौन दिखता है?",
-   "cap": "Isiliye wo frame khaali hai. Zara paas aaiye. Isme kaun dikhta hai?",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "आप। क्रिएटर्स, ये जगह हमेशा से आपकी थी।",
-   "cap": "Aap. Creators, ye jagah hamesha se aapki thi.",
+   "say": "क्रिएटर्स, भरोसा वो आप पर करते हैं। तो दुकान भी आपकी होनी चाहिए।",
+   "cap": "Creators, bharosa wo aap par karte hain. To dukaan bhi aapki honi chahiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex ek Indian brand hai. Wo aapke naam ka online store banata hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -47,8 +47,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट उनका काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support unka kaam.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब नाम आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab naam aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "कमेंट में स्टोर लिखिए, वो डी एम करेंगे। और हाँ, चार्जर लगा दीजिए।",
+   "cap": "Comment mein STORE likhiye, wo DM karenge. Aur haan, charger laga dijiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -70,28 +70,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "cam": [
-    540,
-    0.86,
-    60
+   "bg": [
+    "#27a9ee",
+    "#45b8f5"
    ],
-   "cam2": [
-    540,
-    0.9,
-    60
-   ],
-   "vis": [
-    [
-     0,
-     200,
-     330
-    ],
-    [
-     1,
-     880,
-     350
-    ]
-   ]
+   "face": "worry",
+   "low": 1,
+   "hs": 1.02
   },
   {
    "set": "v",
@@ -100,41 +85,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "cam": [
-    1000,
-    1.0
+   "bg": [
+    "#8a5cff",
+    "#9a70ff"
    ],
-   "path": [
-    [
-     0,
-     1000,
-     1.0
-    ],
-    [
-     0.06,
-     1700,
-     1.05
-    ],
-    [
-     0.52,
-     1700,
-     1.28
-    ],
-    [
-     0.68,
-     2300,
-     1.28
-    ],
-    [
-     0.82,
-     2900,
-     1.28
-    ]
-   ],
-   "lit": [
-    0.1,
-    0.7,
-    0.84
+   "face": "whisper",
+   "low": 1,
+   "grid": 1,
+   "hs": 0.95,
+   "big": [
+    "Ek raaz...",
+    0.06
    ]
   },
   {
@@ -144,31 +105,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "cam": [
-    2900,
-    1.28
+   "bg": [
+    "#ff7f66",
+    "#ff927c"
    ],
-   "path": [
-    [
-     0,
-     2900,
-     1.28
-    ],
-    [
-     0.02,
-     2300,
-     1.0
-    ],
-    [
-     0.5,
-     2300,
-     1.2
-    ]
+   "face": "happy",
+   "low": 1,
+   "screen": "takes",
+   "scr": [
+    "#2b2a5c",
+    "#4a3f9c"
    ],
-   "blank": 0.62,
    "big": [
-    "Creator ka naam?",
-    0.55
+    "Haar nahi maani!",
+    0.6
    ]
   },
   {
@@ -178,27 +128,38 @@
    ],
    "sky": "s",
    "pop": [],
-   "main": 1,
-   "cam": [
-    1000,
-    0.95
+   "bg": [
+    "#2fc4b2",
+    "#48d0bf"
    ],
-   "cam2": [
-    540,
-    1.12
-   ],
-   "go": 0.6,
-   "drop": 0.62,
-   "vis": [
+   "face": "wow",
+   "low": 1,
+   "hs": 0.92,
+   "ask": [
     [
-     0,
-     200,
-     330
+     "Link?",
+     250,
+     480,
+     0.12
     ],
     [
-     1,
-     880,
-     350
+     "Kahan milega?",
+     740,
+     400,
+     0.26
+    ],
+    [
+     "Ye kahan se liya?",
+     330,
+     640,
+     0.5,
+     "#e8354a"
+    ],
+    [
+     "Mujhe bhi!",
+     850,
+     600,
+     0.7
     ]
    ]
   },
@@ -209,32 +170,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "main": 2,
-   "cam": [
-    540,
-    1.12
+   "bg": [
+    "#ff8fb8",
+    "#ffa3c6"
    ],
-   "cam2": [
-    540,
-    1.0
-   ],
-   "turn": 0.04,
-   "vis": [
-    [
-     0,
-     170,
-     330
-    ],
-    [
-     1,
-     910,
-     350
-    ]
-   ],
-   "big": [
-    "Ye frame AAPKA hai!",
-    0.3
-   ]
+   "face": "love",
+   "low": 1,
+   "hx": 305,
+   "hs": 0.86,
+   "flip": 0.62
   },
   {
    "set": "v",
@@ -243,26 +187,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "main": 3,
-   "rise": 0.5,
-   "cam": [
-    540,
-    1.0
+   "bg": [
+    "#ffc81f",
+    "#ffd54a"
    ],
-   "top": "Koolex: Indian brand",
-   "vis": [
-    [
-     0,
-     90,
-     300
-    ],
-    [
-     1,
-     990,
-     300
-    ]
-   ],
-   "face": 1
+   "face": "happy",
+   "nohero": 1,
+   "store": 1,
+   "open": 0.03,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -270,12 +203,20 @@
     6
    ],
    "sky": "s",
-   "pop": [],
-   "cam": [
-    4200,
-    1.0
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.05
+    ]
    ],
-   "toy": 1,
+   "bg": [
+    "#ffd9ec",
+    "#ffe6f3"
+   ],
+   "nohero": 1,
    "top": "Koolhug"
   },
   {
@@ -285,37 +226,39 @@
    ],
    "sky": "s",
    "pop": [],
-   "cam": [
-    5900,
-    1.0
+   "bg": [
+    "#2fb878",
+    "#45c58a"
    ],
-   "cam2": [
-    6100,
-    1.0
-   ],
-   "coin": 0.47,
+   "face": "happy",
+   "low": 1,
+   "flow": 1,
+   "hs": 0.86,
    "top": "Har sale par kamai",
-   "wall": [
+   "tiles": [
     [
      "Payment",
-     "hum karenge",
+     "Koolex",
      0.57,
-     200,
-     226
+     190,
+     520,
+     "#4c6dff"
     ],
     [
      "Delivery",
-     "hum karenge",
+     "Koolex",
      0.68,
      540,
-     226
+     520,
+     "#ff7a1f"
     ],
     [
      "Support",
-     "hum karenge",
+     "Koolex",
      0.79,
-     880,
-     226
+     890,
+     520,
+     "#8a4be0"
     ]
    ]
   },
@@ -326,29 +269,32 @@
    ],
    "sky": "s",
    "pop": [],
-   "cam": [
-    7600,
-    1.0
+   "bg": [
+    "#ffb52e",
+    "#ffc352"
    ],
-   "cam2": [
-    7680,
-    1.0
-   ],
+   "face": "wow",
+   "low": 1,
+   "hs": 0.8,
    "top": "Koi bhi creator",
-   "wall": [
+   "tiles": [
     [
      "Followers",
      "kitne bhi",
      0.04,
-     292,
-     350
+     285,
+     560,
+     "#8a4be0",
+     440
     ],
     [
      "Account",
      "public ho",
      0.5,
-     788,
-     350
+     795,
+     560,
+     "#e8354a",
+     440
     ]
    ]
   },
@@ -359,47 +305,36 @@
    ],
    "sky": "s",
    "pop": [],
-   "main": 4,
-   "cam": [
-    540,
-    0.82,
-    84
+   "bg": [
+    "#8a5cff",
+    "#9a70ff"
    ],
-   "cam2": [
-    540,
-    0.84,
-    84
-   ],
-   "face": 1,
-   "vis": [
-    [
-     0,
-     90,
-     300
-    ],
-    [
-     1,
-     990,
-     300
-    ]
-   ],
+   "face": "happy",
+   "low": 1,
+   "hx": 800,
+   "hs": 0.8,
+   "store": 1,
+   "nogirl": 1,
+   "sx": 300,
+   "sw": 520,
+   "plug": 0.8,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Museum ki sabse keemti tasveer khaali kyun hai? 🖼️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki tasveer ke neeche kya likha hona chahiye? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #museum\n\nAb naam aapka: Comment STORE",
+ "caption": "Aapke phone ki battery 1% hai. Aur use ek raaz batana hai 🪫\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka phone aapke baare mein kya bataata? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #1percent\n\nCharger baad mein: Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 8.42,
-  "match": 0.884,
+  "score": 9.2,
+  "match": 0.911,
   "judge": {
-   "human": 8,
+   "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Great pacing and natural delivery.",
-   "score": 8.6
+   "note": "Solid pacing, natural Hinglish tone, great emotional connection.",
+   "score": 9.2
   },
-  "tempo": 1.03
+  "tempo": 1.0
  }
 }
