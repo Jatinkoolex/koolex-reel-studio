@@ -1,13 +1,13 @@
 {
  "name": "P150-Agar-Kisi-Ne-Nahi-Kharida",
- "voice": "Puck+Leda",
+ "voice": "Achird+Leda",
  "voice_score": 9.2,
- "note": "Excellent conversational flow with natural emotional beats and perfect Hinglish rhythm; sounds like a professional studio recording.",
- "match": 0.831,
+ "note": "Excellent conversational flow and character acting; sounds like a professional studio recording.",
+ "match": 0.876,
  "look": {
-  "score": 6,
+  "score": 9,
   "defects": []
  },
- "seconds": 46.4,
- "delivered": false
+ "seconds": 47.7,
+ "delivered": true
 }
