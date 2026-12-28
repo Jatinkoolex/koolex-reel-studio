@@ -1,0 +1,282 @@
+{
+ "id": "P94",
+ "name": "P94-Cheenti-Ka-Pahaad",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "cheenti",
+ "at": 0.5,
+ "mood": "cheenti",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "ये छोटी सी चींटी रोज़ एक पहाड़ उठाती है।",
+   "cap": "Ye chhoti si cheenti roz ek pahaad uthaati hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "मीठा वो ढूँढती है। मेहनत वो करती है। पर ढेर किसी और का बड़ा होता है।",
+   "cap": "Meetha wo dhoondhti hai. Mehnat wo karti hai. Par dher kisi aur ka bada hota hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।",
+   "cap": "Zara upar dekhiye. Isne kya kya utha rakha hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "आइडिया। शूट। एडिट। और रात भर की जाग।",
+   "cap": "Idea. Shoot. Edit. Aur raat bhar ki jaag.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।",
+   "cap": "Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब ढेर आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab dher aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "hill": 1,
+   "walk": 150
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "heap": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "tower": 1,
+   "plain": 1,
+   "climb": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     1000
+    ],
+    [
+     0.62,
+     40
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "tower": 1,
+   "tags": [
+    0.03,
+    0.2,
+    0.36,
+    0.54
+   ],
+   "climb": [
+    [
+     0,
+     40
+    ],
+    [
+     0.18,
+     300
+    ],
+    [
+     0.34,
+     620
+    ],
+    [
+     0.52,
+     900
+    ],
+    [
+     0.8,
+     1120
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "tower": 1,
+   "climb": [
+    [
+     0,
+     1120
+    ],
+    [
+     0.02,
+     0
+    ]
+   ],
+   "look": 0.3,
+   "big": [
+    "Ye cheenti AAP hain!",
+    0.3
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "tower": 1,
+   "fall": 0.3,
+   "store": 1,
+   "rise": 0.48,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375,
+     0.06
+    ]
+   ],
+   "store": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "px": 700,
+   "small": 1,
+   "top": "Har sale par kamai",
+   "grow": [
+    [
+     196,
+     "mushroom",
+     0.57,
+     "Payment",
+     "hum karenge",
+     "#17905a"
+    ],
+    [
+     540,
+     "mushroom",
+     0.68,
+     "Delivery",
+     "hum karenge",
+     "#e8740c"
+    ],
+    [
+     884,
+     "mushroom",
+     0.79,
+     "Support",
+     "hum karenge",
+     "#4c6dff"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "px": 1200,
+   "small": 1,
+   "top": "Koi bhi creator",
+   "grow": [
+    [
+     290,
+     "daisy",
+     0.04,
+     "Followers",
+     "kitne bhi",
+     "#7a45d8"
+    ],
+    [
+     790,
+     "daisy",
+     0.5,
+     "Account",
+     "public ho",
+     "#d3224a"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "store": 1,
+   "cta2": 1,
+   "pals": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap roz kya kya uthaate hain? Idea, shoot, edit? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cheenti\n\nAb dher aapka: Comment STORE"
+}
