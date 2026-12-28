@@ -1,39 +1,39 @@
 {
- "id": "P141",
- "name": "P141-Chhoti-Mirchi-Poora-Asar",
+ "id": "P143",
+ "name": "P143-Aath-Haath",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "mirchi",
+ "engine": "octopus",
  "at": 0.5,
- "mood": "mirchi",
+ "mood": "octopus",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "सब्ज़ी मंडी में सब मिर्ची पर हँसते थे। इतनी छोटी सी!",
-   "cap": "Sabzi mandi mein sab mirchi par hanste the. Itni chhoti si!",
+   "say": "ऑक्टोपस के आठ हाथ होते हैं। आपके सिर्फ़ दो हैं।",
+   "cap": "Octopus ke aath haath hote hain. Aapke sirf do hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कद्दू ने कहा, मेरे सामने तो आप दिखती भी नहीं हैं।",
-   "cap": "Kaddu ne kaha, mere saamne to aap dikhti bhi nahi hain.",
+   "say": "फिर भी आइडिया, शूट, एडिट और रिप्लाई, सब आप अकेले संभालते हैं।",
+   "cap": "Phir bhi idea, shoot, edit aur reply, sab aap akele sambhaalte hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "फिर मिर्ची कढ़ाई में गिरी, और पूरे मोहल्ले को पता चल गया।",
-   "cap": "Phir mirchi kadhai mein giri, aur poore mohalle ko pata chal gaya.",
+   "say": "और अपनी दुकान का सोचते ही लगता है, पेमेंट और डिलीवरी के लिए हाथ कहाँ से लाएँ?",
+   "cap": "Aur apni dukaan ka sochte hi lagta hai, payment aur delivery ke liye haath kahan se laayein?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स, आपके फ़ॉलोअर्स कम हों, तब भी आपकी बात का असर होता है।",
-   "cap": "Creators, aapke followers kam hon, tab bhi aapki baat ka asar hota hai.",
+   "say": "क्रिएटर्स, दो हाथ आपके, और बाकी के हाथ हम बन जाते हैं।",
+   "cap": "Creators, do haath aapke, aur baaki ke haath hum ban jaate hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
-   "cap": "Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "छोटी मिर्ची, पूरा असर। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Chhoti mirchi, poora asar. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "आप बस रील बनाइए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Aap bas reel banaiye. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -73,8 +73,32 @@
    ],
    "sky": "s",
    "pop": [],
-   "kt": 1,
-   "arr": 0.4
+   "hold": [
+    [
+     "Idea",
+     0,
+     0.12,
+     "#e0407a"
+    ],
+    [
+     "Shoot",
+     7,
+     0.26,
+     "#e07a16"
+    ],
+    [
+     "Edit",
+     1,
+     0.4,
+     "#17905a"
+    ],
+    [
+     "Reply",
+     6,
+     0.54,
+     "#3a57e8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -83,8 +107,29 @@
    ],
    "sky": "s",
    "pop": [],
-   "m": "kadhai",
-   "drop": 0.42
+   "fall": [
+    [
+     "Payment?",
+     0.4,
+     290,
+     520,
+     "#3a57e8"
+    ],
+    [
+     "Delivery?",
+     0.54,
+     760,
+     640,
+     "#e07a16"
+    ],
+    [
+     "Support?",
+     0.7,
+     320,
+     780,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -93,11 +138,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "m": "hero",
-   "big": [
-    "Chhota, par asardaar!",
-    0.5,
-    "#e8354a"
+   "help": 1,
+   "hold": [
+    [
+     "Payment",
+     0,
+     0.4,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     7,
+     0.52,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     1,
+     0.64,
+     "#7a45d8"
+    ]
    ]
   },
   {
@@ -107,7 +167,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": 0.28,
+   "shopq": 0.24,
    "top": "Koolex: Indian brand"
   },
   {
@@ -118,7 +178,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:purple",
+     "toy:pink",
      540,
      900,
      1385,
@@ -206,18 +266,18 @@
    "top": "Comment kijiye"
   }
  ],
- "caption": "Sab mirchi par hanste the. Phir wo kadhai mein giri 🌶️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke kitne followers hain? Sharmaiye mat 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mirchi\n\nChhoti mirchi, poora asar: Comment STORE",
+ "caption": "Octopus ke 8 haath. Aapke 2. 🐙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap akele kitne kaam karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #octopus\n\nBaaki haath hamare: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
+  "name": "g:Achird",
   "score": 9.2,
-  "match": 0.875,
+  "match": 0.887,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptionally natural narration with realistic chuckles, conversational phrasing, and pitch-perfect clarity for an Instagram reel.",
+   "note": "Exceptionally natural Indian Hinglish delivery with perfect phrasing, tone, and clarity for an Instagram reel.",
    "score": 9.2
   },
   "tempo": 1.0
