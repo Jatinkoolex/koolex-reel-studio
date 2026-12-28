@@ -1,44 +1,44 @@
 {
- "id": "P91",
- "name": "P91-Rocket-Kyun-Nahi-Uda",
+ "id": "P94",
+ "name": "P94-Cheenti-Ka-Pahaad",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "rocket",
+ "engine": "cheenti",
  "at": 0.5,
- "mood": "rocket",
+ "mood": "cheenti",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "रॉकेट पूरा तैयार था। फिर भी वो उड़ा नहीं।",
-   "cap": "Rocket poora taiyaar tha. Phir bhi wo uda nahi.",
+   "say": "ये छोटी सी चींटी रोज़ एक पहाड़ उठाती है।",
+   "cap": "Ye chhoti si cheenti roz ek pahaad uthaati hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "इंजन बना। ईंधन भरा। लोग भी जमा हो गए।",
-   "cap": "Engine bana. Eendhan bhara. Log bhi jama ho gaye.",
+   "say": "मीठा वो ढूँढती है। मेहनत वो करती है। पर ढेर किसी और का बड़ा होता है।",
+   "cap": "Meetha wo dhoondhti hai. Mehnat wo karti hai. Par dher kisi aur ka bada hota hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "तीन। दो। एक। और कुछ नहीं हुआ।",
-   "cap": "Teen. Do. Ek. Aur kuch nahi hua.",
+   "say": "ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।",
+   "cap": "Zara upar dekhiye. Isne kya kya utha rakha hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "आइडिया। शूट। एडिट। और रात भर की जाग।",
+   "cap": "Idea. Shoot. Edit. Aur raat bhar ki jaag.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "सब कुछ था। बस एक बटन लगाना रह गया था।",
-   "cap": "Sab kuch tha. Bas ek button lagana reh gaya tha.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
-  },
-  {
-   "say": "क्रिएटर्स, आइडिया आपका, रील आपकी, भरोसा भी आपका। बस अपनी दुकान रह गई।",
-   "cap": "Creators, idea aapka, reel aapki, bharosa bhi aapka. Bas apni dukaan reh gayi.",
+   "say": "क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।",
+   "cap": "Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम वही बटन लगाते हैं। आपके नाम का ऑनलाइन स्टोर।",
-   "cap": "Koolex ek Indian brand hai. Hum wahi button lagaate hain. Aapke naam ka online store.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब उड़ान आपकी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab udaan aapki. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब ढेर आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab dher aapka. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -70,7 +70,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "pad": 1
+   "hill": 1,
+   "walk": 150
   },
   {
    "set": "v",
@@ -79,10 +80,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "pad": 1,
-   "steam": 1,
-   "crowd": 1,
-   "build": 1
+   "heap": 1
   },
   {
    "set": "v",
@@ -91,9 +89,22 @@
    ],
    "sky": "s",
    "pop": [],
-   "pad": 1,
-   "crowd": 2,
-   "count": 1
+   "tower": 1,
+   "plain": 1,
+   "climb": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     1000
+    ],
+    [
+     0.62,
+     40
+    ]
+   ]
   },
   {
    "set": "v",
@@ -102,10 +113,34 @@
    ],
    "sky": "s",
    "pop": [],
-   "panel": 1,
-   "big": [
-    "Button kahan hai?",
-    0.45
+   "tower": 1,
+   "tags": [
+    0.03,
+    0.2,
+    0.36,
+    0.54
+   ],
+   "climb": [
+    [
+     0,
+     40
+    ],
+    [
+     0.18,
+     300
+    ],
+    [
+     0.34,
+     620
+    ],
+    [
+     0.52,
+     900
+    ],
+    [
+     0.8,
+     1120
+    ]
    ]
   },
   {
@@ -115,16 +150,21 @@
    ],
    "sky": "s",
    "pop": [],
-   "parts": 1,
-   "tags": [
-    0.16,
-    0.34,
-    0.5
+   "tower": 1,
+   "climb": [
+    [
+     0,
+     1120
+    ],
+    [
+     0.02,
+     0
+    ]
    ],
-   "ask": 0.76,
+   "look": 0.3,
    "big": [
-    "Ye rocket AAP hain!",
-    0.06
+    "Ye cheenti AAP hain!",
+    0.3
    ]
   },
   {
@@ -134,9 +174,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "panel": 1,
-   "press": 0.4,
-   "go": 0.7,
+   "tower": 1,
+   "fall": 0.3,
+   "store": 1,
+   "rise": 0.48,
    "top": "Koolex: Indian brand"
   },
   {
@@ -149,12 +190,12 @@
     [
      "toy:pink",
      540,
-     820,
-     1330,
+     900,
+     1375,
      0.06
     ]
    ],
-   "fly": 1,
+   "store": 1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -165,39 +206,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "fly": 2,
-   "flow": 1,
+   "px": 700,
+   "small": 1,
    "top": "Har sale par kamai",
-   "pl": [
+   "grow": [
     [
+     196,
+     "mushroom",
+     0.57,
      "Payment",
      "hum karenge",
-     "#1fa884",
-     0.57,
-     200,
-     770,
-     152,
-     "#9ff0d8"
+     "#17905a"
     ],
     [
+     540,
+     "mushroom",
+     0.68,
      "Delivery",
      "hum karenge",
-     "#f07a2e",
-     0.68,
-     540,
-     560,
-     152,
-     "#ffd29c"
+     "#e8740c"
     ],
     [
+     884,
+     "mushroom",
+     0.79,
      "Support",
      "hum karenge",
-     "#4c6dff",
-     0.79,
-     880,
-     770,
-     152,
-     "#b9c8ff"
+     "#4c6dff"
     ]
    ]
   },
@@ -208,28 +243,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "fly": 2,
+   "px": 1200,
+   "small": 1,
    "top": "Koi bhi creator",
-   "pl": [
+   "grow": [
     [
+     290,
+     "daisy",
+     0.04,
      "Followers",
      "kitne bhi",
-     "#8a4be0",
-     0.04,
-     290,
-     640,
-     196,
-     "#dcc2ff"
+     "#7a45d8"
     ],
     [
+     790,
+     "daisy",
+     0.5,
      "Account",
      "public ho",
-     "#e8354a",
-     0.5,
-     790,
-     640,
-     196,
-     "#ffc0c8"
+     "#d3224a"
     ]
    ]
   },
@@ -240,24 +272,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "land": 1,
+   "store": 1,
+   "cta2": 1,
+   "pals": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Sab taiyaar tha. Phir bhi rocket uda nahi. Kyun? 🚀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke rocket mein kya baaki hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rocket\n\nAakhri button: Comment STORE",
+ "caption": "Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap roz kya kya uthaate hain? Idea, shoot, edit? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cheenti\n\nAb dher aapka: Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.54,
-  "match": 0.878,
+  "score": 8.6,
+  "match": 0.881,
   "judge": {
    "human": 8,
    "warmth": 9,
    "clarity": 10,
    "energy": 8,
    "wrong": [],
-   "note": "Great pacing and friendly tone, sounds completely natural.",
+   "note": "Engaging and clear delivery, sounds like a friendly mentor.",
    "score": 8.6
   },
-  "tempo": 1.03
+  "tempo": 1.0
  }
 }
