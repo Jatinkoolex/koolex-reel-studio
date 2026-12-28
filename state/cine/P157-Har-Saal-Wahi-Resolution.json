@@ -1,0 +1,15 @@
+{
+ "name": "P157-Har-Saal-Wahi-Resolution",
+ "voice": "g:Achird",
+ "voice_score": 9.42,
+ "note": "Excellent delivery; the conversational pacing and natural breaths make it highly relatable for an Instagram audience.",
+ "match": 0.834,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Small text within store stall graphics is difficult to read"
+  ]
+ },
+ "seconds": 46.6,
+ "delivered": true
+}
