@@ -1,10 +1,16 @@
 {
  "name": "P130-Murga-Aur-Gaay",
- "voice": "Achird+Gacrux",
- "voice_score": 8.0,
- "note": "Great energy and flow, perfectly captures the Instagram reel vibe.",
- "match": 0.824,
- "look": null,
- "seconds": 41.6,
+ "voice": "Achird+Leda",
+ "voice_score": 9.2,
+ "note": "Fantastic dynamic voice dialogue with natural emotions, crisp clarity, and engaging pacing perfect for a social media promo.",
+ "match": 0.905,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Small text in final frames lacks readability",
+   "Top text elements risk being cut by UI"
+  ]
+ },
+ "seconds": 51.2,
  "delivered": true
 }
