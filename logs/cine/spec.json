@@ -1,60 +1,91 @@
 {
- "id": "P139",
- "name": "P139-Matka-Aapka-Naam-Kiska",
+ "id": "P140",
+ "name": "P140-Raat-Do-Baje-Fridge",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Gacrux",
+   "b": "Achird"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Gacrux",
+   "b": "Puck"
+  }
  ],
- "engine": "matka",
+ "engine": "fridge",
  "at": 0.5,
- "mood": "matka",
- "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "mood": "fridge",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "मटका आपने बनाया। फिर उस पर नाम किसी और का क्यों है?",
-   "cap": "Matka aapne banaya. Phir us par naam kisi aur ka kyun hai?",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "रात के दो बजे फिर आ गए? अंदर कुछ नहीं है।",
+   "cap": "Raat ke do baje phir aa gaye? Andar kuch nahi hai.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
   },
   {
-   "say": "आपकी हर रील भी ऐसे ही बनती है, धीरे धीरे, अपने हाथों से, पूरे प्यार से।",
-   "cap": "Aapki har reel bhi aise hi banti hai, dheere dheere, apne haathon se, poore pyaar se.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "रात भर रील एडिट की है। कुछ तो होगा?",
+   "cap": "Raat bhar reel edit ki hai. Kuch to hoga?",
+   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "who": "b"
   },
   {
-   "say": "फिर उस पर किसी और का ठप्पा लगता है, और आपको मिलता है बस थैंक यू।",
-   "cap": "Phir us par kisi aur ka thappa lagta hai, aur aapko milta hai bas thank you.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "सिर्फ़ थैंक यू पड़े हैं। बिल्कुल आपकी कमाई की तरह।",
+   "cap": "Sirf thank you pade hain. Bilkul aapki kamai ki tarah.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
   },
   {
-   "say": "क्रिएटर्स, जो आपने बनाया है, उस पर नाम भी आपका होना चाहिए।",
-   "cap": "Creators, jo aapne banaya hai, us par naam bhi aapka hona chahiye.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "हर क्रिएटर का यही हाल है। अब क्या करें?",
+   "cap": "Har creator ka yahi haal hai. Ab kya karein?",
+   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "who": "b"
   },
   {
-   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
-   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "अपना स्टोर खोलिए! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Apna store kholiye! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "उसमें बिकता क्या है?",
+   "cap": "Usme bikta kya hai?",
+   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? मैं तो अभी भूखा हूँ!",
+   "cap": "Aur payment, delivery, support? Main to abhi bhookha hoon!",
+   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "who": "b"
   },
   {
-   "say": "अगला मटका आपके नाम का। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Agla matka aapke naam ka. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Par mere followers to kam hain.",
+   "tone": "a tired, hungry but funny young man creator at 2 am, natural",
+   "who": "b"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a talking fridge with a warm, witty motherly voice, dry humour, natural",
+   "who": "a"
   }
  ],
  "shots": [
@@ -65,7 +96,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "lab": 1
+   "who": "a",
+   "ma": "think",
+   "mb": "sad"
   },
   {
    "set": "v",
@@ -74,14 +107,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "mould": 1,
-   "q0": 0,
-   "q1": 1,
-   "big": [
-    "Aapki reel",
-    0.1,
-    "#7a45d8"
-   ]
+   "who": "b",
+   "mb": "think",
+   "opn": 0.5
   },
   {
    "set": "v",
@@ -90,8 +118,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "stamp": 0.26,
-   "note": 0.72
+   "who": "a",
+   "ma": "sad",
+   "mb": "sad",
+   "door": 1
   },
   {
    "set": "v",
@@ -100,13 +130,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "paint": 1,
-   "write": 0.46,
-   "big": [
-    "Naam bhi aapka!",
-    0.56,
-    "#e0407a"
-   ]
+   "who": "b",
+   "mb": "sad",
+   "ma": "think",
+   "door": 1
   },
   {
    "set": "v",
@@ -115,7 +142,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": 0.2,
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "door": 1,
+   "open": 0.1,
    "top": "Koolex: Indian brand"
   },
   {
@@ -124,19 +155,12 @@
     5
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:blue",
-     540,
-     900,
-     1385,
-     0.05
-    ]
-   ],
-   "own": 1,
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "door": 1,
+   "on": 1,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -144,34 +168,20 @@
     6
    ],
    "sky": "s",
-   "pop": [],
-   "own": 1,
-   "shopq": -9,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
+   "pop": [
     [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
+     "toy:pink",
      540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8"
+     900,
+     1375,
+     0.02
     ]
-   ]
+   ],
+   "who": "a",
+   "door": 1,
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -180,53 +190,109 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "shopq": -9,
-   "top": "Koi bhi creator",
-   "slots": [
+   "who": "b",
+   "mb": "sad",
+   "door": 1,
+   "on": 1,
+   "show": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
+     "box",
+     0.03,
+     "Payment",
+     210,
+     "#3a57e8"
     ],
     [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "box",
+     0.18,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.34,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "door": 1,
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.46
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "door": 1,
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    10
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "shopq": -9,
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "door": 1,
+   "on": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Matka aapka. Naam kiska? 🏺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki banayi cheez par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #handmade\n\nNaam bhi aapka: Comment STORE",
+ "caption": "Raat ke 2 baje fridge ne sach bol diya 😭\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap raat ko kitne baje tak edit karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #latenight\n\nAb andar kuch hoga: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.25,
-  "match": 0.902,
+  "name": "Gacrux+Achird",
+  "score": 8.65,
+  "match": 0.893,
   "judge": {
-   "human": 9.5,
-   "warmth": 9.0,
-   "clarity": 9.5,
-   "energy": 8.5,
+   "human": 9,
+   "warmth": 8,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural pauses and a conversational tone that builds trust; sounds like a professional voice-over artist.",
-   "score": 9.25
+   "note": "Excellent conversational tone between both voice actors with natural pacing, clear diction, and great dynamic rhythm for a reel.",
+   "score": 8.65
   },
   "tempo": 1.0
  }
