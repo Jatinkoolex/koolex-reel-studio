@@ -1,6 +1,6 @@
 {
- "id": "P163",
- "name": "P163-Mujhe-Kyun-Chunenge",
+ "id": "P165",
+ "name": "P165-Us-Creator-Ke-Das-Lakh",
  "hold": 3.0,
  "cast": [
   {
@@ -16,81 +16,81 @@
    "b": "Charon"
   }
  ],
- "engine": "saahi",
+ "engine": "hawa",
  "at": 0.35,
- "mood": "saahi",
+ "mood": "hawa",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "कूलेक्स मुझे ही क्यों चुनेगा? मुझमें ख़ास क्या है?",
-   "cap": "Koolex mujhe hi kyun chunega? Mujhme khaas kya hai?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "उस क्रिएटर के दस लाख फ़ॉलोअर्स हैं! और मेरे?",
+   "cap": "Us creator ke das lakh followers hain! Aur mere?",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "ये मैं बताता हूँ। पहले अपनी रील दिखाइए।",
-   "cap": "Ye main bataata hoon. Pehle apni reel dikhaiye.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "फिर गिनने लगीं? देखिए, आप फूल रही हैं।",
+   "cap": "Phir ginne lagin? Dekhiye, aap phool rahi hain.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   },
   {
-   "say": "ये लीजिए। पर मेरे फ़ॉलोअर्स तो आप गिनेंगे ना?",
-   "cap": "Ye lijiye. Par mere followers to aap ginenge na?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "फूलूँगी ही! बड़े क्रिएटर्स को सब कुछ मिल जाता है।",
+   "cap": "Phoolungi hi! Bade creators ko sab kuch mil jaata hai.",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "नहीं। कूलेक्स क्रिएटर्स का कॉन्टेंट देखता है, फ़ॉलोअर्स नहीं गिनता।",
-   "cap": "Nahi. Koolex creators ka content dekhta hai, followers nahi ginta.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "एक जगह ऐसी है जहाँ फ़ॉलोअर्स की गिनती ही नहीं होती।",
+   "cap": "Ek jagah aisi hai jahan followers ki ginti hi nahi hoti.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   },
   {
-   "say": "सच? और चुने जाने पर मिलता क्या है?",
-   "cap": "Sach? Aur chune jaane par milta kya hai?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "ऐसी कौन सी जगह है?",
+   "cap": "Aisi kaun si jagah hai?",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स एक इंडियन ब्रांड है, वही इसे बनाता है।",
-   "cap": "Aapke naam ka online store. Koolex ek Indian brand hai, wahi ise banata hai.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "कूलेक्स। ये इंडियन ब्रांड क्रिएटर्स के लिए उनके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex. Ye Indian brand creators ke liye unke naam ka online store banata hai.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   },
   {
-   "say": "और उस स्टोर में क्या होगा?",
-   "cap": "Aur us store mein kya hoga?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "और मेरे स्टोर में क्या मिलेगा?",
+   "cap": "Aur mere store mein kya milega?",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   },
   {
-   "say": "और पेमेंट, डिलीवरी, सपोर्ट मुझे सँभालना होगा?",
-   "cap": "Aur payment, delivery, support mujhe sambhalna hoga?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट?",
+   "cap": "Aur payment, delivery, support?",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "वो सब कूलेक्स करेगा। आप बस शेयर कीजिए, हर सेल पर कमाई आपकी।",
-   "cap": "Wo sab Koolex karega. Aap bas share kijiye, har sale par kamai aapki.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "वो सब कूलेक्स सँभालता है। आप बस शेयर कीजिए, और अकाउंट पब्लिक रखिए।",
+   "cap": "Wo sab Koolex sambhalta hai. Aap bas share kijiye, aur account public rakhiye.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   },
   {
-   "say": "तो फ़ॉलोअर्स कितने चाहिए?",
-   "cap": "To followers kitne chahiye?",
-   "tone": "a nervous, sweet and funny young woman talking to a wise friend, natural",
+   "say": "लीजिए, मेरी तो सारी हवा निकल गई!",
+   "cap": "Lijiye, meri to saari hawa nikal gayi!",
+   "tone": "a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural",
    "who": "a"
   },
   {
-   "say": "अभी तो कहा, गिनती नहीं! बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा।",
-   "cap": "Abhi to kaha, ginti nahi! Bas account public ho. Comment mein STORE likhiye, DM Koolex karega.",
-   "tone": "a calm, wise and dryly funny older man, warm and natural",
+   "say": "अब तुलना छोड़िए। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Ab tulna chhodiye. Comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a slow, deep, calm and kind older man, amused, warm and natural",
    "who": "b"
   }
  ],
@@ -104,7 +104,7 @@
    "pop": [],
    "who": "a",
    "ma": "sad",
-   "mb": "think"
+   "puff": 1.18
   },
   {
    "set": "v",
@@ -115,14 +115,14 @@
    "pop": [],
    "who": "b",
    "ma": "think",
-   "reel": 0.5,
+   "puff": 1.42,
    "show": [
     [
      "text",
      0.45,
-     "Reel dikhaiye",
+     "Phool rahi hain!",
      540,
-     "#7a45d8"
+     "#e8354a"
     ]
    ]
   },
@@ -136,15 +136,14 @@
    "who": "a",
    "ma": "sad",
    "mb": "think",
-   "reel": -1,
-   "lens": 1,
+   "puff": 1.5,
    "show": [
     [
      "text",
-     0.35,
-     "Ginenge?",
+     0.4,
+     "Sab bado ko?",
      540,
-     "#e07a16"
+     "#7a45d8"
     ]
    ]
   },
@@ -156,16 +155,16 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "ma": "wow",
-   "reel": -1,
-   "pass": 0.22,
+   "ma": "think",
+   "puff": 1.3,
+   "zoom": "b",
    "show": [
     [
      "text",
-     0.62,
+     0.55,
      "Ginti nahi",
      540,
-     "#e8354a"
+     "#18935a"
     ]
    ]
   },
@@ -178,15 +177,14 @@
    "pop": [],
    "who": "a",
    "ma": "wow",
-   "mb": "smile",
-   "zoom": "a",
+   "puff": 1.2,
    "show": [
     [
      "text",
-     0.35,
-     "Milta kya hai?",
+     0.1,
+     "Kaun si?",
      540,
-     "#e0407a"
+     "#e07a16"
     ]
    ]
   },
@@ -199,8 +197,9 @@
    "pop": [],
    "who": "b",
    "ma": "wow",
-   "shop": 430,
-   "open": 0.06,
+   "puff": 1.12,
+   "shop": 440,
+   "open": 0.08,
    "top": "Koolex: Indian brand"
   },
   {
@@ -212,8 +211,9 @@
    "pop": [],
    "who": "a",
    "ma": "think",
+   "puff": 1.1,
    "on": 1,
-   "shop": 430,
+   "shop": 440,
    "top": "Store mein kya?"
   },
   {
@@ -224,7 +224,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:grey",
+     "toy:pink",
      540,
      900,
      1385,
@@ -232,6 +232,8 @@
     ]
    ],
    "who": "b",
+   "ma": "wow",
+   "puff": 1.1,
    "on": 1,
    "dim": 1,
    "top": "Koolhug"
@@ -245,6 +247,7 @@
    "pop": [],
    "who": "a",
    "ma": "sad",
+   "puff": 1.15,
    "on": 1,
    "show": [
     [
@@ -256,14 +259,14 @@
     ],
     [
      "box",
-     0.26,
+     0.34,
      "Delivery",
      540,
      "#e07a16"
     ],
     [
      "box",
-     0.42,
+     0.58,
      "Support",
      870,
      "#7a45d8"
@@ -278,7 +281,8 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "ma": "wow",
+   "ma": "smile",
+   "puff": 1.05,
    "on": 1,
    "show": [
     [
@@ -289,8 +293,11 @@
      "#7a45d8"
     ],
     [
-     "coins",
-     0.52
+     "text",
+     0.62,
+     "Account public ho",
+     540,
+     "#3a57e8"
     ]
    ]
   },
@@ -302,16 +309,19 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "think",
+   "ma": "wow",
+   "mb": "wow",
+   "puff": 0.88,
+   "burst": 1,
    "on": 1,
    "zoom": "a",
    "show": [
     [
      "text",
-     0.1,
-     "Followers?",
+     0.4,
+     "Hawa nikal gayi",
      540,
-     "#3a57e8"
+     "#e0407a"
     ]
    ]
   },
@@ -324,25 +334,25 @@
    "pop": [],
    "who": "b",
    "ma": "wow",
-   "mb": "wow",
+   "puff": 0.95,
    "on": 1,
-   "top": "Ginti nahi, content"
+   "top": "Tulna chhodiye"
   }
  ],
- "caption": "Koolex mujhe hi kyun chunega? 🦔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki sabse khaas reel kis baare mein hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #contentmatters\n\nGinti nahi, content: Comment STORE",
+ "caption": "Us creator ke das lakh followers, aur mere? 🐡\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kis creator se khud ko compare karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #comparison\n\nTulna chhodiye: Comment STORE",
  "voice": {
-  "name": "Leda+Iapetus",
-  "score": 9.2,
-  "match": 0.893,
+  "name": "Kore+Charon",
+  "score": 9.0,
+  "match": 0.898,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational flow between the two characters; sounds like a genuine interaction.",
-   "score": 9.2
+   "note": "Excellent conversational flow; the chemistry between the two voices feels authentic for a social media ad.",
+   "score": 9.0
   },
-  "tempo": 1.004
+  "tempo": 1.0
  }
 }
