@@ -1,0 +1,322 @@
+{
+ "id": "P123",
+ "name": "P123-Do-Phone-Ki-Baat",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Leda"
+  },
+  {
+   "a": "Puck",
+   "b": "Leda"
+  }
+ ],
+ "engine": "dophone",
+ "at": 0.5,
+ "mood": "dophone",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "एक और ऑर्डर! सुबह से मेरी घंटी बंद ही नहीं हुई।",
+   "cap": "Ek aur order! Subah se meri ghanti band hi nahi hui.",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "अच्छा? मेरा तो पूरा दिन शांत रहा।",
+   "cap": "Achha? Mera to poora din shaant raha.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  },
+  {
+   "say": "पर ये सारे ऑर्डर तो आपकी ही रील से आए हैं!",
+   "cap": "Par ye saare order to aapki hi reel se aaye hain!",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "हाँ, पर मुझे तो सिर्फ़ थैंक यू का मैसेज आया।",
+   "cap": "Haan, par mujhe to sirf thank you ka message aaya.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  },
+  {
+   "say": "अरे! तो आप अपनी दुकान क्यों नहीं खोलते?",
+   "cap": "Arre! To aap apni dukaan kyun nahi kholte?",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "खुल रही है! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Khul rahi hai! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें बिकेगा क्या?",
+   "cap": "Aur usme bikega kya?",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?",
+   "cap": "Payment, delivery aur support kaun dekhega?",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कम हों, तो?",
+   "cap": "Aur followers kam hon, to?",
+   "tone": "a busy, excited phone that is proud of its orders, friendly, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a calm, slightly sad young woman who becomes happy and confident, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "ring": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "think",
+   "ring": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "ring": 1,
+   "show": [
+    [
+     "reel",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "sad",
+   "show": [
+    [
+     "text",
+     0.5,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.3,
+     "Apni dukaan?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "shop": 450,
+   "open": 0.16,
+   "ding": 0.16,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 450,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.04,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.24,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.46,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.46
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "on": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Do phone. Ek din bhar bajta raha, ek chup raha. 📱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka phone kaunsa wala hai: 1 ya 2? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #phone\n\nAb ghanti aapki: Comment STORE"
+}

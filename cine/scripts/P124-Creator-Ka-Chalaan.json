@@ -1,0 +1,315 @@
+{
+ "id": "P124",
+ "name": "P124-Creator-Ka-Chalaan",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Charon",
+   "b": "Achird"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Achird"
+  },
+  {
+   "a": "Algenib",
+   "b": "Achird"
+  }
+ ],
+ "engine": "chalaan",
+ "at": 0.5,
+ "mood": "chalaan",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "रुकिए क्रिएटर जी! आपका चालान कटेगा।",
+   "cap": "Rukiye creator ji! Aapka chalaan katega.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "क्यों सर? मैंने क्या किया?",
+   "cap": "Kyun sir? Maine kya kiya?",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "आप क्रिएटर हैं, और फ़्री में काम करते पकड़े गए हैं।",
+   "cap": "Aap creator hain, aur free mein kaam karte pakde gaye hain.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "पर सर, उन्होंने थैंक यू तो बोला था!",
+   "cap": "Par sir, unhone thank you to bola tha!",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "थैंक यू से पेट्रोल भरता है क्या?",
+   "cap": "Thank you se petrol bharta hai kya?",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "नहीं सर। तो अब मैं क्या करूँ?",
+   "cap": "Nahi sir. To ab main kya karun?",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "अपने नाम का ऑनलाइन स्टोर खोलिए। कूलेक्स बनाता है, और वो एक इंडियन ब्रांड है।",
+   "cap": "Apne naam ka online store kholiye. Koolex banata hai, aur wo ek Indian brand hai.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "उस स्टोर में बिकेगा क्या?",
+   "cap": "Us store mein bikega kya?",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट?",
+   "cap": "Aur payment, delivery, support?",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई आपकी।",
+   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai aapki.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "सर, मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Sir, mere followers to kam hain.",
+   "tone": "a young Indian man, a creator, confused at first, then relieved and happy, natural",
+   "who": "b"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a stern but kind Indian traffic policeman with dry humour, natural, never shouting",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "wow",
+   "siti": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "wow",
+   "slip": 0.35
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "think",
+   "slip": -9
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "sad",
+   "slip": -9
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "slip": -9
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "slip": -9,
+   "rip": 0.04,
+   "lite": 2,
+   "shop": 450,
+   "open": 0.22,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "lite": 2,
+   "shop": 450,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "a",
+   "lite": 2,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "lite": 2,
+   "show": [
+    [
+     "box",
+     0.08,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.34,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.6,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "lite": 2,
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.46
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "lite": 2,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "lite": 2,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Creator ka chalaan kat gaya 🚦😂\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka kitni baar chalaan katna chahiye tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #chalaan\n\nChalaan maaf: Comment STORE"
+}
