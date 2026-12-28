@@ -1,96 +1,96 @@
 {
- "id": "P133",
- "name": "P133-Library-Mein-Mehnat",
+ "id": "P136",
+ "name": "P136-Kamai-Ka-Raasta",
  "hold": 3.0,
  "cast": [
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
   {
    "a": "Achird",
    "b": "Gacrux"
   },
   {
    "a": "Puck",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Achird",
-   "b": "Kore"
+   "b": "Leda"
   }
  ],
- "engine": "library",
+ "engine": "gps",
  "at": 0.5,
- "mood": "library",
+ "mood": "gps",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "मैडम, \"मेरी मेहनत\" नाम की किताब मिलेगी?",
-   "cap": "Madam, \"Meri Mehnat\" naam ki kitaab milegi?",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "say": "मुझे मेरी कमाई तक जाना है। रास्ता बताइए।",
+   "cap": "Mujhe meri kamai tak jaana hai. Raasta bataiye.",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
-   "say": "वो किताब तो हमेशा किसी और के नाम पर रहती है।",
-   "cap": "Wo kitaab to hamesha kisi aur ke naam par rehti hai.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "say": "रास्ता ढूँढ रहे हैं। आगे फ़्री का काम है, कृपया वहाँ मत मुड़िए।",
+   "cap": "Raasta dhoondh rahe hain. Aage free ka kaam hai, kripya wahan mat mudiye.",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   },
   {
-   "say": "पर लिखी तो मैंने है! हर रोज़ नई रील बनाकर।",
-   "cap": "Par likhi to maine hai! Har roz nayi reel banakar.",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "say": "पर सारे क्रिएटर्स तो वहीं जा रहे हैं!",
+   "cap": "Par saare creators to wahin ja rahe hain!",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
-   "say": "क्रिएटर्स के साथ यही होता है। काम उनका, कमाई किसी और की।",
-   "cap": "Creators ke saath yahi hota hai. Kaam unka, kamai kisi aur ki.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "say": "उस रास्ते पर सिर्फ़ थैंक यू मिलता है। कृपया यू टर्न लीजिए।",
+   "cap": "Us raaste par sirf thank you milta hai. Kripya U-turn lijiye.",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   },
   {
-   "say": "तो मेरे नाम का यहाँ कुछ नहीं है?",
-   "cap": "To mere naam ka yahan kuch nahi hai?",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "say": "तो फिर सही रास्ता कौनसा है?",
+   "cap": "To phir sahi raasta kaunsa hai?",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
-   "say": "है ना! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
-   "cap": "Hai na! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "say": "सीधा आपके अपने स्टोर तक। कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Seedha aapke apne store tak. Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   },
   {
-   "say": "उस स्टोर में क्या मिलेगा?",
-   "cap": "Us store mein kya milega?",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "say": "वहाँ बिकता क्या है?",
+   "cap": "Wahan bikta kya hai?",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
    "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   },
   {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?",
-   "cap": "Payment, delivery aur support kaun dekhega?",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट?",
+   "cap": "Aur payment, delivery, support?",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
    "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
    "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   },
   {
    "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
    "cap": "Par mere followers to kam hain.",
-   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "tone": "a friendly, slightly impatient young man driving, funny and natural",
    "who": "a"
   },
   {
    "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
    "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "tone": "a calm, polite navigation voice with dry humour, warm and human, natural",
    "who": "b"
   }
  ],
@@ -102,8 +102,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mb": "think"
+   "who": "a"
   },
   {
    "set": "v",
@@ -113,13 +112,17 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "ma": "wow",
-   "book": [
-    "MERI",
-    0.02,
-    "MEHNAT"
+   "ma": "think",
+   "pin": [
+    "FREE",
+    "KA KAAM"
    ],
-   "stamp": 0.5
+   "turn": [
+    "o",
+    "Raasta dhoondh rahe",
+    0.02,
+    "#2f6bf0"
+   ]
   },
   {
    "set": "v",
@@ -129,13 +132,11 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "sad",
-   "mb": "sad",
-   "show": [
-    [
-     "reel",
-     0.4
-    ]
+   "ma": "wow",
+   "bad": 1,
+   "pin": [
+    "FREE",
+    "KA KAAM"
    ]
   },
   {
@@ -146,23 +147,19 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "sad",
    "ma": "sad",
-   "show": [
-    [
-     "text",
-     0.42,
-     "Kaam unka",
-     540,
-     "#3a57e8"
-    ],
-    [
-     "text",
-     0.68,
-     "Kamai kisi aur ki",
-     540,
-     "#5d6b7e"
-    ]
+   "bad": 1,
+   "pin": [
+    "SIRF",
+    "THANK YOU",
+    "#5d6b7e"
+   ],
+   "uq": 0.62,
+   "turn": [
+    "u",
+    "U-turn lijiye",
+    0.56,
+    "#e8354a"
    ]
   },
   {
@@ -173,8 +170,7 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "sad",
-   "mb": "think"
+   "ma": "think"
   },
   {
    "set": "v",
@@ -184,10 +180,10 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "wow",
    "ma": "wow",
+   "ok": 1,
    "shop": 470,
-   "open": 0.1,
+   "open": 0.14,
    "top": "Koolex: Indian brand"
   },
   {
@@ -199,6 +195,7 @@
    "pop": [],
    "who": "a",
    "ma": "think",
+   "ok": 1,
    "shop": 470,
    "top": "Store mein kya?"
   },
@@ -210,7 +207,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:grey",
+     "toy:purple",
      540,
      900,
      1375,
@@ -218,6 +215,7 @@
     ]
    ],
    "who": "b",
+   "ok": 1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -230,6 +228,7 @@
    "pop": [],
    "who": "a",
    "ma": "think",
+   "ok": 1,
    "show": [
     [
      "box",
@@ -240,14 +239,14 @@
     ],
     [
      "box",
-     0.24,
+     0.3,
      "Delivery",
      540,
      "#e07a16"
     ],
     [
      "box",
-     0.46,
+     0.58,
      "Support",
      870,
      "#7a45d8"
@@ -262,8 +261,8 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "wow",
    "ma": "wow",
+   "ok": 1,
    "show": [
     [
      "text",
@@ -286,7 +285,8 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "ma": "think",
+   "ma": "sad",
+   "ok": 1,
    "show": [
     [
      "text",
@@ -305,24 +305,24 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "wow",
    "ma": "wow",
+   "ok": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Library mein apni hi mehnat ki kitaab maangi 📚\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki mehnat abhi kiske naam par hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #library\n\nApne naam ka store: Comment STORE",
+ "caption": "Map se poocha: meri kamai ka raasta kaunsa hai? 🗺️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kitni baar free ke kaam par mud chuke hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #navigation\n\nSahi raasta: Comment STORE",
  "voice": {
   "name": "Achird+Gacrux",
-  "score": 8.65,
-  "match": 0.929,
+  "score": 9.0,
+  "match": 0.886,
   "judge": {
    "human": 9,
    "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational flow with natural pauses and perfect Hinglish diction; sounds like a genuine creator interaction.",
-   "score": 8.65
+   "note": "Excellent delivery with a creative GPS-style interaction; the male voice sounds very natural while the female voice perfectly mimics a navigation system.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
