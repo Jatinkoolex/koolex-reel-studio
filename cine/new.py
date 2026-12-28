@@ -1016,3 +1016,29 @@ film(168, 'Store-Likhne-Ke-Baad', 'mendhak', 'mendhak', [
  (('कितने भी हों, बस अकाउंट पब्लिक हो। लिखिए स्टोर, बाक़ी बात डी एम में।', 'Kitne bhi hon, bas account public ho. Likhiye STORE, baaki baat DM mein.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Kitne bhi followers', set='cta'))],
  'Comment mein STORE likhne ke baad hota kya hai? 🐸', 'Aapka aur koi sawaal hai? Yahin poochiye', '#sawaaljawaab', 'Baaki baat DM mein', at=.35, who='abababababab',
  tone=dict(a='a curious, lively and very funny young man talking to a friend, natural', b='a warm, clever, cheerful woman explaining to a friend, natural and clear'), cast=[dict(a='Puck', b='Leda'), dict(a='Achird', b='Gacrux'), dict(a='Achird', b='Leda')])
+film(169, 'Gilehri-Aur-Purani-Reels', 'gilehri', 'gilehri', [
+ (('गिलहरी अखरोट भूल जाती है। और क्रिएटर्स, अपनी रील्स!', 'Gilehri akhrot bhool jaati hai. Aur creators, apni reels!'), 'hook', dict()),
+ (('कितनी सारी रील्स बनाईं, पोस्ट कीं, और फिर मुड़कर देखा भी नहीं।', 'Kitni saari reels banayi, post ki, aur phir mudkar dekha bhi nahi.'), 'story', dict(bury=1, big=['Kitni reels bhool gaye?', .3, '#7a45d8'])),
+ (('पर गिलहरी का भूला हुआ अखरोट, एक दिन पेड़ बन जाता है।', 'Par gilehri ka bhoola hua akhrot, ek din ped ban jaata hai.'), 'story', dict(tree=1)),
+ (('आपकी पुरानी रील भी कोई आज देख रहा होगा। पर देखकर वो जाता कहाँ है?', 'Aapki purani reel bhi koi aaj dekh raha hoga. Par dekhkar wo jaata kahan hai?'), 'you', dict(crowd=1, big=['Jaata kahan hai?', .62, '#e0407a'])),
+ (('कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है, जहाँ वो आ सके।', 'Koolex ek Indian brand hai, jo aapke naam ka online store banata hai, jahan wo aa sake.'), 'offer', dict(shopq=.3, sky=2, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=3, dim=1, top='Koolhug', pop=[['toy:blue', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=4, side=1, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, sky=2, side=1, top='Creators ke liye', slots=FL)),
+ (('अब अपने अखरोट मत भूलिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Ab apne akhrot mat bhooliye. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=3, side=1, top='Akhrot yaad hain?', set='cta'))],
+ 'Gilehri akhrot bhool jaati hai. Aap apni reels? 🐿️', 'Aapki sabse purani reel kab ki hai?', '#oldreels', 'Akhrot yaad hain', at=.4, tone=D)
+film(170, 'Ye-Kahan-Se-Liya', 'jiraf', 'jiraf', [
+ (('ये स्कार्फ़ कहाँ से लिया? सब मुझसे यही पूछते हैं!', 'Ye scarf kahan se liya? Sab mujhse yahi poochte hain!'), 'hook', dict(who='a', ma='wow', mb='smile', ask=1)),
+ (('क्रिएटर हैं, पूछेंगे ही। फिर आप क्या करती हैं?', 'Creator hain, poochenge hi. Phir aap kya karti hain?'), 'story', dict(who='b', ma='smile', show=[['text', .5, 'Phir kya?', 540, '#7a45d8']])),
+ (('लिंक भेज देती हूँ, किसी और की दुकान का।', 'Link bhej deti hoon, kisi aur ki dukaan ka.'), 'story', dict(who='a', ma='smile', mb='think', other=.45, show=[['text', .05, 'Link bhej diya', 540, '#e07a16']])),
+ (('वाह, उनकी दुकान चल गई! और आपको क्या मिला?', 'Waah, unki dukaan chal gayi! Aur aapko kya mila?'), 'you', dict(who='b', ma='think', other=-1, show=[['text', .5, 'Aapko kya mila?', 540, '#e8354a']])),
+ (('एक कमेंट। थैंक यू दीदी, साथ में दिल!', 'Ek comment. Thank you didi, saath mein dil!'), 'you', dict(who='a', ma='sad', mb='think', zoom='a', show=[['text', .3, 'Thank you didi', 540, '#e0407a']])),
+ (('तो सुनिए। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'To suniye. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=450, open=.3, top='Koolex: Indian brand')),
+ (('उसमें मिलता क्या है?', 'Usme milta kya hai?'), 'you', dict(who='a', ma='wow', on=1, shop=450, top='Store mein kya?')),
+ (('कूलहग, सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।', 'Koolhug, soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1385, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?', 'Aur payment, delivery, support? Followers kitne chahiye?'), 'you', dict(who='a', ma='think', on=1, show=[['box', .06, 'Payment', 210, '#3a57e8'], ['box', .2, 'Delivery', 540, '#e07a16'], ['box', .34, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।', 'Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.'), 'offer', dict(who='b', ma='wow', on=1, show=[['text', .04, 'Sab Koolex karega', 540, '#18935a'], ['text', .5, 'Followers kitne bhi', 540, '#3a57e8']])),
+ (('और जब कोई पूछे, कूलहग कहाँ से लूँ?', 'Aur jab koi pooche, Koolhug kahan se loon?'), 'you', dict(who='a', ma='wow', on=1, zoom='a', ask=1, show=[['text', .2, 'Kahan se loon?', 540, '#e07a16']])),
+ (('तो कहिए, मेरे स्टोर से! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'To kahiye, mere store se! Comment mein STORE likhiye, DM Koolex karega.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Mere store se!', set='cta'))],
+ 'Ye kahan se liya? Link do! 🦒', 'Log aapse sabse zyada kis cheez ka link maangte hain?', '#linkdo', 'Mere store se', at=.35, who='abababababab',
+ tone=dict(a='a stylish, bubbly and very funny young woman talking to a friend, natural', b='a dry, clever and kind man teasing a friend, warm and natural'), cast=[dict(a='Leda', b='Achird'), dict(a='Kore', b='Iapetus'), dict(a='Leda', b='Iapetus')])
