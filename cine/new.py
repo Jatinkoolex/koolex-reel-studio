@@ -171,3 +171,14 @@ film(102, 'Khoya-Paaya', 'khoya', 'khoya', [
  (('कमेंट में स्टोर लिखिए। वो डी एम करेंगे। और हाँ, ये एक जूता भी लेते जाइए।', 'Comment mein STORE likhiye. Wo DM karenge. Aur haan, ye ek joota bhi lete jaaiye.'), 'cta', dict(who='a', mb='wow', opened=1, shoe=.68, top='Comment kijiye', set='cta'))],
  'Khoya Paaya counter par ek dibba kab se pada hai. Us par aapka naam hai 📦', 'Aapka kya kho gaya hai? Neend, chain ya kamai?', '#khoyapaaya', 'Apna dibba le jaaiye', at=.12, who='babababababaa',
  tone=dict(a='older Indian man at a lost and found counter, kind, dry humour, unhurried and natural', b='young Indian woman, a creator, natural, a little lost at first, then delighted'), cast=[dict(a='Iapetus', b='Erinome'), dict(a='Achird', b='Erinome'), dict(a='Charon', b='Leda')])
+film(103, 'Pehla-Dhakka', 'domino', 'domino', [
+ (('एक रील क्या क्या कर सकती है? ज़रा देखिए।', 'Ek reel kya kya kar sakti hai? Zara dekhiye.'), 'hook', dict(chain=2, poke=.9)),
+ (('रील से व्यू। व्यू से भरोसा। और भरोसे से ऑर्डर।', 'Reel se view. View se bharosa. Aur bharose se order.'), 'story', dict(chain=1, falls=[.02, .3, .55, .84])),
+ (('ऑर्डर से कमाई भी हुई। पर वो किसी और की तरफ़ लुढ़क गई।', 'Order se kamai bhi hui. Par wo kisi aur ki taraf ludhak gayi.'), 'sting', dict(chain=1, roll=.42, big=['Kamai!', .1, '#c07f00'])),
+ (('क्रिएटर्स, पहला धक्का आपका था। तो कमाई भी आपकी होनी चाहिए।', 'Creators, pehla dhakka aapka tha. To kamai bhi aapki honi chahiye.'), 'you', dict(chain=2, poke=.12, wig=1, girl=1, bg=['#ffd0b0', '#fff0c9'], big=['Pehla dhakka AAPKA!', .2])),
+ (('कूलेक्स एक इंडियन ब्रांड है। हम बस दिशा बदलते हैं। आपके नाम के ऑनलाइन स्टोर की तरफ़।', 'Koolex ek Indian brand hai. Hum bas disha badalte hain. Aapke naam ke online store ki taraf.'), 'offer', dict(bg=['#a9e4ff', '#e9fbff'], turn=.42, rise=.62, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(bg=['#a9e4ff', '#e9fbff'], store=1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1375, .05]])),
+ (EA, 'offer', dict(bg=['#c8f5d8', '#f3ffe9'], flow=1, top='Har sale par kamai', drop=[['Payment', 'hum karenge', .57, 192, '#3a57e8', 310, 340], ['Delivery', 'hum karenge', .68, 540, '#e07a16', 310, 340], ['Support', 'hum karenge', .79, 888, '#7a45d8', 310, 340]])),
+ (FO, 'offer', dict(bg=['#ffe3b0', '#fff6dc'], top='Koi bhi creator', drop=[['Followers', 'kitne bhi', .03, 285, '#7a45d8', 440, 420], ['Account', 'public ho', .5, 795, '#e8354a', 440, 420]])),
+ (('अब अगला धक्का आपका।' + END[0], 'Ab agla dhakka aapka.' + END[1]), 'cta', dict(bg=['#cdbcff', '#ffe3f1'], store=1, sw=620, top='Comment kijiye', set='cta'))],
+ 'Ek reel girti hai… aur phir sab kuch hil jaata hai 🎯', 'Aapki reel ne sabse bada kya kiya hai?', '#satisfying', 'Pehla dhakka aapka', at=.46)
