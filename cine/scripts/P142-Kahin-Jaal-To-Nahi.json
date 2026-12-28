@@ -1,0 +1,304 @@
+{
+ "id": "P142",
+ "name": "P142-Kahin-Jaal-To-Nahi",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  }
+ ],
+ "engine": "chuha",
+ "at": 0.3,
+ "mood": "chuha",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "रुकिए! सामने इतना अच्छा चीज़ पड़ा है? ज़रूर जाल है।",
+   "cap": "Rukiye! Saamne itna achha cheese pada hai? Zaroor jaal hai.",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "सही पकड़ा। क्रिएटर्स के साथ भी यही होता है।",
+   "cap": "Sahi pakda. Creators ke saath bhi yahi hota hai.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा? उनके लिए भी चीज़ रखा होता है?",
+   "cap": "Achha? Unke liye bhi cheese rakha hota hai?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "हाँ। पूरा काम करवा लो, और बदले में सिर्फ़ थैंक यू।",
+   "cap": "Haan. Poora kaam karwa lo, aur badle mein sirf thank you.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  },
+  {
+   "say": "तो कूलेक्स भी कहीं जाल तो नहीं?",
+   "cap": "To Koolex bhi kahin jaal to nahi?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "ख़ुद जाँच लीजिए। कूलेक्स इंडियन ब्रांड है, जो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Khud jaanch lijiye. Koolex Indian brand hai, jo creators ke naam ka online store banata hai.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें बिकता क्या है?",
+   "cap": "Aur usme bikta kya hai?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  },
+  {
+   "say": "फिर पेमेंट, डिलीवरी, सपोर्ट, सब मेरे सिर?",
+   "cap": "Phir payment, delivery, support, sab mere sir?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, वो सब कूलेक्स देखेगा। और हर सेल पर कमाई आपकी।",
+   "cap": "Nahi, wo sab Koolex dekhega. Aur har sale par kamai aapki.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कम हों, तो?",
+   "cap": "Aur followers kam hon, to?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "trap": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "trap": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "trap": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "sad",
+   "trap": 1,
+   "snap": 0.6
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Sach kya hai?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "shop": 460,
+   "open": 0.24,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 460,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.3,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.5,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.05,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Itna achha offer? Zaroor jaal hai! 🐭🧀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko kis baat par shak hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jaal\n\nJaal nahi, apna store: Comment STORE"
+}

@@ -1,0 +1,210 @@
+{
+ "id": "P141",
+ "name": "P141-Chhoti-Mirchi-Poora-Asar",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "mirchi",
+ "at": 0.5,
+ "mood": "mirchi",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "lines": [
+  {
+   "say": "सब्ज़ी मंडी में सब मिर्ची पर हँसते थे। इतनी छोटी सी!",
+   "cap": "Sabzi mandi mein sab mirchi par hanste the. Itni chhoti si!",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "कद्दू ने कहा, मेरे सामने तो आप दिखती भी नहीं हैं।",
+   "cap": "Kaddu ne kaha, mere saamne to aap dikhti bhi nahi hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फिर मिर्ची कढ़ाई में गिरी, और पूरे मोहल्ले को पता चल गया।",
+   "cap": "Phir mirchi kadhai mein giri, aur poore mohalle ko pata chal gaya.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "क्रिएटर्स, आपके फ़ॉलोअर्स कम हों, तब भी आपकी बात का असर होता है।",
+   "cap": "Creators, aapke followers kam hon, tab bhi aapki baat ka asar hota hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "छोटी मिर्ची, पूरा असर। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Chhoti mirchi, poora asar. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": []
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "kt": 1,
+   "arr": 0.4
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "m": "kadhai",
+   "drop": 0.42
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "m": "hero",
+   "big": [
+    "Chhota, par asardaar!",
+    0.5,
+    "#e8354a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "shopq": 0.28,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "top": "Koi bhi creator",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "own": 1,
+   "shopq": -9,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Sab mirchi par hanste the. Phir wo kadhai mein giri 🌶️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke kitne followers hain? Sharmaiye mat 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #mirchi\n\nChhoti mirchi, poora asar: Comment STORE"
+}
