@@ -1,39 +1,39 @@
 {
- "id": "P94",
- "name": "P94-Cheenti-Ka-Pahaad",
+ "id": "P82",
+ "name": "P82-Darzi-Ka-Coat",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "cheenti",
- "at": 0.5,
- "mood": "cheenti",
+ "engine": "darzi",
+ "at": 0.52,
+ "mood": "swing",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये छोटी सी चींटी रोज़ एक पहाड़ उठाती है।",
-   "cap": "Ye chhoti si cheenti roz ek pahaad uthaati hai.",
+   "say": "एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।",
+   "cap": "Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "मीठा वो ढूँढती है। मेहनत वो करती है। पर ढेर किसी और का बड़ा होता है।",
-   "cap": "Meetha wo dhoondhti hai. Mehnat wo karti hai. Par dher kisi aur ka bada hota hai.",
+   "say": "सेठ जी आए। वो बोला, आपका नहीं है। हीरो आया, उसे भी मना।",
+   "cap": "Seth ji aaye. Wo bola, aapka nahi hai. Hero aaya, use bhi mana.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।",
-   "cap": "Zara upar dekhiye. Isne kya kya utha rakha hai.",
+   "say": "सब पूछते, आख़िर ये कोट है किसका?",
+   "cap": "Sab poochte, aakhir ye coat hai kiska?",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "आइडिया। शूट। एडिट। और रात भर की जाग।",
-   "cap": "Idea. Shoot. Edit. Aur raat bhar ki jaag.",
+   "say": "फिर एक दिन आप आए। उसने कोट खोला, और अंदर आपका नाम लिखा था।",
+   "cap": "Phir ek din aap aaye. Usne coat khola, aur andar aapka naam likha tha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।",
-   "cap": "Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.",
+   "say": "क्रिएटर्स, अब तक आपने दूसरों का कोट पहना। रील आपकी, कमाई उनकी।",
+   "cap": "Creators, ab tak aapne doosron ka coat pehna. Reel aapki, kamai unki.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब ढेर आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab dher aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "आपका कोट तैयार है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Aapka coat taiyaar hai. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,230 +68,177 @@
    "lines": [
     0
    ],
-   "sky": "s",
-   "pop": [],
-   "hill": 1,
-   "walk": 150
+   "sky": "d",
+   "pop": []
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "s",
+   "sky": "d",
    "pop": [],
-   "heap": 1
+   "visit": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "s",
+   "sky": "d",
    "pop": [],
-   "tower": 1,
-   "plain": 1,
-   "climb": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     1000
-    ],
-    [
-     0.62,
-     40
-    ]
-   ]
+   "crowd": 1
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "s",
+   "sky": "d",
    "pop": [],
-   "tower": 1,
-   "tags": [
-    0.03,
-    0.2,
-    0.36,
-    0.54
-   ],
-   "climb": [
-    [
-     0,
-     40
-    ],
-    [
-     0.18,
-     300
-    ],
-    [
-     0.34,
-     620
-    ],
-    [
-     0.52,
-     900
-    ],
-    [
-     0.8,
-     1120
-    ]
-   ]
+   "enter": 1,
+   "open": 0.4
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "s",
+   "sky": "d",
+   "top": "Coat kisi aur ka",
    "pop": [],
-   "tower": 1,
-   "climb": [
-    [
-     0,
-     1120
-    ],
-    [
-     0.02,
-     0
-    ]
-   ],
-   "look": 0.3,
-   "big": [
-    "Ye cheenti AAP hain!",
-    0.3
-   ]
+   "dressed": 1,
+   "sad": 1,
+   "shop": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "s",
-   "pop": [],
-   "tower": 1,
-   "fall": 0.3,
-   "store": 1,
-   "rise": 0.48,
-   "top": "Koolex: Indian brand"
+   "sky": "d",
+   "top": "Ab aapke naam ka",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#e0245e",
+     270,
+     480,
+     680,
+     0.08
+    ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "rise": 0.5
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "s",
+   "sky": "d",
+   "top": "Koolhug",
    "pop": [
     [
      "toy:pink",
      540,
      900,
-     1375,
-     0.06
+     1375
     ]
    ],
-   "store": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   "dressed": 1,
+   "own": 1,
+   "dim": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "s",
-   "pop": [],
-   "px": 700,
-   "small": 1,
+   "sky": "d",
    "top": "Har sale par kamai",
-   "grow": [
+   "pop": [
     [
-     196,
-     "mushroom",
-     0.57,
-     "Payment",
-     "hum karenge",
-     "#17905a"
+     "card:Payment//#17b083",
+     215,
+     310,
+     610,
+     0.62
     ],
     [
+     "card:Delivery//#ff8a1f",
      540,
-     "mushroom",
-     0.68,
-     "Delivery",
-     "hum karenge",
-     "#e8740c"
+     310,
+     610,
+     0.7
     ],
     [
-     884,
-     "mushroom",
-     0.79,
-     "Support",
-     "hum karenge",
-     "#4c6dff"
+     "card:Support//#4f6bff",
+     865,
+     310,
+     610,
+     0.78
     ]
-   ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "s",
-   "pop": [],
-   "px": 1200,
-   "small": 1,
+   "sky": "d",
    "top": "Koi bhi creator",
-   "grow": [
+   "pop": [
     [
-     290,
-     "daisy",
-     0.04,
-     "Followers",
-     "kitne bhi",
-     "#7a45d8"
+     "card:Followers/kitne bhi/#5b3df5",
+     300,
+     470,
+     670,
+     0.05
     ],
     [
+     "card:Account/public/#e0245e",
      790,
-     "daisy",
-     0.5,
-     "Account",
-     "public ho",
-     "#d3224a"
+     470,
+     670,
+     0.5
     ]
-   ]
+   ],
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
   },
   {
    "set": "cta",
    "lines": [
     9
    ],
-   "sky": "s",
+   "sky": "d",
+   "top": "Comment kijiye",
    "pop": [],
-   "store": 1,
-   "cta2": 1,
-   "pals": 1,
-   "top": "Comment kijiye"
+   "dressed": 1,
+   "own": 1,
+   "flow": 1
   }
  ],
- "caption": "Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap roz kya kya uthaate hain? Idea, shoot, edit? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cheenti\n\nAb dher aapka: Comment STORE",
+ "caption": "Ek coat, jo darzi kisi ko nahi bechta tha… 🧵\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke coat ke andar kya naam likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam ka store: Comment STORE",
+ "ver": "-v2",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.6,
-  "match": 0.881,
+  "score": 8.83,
+  "match": 0.902,
   "judge": {
-   "human": 8,
-   "warmth": 9,
+   "human": 9,
+   "warmth": 8,
    "clarity": 10,
-   "energy": 8,
+   "energy": 9,
    "wrong": [],
-   "note": "Engaging and clear delivery, sounds like a friendly mentor.",
-   "score": 8.6
+   "note": "Excellent storytelling and transition to the pitch; sounds like a professional voice-over artist.",
+   "score": 9.0
   },
-  "tempo": 1.0
+  "tempo": 1.03
  }
 }
