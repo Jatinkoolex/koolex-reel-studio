@@ -1,39 +1,39 @@
 {
- "id": "P125",
- "name": "P125-Aapki-Reel-Magnet-Hai",
+ "id": "P126",
+ "name": "P126-Rassa-Kashi",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "magnet",
+ "engine": "rassa",
  "at": 0.5,
- "mood": "magnet",
+ "mood": "rassa",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "आपकी रील एक मैगनेट है। देखिए, ये क्या क्या खींचती है।",
-   "cap": "Aapki reel ek magnet hai. Dekhiye, ye kya kya kheenchti hai.",
+   "say": "रस्साकशी में एक तरफ़ आप अकेले हैं, और दूसरी तरफ़ पूरी टीम।",
+   "cap": "Rassa kashi mein ek taraf aap akele hain, aur doosri taraf poori team.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पहले व्यूज़ आते हैं, फिर भरोसा आता है, और फिर ऑर्डर भी खिंचे चले आते हैं।",
-   "cap": "Pehle views aate hain, phir bharosa aata hai, aur phir order bhi khinche chale aate hain.",
+   "say": "उनकी टीम में है फ़्री का काम, लेट पेमेंट, और थैंक यू।",
+   "cap": "Unki team mein hai free ka kaam, late payment, aur thank you.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर वो सारे ऑर्डर किसी और के डिब्बे में गिर जाते हैं।",
-   "cap": "Par wo saare order kisi aur ke dibbe mein gir jaate hain.",
+   "say": "इसीलिए आपकी कमाई हर बार उनकी तरफ़ खिंच जाती है।",
+   "cap": "Isiliye aapki kamai har baar unki taraf khinch jaati hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स, आपका मैगनेट एकदम सही है। बस डिब्बा बदलना है।",
-   "cap": "Creators, aapka magnet ekdum sahi hai. Bas dibba badalna hai.",
+   "say": "क्रिएटर्स, आपकी ताक़त कम नहीं है। बस आप अकेले हैं।",
+   "cap": "Creators, aapki taaqat kam nahi hai. Bas aap akele hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "say": "अब कूलेक्स आपकी टीम में है। ये इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Ab Koolex aapki team mein hai. Ye Indian brand aapke naam ka online store banata hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "मैगनेट तो आपके पास है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Magnet to aapke paas hai. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "चलिए, साथ में खींचते हैं। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Chaliye, saath mein kheenchte hain. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -65,13 +65,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "have": [
-    "V",
-    "O",
-    "V",
-    "B",
-    "O"
-   ]
+   "off": 20
   },
   {
    "set": "v",
@@ -80,18 +74,28 @@
    ],
    "sky": "s",
    "pop": [],
-   "pull": [
+   "off": 20,
+   "slots": [
     [
-     "V",
-     0.08
+     "Free ka",
+     "kaam",
+     0.26,
+     192,
+     "#5f6885"
     ],
     [
-     "B",
-     0.34
+     "Late",
+     "payment",
+     0.5,
+     540,
+     "#6f5a86"
     ],
     [
-     "O",
-     0.64
+     "Thank",
+     "you",
+     0.74,
+     888,
+     "#51697f"
     ]
    ]
   },
@@ -102,20 +106,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "have": [
-    "V",
-    "V",
-    "V",
-    "B",
-    "B",
-    "B",
-    "O",
-    "O",
-    "O"
-   ],
-   "box": 1,
-   "drop": 0.12,
-   "to": 250
+   "off": 20,
+   "slide": 170,
+   "big": [
+    "Kamai khinch gayi",
+    0.55,
+    "#5f6885"
+   ]
   },
   {
    "set": "v",
@@ -124,12 +121,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "box": 1,
-   "at": 0,
-   "boxout": 0.6,
+   "off": 150,
    "big": [
-    "Bas dibba badaliye",
-    0.55,
+    "Aap akele hain",
+    0.6,
     "#7a45d8"
    ]
   },
@@ -140,9 +135,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "my": 720,
-   "shopq": 0.3,
-   "sw": 520,
+   "off": 150,
+   "join": 0.1,
+   "win": 0.36,
+   "happy": 1,
+   "slots": [
+    [
+     "Aapka",
+     "online store",
+     0.66,
+     540,
+     "#e0407a",
+     620
+    ]
+   ],
    "top": "Koolex: Indian brand"
   },
   {
@@ -153,7 +159,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:blue",
+     "toy:pink",
      540,
      900,
      1385,
@@ -161,9 +167,6 @@
     ]
    ],
    "own": 1,
-   "my": 720,
-   "shopq": -9,
-   "sw": 520,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -175,10 +178,7 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "own2": 1,
-   "my": 800,
-   "shopq": -9,
-   "sw": 440,
+   "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
     [
@@ -212,10 +212,6 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "my": 800,
-   "shopq": -9,
-   "sw": 440,
-   "girl": 1,
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -244,26 +240,22 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "my": 860,
-   "shopq": -9,
-   "sw": 400,
-   "girl": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aapki reel ek magnet hai 🧲\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel sabse zyada kya kheenchti hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #magnet\n\nDibba badaliye: Comment STORE",
+ "caption": "Ek taraf aap akele. Doosri taraf poori team. 💪\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko sabse zyada kaun kheenchta hai: free kaam, late payment ya thank you? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rassakashi\n\nTeam mein aaiye: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.0,
-  "match": 0.83,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.92,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Great pacing and friendly hook, perfect for a creator reel.",
-   "score": 9.0
+   "note": "Delivered with great engaging tone and natural conversational pacing.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
