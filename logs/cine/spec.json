@@ -1,39 +1,39 @@
 {
- "id": "P128",
- "name": "P128-Ganna-Aapka-Juice-Kiska",
+ "id": "P127",
+ "name": "P127-Machhli-Kiski-Tokri-Mein",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "ganna",
+ "engine": "talaab",
  "at": 0.5,
- "mood": "ganna",
+ "mood": "talaab",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "गन्ना आपका था, मेहनत भी आपकी। तो जूस किसने पिया?",
-   "cap": "Ganna aapka tha, mehnat bhi aapki. To juice kisne piya?",
+   "say": "मछली आपने पकड़ी। फिर टोकरी किसी और की क्यों भरी?",
+   "cap": "Machhli aapne pakdi. Phir tokri kisi aur ki kyun bhari?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "आप आइडिया देते हैं, रात भर एडिट करते हैं, और अपना पूरा रस निकाल देते हैं।",
-   "cap": "Aap idea dete hain, raat bhar edit karte hain, aur apna poora ras nikaal dete hain.",
+   "say": "आप रोज़ रील डालते हैं, इंतज़ार करते हैं, और लोग खिंचे चले आते हैं।",
+   "cap": "Aap roz reel daalte hain, intezaar karte hain, aur log khinche chale aate hain.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "फिर जूस किसी और के गिलास में जाता है, और आपको मिलता है बस थैंक यू।",
-   "cap": "Phir juice kisi aur ke glass mein jaata hai, aur aapko milta hai bas thank you.",
+   "say": "पर हर मछली सीधा किसी और की टोकरी में चली जाती है।",
+   "cap": "Par har machhli seedha kisi aur ki tokri mein chali jaati hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स, अगला गिलास आपके नाम का होना चाहिए।",
-   "cap": "Creators, agla glass aapke naam ka hona chahiye.",
+   "say": "क्रिएटर्स, रील भी आपकी है और मेहनत भी। अब टोकरी भी अपनी रखिए।",
+   "cap": "Creators, reel bhi aapki hai aur mehnat bhi. Ab tokri bhi apni rakhiye.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
-   "cap": "Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अब रस भी आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab ras bhi aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अगली मछली आपकी टोकरी में। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Agli machhli aapki tokri mein. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -65,10 +65,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "run": 1,
-   "cup": 1,
-   "f0": 0.3,
-   "f1": 0.6
+   "fish": 1,
+   "n": 3
   },
   {
    "set": "v",
@@ -77,25 +75,23 @@
    ],
    "sky": "s",
    "pop": [],
-   "run": 1,
-   "cup": 1,
-   "f0": 0.1,
-   "f1": 0.95,
+   "cast": 1,
+   "n0": 0,
    "count": [
     [
-     "Idea",
+     "Reel daali",
      0.04,
      "#7a45d8"
     ],
     [
-     "Raat bhar edit",
-     0.3,
+     "Intezaar",
+     0.38,
      "#3a57e8"
     ],
     [
-     "Poora ras!",
-     0.68,
-     "#2f9e57"
+     "Log aaye!",
+     0.7,
+     "#17905a"
     ]
    ]
   },
@@ -106,9 +102,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "cup": 1,
-   "slide": 0.18,
-   "note": 0.74
+   "fish": 1,
+   "sad": 1,
+   "n": 1,
+   "note": 0.6
   },
   {
    "set": "v",
@@ -117,14 +114,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "run": 1,
-   "cup": 2,
-   "f0": 0,
-   "f1": 0.95,
+   "n0": 6,
+   "away": 0.62,
    "big": [
-    "Agla glass aapka!",
-    0.4,
-    "#e0407a"
+    "Tokri bhi apni!",
+    0.62,
+    "#7a45d8"
    ]
   },
   {
@@ -134,8 +129,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "nomach": 1,
-   "shopq": 0.28,
+   "nob": 1,
+   "shopq": 0.24,
    "top": "Koolex: Indian brand"
   },
   {
@@ -146,7 +141,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:blue",
+     "toy:purple",
      540,
      900,
      1385,
@@ -154,7 +149,6 @@
     ]
    ],
    "own": 1,
-   "nomach": 1,
    "shopq": -9,
    "dim": 1,
    "top": "Koolhug"
@@ -167,9 +161,8 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "nomach": 1,
    "shopq": -9,
-   "flow": 1,
+   "fish": 1,
    "top": "Har sale par kamai",
    "slots": [
     [
@@ -203,7 +196,6 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "nomach": 1,
    "shopq": -9,
    "top": "Koi bhi creator",
    "slots": [
@@ -233,25 +225,26 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "nomach": 1,
    "shopq": -9,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Ganna aapka. Juice kiska? 🥤\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka juice abhi kaun pi raha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #ganna\n\nAgla glass aapka: Comment STORE",
+ "caption": "Reel aapki. Machhli kiski? 🎣\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel ne aaj kya pakda? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #fishing\n\nTokri apni: Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 9.0,
-  "match": 0.906,
+  "score": 8.7,
+  "match": 0.903,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
    "energy": 9,
-   "wrong": [],
-   "note": "Great pacing and natural pauses, sounds like a genuine creator-to-creator pitch.",
-   "score": 9.0
+   "wrong": [
+    "कूलेक्स"
+   ],
+   "note": "Engaging and clear delivery, great for Instagram.",
+   "score": 8.7
   },
-  "tempo": 1.0
+  "tempo": 1.019
  }
 }
