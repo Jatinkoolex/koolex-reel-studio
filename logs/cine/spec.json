@@ -1,60 +1,60 @@
 {
- "id": "P114",
- "name": "P114-Captain-Bol-Raha-Hoon",
+ "id": "P113",
+ "name": "P113-Deal-Ka-Report-Card",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "vimaan",
+ "engine": "marks",
  "at": 0.5,
- "mood": "vimaan",
- "style": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear",
+ "mood": "marks",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "मैं आपका कैप्टन बोल रहा हूँ। आपकी रील उड़ान भर चुकी है।",
-   "cap": "Main aapka captain bol raha hoon. Aapki reel udaan bhar chuki hai.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "ये आपकी ब्रांड डील का रिपोर्ट कार्ड है। देखिए, कितने नंबर आए।",
+   "cap": "Ye aapki brand deal ka report card hai. Dekhiye, kitne number aaye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "बाहर देखिए। व्यूज़, लाइक और शेयर, सब दिख रहे हैं।",
-   "cap": "Baahar dekhiye. Views, likes aur shares, sab dikh rahe hain.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "मेहनत में ए प्लस। क्रिएटिविटी में ए प्लस। व्यूज़ में भी ए प्लस।",
+   "cap": "Mehnat mein A plus. Creativity mein A plus. Views mein bhi A plus.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "बस एक सूचना है। आपकी कमाई किसी और की फ़्लाइट में चली गई है।",
-   "cap": "Bas ek soochna hai. Aapki kamai kisi aur ki flight mein chali gayi hai.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "और कमाई में? बस एक थैंक यू।",
+   "cap": "Aur kamai mein? Bas ek thank you.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, घबराइए मत। हम रास्ता बदल रहे हैं।",
-   "cap": "Creators, ghabraiye mat. Hum raasta badal rahe hain.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "क्रिएटर्स, फ़ेल आप नहीं हुए। फ़ेल वो डील हुई।",
+   "cap": "Creators, fail aap nahi hue. Fail wo deal hui.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपके नाम के ऑनलाइन स्टोर तक ले जाते हैं।",
-   "cap": "Koolex ek Indian brand hai. Hum aapko aapke naam ke online store tak le jaate hain.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "अब नया रिपोर्ट कार्ड देखिए। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Ab naya report card dekhiye. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
    "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
    "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
    "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "आपकी मंज़िल आ गई है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Aapki manzil aa gayi hai. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear"
+   "say": "इस बार पूरे नंबर आपके। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar poore number aapke. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
  "shots": [
@@ -65,7 +65,29 @@
    ],
    "sky": "s",
    "pop": [],
-   "ding": 1
+   "hold": 1,
+   "rows": [
+    [
+     "Mehnat",
+     "?",
+     -9
+    ],
+    [
+     "Creativity",
+     "?",
+     -9
+    ],
+    [
+     "Views",
+     "?",
+     -9
+    ],
+    [
+     "Kamai",
+     "?",
+     -9
+    ]
+   ]
   },
   {
    "set": "v",
@@ -74,29 +96,27 @@
    ],
    "sky": "s",
    "pop": [],
-   "low": 1,
-   "pops": [
+   "rows": [
+    [
+     "Mehnat",
+     "A+",
+     0.1
+    ],
+    [
+     "Creativity",
+     "A+",
+     0.42
+    ],
     [
      "Views",
-     0.3,
-     230,
-     480,
-     "#7a45d8"
-    ],
-    [
-     "Likes",
-     0.44,
-     560,
-     660,
-     "#e8354a"
-    ],
-    [
-     "Shares",
-     0.58,
-     850,
-     450,
-     "#17905a"
+     "A+",
+     0.74
     ]
+   ],
+   "big": [
+    "Sab mein A+",
+    0.78,
+    "#17905a"
    ]
   },
   {
@@ -106,7 +126,28 @@
    ],
    "sky": "s",
    "pop": [],
-   "other": 0.3
+   "rows": [
+    [
+     "Mehnat",
+     "A+",
+     -9
+    ],
+    [
+     "Creativity",
+     "A+",
+     -9
+    ],
+    [
+     "Views",
+     "A+",
+     -9
+    ],
+    [
+     "Kamai",
+     "Thank you",
+     0.55
+    ]
+   ]
   },
   {
    "set": "v",
@@ -115,12 +156,33 @@
    ],
    "sky": "s",
    "pop": [],
-   "bank": 0.45,
-   "dusk": 1,
+   "rows": [
+    [
+     "Mehnat",
+     "A+",
+     -9
+    ],
+    [
+     "Creativity",
+     "A+",
+     -9
+    ],
+    [
+     "Views",
+     "A+",
+     -9
+    ],
+    [
+     "Kamai",
+     "Thank you",
+     -9
+    ]
+   ],
+   "stamp": 0.56,
    "big": [
-    "Raasta badal rahe hain",
-    0.5,
-    "#7a45d8"
+    "Aap fail nahi hue",
+    0.16,
+    "#17905a"
    ]
   },
   {
@@ -131,8 +193,30 @@
    "sky": "s",
    "pop": [],
    "own": 1,
-   "dusk": 1,
-   "land": 0.42,
+   "flip": 0.04,
+   "old": [
+    [
+     "Mehnat",
+     "A+",
+     -9
+    ],
+    [
+     "Creativity",
+     "A+",
+     -9
+    ],
+    [
+     "Views",
+     "A+",
+     -9
+    ],
+    [
+     "Kamai",
+     "Thank you",
+     -9
+    ]
+   ],
+   "shopat": 0.62,
    "top": "Koolex: Indian brand"
   },
   {
@@ -143,15 +227,14 @@
    "sky": "s",
    "pop": [
     [
-     "toy:blue",
+     "toy:pink",
      540,
      900,
      1385,
      0.05
     ]
    ],
-   "ground": 1,
-   "dusk": 1,
+   "own": 1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -162,30 +245,30 @@
    ],
    "sky": "s",
    "pop": [],
-   "ground": 1,
-   "dusk": 1,
-   "flow": 1,
+   "own": 1,
    "top": "Har sale par kamai",
-   "slots": [
+   "rows": [
+    [
+     "Kamai",
+     "Aapki",
+     0.4
+    ],
     [
      "Payment",
-     "hum karenge",
+     "Koolex",
      0.57,
-     192,
      "#3a57e8"
     ],
     [
      "Delivery",
-     "hum karenge",
+     "Koolex",
      0.68,
-     540,
      "#e07a16"
     ],
     [
      "Support",
-     "hum karenge",
+     "Koolex",
      0.79,
-     888,
      "#7a45d8"
     ]
    ]
@@ -197,25 +280,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "ground": 1,
-   "dusk": 1,
+   "own": 1,
+   "girl": 1,
    "top": "Koi bhi creator",
-   "slots": [
+   "rows": [
     [
      "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
+     "Kitne bhi",
+     0.06
     ],
     [
      "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "Public",
+     0.6,
+     "#3a57e8"
     ]
    ]
   },
@@ -226,24 +304,36 @@
    ],
    "sky": "s",
    "pop": [],
-   "ground": 1,
-   "dusk": 1,
-   "top": "Comment kijiye"
+   "own": 1,
+   "girl": 1,
+   "top": "Comment kijiye",
+   "rows": [
+    [
+     "Store",
+     "Aapka",
+     -9
+    ],
+    [
+     "Kamai",
+     "Aapki",
+     -9
+    ]
+   ]
   }
  ],
- "caption": "Namaskaar. Main aapka captain bol raha hoon. ✈️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel kahan tak udi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #captain\n\nBoarding shuru: Comment STORE",
+ "caption": "Aapki brand deal ka report card aa gaya hai 📝\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli deal ko kitne number denge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reportcard\n\nPoore number: Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.75,
-  "match": 0.903,
+  "score": 9.05,
+  "match": 0.876,
   "judge": {
-   "human": 8,
+   "human": 9,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "A clear, engaging aviation-themed promo delivery with great pacing and a warm Indian tone.",
-   "score": 8.75
+   "note": "Great pacing and natural delivery, perfect for an Instagram reel.",
+   "score": 9.05
   },
   "tempo": 1.0
  }
