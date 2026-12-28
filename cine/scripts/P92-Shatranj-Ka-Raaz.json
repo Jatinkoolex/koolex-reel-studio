@@ -1,0 +1,328 @@
+{
+ "id": "P92",
+ "name": "P92-Shatranj-Ka-Raaz",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "shatranj",
+ "at": 0.5,
+ "mood": "shatranj",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "शतरंज का सबसे ख़ास मोहरा राजा नहीं होता।",
+   "cap": "Shatranj ka sabse khaas mohra raja nahi hota.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "वो है छोटा सा प्यादा। जो हमेशा सबसे आगे चलता है।",
+   "cap": "Wo hai chhota sa pyaada. Jo hamesha sabse aage chalta hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "वार वो झेलता है। और जीत राजा की कहलाती है।",
+   "cap": "Vaar wo jhelta hai. Aur jeet raja ki kehlaati hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "पर एक राज़ है। जो प्यादा आख़िरी ख़ाने तक पहुँचता है, वो सबसे ताक़तवर बन जाता है।",
+   "cap": "Par ek raaz hai. Jo pyaada aakhri khaane tak pahunchta hai, wo sabse taaqatwar ban jaata hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "क्रिएटर्स, सबसे आगे आप चलते हैं। अब ताज की बारी आपकी।",
+   "cap": "Creators, sabse aage aap chalte hain. Ab taaj ki baari aapki.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब चाल आपकी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab chaal aapki. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "army": 1,
+   "steps": [],
+   "pz": 2,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "army": 1,
+   "foes": 1,
+   "steps": [
+    0.5,
+    0.72
+   ],
+   "pz": 5,
+   "cam": [
+    0.5,
+    2.6,
+    2.5,
+    470
+   ],
+   "cam2": [
+    0.5,
+    1.7,
+    2.3,
+    470
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "army": 1,
+   "foes": 1,
+   "steps": [],
+   "pz": 3,
+   "sad": 1,
+   "hits": [
+    0.12,
+    0.32
+   ],
+   "jeet": 0.6,
+   "cam": [
+    0.5,
+    1.7,
+    2.3,
+    470
+   ],
+   "cam2": [
+    0.5,
+    2.2,
+    2.4,
+    620
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "steps": [
+    0.3,
+    0.42,
+    0.54
+   ],
+   "pz": 3,
+   "glow": 1,
+   "turn": 0.68,
+   "cam": [
+    0.5,
+    2.1,
+    2.3,
+    520
+   ],
+   "cam2": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "wall": 0.3,
+   "big": [
+    "Ye pyaada AAP hain!",
+    0.34
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#d32440",
+     540,
+     480,
+     690,
+     0.05
+    ]
+   ],
+   "store": 1,
+   "rise": 0.5,
+   "glow": 2,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Ab apna store"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.06
+    ]
+   ],
+   "store": 1,
+   "dim": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "store": 1,
+   "flow": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Har sale par kamai",
+   "pc": [
+    [
+     "rook",
+     "Payment",
+     "hum karenge",
+     0.57,
+     200,
+     "#17a673"
+    ],
+    [
+     "knight",
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "bishop",
+     "Support",
+     "hum karenge",
+     0.79,
+     880,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Koi bhi creator",
+   "pc": [
+    [
+     "pawns",
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8"
+    ],
+    [
+     "queen",
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#d32440",
+     300
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "store": 1,
+   "cta2": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Shatranj ka sabse khaas mohra raja nahi hota. Phir kaun? ♟️👑\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap khud ko kaunsa mohra maante hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #shatranj\n\nAb chaal aapki: Comment STORE"
+}

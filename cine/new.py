@@ -22,3 +22,16 @@ film(91, 'Rocket-Kyun-Nahi-Uda', 'rocket', 'rocket', [
  (FO, 'offer', dict(fly=2, top='Koi bhi creator', pl=[['Followers', 'kitne bhi', '#8a4be0', .04, 290, 640, 196, '#dcc2ff'], ['Account', 'public ho', '#e8354a', .5, 790, 640, 196, '#ffc0c8']])),
  (('अब उड़ान आपकी।' + END[0], 'Ab udaan aapki.' + END[1]), 'cta', dict(land=1, top='Comment kijiye', set='cta'))],
  'Sab taiyaar tha. Phir bhi rocket uda nahi. Kyun? 🚀', 'Aapke rocket mein kya baaki hai?', '#rocket', 'Aakhri button')
+KX = ('कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।', 'Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.')
+film(92, 'Shatranj-Ka-Raaz', 'shatranj', 'shatranj', [
+ (('शतरंज का सबसे ख़ास मोहरा राजा नहीं होता।', 'Shatranj ka sabse khaas mohra raja nahi hota.'), 'hook', dict(army=1, steps=[], pz=2, cam=[.5, 2.5, 2.35, 560])),
+ (('वो है छोटा सा प्यादा। जो हमेशा सबसे आगे चलता है।', 'Wo hai chhota sa pyaada. Jo hamesha sabse aage chalta hai.'), 'story', dict(army=1, foes=1, steps=[.5, .72], pz=5, cam=[.5, 2.6, 2.5, 470], cam2=[.5, 1.7, 2.3, 470])),
+ (('वार वो झेलता है। और जीत राजा की कहलाती है।', 'Vaar wo jhelta hai. Aur jeet raja ki kehlaati hai.'), 'sting', dict(army=1, foes=1, steps=[], pz=3, sad=1, hits=[.12, .32], jeet=.6, cam=[.5, 1.7, 2.3, 470], cam2=[.5, 2.2, 2.4, 620])),
+ (('पर एक राज़ है। जो प्यादा आख़िरी ख़ाने तक पहुँचता है, वो सबसे ताक़तवर बन जाता है।', 'Par ek raaz hai. Jo pyaada aakhri khaane tak pahunchta hai, wo sabse taaqatwar ban jaata hai.'), 'story', dict(steps=[.3, .42, .54], pz=3, glow=1, turn=.68, cam=[.5, 2.1, 2.3, 520], cam2=[.5, 2.5, 2.35, 560])),
+ (('क्रिएटर्स, सबसे आगे आप चलते हैं। अब ताज की बारी आपकी।', 'Creators, sabse aage aap chalte hain. Ab taaj ki baari aapki.'), 'you', dict(wall=.3, big=['Ye pyaada AAP hain!', .34])),
+ (KX, 'offer', dict(store=1, rise=.5, glow=2, cam=[.5, 2.5, 2.35, 560], top='Ab apna store', pop=[['card:KOOLEX/Indian brand/#d32440', 540, 480, 690, .05]])),
+ (KH, 'offer', dict(store=1, dim=1, cam=[.5, 2.5, 2.35, 560], top='Koolhug', pop=[['toy:blue', 540, 900, 1375, .06]])),
+ (EA, 'offer', dict(store=1, flow=1, cam=[.5, 2.5, 2.35, 560], top='Har sale par kamai', pc=[['rook', 'Payment', 'hum karenge', .57, 200, '#17a673'], ['knight', 'Delivery', 'hum karenge', .68, 540, '#e07a16'], ['bishop', 'Support', 'hum karenge', .79, 880, '#3a57e8']])),
+ (FO, 'offer', dict(cam=[.5, 2.5, 2.35, 560], top='Koi bhi creator', pc=[['pawns', 'Followers', 'kitne bhi', .04, 285, '#7a45d8'], ['queen', 'Account', 'public ho', .5, 795, '#d32440', 300]])),
+ (('अब चाल आपकी।' + END[0], 'Ab chaal aapki.' + END[1]), 'cta', dict(store=1, cta2=1, cam=[.5, 2.5, 2.35, 560], top='Comment kijiye', set='cta'))],
+ 'Shatranj ka sabse khaas mohra raja nahi hota. Phir kaun? ♟️👑', 'Aap khud ko kaunsa mohra maante hain?', '#shatranj', 'Ab chaal aapki')
