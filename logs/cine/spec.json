@@ -1,10 +1,10 @@
 {
- "id": "P138",
- "name": "P138-Aankhon-Ka-Test",
+ "id": "P142",
+ "name": "P142-Kahin-Jaal-To-Nahi",
  "hold": 3.0,
  "cast": [
   {
-   "a": "Iapetus",
+   "a": "Puck",
    "b": "Leda"
   },
   {
@@ -12,92 +12,86 @@
    "b": "Leda"
   },
   {
-   "a": "Charon",
-   "b": "Leda"
+   "a": "Achird",
+   "b": "Gacrux"
   }
  ],
- "engine": "chashma",
- "at": 0.5,
- "mood": "chashma",
+ "engine": "chuha",
+ "at": 0.3,
+ "mood": "chuha",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "क्रिएटर्स को एक लाइन कभी साफ़ नहीं दिखती। ज़रा पढ़िए।",
-   "cap": "Creators ko ek line kabhi saaf nahi dikhti. Zara padhiye.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
+   "say": "रुकिए! सामने इतना अच्छा चीज़ पड़ा है? ज़रूर जाल है।",
+   "cap": "Rukiye! Saamne itna achha cheese pada hai? Zaroor jaal hai.",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
    "who": "a"
   },
   {
-   "say": "काम। मेहनत। रील। पर आख़िरी लाइन धुंधली है।",
-   "cap": "Kaam. Mehnat. Reel. Par aakhri line dhundhli hai.",
-   "tone": "a cheerful young woman creator, expressive and natural",
+   "say": "सही पकड़ा। क्रिएटर्स के साथ भी यही होता है।",
+   "cap": "Sahi pakda. Creators ke saath bhi yahi hota hai.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
    "who": "b"
   },
   {
-   "say": "वहाँ कमाई लिखा है।",
-   "cap": "Wahan kamai likha hai.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
+   "say": "अच्छा? उनके लिए भी चीज़ रखा होता है?",
+   "cap": "Achha? Unke liye bhi cheese rakha hota hai?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
    "who": "a"
   },
   {
-   "say": "कमाई? मुझे तो हर जगह थैंक यू दिखता है!",
-   "cap": "Kamai? Mujhe to har jagah thank you dikhta hai!",
-   "tone": "a cheerful young woman creator, expressive and natural",
+   "say": "हाँ। पूरा काम करवा लो, और बदले में सिर्फ़ थैंक यू।",
+   "cap": "Haan. Poora kaam karwa lo, aur badle mein sirf thank you.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
    "who": "b"
   },
   {
-   "say": "ये चश्मा लगाइए। अब क्या दिख रहा है?",
-   "cap": "Ye chashma lagaiye. Ab kya dikh raha hai?",
-   "tone": "a kind, witty older optician, calm and warm, natural",
+   "say": "तो कूलेक्स भी कहीं जाल तो नहीं?",
+   "cap": "To Koolex bhi kahin jaal to nahi?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
    "who": "a"
   },
   {
-   "say": "एस, टी, ओ, आर, ई। स्टोर!",
-   "cap": "S, T, O, R, E. Store!",
-   "tone": "a cheerful young woman creator, expressive and natural",
+   "say": "ख़ुद जाँच लीजिए। कूलेक्स इंडियन ब्रांड है, जो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Khud jaanch lijiye. Koolex Indian brand hai, jo creators ke naam ka online store banata hai.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
    "who": "b"
-  },
-  {
-   "say": "बिल्कुल! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
-   "cap": "Bilkul! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
-   "who": "a"
   },
   {
    "say": "और उसमें बिकता क्या है?",
    "cap": "Aur usme bikta kya hai?",
-   "tone": "a cheerful young woman creator, expressive and natural",
-   "who": "b"
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
   },
   {
    "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
-   "who": "a"
-  },
-  {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?",
-   "cap": "Payment, delivery aur support kaun dekhega?",
-   "tone": "a cheerful young woman creator, expressive and natural",
+   "tone": "a calm, clever and kind young woman, playful, natural",
    "who": "b"
   },
   {
-   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
-   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
+   "say": "फिर पेमेंट, डिलीवरी, सपोर्ट, सब मेरे सिर?",
+   "cap": "Phir payment, delivery, support, sab mere sir?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
    "who": "a"
   },
   {
-   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
-   "cap": "Par mere followers to kam hain.",
-   "tone": "a cheerful young woman creator, expressive and natural",
+   "say": "नहीं, वो सब कूलेक्स देखेगा। और हर सेल पर कमाई आपकी।",
+   "cap": "Nahi, wo sab Koolex dekhega. Aur har sale par kamai aapki.",
+   "tone": "a calm, clever and kind young woman, playful, natural",
    "who": "b"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कम हों, तो?",
+   "cap": "Aur followers kam hon, to?",
+   "tone": "a nervous, suspicious but funny little mouse, natural young man, lively",
+   "who": "a"
   },
   {
    "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
    "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a kind, witty older optician, calm and warm, natural",
-   "who": "a"
+   "tone": "a calm, clever and kind young woman, playful, natural",
+   "who": "b"
   }
  ],
  "shots": [
@@ -109,7 +103,9 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "mb": "think"
+   "ma": "wow",
+   "mb": "think",
+   "trap": 1
   },
   {
    "set": "v",
@@ -119,13 +115,8 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "think",
-   "rd": [
-    0.02,
-    0.2,
-    0.42,
-    0.62
-   ]
+   "ma": "think",
+   "trap": 1
   },
   {
    "set": "v",
@@ -135,8 +126,8 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "mb": "wow",
-   "clear": 1
+   "ma": "wow",
+   "trap": 1
   },
   {
    "set": "v",
@@ -147,8 +138,9 @@
    "pop": [],
    "who": "b",
    "mb": "sad",
-   "ma": "think",
-   "chart": "ty"
+   "ma": "sad",
+   "trap": 1,
+   "snap": 0.6
   },
   {
    "set": "v",
@@ -158,9 +150,17 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "mb": "wow",
-   "chart": 2,
-   "wear": 0.2
+   "ma": "think",
+   "mb": "smile",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Sach kya hai?",
+     540,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -170,17 +170,10 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "wow",
-   "ma": "wow",
-   "gl": 1,
-   "chart": 2,
-   "rd": [
-    0.02,
-    0.17,
-    0.33,
-    0.48,
-    0.63
-   ]
+   "ma": "think",
+   "shop": 460,
+   "open": 0.24,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -190,11 +183,10 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "mb": "wow",
-   "gl": 1,
-   "chart": 0,
-   "shop": 520,
-   "open": 0.1
+   "ma": "think",
+   "on": 1,
+   "shop": 460,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -202,12 +194,19 @@
     7
    ],
    "sky": "s",
-   "pop": [],
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
    "who": "b",
-   "mb": "think",
-   "gl": 1,
-   "chart": 0,
-   "shop": 520
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -215,19 +214,33 @@
     8
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:blue",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
+   "pop": [],
    "who": "a",
-   "gl": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.3,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.5,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -237,30 +250,19 @@
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mb": "think",
-   "gl": 1,
-   "chart": 0,
+   "ma": "wow",
+   "on": 1,
    "show": [
     [
-     "box",
-     0.04,
-     "Payment",
-     210,
-     "#3a57e8"
-    ],
-    [
-     "box",
-     0.24,
-     "Delivery",
+     "text",
+     0.05,
+     "Sab Koolex karega",
      540,
-     "#e07a16"
+     "#7a45d8"
     ],
     [
-     "box",
-     0.46,
-     "Support",
-     870,
-     "#7a45d8"
+     "coins",
+     0.5
     ]
    ]
   },
@@ -272,34 +274,8 @@
    "sky": "s",
    "pop": [],
    "who": "a",
-   "mb": "wow",
-   "gl": 1,
-   "chart": 0,
-   "show": [
-    [
-     "text",
-     0.03,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
-    ],
-    [
-     "coins",
-     0.46
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    11
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "mb": "think",
-   "gl": 1,
-   "chart": 0,
+   "ma": "think",
+   "on": 1,
    "show": [
     [
      "text",
@@ -313,29 +289,29 @@
   {
    "set": "cta",
    "lines": [
-    12
+    11
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
+   "who": "b",
+   "ma": "wow",
    "mb": "wow",
-   "gl": 1,
-   "chart": 0,
+   "on": 1,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Aakhri line creators ko kabhi nahi dikhti 👓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko aakhri line kya dikh rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #eyetest\n\nAb saaf dikh raha hai: Comment STORE",
+ "caption": "Itna achha offer? Zaroor jaal hai! 🐭🧀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko kis baat par shak hai? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jaal\n\nJaal nahi, apna store: Comment STORE",
  "voice": {
-  "name": "Charon+Leda",
+  "name": "Achird+Gacrux",
   "score": 9.0,
-  "match": 0.893,
+  "match": 0.895,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional conversational dynamic between both speakers with natural timing, clear diction, and convincing reel-style reel delivery.",
+   "note": "Excellent reel-style dialogue performance with authentic character acting and crystal clear Hinglish pronunciation.",
    "score": 9.0
   },
   "tempo": 1.0
