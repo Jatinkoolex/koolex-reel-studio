@@ -368,3 +368,30 @@ film(118, 'Tota-Card-Nikalega', 'tota', 'tota', [
  (FO, 'offer', dict(used=3, shopat=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
  (('आख़िरी कार्ड आपके हाथ में है।' + END[0], 'Aakhri card aapke haath mein hai.' + END[1]), 'cta', dict(used=3, shopat=1, flap=1, top='Comment kijiye', set='cta'))],
  'Tota card nikalega 🦜', 'Aapka pehla card kya kehta?', '#tota', 'Aakhri card', at=.5, tone=D)
+film(119, 'Shehad-Kiska', 'shehad', 'shehad', [
+ (('मधुमक्खी शहद बनाती है। पर क्या वो शहद उसे मिलता है?', 'Madhumakkhi shehad banati hai. Par kya wo shehad use milta hai?'), 'hook', dict(f0=.5, f1=.6, drip=1)),
+ (('वो कितने ही फूलों तक जाती है, और बूँद बूँद करके जोड़ती है।', 'Wo kitne hi phoolon tak jaati hai, aur boond boond karke jodti hai.'), 'story', dict(garden=1, bx=500, by=880, bs=1.12)),
+ (('फिर एक दिन कोई आता है, और पूरा जार उठाकर ले जाता है।', 'Phir ek din koi aata hai, aur poora jar uthakar le jaata hai.'), 'sting', dict(take=.22, grey=1, mood2='sad')),
+ (('क्रिएटर्स, आप भी बिलकुल ऐसे ही मेहनत करते हैं। अब शहद आपका होना चाहिए।', 'Creators, aap bhi bilkul aise hi mehnat karte hain. Ab shehad aapka hona chahiye.'), 'you', dict(f0=0, f1=.9, drip=1, jn='AAPKA', jc='#e0407a', big=['Aapki mehnat, aapka shehad', .5, '#e0407a'])),
+ (('इसीलिए कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Isiliye Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(shopq=.28, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#d1541a'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(shopq=-9, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('इस बार शहद आपका।' + END[0], 'Is baar shehad aapka.' + END[1]), 'cta', dict(shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Shehad banaya kisne, khaaya kisne? 🐝🍯', 'Aapka shehad kaun le jaata hai?', '#madhumakkhi', 'Shehad aapka', at=.4, tone=D)
+film(120, 'Dadaji-Aur-Influencer', 'dadaji', 'dadaji', [
+ (('क्या? बेटी, तुम्हें इन्फ़्लुएंज़ा हो गया है?', 'Kya? Beti, tumhe influenza ho gaya hai?'), 'hook', dict(who='a', ma='wow', mb='think')),
+ (('इन्फ़्लुएंज़ा नहीं दादाजी, इन्फ़्लुएंसर! मतलब, मैं क्रिएटर हूँ।', 'Influenza nahi Dadaji, influencer! Matlab, main creator hoon.'), 'story', dict(who='b', ma='think', show=[['text', .3, 'INFLUENCER!', 540, '#7a45d8']])),
+ (('अच्छा, अच्छा। तो इससे कमाई क्या होती है?', 'Achha, achha. To isse kamai kya hoti hai?'), 'story', dict(who='a', ma='think')),
+ (('लोग मेरी रील देखकर सामान ख़रीदते हैं, और मुझे थैंक यू बोलते हैं।', 'Log meri reel dekhkar saamaan khareedte hain, aur mujhe thank you bolte hain.'), 'sting', dict(who='b', mb='sad', show=[['reel', .06], ['text', .7, 'THANK YOU', 540, '#7a8299']])),
+ (('सिर्फ़ थैंक यू? ये तो सच में बीमारी है!', 'Sirf thank you? Ye to sach mein bimaari hai!'), 'sting', dict(who='a', ma='wow', mb='wow', show=[['text', .45, 'Sach mein bimaari!', 540, '#e8354a']])),
+ (('इसीलिए अब कूलेक्स मेरे नाम का ऑनलाइन स्टोर बनाएगा। वो एक इंडियन ब्रांड है।', 'Isiliye ab Koolex mere naam ka online store banayega. Wo ek Indian brand hai.'), 'offer', dict(who='b', ma='wow', shop=450, open=.3, top='Koolex: Indian brand')),
+ (('तो स्टोर में दवाई बिकेगी?', 'To store mein dawai bikegi?'), 'you', dict(who='a', ma='think', shop=450, top='Store mein kya?')),
+ (('नहीं दादाजी, कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Nahi Dadaji, Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1375, .12]])),
+ (('और पेमेंट, डिलीवरी कौन करेगा?', 'Aur payment, delivery kaun karega?'), 'you', dict(who='a', ma='think', show=[['box', .08, 'Payment', 210, '#3a57e8'], ['box', .3, 'Delivery', 540, '#e07a16'], ['box', .5, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स करेगा, सपोर्ट भी। और हर सेल पर कमाई मेरी।', 'Wo sab Koolex karega, support bhi. Aur har sale par kamai meri.'), 'offer', dict(who='b', ma='wow', show=[['text', .03, 'Sab Koolex karega', 540, '#7a45d8'], ['coins', .52]])),
+ (('फ़ॉलोअर्स कम हों, तो भी?', 'Followers kam hon, to bhi?'), 'you', dict(who='a', ma='think', show=[['text', .1, 'Followers kam?', 540, '#5d6b7e']])),
+ (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो।', 'Kitne bhi chalenge, bas account public ho.'), 'offer', dict(who='b', show=[['log', .03]])),
+ (('तो सब क्रिएटर्स सुनिए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'To sab creators suniye! Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='a', ma='wow', mb='wow', top='Comment kijiye', set='cta'))],
+ 'Dadaji ne influencer ko influenza samajh liya 😂', 'Aapke ghar mein sabse pehle kisko samjhaana pada tha?', '#dadaji', 'Dadaji ka aadesh', at=.32, who='ababababababa',
+ tone=dict(a='a sweet, slightly hard of hearing Indian grandfather, curious, loving, funny without trying, natural', b='a young Indian woman talking to her grandfather, affectionate, amused, natural'), cast=[dict(a='Charon', b='Leda'), dict(a='Algenib', b='Leda'), dict(a='Iapetus', b='Leda')])
