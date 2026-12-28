@@ -44,7 +44,7 @@ film(93, 'Khaali-Frame', 'gallery', 'gallery', [
  (('आप। क्रिएटर्स, ये जगह हमेशा से आपकी थी।', 'Aap. Creators, ye jagah hamesha se aapki thi.'), 'you', dict(main=2, cam=[540, 1.12], cam2=[540, 1.0], turn=.04, vis=[[0, 170, 330], [1, 910, 350]], big=['Ye frame AAPKA hai!', .3])),
  (KX, 'offer', dict(main=3, rise=.5, cam=[540, 1.0], top='Koolex: Indian brand', vis=[[0, 90, 300], [1, 990, 300]], face=1)),
  (KH, 'offer', dict(cam=[4200, 1.0], toy=1, top='Koolhug')),
- (EA, 'offer', dict(cam=[5900, 1.0], cam2=[6100, 1.0], top='Har sale par kamai', wall=[['Payment', 'hum karenge', .57, 200, 226], ['Delivery', 'hum karenge', .68, 540, 226], ['Support', 'hum karenge', .79, 880, 226]])),
+ (EA, 'offer', dict(cam=[5900, 1.0], cam2=[6100, 1.0], coin=.47, top='Har sale par kamai', wall=[['Payment', 'hum karenge', .57, 200, 226], ['Delivery', 'hum karenge', .68, 540, 226], ['Support', 'hum karenge', .79, 880, 226]])),
  (FO, 'offer', dict(cam=[7600, 1.0], cam2=[7680, 1.0], top='Koi bhi creator', wall=[['Followers', 'kitne bhi', .04, 292, 350], ['Account', 'public ho', .5, 788, 350]])),
  (('अब नाम आपका।' + END[0], 'Ab naam aapka.' + END[1]), 'cta', dict(main=4, cam=[540, .82, 84], cam2=[540, .84, 84], face=1, vis=[[0, 90, 300], [1, 990, 300]], top='Comment kijiye', set='cta'))],
  'Museum ki sabse keemti tasveer khaali kyun hai? 🖼️', 'Aapki tasveer ke neeche kya likha hona chahiye?', '#museum', 'Ab naam aapka')
