@@ -1,4 +1,5 @@
 {
+ "ver": "-v2",
  "id": "P132",
  "name": "P132-Kamai-Ka-Moza",
  "hold": 3.0,
@@ -12,8 +13,8 @@
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "मेहनत का मोज़ा मिल गया। कमाई का मोज़ा कहाँ गया?",
-   "cap": "Mehnat ka moza mil gaya. Kamai ka moza kahan gaya?",
+   "say": "कपड़े धोए, तो मेहनत का मोज़ा मिल गया। पर कमाई का मोज़ा गायब है!",
+   "cap": "Kapde dhoye, to mehnat ka moza mil gaya. Par kamai ka moza gayab hai!",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -222,16 +223,16 @@
  "caption": "Mehnat wala moza mil gaya. Kamai wala? 🧦\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ghar mein kitne moze akele hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #socks\n\nJodi poori: Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.0,
-  "match": 0.929,
+  "score": 9.2,
+  "match": 0.899,
   "judge": {
-   "human": 8,
-   "warmth": 7,
-   "clarity": 9,
-   "energy": 8,
+   "human": 9,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Delivery has a slight robotic inflection, but overall quite natural.",
-   "score": 8.0
+   "note": "Exceptionally natural delivery with authentic Indian conversational warmth, perfect pauses, and flawless Hinglish pronunciation.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
