@@ -1,34 +1,39 @@
 {
- "id": "P137",
- "name": "P137-Puzzle-Ka-Gayab-Tukda",
+ "id": "P139",
+ "name": "P139-Matka-Aapka-Naam-Kiska",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "puzzle",
+ "engine": "matka",
  "at": 0.5,
- "mood": "puzzle",
+ "mood": "matka",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "इस पज़ल का एक टुकड़ा हमेशा गायब रहता है। बताइए कौनसा?",
-   "cap": "Is puzzle ka ek tukda hamesha gayab rehta hai. Bataiye kaunsa?",
+   "say": "मटका आपने बनाया। फिर उस पर नाम किसी और का क्यों है?",
+   "cap": "Matka aapne banaya. Phir us par naam kisi aur ka kyun hai?",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "क्रिएटर्स के पास आइडिया है, एडिट है, रील है, और हज़ारों व्यूज़ भी हैं।",
-   "cap": "Creators ke paas idea hai, edit hai, reel hai, aur hazaaron views bhi hain.",
+   "say": "आपकी हर रील भी ऐसे ही बनती है, धीरे धीरे, अपने हाथों से, पूरे प्यार से।",
+   "cap": "Aapki har reel bhi aise hi banti hai, dheere dheere, apne haathon se, poore pyaar se.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर बीच वाला टुकड़ा, यानी कमाई, किसी और की जेब में पड़ा रहता है।",
-   "cap": "Par beech wala tukda, yaani kamai, kisi aur ki jeb mein pada rehta hai.",
+   "say": "फिर उस पर किसी और का ठप्पा लगता है, और आपको मिलता है बस थैंक यू।",
+   "cap": "Phir us par kisi aur ka thappa lagta hai, aur aapko milta hai bas thank you.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "वो टुकड़ा है आपके अपने नाम का ऑनलाइन स्टोर, और वो बनाता है कूलेक्स। ये एक इंडियन ब्रांड है।",
-   "cap": "Wo tukda hai aapke apne naam ka online store, aur wo banata hai Koolex. Ye ek Indian brand hai.",
+   "say": "क्रिएटर्स, जो आपने बनाया है, उस पर नाम भी आपका होना चाहिए।",
+   "cap": "Creators, jo aapne banaya hai, us par naam bhi aapka hona chahiye.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -47,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अब आपकी पज़ल पूरी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab aapki puzzle poori. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अगला मटका आपके नाम का। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Agla matka aapke naam ka. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -59,7 +64,8 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "lab": 1
   },
   {
    "set": "v",
@@ -68,7 +74,14 @@
    ],
    "sky": "s",
    "pop": [],
-   "join": 1
+   "mould": 1,
+   "q0": 0,
+   "q1": 1,
+   "big": [
+    "Aapki reel",
+    0.1,
+    "#7a45d8"
+   ]
   },
   {
    "set": "v",
@@ -77,8 +90,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "away": 0.36,
-   "sad": 1
+   "stamp": 0.26,
+   "note": 0.72
   },
   {
    "set": "v",
@@ -87,9 +100,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "fit": 0.2,
-   "flip": 0.52,
-   "top": "Koolex: Indian brand"
+   "paint": 1,
+   "write": 0.46,
+   "big": [
+    "Naam bhi aapka!",
+    0.56,
+    "#e0407a"
+   ]
   },
   {
    "set": "v",
@@ -97,18 +114,9 @@
     4
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1385,
-     0.05
-    ]
-   ],
-   "own": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "shopq": 0.2,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -116,8 +124,29 @@
     5
    ],
    "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
    "pop": [],
    "own": 1,
+   "shopq": -9,
    "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
@@ -147,11 +176,12 @@
   {
    "set": "v",
    "lines": [
-    6
+    7
    ],
    "sky": "s",
    "pop": [],
    "own": 1,
+   "shopq": -9,
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -175,27 +205,28 @@
   {
    "set": "cta",
    "lines": [
-    7
+    8
    ],
    "sky": "s",
    "pop": [],
    "own": 1,
+   "shopq": -9,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Is puzzle ka ek tukda hamesha gayab rehta hai 🧩\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki puzzle ka kaunsa tukda gayab hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #puzzle\n\nPuzzle poori: Comment STORE",
+ "caption": "Matka aapka. Naam kiska? 🏺\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki banayi cheez par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #handmade\n\nNaam bhi aapka: Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.904,
+  "score": 9.25,
+  "match": 0.902,
   "judge": {
-   "human": 9,
-   "warmth": 9,
-   "clarity": 10,
-   "energy": 9,
+   "human": 9.5,
+   "warmth": 9.0,
+   "clarity": 9.5,
+   "energy": 8.5,
    "wrong": [],
-   "note": "An exceptionally clean, natural, and warm conversational voice-over perfectly suited for an engaging Instagram reel.",
-   "score": 9.2
+   "note": "Excellent delivery with natural pauses and a conversational tone that builds trust; sounds like a professional voice-over artist.",
+   "score": 9.25
   },
   "tempo": 1.0
  }
