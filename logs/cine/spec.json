@@ -1,39 +1,39 @@
 {
- "id": "P82",
- "name": "P82-Darzi-Ka-Coat",
+ "id": "P87",
+ "name": "P87-Khilone-Baat-Karte-Hain",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "darzi",
- "at": 0.52,
- "mood": "swing",
+ "engine": "khilone",
+ "at": 0.62,
+ "mood": "khilone",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक दर्ज़ी के पास एक कोट था, जो वो किसी को नहीं बेचता था।",
-   "cap": "Ek darzi ke paas ek coat tha, jo wo kisi ko nahi bechta tha.",
+   "say": "रात को दुकान बंद होते ही, खिलौने बातें करते हैं।",
+   "cap": "Raat ko dukaan band hote hi, khilone baatein karte hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "सेठ जी आए। वो बोला, आपका नहीं है। हीरो आया, उसे भी मना।",
-   "cap": "Seth ji aaye. Wo bola, aapka nahi hai. Hero aaya, use bhi mana.",
+   "say": "पिंक बोला, आज मैं एक रील में आया! सबने पूछा, कहाँ मिलेगा?",
+   "cap": "Pink bola, aaj main ek reel mein aaya! Sabne poocha, kahan milega?",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "सब पूछते, आख़िर ये कोट है किसका?",
-   "cap": "Sab poochte, aakhir ye coat hai kiska?",
+   "say": "पर्पल बोला, फिर? पिंक बोला, फिर कुछ नहीं। उस क्रिएटर की अपनी दुकान ही नहीं थी।",
+   "cap": "Purple bola, phir? Pink bola, phir kuch nahi. Us creator ki apni dukaan hi nahi thi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "फिर एक दिन आप आए। उसने कोट खोला, और अंदर आपका नाम लिखा था।",
-   "cap": "Phir ek din aap aaye. Usne coat khola, aur andar aapka naam likha tha.",
+   "say": "तभी सब चुप हो गए। और आपकी तरफ़ देखा।",
+   "cap": "Tabhi sab chup ho gaye. Aur aapki taraf dekha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, अब तक आपने दूसरों का कोट पहना। रील आपकी, कमाई उनकी।",
-   "cap": "Creators, ab tak aapne doosron ka coat pehna. Reel aapki, kamai unki.",
+   "say": "क्रिएटर्स, लोग पूछते आपसे हैं, और ख़रीदते किसी और से।",
+   "cap": "Creators, log poochte aapse hain, aur khareedte kisi aur se.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
@@ -42,8 +42,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "और ये हैं कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Aur ye hain Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "आपका कोट तैयार है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Aapka coat taiyaar hai. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब कहिए, मेरे स्टोर पर मिलेगा। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab kahiye, mere store par milega. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,7 +68,7 @@
    "lines": [
     0
    ],
-   "sky": "d",
+   "sky": "k",
    "pop": []
   },
   {
@@ -76,168 +76,168 @@
    "lines": [
     1
    ],
-   "sky": "d",
+   "sky": "k",
    "pop": [],
-   "visit": 1
+   "talk": [
+    [
+     "pink",
+     "Main reel mein aaya!",
+     0.1,
+     0.56
+    ],
+    [
+     "pink",
+     "Sabne poocha:|kahan milega?",
+     0.58,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "d",
+   "sky": "k",
    "pop": [],
-   "crowd": 1
+   "talk": [
+    [
+     "purple",
+     "Phir?",
+     0.1,
+     0.3
+    ],
+    [
+     "pink",
+     "Phir kuch nahi…",
+     0.33,
+     0.58
+    ],
+    [
+     "pink",
+     "Uski apni dukaan|hi nahi thi!",
+     0.6,
+     1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "d",
+   "sky": "k",
    "pop": [],
-   "enter": 1,
-   "open": 0.4
+   "look": 0.42
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "d",
-   "top": "Coat kisi aur ka",
+   "sky": "k",
+   "top": "Roz ka sawaal",
    "pop": [],
-   "dressed": 1,
-   "sad": 1,
-   "shop": 1
+   "ask": 1,
+   "fnd": 1
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "d",
-   "top": "Ab aapke naam ka",
+   "sky": "k",
+   "top": "Ab aapki dukaan",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     270,
-     480,
-     680,
-     0.08
+     540,
+     470,
+     690,
+     0.05
     ]
    ],
-   "dressed": 1,
-   "own": 1,
-   "rise": 0.5
+   "on": 0.46,
+   "store": 1
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "d",
+   "sky": "k",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:pink",
+     "card:Soft toy +/garam bottle/#7a45d8",
      540,
-     900,
-     1375
+     470,
+     720,
+     0.3
     ]
    ],
-   "dressed": 1,
-   "own": 1,
-   "dim": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "d",
+   "sky": "k",
    "top": "Har sale par kamai",
-   "pop": [
-    [
-     "card:Payment//#17b083",
-     215,
-     310,
-     610,
-     0.62
-    ],
-    [
-     "card:Delivery//#ff8a1f",
-     540,
-     310,
-     610,
-     0.7
-    ],
-    [
-     "card:Support//#4f6bff",
-     865,
-     310,
-     610,
-     0.78
-    ]
-   ],
-   "dressed": 1,
-   "own": 1,
-   "flow": 1
+   "pop": [],
+   "lit": 1,
+   "store": 2,
+   "flow": 1,
+   "tags": [
+    0.57,
+    0.67,
+    0.78
+   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "d",
+   "sky": "k",
    "top": "Koi bhi creator",
-   "pop": [
-    [
-     "card:Followers/kitne bhi/#5b3df5",
-     300,
-     470,
-     670,
-     0.05
-    ],
-    [
-     "card:Account/public/#e0245e",
-     790,
-     470,
-     670,
-     0.5
-    ]
-   ],
-   "dressed": 1,
-   "own": 1,
-   "flow": 1
+   "pop": [],
+   "lit": 1,
+   "hang": [
+    0.05,
+    0.5
+   ]
   },
   {
    "set": "cta",
    "lines": [
     9
    ],
-   "sky": "d",
+   "sky": "k",
    "top": "Comment kijiye",
    "pop": [],
-   "dressed": 1,
-   "own": 1,
-   "flow": 1
+   "lit": 1,
+   "store": 2,
+   "joy": 1
   }
  ],
- "caption": "Ek coat, jo darzi kisi ko nahi bechta tha… 🧵\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke coat ke andar kya naam likha hoga? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam ka store: Comment STORE",
+ "caption": "Raat ko dukaan band hote hi, khilone baatein karte hain… 🌙🧸\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nFollowers aapse sabse zyada kya poochte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nMere store par milega: Comment STORE",
  "ver": "-v2",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.83,
-  "match": 0.902,
+  "score": 8.01,
+  "match": 0.9,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 8,
-   "clarity": 10,
-   "energy": 9,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent storytelling and transition to the pitch; sounds like a professional voice-over artist.",
-   "score": 9.0
+   "note": "Great pacing and natural pauses, sounds like a real person narrating.",
+   "score": 8.2
   },
   "tempo": 1.03
  }
