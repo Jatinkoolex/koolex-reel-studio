@@ -1,0 +1,13 @@
+{
+ "name": "P138-Aankhon-Ka-Test",
+ "voice": "Charon+Leda",
+ "voice_score": 9.0,
+ "note": "Exceptional conversational dynamic between both speakers with natural timing, clear diction, and convincing reel-style reel delivery.",
+ "match": 0.893,
+ "look": {
+  "score": 8,
+  "defects": []
+ },
+ "seconds": 46.3,
+ "delivered": true
+}
