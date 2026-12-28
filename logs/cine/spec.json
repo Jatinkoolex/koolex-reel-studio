@@ -1,97 +1,60 @@
 {
- "id": "P101",
- "name": "P101-Live-Commentary",
+ "id": "P103",
+ "name": "P103-Pehla-Dhakka",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Achird",
-   "b": "Iapetus"
-  },
-  {
-   "a": "Iapetus",
-   "b": "Achird"
-  },
-  {
-   "a": "Achird",
-   "b": "Charon"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "commentary",
- "at": 0.4,
- "mood": "commentary",
+ "engine": "domino",
+ "at": 0.46,
+ "mood": "domino",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "नमस्कार। आज मैदान में उतरे हैं, एक क्रिएटर।",
-   "cap": "Namaskar. Aaj maidaan mein utre hain, ek creator.",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
+   "say": "एक रील क्या क्या कर सकती है? ज़रा देखिए।",
+   "cap": "Ek reel kya kya kar sakti hai? Zara dekhiye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "और ये लीजिए, बारहवाँ रीटेक। क्या मेहनत है।",
-   "cap": "Aur ye lijiye, baarahvaan retake. Kya mehnat hai.",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
+   "say": "रील से व्यू। व्यू से भरोसा। और भरोसे से ऑर्डर।",
+   "cap": "Reel se view. View se bharosa. Aur bharose se order.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "रील गई हवा में। और ये हुई वायरल। छक्का!",
-   "cap": "Reel gayi hawa mein. Aur ye hui viral. Chhakka!",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
+   "say": "ऑर्डर से कमाई भी हुई। पर वो किसी और की तरफ़ लुढ़क गई।",
+   "cap": "Order se kamai bhi hui. Par wo kisi aur ki taraf ludhak gayi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "लोग ख़रीद भी रहे हैं। पर रन गए किसके खाते में?",
-   "cap": "Log khareed bhi rahe hain. Par run gaye kiske khaate mein?",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
+   "say": "क्रिएटर्स, पहला धक्का आपका था। तो कमाई भी आपकी होनी चाहिए।",
+   "cap": "Creators, pehla dhakka aapka tha. To kamai bhi aapki honi chahiye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "अरे, किसी और की टीम को।",
-   "cap": "Are, kisi aur ki team ko.",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम बस दिशा बदलते हैं। आपके नाम के ऑनलाइन स्टोर की तरफ़।",
+   "cap": "Koolex ek Indian brand hai. Hum bas disha badalte hain. Aapke naam ke online store ki taraf.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "ये तो नाइंसाफ़ी है। पर रुकिए, मैदान में आ रहा है कूलेक्स।",
-   "cap": "Ye to naainsaafi hai. Par rukiye, maidaan mein aa raha hai Koolex.",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "इंडियन ब्रांड है। क्रिएटर को उनके नाम का ऑनलाइन स्टोर बनाकर देता है।",
-   "cap": "Indian brand hai. Creator ko unke naam ka online store banakar deta hai.",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "स्टोर में है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Store mein hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "पेमेंट, डिलीवरी, सपोर्ट। पूरी फ़ील्डिंग कूलेक्स की।",
-   "cap": "Payment, delivery, support. Poori fielding Koolex ki.",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
-  },
-  {
-   "say": "और अब हर सेल पर, रन क्रिएटर के खाते में।",
-   "cap": "Aur ab har sale par, run creator ke khaate mein.",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
-  },
-  {
-   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon. Bas account public ho.",
-   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
-   "who": "a"
-  },
-  {
-   "say": "आप भी खेलेंगे? कमेंट में स्टोर लिखिए। वो डी एम करेंगे।",
-   "cap": "Aap bhi khelenge? Comment mein STORE likhiye. Wo DM karenge.",
-   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
-   "who": "b"
+   "say": "अब अगला धक्का आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab agla dhakka aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
  "shots": [
@@ -102,7 +65,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a"
+   "chain": 2,
+   "poke": 0.9
   },
   {
    "set": "v",
@@ -111,9 +75,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "scr": "retake",
-   "ma": "wow"
+   "chain": 1,
+   "falls": [
+    0.02,
+    0.3,
+    0.55,
+    0.84
+   ]
   },
   {
    "set": "v",
@@ -122,9 +90,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "scr": "six",
-   "mb": "wow"
+   "chain": 1,
+   "roll": 0.42,
+   "big": [
+    "Kamai!",
+    0.1,
+    "#c07f00"
+   ]
   },
   {
    "set": "v",
@@ -133,10 +105,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "scr": "score",
-   "at": 0.55,
-   "ma": "think"
+   "chain": 2,
+   "poke": 0.12,
+   "wig": 1,
+   "girl": 1,
+   "bg": [
+    "#ffd0b0",
+    "#fff0c9"
+   ],
+   "big": [
+    "Pehla dhakka AAPKA!",
+    0.2
+   ]
   },
   {
    "set": "v",
@@ -145,10 +125,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "scr": "score",
-   "at": -1,
-   "mb": "sad"
+   "bg": [
+    "#a9e4ff",
+    "#e9fbff"
+   ],
+   "turn": 0.42,
+   "rise": 0.62,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -156,10 +139,22 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "scr": "entry",
-   "ma": "wow"
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375,
+     0.05
+    ]
+   ],
+   "bg": [
+    "#a9e4ff",
+    "#e9fbff"
+   ],
+   "store": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -168,8 +163,41 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "scr": "store"
+   "bg": [
+    "#c8f5d8",
+    "#f3ffe9"
+   ],
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "drop": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8",
+     310,
+     340
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16",
+     310,
+     340
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8",
+     310,
+     340
+    ]
+   ]
   },
   {
    "set": "v",
@@ -178,72 +206,61 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "scr": "toy"
+   "bg": [
+    "#ffe3b0",
+    "#fff6dc"
+   ],
+   "top": "Koi bhi creator",
+   "drop": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.03,
+     285,
+     "#7a45d8",
+     440,
+     420
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#e8354a",
+     440,
+     420
+    ]
+   ]
   },
   {
-   "set": "v",
+   "set": "cta",
    "lines": [
     8
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "scr": "field",
-   "lit": [
-    0.02,
-    0.2,
-    0.38
+   "bg": [
+    "#cdbcff",
+    "#ffe3f1"
    ],
-   "mb": "wow"
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "scr": "score",
-   "own": 1,
-   "at": 0.35
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "scr": "log"
-  },
-  {
-   "set": "cta",
-   "lines": [
-    11
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
+   "store": 1,
+   "sw": 620,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Agar creator ke din ki live commentary hoti 🏏🎙️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke aaj ke din ki commentary ek line mein likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka aapka: Comment STORE",
+ "caption": "Ek reel girti hai… aur phir sab kuch hil jaata hai 🎯\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel ne sabse bada kya kiya hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #satisfying\n\nPehla dhakka aapka: Comment STORE",
  "voice": {
-  "name": "Achird+Iapetus",
-  "score": 9.0,
-  "match": 0.889,
+  "name": "g:Achird",
+  "score": 8.6,
+  "match": 0.874,
   "judge": {
-   "human": 9,
-   "warmth": 8,
+   "human": 8,
+   "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Aisa lag raha hai sach mein ground se commentary chal rahi hai, perfect pacing!",
-   "score": 9.0
+   "note": "Great pacing and clear articulation, sounds like a friendly and engaging ad.",
+   "score": 8.6
   },
   "tempo": 1.0
  }
