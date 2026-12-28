@@ -453,3 +453,26 @@ film(124, 'Creator-Ka-Chalaan', 'chalaan', 'chalaan', [
  (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='a', mb='wow', lite=2, top='Comment kijiye', set='cta'))],
  'Creator ka chalaan kat gaya 🚦😂', 'Aapka kitni baar chalaan katna chahiye tha?', '#chalaan', 'Chalaan maaf', at=.5, who='ababababababa',
  tone=dict(a='a stern but kind Indian traffic policeman with dry humour, natural, never shouting', b='a young Indian man, a creator, confused at first, then relieved and happy, natural'), cast=[dict(a='Charon', b='Achird'), dict(a='Iapetus', b='Achird'), dict(a='Algenib', b='Achird')])
+HV = ['V', 'V', 'V', 'B', 'B', 'B', 'O', 'O', 'O']
+film(125, 'Aapki-Reel-Magnet-Hai', 'magnet', 'magnet', [
+ (('आपकी रील एक मैगनेट है। देखिए, ये क्या क्या खींचती है।', 'Aapki reel ek magnet hai. Dekhiye, ye kya kya kheenchti hai.'), 'hook', dict(have=['V', 'O', 'V', 'B', 'O'])),
+ (('पहले व्यूज़ आते हैं, फिर भरोसा आता है, और फिर ऑर्डर भी खिंचे चले आते हैं।', 'Pehle views aate hain, phir bharosa aata hai, aur phir order bhi khinche chale aate hain.'), 'story', dict(pull=[['V', .08], ['B', .34], ['O', .64]])),
+ (('पर वो सारे ऑर्डर किसी और के डिब्बे में गिर जाते हैं।', 'Par wo saare order kisi aur ke dibbe mein gir jaate hain.'), 'sting', dict(have=HV, box=1, drop=.12, to=250)),
+ (('क्रिएटर्स, आपका मैगनेट एकदम सही है। बस डिब्बा बदलना है।', 'Creators, aapka magnet ekdum sahi hai. Bas dibba badalna hai.'), 'you', dict(box=1, at=0, boxout=.6, big=['Bas dibba badaliye', .55, '#7a45d8'])),
+ (('कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(my=720, shopq=.3, sw=520, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, my=720, shopq=-9, sw=520, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, own2=1, my=800, shopq=-9, sw=440, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, my=800, shopq=-9, sw=440, girl=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('मैगनेट तो आपके पास है।' + END[0], 'Magnet to aapke paas hai.' + END[1]), 'cta', dict(own=1, my=860, shopq=-9, sw=400, girl=1, top='Comment kijiye', set='cta'))],
+ 'Aapki reel ek magnet hai 🧲', 'Aapki reel sabse zyada kya kheenchti hai?', '#magnet', 'Dibba badaliye', at=.5, tone=D)
+film(126, 'Rassa-Kashi', 'rassa', 'rassa', [
+ (('रस्साकशी में एक तरफ़ आप अकेले हैं, और दूसरी तरफ़ पूरी टीम।', 'Rassa kashi mein ek taraf aap akele hain, aur doosri taraf poori team.'), 'hook', dict(off=20)),
+ (('उनकी टीम में है फ़्री का काम, लेट पेमेंट, और थैंक यू।', 'Unki team mein hai free ka kaam, late payment, aur thank you.'), 'story', dict(off=20, slots=[['Free ka', 'kaam', .26, 192, '#5f6885'], ['Late', 'payment', .5, 540, '#6f5a86'], ['Thank', 'you', .74, 888, '#51697f']])),
+ (('इसीलिए आपकी कमाई हर बार उनकी तरफ़ खिंच जाती है।', 'Isiliye aapki kamai har baar unki taraf khinch jaati hai.'), 'sting', dict(off=20, slide=170, big=['Kamai khinch gayi', .55, '#5f6885'])),
+ (('क्रिएटर्स, आपकी ताक़त कम नहीं है। बस आप अकेले हैं।', 'Creators, aapki taaqat kam nahi hai. Bas aap akele hain.'), 'you', dict(off=150, big=['Aap akele hain', .6, '#7a45d8'])),
+ (('अब कूलेक्स आपकी टीम में है। ये इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Ab Koolex aapki team mein hai. Ye Indian brand aapke naam ka online store banata hai.'), 'offer', dict(off=150, join=.1, win=.36, happy=1, slots=[['Aapka', 'online store', .66, 540, '#e0407a', 620]], top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('चलिए, साथ में खींचते हैं।' + END[0], 'Chaliye, saath mein kheenchte hain.' + END[1]), 'cta', dict(own=1, top='Comment kijiye', set='cta'))],
+ 'Ek taraf aap akele. Doosri taraf poori team. 💪', 'Aapko sabse zyada kaun kheenchta hai: free kaam, late payment ya thank you?', '#rassakashi', 'Team mein aaiye', at=.5, tone=D)
