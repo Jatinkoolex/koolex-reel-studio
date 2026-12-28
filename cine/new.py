@@ -286,16 +286,16 @@ film(111, 'Ek-Saada-Kaagaz', 'origami', 'origami', [
  (('अगला मोड़ आपका।' + END[0], 'Agla mod aapka.' + END[1]), 'cta', dict(own=1, shape='store', top='Comment kijiye', set='cta'))],
  'Ek saada kaagaz. Do mod. Aur phir… 🕊️', 'Aap is kaagaz se kya banaate?', '#origami', 'Agla mod aapka', at=.5)
 film(112, 'Dakiya-Aaya', 'dakiya', 'dakiya', [
- (('डाकिया रोज़ आता है। पर आपके घर कभी नहीं रुकता।', 'Dakiya roz aata hai. Par aapke ghar kabhi nahi rukta.'), 'hook', dict(**{'pass': 1}, ride=1)),
- (('उसके पास पार्सल हैं। वो सामान, जो लोगों ने आपकी रील देखकर मँगाया।', 'Uske paas parcel hain. Wo saamaan, jo logon ne aapki reel dekhkar mangaya.'), 'story', dict(ride=1, **{'pass': 1}, give=[.08, .3, .52, .74], big=['Aapki reel dekhkar!', .55, '#7a45d8'])),
- (('पार्सल पहुँच गए। और कमाई भी किसी और के घर पहुँच गई।', 'Parcel pahunch gaye. Aur kamai bhi kisi aur ke ghar pahunch gayi.'), 'sting', dict(ride=1, empty=1, **{'pass': 1}, big=['Kamai kisi aur ki', .45, '#5d6b7e'])),
+ (('डाकिया रोज़ आता है, पर आपके घर कभी नहीं रुकता।', 'Dakiya roz aata hai, par aapke ghar kabhi nahi rukta.'), 'hook', dict(**{'pass': 1}, ride=1)),
+ (('उसके पास वो पार्सल हैं, जो लोगों ने आपकी रील देखकर मँगाए।', 'Uske paas wo parcel hain, jo logon ne aapki reel dekhkar mangaye.'), 'story', dict(ride=1, **{'pass': 1}, give=[.08, .3, .52, .74], big=['Aapki reel dekhkar!', .55, '#7a45d8'])),
+ (('और उनकी कमाई? वो भी किसी और के घर पहुँच जाती है।', 'Aur unki kamai? Wo bhi kisi aur ke ghar pahunch jaati hai.'), 'sting', dict(ride=1, empty=1, **{'pass': 1}, big=['Kamai kisi aur ki', .45, '#5d6b7e'])),
  (('पर आज वो आपके दरवाज़े पर रुका। क्रिएटर्स, आपके लिए एक चिट्ठी आई है।', 'Par aaj wo aapke darwaze par ruka. Creators, aapke liye ek chitthi aayi hai.'), 'you', dict(stop=.2, empty=1, wave=1, env=.6)),
- (('लिखा है। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।', 'Likha hai. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.'), 'offer', dict(empty=1, env=-1, open=.06)),
+ (('उसमें लिखा है, हम कूलेक्स हैं, एक इंडियन ब्रांड। और हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।', 'Usme likha hai, hum Koolex hain, ek Indian brand. Aur hum aapke naam ka online store banate hain.'), 'offer', dict(empty=1, env=-1, open=.06)),
  (KH, 'offer', dict(shopat=-1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1385, .05]])),
  (EA, 'offer', dict(shopat=-1, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
  (FO, 'offer', dict(shopat=-1, wave=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
  (('इस चिट्ठी का जवाब दीजिए।' + END[0], 'Is chitthi ka jawaab dijiye.' + END[1]), 'cta', dict(shopat=-1, wave=1, top='Comment kijiye', set='cta'))],
- 'Dakiya aaj aapke darwaze par ruka hai 📮', 'Aapko aakhri chitthi kab mili thi?', '#dakiya', 'Chitthi ka jawaab', at=.5)
+ 'Dakiya aaj aapke darwaze par ruka hai 📮', 'Aapko aakhri chitthi kab mili thi?', '#dakiya', 'Chitthi ka jawaab', at=.5, tone='A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs')
 R0 = [['Mehnat', 'A+', -9], ['Creativity', 'A+', -9], ['Views', 'A+', -9]]
 film(113, 'Deal-Ka-Report-Card', 'marks', 'marks', [
  (('ये आपकी ब्रांड डील का रिपोर्ट कार्ड है। देखिए, कितने नंबर आए।', 'Ye aapki brand deal ka report card hai. Dekhiye, kitne number aaye.'), 'hook', dict(hold=1, rows=[['Mehnat', '?', -9], ['Creativity', '?', -9], ['Views', '?', -9], ['Kamai', '?', -9]])),

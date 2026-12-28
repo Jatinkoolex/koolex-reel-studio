@@ -9,52 +9,52 @@
  "engine": "dakiya",
  "at": 0.5,
  "mood": "dakiya",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "style": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "डाकिया रोज़ आता है। पर आपके घर कभी नहीं रुकता।",
-   "cap": "Dakiya roz aata hai. Par aapke ghar kabhi nahi rukta.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+   "say": "डाकिया रोज़ आता है, पर आपके घर कभी नहीं रुकता।",
+   "cap": "Dakiya roz aata hai, par aapke ghar kabhi nahi rukta.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "उसके पास पार्सल हैं। वो सामान, जो लोगों ने आपकी रील देखकर मँगाया।",
-   "cap": "Uske paas parcel hain. Wo saamaan, jo logon ne aapki reel dekhkar mangaya.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "say": "उसके पास वो पार्सल हैं, जो लोगों ने आपकी रील देखकर मँगाए।",
+   "cap": "Uske paas wo parcel hain, jo logon ne aapki reel dekhkar mangaye.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पार्सल पहुँच गए। और कमाई भी किसी और के घर पहुँच गई।",
-   "cap": "Parcel pahunch gaye. Aur kamai bhi kisi aur ke ghar pahunch gayi.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+   "say": "और उनकी कमाई? वो भी किसी और के घर पहुँच जाती है।",
+   "cap": "Aur unki kamai? Wo bhi kisi aur ke ghar pahunch jaati hai.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
    "say": "पर आज वो आपके दरवाज़े पर रुका। क्रिएटर्स, आपके लिए एक चिट्ठी आई है।",
    "cap": "Par aaj wo aapke darwaze par ruka. Creators, aapke liye ek chitthi aayi hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "लिखा है। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Likha hai. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "उसमें लिखा है, हम कूलेक्स हैं, एक इंडियन ब्रांड। और हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Usme likha hai, hum Koolex hain, ek Indian brand. Aur hum aapke naam ka online store banate hain.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
    "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
    "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
    "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
    "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
    "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
    "say": "इस चिट्ठी का जवाब दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
    "cap": "Is chitthi ka jawaab dijiye. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [

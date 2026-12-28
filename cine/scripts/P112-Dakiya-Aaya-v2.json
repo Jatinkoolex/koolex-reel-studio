@@ -1,0 +1,227 @@
+{
+ "id": "P112",
+ "name": "P112-Dakiya-Aaya",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "dakiya",
+ "at": 0.5,
+ "mood": "dakiya",
+ "style": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs",
+ "lines": [
+  {
+   "say": "डाकिया रोज़ आता है, पर आपके घर कभी नहीं रुकता।",
+   "cap": "Dakiya roz aata hai, par aapke ghar kabhi nahi rukta.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसके पास वो पार्सल हैं, जो लोगों ने आपकी रील देखकर मँगाए।",
+   "cap": "Uske paas wo parcel hain, jo logon ne aapki reel dekhkar mangaye.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "और उनकी कमाई? वो भी किसी और के घर पहुँच जाती है।",
+   "cap": "Aur unki kamai? Wo bhi kisi aur ke ghar pahunch jaati hai.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "पर आज वो आपके दरवाज़े पर रुका। क्रिएटर्स, आपके लिए एक चिट्ठी आई है।",
+   "cap": "Par aaj wo aapke darwaze par ruka. Creators, aapke liye ek chitthi aayi hai.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसमें लिखा है, हम कूलेक्स हैं, एक इंडियन ब्रांड। और हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Usme likha hai, hum Koolex hain, ek Indian brand. Aur hum aapke naam ka online store banate hain.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "इस चिट्ठी का जवाब दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is chitthi ka jawaab dijiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small village memory with a close friend, smiling, alive and expressive, natural ups and downs"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "pass": 1,
+   "ride": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "ride": 1,
+   "pass": 1,
+   "give": [
+    0.08,
+    0.3,
+    0.52,
+    0.74
+   ],
+   "big": [
+    "Aapki reel dekhkar!",
+    0.55,
+    "#7a45d8"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "ride": 1,
+   "empty": 1,
+   "pass": 1,
+   "big": [
+    "Kamai kisi aur ki",
+    0.45,
+    "#5d6b7e"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "stop": 0.2,
+   "empty": 1,
+   "wave": 1,
+   "env": 0.6
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "empty": 1,
+   "env": -1,
+   "open": 0.06
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "shopat": -1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "shopat": -1,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "shopat": -1,
+   "wave": 1,
+   "top": "Koi bhi creator",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "shopat": -1,
+   "wave": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Dakiya aaj aapke darwaze par ruka hai 📮\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko aakhri chitthi kab mili thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dakiya\n\nChitthi ka jawaab: Comment STORE",
+ "ver": "-v2"
+}
