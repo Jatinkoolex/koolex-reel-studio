@@ -7,9 +7,9 @@ KH = ('उसमें मिलता है कूलहग। सॉफ़्
 EA = ('आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।', 'Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.')
 FO = ('फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।', 'Followers kitne bhi hon, account public ho.')
 END = (' कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', ' Comment mein STORE likhiye, hum DM karenge.')
-def film(n, slug, engine, mood, rows, cap, q, tag, last):
+def film(n, slug, engine, mood, rows, cap, q, tag, last, at=.5):
     L = [dict(say=a, cap=b, tone=T[t]) for (a, b), t, _ in rows]; S = [dict(dict(set='v', lines=[i], sky='s', pop=[]), **s) for i, (_, _, s) in enumerate(rows)]; w = sum(len(l['say'].split()) for l in L); assert w <= 118, w
-    json.dump(dict(id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=['g:Achird', 'g:Iapetus'], engine=engine, at=.5, mood=mood, style=A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
+    json.dump(dict(id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=['g:Achird', 'g:Iapetus'], engine=engine, at=at, mood=mood, style=A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
 film(91, 'Rocket-Kyun-Nahi-Uda', 'rocket', 'rocket', [
  (('रॉकेट पूरा तैयार था। फिर भी वो उड़ा नहीं।', 'Rocket poora taiyaar tha. Phir bhi wo uda nahi.'), 'hook', dict(pad=1)),
  (('इंजन बना। ईंधन भरा। लोग भी जमा हो गए।', 'Engine bana. Eendhan bhara. Log bhi jama ho gaye.'), 'story', dict(pad=1, steam=1, crowd=1, build=1)),
@@ -72,3 +72,15 @@ film(95, 'Reel-Kitni-Door-Gayi', 'safar', 'safar', [
  (FO, 'offer', dict(z=[[0, 2], [0, 3, .8]], ground=400, top='Koi bhi creator', signs=[['Followers', 'kitne bhi', .1, 285, '#7a45d8'], ['Account', 'public ho', .5, 795, '#d3224a']])),
  (('अब कमाई घर आएगी।' + END[0], 'Ab kamai ghar aayegi.' + END[1]), 'cta', dict(z=[[0, 3], [0, 2, .8]], ground=600, top='Comment kijiye', set='cta'))],
  'Aapki ek reel kitni door jaati hai? 📱🌍', 'Aapki reel sabse door kahan dekhi gayi? Sheher ka naam likhiye', '#reelsindia', 'Ab kamai ghar tak')
+film(96, 'Ek-Percent-Battery', 'ekpercent', 'ekpercent', [
+ (('मैं आपका फ़ोन हूँ। मेरी बैटरी एक परसेंट बची है।', 'Main aapka phone hoon. Meri battery ek percent bachi hai.'), 'hook', dict(bg=['#27a9ee', '#45b8f5'], face='worry', low=1, hs=1.02)),
+ (('जाने से पहले एक राज़ बता दूँ। मैंने आपकी हर रील देखी है।', 'Jaane se pehle ek raaz bata doon. Maine aapki har reel dekhi hai.'), 'story', dict(bg=['#8a5cff', '#9a70ff'], face='whisper', low=1, grid=1, hs=.95, big=['Ek raaz...', .06])),
+ (('बत्तीस बार रीटेक। फिर भी आपने हार नहीं मानी।', 'Battees baar retake. Phir bhi aapne haar nahi maani.'), 'story', dict(bg=['#ff7f66', '#ff927c'], face='happy', low=1, screen='takes', scr=['#2b2a5c', '#4a3f9c'], big=['Haar nahi maani!', .6])),
+ (('और लोग रोज़ पूछते हैं। ये कहाँ से लिया?', 'Aur log roz poochte hain. Ye kahan se liya?'), 'sting', dict(bg=['#2fc4b2', '#48d0bf'], face='wow', low=1, hs=.92, ask=[['Link?', 250, 480, .12], ['Kahan milega?', 740, 400, .26], ['Ye kahan se liya?', 330, 640, .5, '#e8354a'], ['Mujhe bhi!', 850, 600, .7]])),
+ (('क्रिएटर्स, भरोसा वो आप पर करते हैं। तो दुकान भी आपकी होनी चाहिए।', 'Creators, bharosa wo aap par karte hain. To dukaan bhi aapki honi chahiye.'), 'you', dict(bg=['#ff8fb8', '#ffa3c6'], face='love', low=1, hx=305, hs=.86, flip=.62)),
+ (('कूलेक्स एक इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex ek Indian brand hai. Wo aapke naam ka online store banata hai.'), 'offer', dict(bg=['#ffc81f', '#ffd54a'], face='happy', nohero=1, store=1, open=.03, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(bg=['#ffd9ec', '#ffe6f3'], nohero=1, top='Koolhug', pop=[['toy:blue', 540, 920, 1385, .05]])),
+ (('आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट उनका काम।', 'Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support unka kaam.'), 'offer', dict(bg=['#2fb878', '#45c58a'], face='happy', low=1, flow=1, hs=.86, top='Har sale par kamai', tiles=[['Payment', 'Koolex', .57, 190, 520, '#4c6dff'], ['Delivery', 'Koolex', .68, 540, 520, '#ff7a1f'], ['Support', 'Koolex', .79, 890, 520, '#8a4be0']])),
+ (FO, 'offer', dict(bg=['#ffb52e', '#ffc352'], face='wow', low=1, hs=.8, top='Koi bhi creator', tiles=[['Followers', 'kitne bhi', .04, 285, 560, '#8a4be0', 440], ['Account', 'public ho', .5, 795, 560, '#e8354a', 440]])),
+ (('कमेंट में स्टोर लिखिए, वो डी एम करेंगे। और हाँ, चार्जर लगा दीजिए।', 'Comment mein STORE likhiye, wo DM karenge. Aur haan, charger laga dijiye.'), 'cta', dict(bg=['#8a5cff', '#9a70ff'], face='happy', low=1, hx=800, hs=.8, store=1, nogirl=1, sx=300, sw=520, plug=.8, top='Comment kijiye', set='cta'))],
+ 'Aapke phone ki battery 1% hai. Aur use ek raaz batana hai 🪫', 'Aapka phone aapke baare mein kya bataata?', '#1percent', 'Charger baad mein', at=.24)

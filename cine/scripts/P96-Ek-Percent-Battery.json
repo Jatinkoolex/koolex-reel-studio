@@ -1,0 +1,325 @@
+{
+ "id": "P96",
+ "name": "P96-Ek-Percent-Battery",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "ekpercent",
+ "at": 0.24,
+ "mood": "ekpercent",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "मैं आपका फ़ोन हूँ। मेरी बैटरी एक परसेंट बची है।",
+   "cap": "Main aapka phone hoon. Meri battery ek percent bachi hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "जाने से पहले एक राज़ बता दूँ। मैंने आपकी हर रील देखी है।",
+   "cap": "Jaane se pehle ek raaz bata doon. Maine aapki har reel dekhi hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "बत्तीस बार रीटेक। फिर भी आपने हार नहीं मानी।",
+   "cap": "Battees baar retake. Phir bhi aapne haar nahi maani.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "और लोग रोज़ पूछते हैं। ये कहाँ से लिया?",
+   "cap": "Aur log roz poochte hain. Ye kahan se liya?",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, भरोसा वो आप पर करते हैं। तो दुकान भी आपकी होनी चाहिए।",
+   "cap": "Creators, bharosa wo aap par karte hain. To dukaan bhi aapki honi chahiye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex ek Indian brand hai. Wo aapke naam ka online store banata hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट उनका काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support unka kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए, वो डी एम करेंगे। और हाँ, चार्जर लगा दीजिए।",
+   "cap": "Comment mein STORE likhiye, wo DM karenge. Aur haan, charger laga dijiye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#27a9ee",
+    "#45b8f5"
+   ],
+   "face": "worry",
+   "low": 1,
+   "hs": 1.02
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#8a5cff",
+    "#9a70ff"
+   ],
+   "face": "whisper",
+   "low": 1,
+   "grid": 1,
+   "hs": 0.95,
+   "big": [
+    "Ek raaz...",
+    0.06
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#ff7f66",
+    "#ff927c"
+   ],
+   "face": "happy",
+   "low": 1,
+   "screen": "takes",
+   "scr": [
+    "#2b2a5c",
+    "#4a3f9c"
+   ],
+   "big": [
+    "Haar nahi maani!",
+    0.6
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#2fc4b2",
+    "#48d0bf"
+   ],
+   "face": "wow",
+   "low": 1,
+   "hs": 0.92,
+   "ask": [
+    [
+     "Link?",
+     250,
+     480,
+     0.12
+    ],
+    [
+     "Kahan milega?",
+     740,
+     400,
+     0.26
+    ],
+    [
+     "Ye kahan se liya?",
+     330,
+     640,
+     0.5,
+     "#e8354a"
+    ],
+    [
+     "Mujhe bhi!",
+     850,
+     600,
+     0.7
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#ff8fb8",
+    "#ffa3c6"
+   ],
+   "face": "love",
+   "low": 1,
+   "hx": 305,
+   "hs": 0.86,
+   "flip": 0.62
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#ffc81f",
+    "#ffd54a"
+   ],
+   "face": "happy",
+   "nohero": 1,
+   "store": 1,
+   "open": 0.03,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.05
+    ]
+   ],
+   "bg": [
+    "#ffd9ec",
+    "#ffe6f3"
+   ],
+   "nohero": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#2fb878",
+    "#45c58a"
+   ],
+   "face": "happy",
+   "low": 1,
+   "flow": 1,
+   "hs": 0.86,
+   "top": "Har sale par kamai",
+   "tiles": [
+    [
+     "Payment",
+     "Koolex",
+     0.57,
+     190,
+     520,
+     "#4c6dff"
+    ],
+    [
+     "Delivery",
+     "Koolex",
+     0.68,
+     540,
+     520,
+     "#ff7a1f"
+    ],
+    [
+     "Support",
+     "Koolex",
+     0.79,
+     890,
+     520,
+     "#8a4be0"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#ffb52e",
+    "#ffc352"
+   ],
+   "face": "wow",
+   "low": 1,
+   "hs": 0.8,
+   "top": "Koi bhi creator",
+   "tiles": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     560,
+     "#8a4be0",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     560,
+     "#e8354a",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "bg": [
+    "#8a5cff",
+    "#9a70ff"
+   ],
+   "face": "happy",
+   "low": 1,
+   "hx": 800,
+   "hs": 0.8,
+   "store": 1,
+   "nogirl": 1,
+   "sx": 300,
+   "sw": 520,
+   "plug": 0.8,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Aapke phone ki battery 1% hai. Aur use ek raaz batana hai 🪫\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka phone aapke baare mein kya bataata? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #1percent\n\nCharger baad mein: Comment STORE"
+}
