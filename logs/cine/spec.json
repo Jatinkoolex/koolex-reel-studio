@@ -1,39 +1,39 @@
 {
- "id": "P113",
- "name": "P113-Deal-Ka-Report-Card",
+ "id": "P112",
+ "name": "P112-Dakiya-Aaya",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "marks",
+ "engine": "dakiya",
  "at": 0.5,
- "mood": "marks",
+ "mood": "dakiya",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये आपकी ब्रांड डील का रिपोर्ट कार्ड है। देखिए, कितने नंबर आए।",
-   "cap": "Ye aapki brand deal ka report card hai. Dekhiye, kitne number aaye.",
+   "say": "डाकिया रोज़ आता है। पर आपके घर कभी नहीं रुकता।",
+   "cap": "Dakiya roz aata hai. Par aapke ghar kabhi nahi rukta.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "मेहनत में ए प्लस। क्रिएटिविटी में ए प्लस। व्यूज़ में भी ए प्लस।",
-   "cap": "Mehnat mein A plus. Creativity mein A plus. Views mein bhi A plus.",
+   "say": "उसके पास पार्सल हैं। वो सामान, जो लोगों ने आपकी रील देखकर मँगाया।",
+   "cap": "Uske paas parcel hain. Wo saamaan, jo logon ne aapki reel dekhkar mangaya.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "और कमाई में? बस एक थैंक यू।",
-   "cap": "Aur kamai mein? Bas ek thank you.",
+   "say": "पार्सल पहुँच गए। और कमाई भी किसी और के घर पहुँच गई।",
+   "cap": "Parcel pahunch gaye. Aur kamai bhi kisi aur ke ghar pahunch gayi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, फ़ेल आप नहीं हुए। फ़ेल वो डील हुई।",
-   "cap": "Creators, fail aap nahi hue. Fail wo deal hui.",
+   "say": "पर आज वो आपके दरवाज़े पर रुका। क्रिएटर्स, आपके लिए एक चिट्ठी आई है।",
+   "cap": "Par aaj wo aapke darwaze par ruka. Creators, aapke liye ek chitthi aayi hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "अब नया रिपोर्ट कार्ड देखिए। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Ab naya report card dekhiye. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "say": "लिखा है। कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Likha hai. Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "इस बार पूरे नंबर आपके। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Is baar poore number aapke. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "इस चिट्ठी का जवाब दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is chitthi ka jawaab dijiye. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -65,29 +65,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "hold": 1,
-   "rows": [
-    [
-     "Mehnat",
-     "?",
-     -9
-    ],
-    [
-     "Creativity",
-     "?",
-     -9
-    ],
-    [
-     "Views",
-     "?",
-     -9
-    ],
-    [
-     "Kamai",
-     "?",
-     -9
-    ]
-   ]
+   "pass": 1,
+   "ride": 1
   },
   {
    "set": "v",
@@ -96,27 +75,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "rows": [
-    [
-     "Mehnat",
-     "A+",
-     0.1
-    ],
-    [
-     "Creativity",
-     "A+",
-     0.42
-    ],
-    [
-     "Views",
-     "A+",
-     0.74
-    ]
+   "ride": 1,
+   "pass": 1,
+   "give": [
+    0.08,
+    0.3,
+    0.52,
+    0.74
    ],
    "big": [
-    "Sab mein A+",
-    0.78,
-    "#17905a"
+    "Aapki reel dekhkar!",
+    0.55,
+    "#7a45d8"
    ]
   },
   {
@@ -126,27 +96,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "rows": [
-    [
-     "Mehnat",
-     "A+",
-     -9
-    ],
-    [
-     "Creativity",
-     "A+",
-     -9
-    ],
-    [
-     "Views",
-     "A+",
-     -9
-    ],
-    [
-     "Kamai",
-     "Thank you",
-     0.55
-    ]
+   "ride": 1,
+   "empty": 1,
+   "pass": 1,
+   "big": [
+    "Kamai kisi aur ki",
+    0.45,
+    "#5d6b7e"
    ]
   },
   {
@@ -156,34 +112,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "rows": [
-    [
-     "Mehnat",
-     "A+",
-     -9
-    ],
-    [
-     "Creativity",
-     "A+",
-     -9
-    ],
-    [
-     "Views",
-     "A+",
-     -9
-    ],
-    [
-     "Kamai",
-     "Thank you",
-     -9
-    ]
-   ],
-   "stamp": 0.56,
-   "big": [
-    "Aap fail nahi hue",
-    0.16,
-    "#17905a"
-   ]
+   "stop": 0.2,
+   "empty": 1,
+   "wave": 1,
+   "env": 0.6
   },
   {
    "set": "v",
@@ -192,32 +124,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "flip": 0.04,
-   "old": [
-    [
-     "Mehnat",
-     "A+",
-     -9
-    ],
-    [
-     "Creativity",
-     "A+",
-     -9
-    ],
-    [
-     "Views",
-     "A+",
-     -9
-    ],
-    [
-     "Kamai",
-     "Thank you",
-     -9
-    ]
-   ],
-   "shopat": 0.62,
-   "top": "Koolex: Indian brand"
+   "empty": 1,
+   "env": -1,
+   "open": 0.06
   },
   {
    "set": "v",
@@ -227,14 +136,14 @@
    "sky": "s",
    "pop": [
     [
-     "toy:pink",
+     "toy:purple",
      540,
      900,
      1385,
      0.05
     ]
    ],
-   "own": 1,
+   "shopat": -1,
    "dim": 1,
    "top": "Koolhug"
   },
@@ -245,30 +154,29 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
+   "shopat": -1,
+   "flow": 1,
    "top": "Har sale par kamai",
-   "rows": [
-    [
-     "Kamai",
-     "Aapki",
-     0.4
-    ],
+   "slots": [
     [
      "Payment",
-     "Koolex",
+     "hum karenge",
      0.57,
+     192,
      "#3a57e8"
     ],
     [
      "Delivery",
-     "Koolex",
+     "hum karenge",
      0.68,
+     540,
      "#e07a16"
     ],
     [
      "Support",
-     "Koolex",
+     "hum karenge",
      0.79,
+     888,
      "#7a45d8"
     ]
    ]
@@ -280,20 +188,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "girl": 1,
+   "shopat": -1,
+   "wave": 1,
    "top": "Koi bhi creator",
-   "rows": [
+   "slots": [
     [
      "Followers",
-     "Kitne bhi",
-     0.06
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
     ],
     [
      "Account",
-     "Public",
-     0.6,
-     "#3a57e8"
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
     ]
    ]
   },
@@ -304,37 +217,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "girl": 1,
-   "top": "Comment kijiye",
-   "rows": [
-    [
-     "Store",
-     "Aapka",
-     -9
-    ],
-    [
-     "Kamai",
-     "Aapki",
-     -9
-    ]
-   ]
+   "shopat": -1,
+   "wave": 1,
+   "top": "Comment kijiye"
   }
  ],
- "caption": "Aapki brand deal ka report card aa gaya hai 📝\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli deal ko kitne number denge? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reportcard\n\nPoore number: Comment STORE",
+ "caption": "Dakiya aaj aapke darwaze par ruka hai 📮\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko aakhri chitthi kab mili thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dakiya\n\nChitthi ka jawaab: Comment STORE",
  "voice": {
   "name": "g:Iapetus",
-  "score": 9.05,
-  "match": 0.876,
+  "score": 8.0,
+  "match": 0.865,
   "judge": {
-   "human": 9,
-   "warmth": 9,
-   "clarity": 10,
+   "human": 8,
+   "warmth": 7,
+   "clarity": 9,
    "energy": 8,
    "wrong": [],
-   "note": "Great pacing and natural delivery, perfect for an Instagram reel.",
-   "score": 9.05
+   "note": "Good pacing and conversational flow, sounds natural enough for a reel.",
+   "score": 8.0
   },
-  "tempo": 1.0
+  "tempo": 1.009
  }
 }
