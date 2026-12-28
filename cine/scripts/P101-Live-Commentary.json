@@ -1,0 +1,235 @@
+{
+ "id": "P101",
+ "name": "P101-Live-Commentary",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Iapetus"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Achird"
+  },
+  {
+   "a": "Achird",
+   "b": "Charon"
+  }
+ ],
+ "engine": "commentary",
+ "at": 0.4,
+ "mood": "commentary",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "नमस्कार। आज मैदान में उतरे हैं, एक क्रिएटर।",
+   "cap": "Namaskar. Aaj maidaan mein utre hain, ek creator.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "और ये लीजिए, बारहवाँ रीटेक। क्या मेहनत है।",
+   "cap": "Aur ye lijiye, baarahvaan retake. Kya mehnat hai.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  },
+  {
+   "say": "रील गई हवा में। और ये हुई वायरल। छक्का!",
+   "cap": "Reel gayi hawa mein. Aur ye hui viral. Chhakka!",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "लोग ख़रीद भी रहे हैं। पर रन गए किसके खाते में?",
+   "cap": "Log khareed bhi rahe hain. Par run gaye kiske khaate mein?",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  },
+  {
+   "say": "अरे, किसी और की टीम को।",
+   "cap": "Are, kisi aur ki team ko.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "ये तो नाइंसाफ़ी है। पर रुकिए, मैदान में आ रहा है कूलेक्स।",
+   "cap": "Ye to naainsaafi hai. Par rukiye, maidaan mein aa raha hai Koolex.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  },
+  {
+   "say": "इंडियन ब्रांड है। क्रिएटर को उनके नाम का ऑनलाइन स्टोर बनाकर देता है।",
+   "cap": "Indian brand hai. Creator ko unke naam ka online store banakar deta hai.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "स्टोर में है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट। पूरी फ़ील्डिंग कूलेक्स की।",
+   "cap": "Payment, delivery, support. Poori fielding Koolex ki.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "और अब हर सेल पर, रन क्रिएटर के खाते में।",
+   "cap": "Aur ab har sale par, run creator ke khaate mein.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon. Bas account public ho.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "आप भी खेलेंगे? कमेंट में स्टोर लिखिए। वो डी एम करेंगे।",
+   "cap": "Aap bhi khelenge? Comment mein STORE likhiye. Wo DM karenge.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "scr": "retake",
+   "ma": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "scr": "six",
+   "mb": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "scr": "score",
+   "at": 0.55,
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "scr": "score",
+   "at": -1,
+   "mb": "sad"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "scr": "entry",
+   "ma": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "scr": "store"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "scr": "toy"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "scr": "field",
+   "lit": [
+    0.02,
+    0.2,
+    0.38
+   ],
+   "mb": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "scr": "score",
+   "own": 1,
+   "at": 0.35
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "scr": "log"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Agar creator ke din ki live commentary hoti 🏏🎙️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke aaj ke din ki commentary ek line mein likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka aapka: Comment STORE"
+}

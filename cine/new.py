@@ -140,3 +140,18 @@ film(100, 'Chai-Par-Baat', 'tapri', 'tapri', [
  (('कमेंट में स्टोर लिखो। वो डी एम करेंगे। और आज की चाय तुम्हारी तरफ़ से।', 'Comment mein STORE likho. Wo DM karenge. Aur aaj ki chai tumhari taraf se.'), 'cta', dict(who='a', mb='wow', top='Comment kijiye', set='cta'))],
  'Do dost, do chai aur ek sawaal ☕', 'Aapki reel dekhkar kisi ne kuch khareeda hai?', '#chai', 'Agli chai aapki', at=.13, who='ababababababa',
  tone=dict(a='relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing', b='young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money'), cast=[dict(a='Achird', b='Erinome'), dict(a='Iapetus', b='Leda'), dict(a='Achird', b='Leda')])
+film(101, 'Live-Commentary', 'commentary', 'commentary', [
+ (('नमस्कार। आज मैदान में उतरे हैं, एक क्रिएटर।', 'Namaskar. Aaj maidaan mein utre hain, ek creator.'), 'hook', dict(who='a')),
+ (('और ये लीजिए, बारहवाँ रीटेक। क्या मेहनत है।', 'Aur ye lijiye, baarahvaan retake. Kya mehnat hai.'), 'story', dict(who='b', scr='retake', ma='wow')),
+ (('रील गई हवा में। और ये हुई वायरल। छक्का!', 'Reel gayi hawa mein. Aur ye hui viral. Chhakka!'), 'story', dict(who='a', scr='six', mb='wow')),
+ (('लोग ख़रीद भी रहे हैं। पर रन गए किसके खाते में?', 'Log khareed bhi rahe hain. Par run gaye kiske khaate mein?'), 'sting', dict(who='b', scr='score', at=.55, ma='think')),
+ (('अरे, किसी और की टीम को।', 'Are, kisi aur ki team ko.'), 'sting', dict(who='a', scr='score', at=-1, mb='sad')),
+ (('ये तो नाइंसाफ़ी है। पर रुकिए, मैदान में आ रहा है कूलेक्स।', 'Ye to naainsaafi hai. Par rukiye, maidaan mein aa raha hai Koolex.'), 'offer', dict(who='b', scr='entry', ma='wow')),
+ (('इंडियन ब्रांड है। क्रिएटर को उनके नाम का ऑनलाइन स्टोर बनाकर देता है।', 'Indian brand hai. Creator ko unke naam ka online store banakar deta hai.'), 'offer', dict(who='a', scr='store')),
+ (('स्टोर में है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Store mein hai Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', scr='toy')),
+ (('पेमेंट, डिलीवरी, सपोर्ट। पूरी फ़ील्डिंग कूलेक्स की।', 'Payment, delivery, support. Poori fielding Koolex ki.'), 'offer', dict(who='a', scr='field', lit=[.02, .2, .38], mb='wow')),
+ (('और अब हर सेल पर, रन क्रिएटर के खाते में।', 'Aur ab har sale par, run creator ke khaate mein.'), 'you', dict(who='b', scr='score', own=1, at=.35)),
+ (('फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।', 'Followers kitne bhi hon. Bas account public ho.'), 'offer', dict(who='a', scr='log')),
+ (('आप भी खेलेंगे? कमेंट में स्टोर लिखिए। वो डी एम करेंगे।', 'Aap bhi khelenge? Comment mein STORE likhiye. Wo DM karenge.'), 'cta', dict(who='b', ma='wow', top='Comment kijiye', set='cta'))],
+ 'Agar creator ke din ki live commentary hoti 🏏🎙️', 'Aapke aaj ke din ki commentary ek line mein likhiye', '#cricketlovers', 'Agla chhakka aapka', at=.4, who='abababababab',
+ tone=dict(a='lively, friendly Indian cricket commentator, natural excitement, warm, never shouting', b='senior Indian cricket commentator, calm, witty and warm, natural, dry humour'), cast=[dict(a='Achird', b='Iapetus'), dict(a='Iapetus', b='Achird'), dict(a='Achird', b='Charon')])
