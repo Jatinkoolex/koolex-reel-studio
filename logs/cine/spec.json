@@ -1,44 +1,44 @@
 {
- "id": "P83",
- "name": "P83-Raat-Ki-Train",
+ "id": "P94",
+ "name": "P94-Cheenti-Ka-Pahaad",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "rail",
- "at": 0.52,
- "mood": "rail",
+ "engine": "cheenti",
+ "at": 0.5,
+ "mood": "cheenti",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "इस ट्रेन में एक पैसेंजर है, जो सालों से उतरी ही नहीं।",
-   "cap": "Is train mein ek passenger hai, jo saalon se utri hi nahi.",
+   "say": "ये छोटी सी चींटी रोज़ एक पहाड़ उठाती है।",
+   "cap": "Ye chhoti si cheenti roz ek pahaad uthaati hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "हर स्टेशन पर लोग उतरते रहे। वो बैठी रही।",
-   "cap": "Har station par log utarte rahe. Wo baithi rahi.",
+   "say": "मीठा वो ढूँढती है। मेहनत वो करती है। पर ढेर किसी और का बड़ा होता है।",
+   "cap": "Meetha wo dhoondhti hai. Mehnat wo karti hai. Par dher kisi aur ka bada hota hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "टी टी ने पूछा, आपका स्टेशन कौन सा है? वो बोली, पता नहीं।",
-   "cap": "TT ne poocha, aapka station kaun sa hai? Wo boli, pata nahi.",
+   "say": "ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।",
+   "cap": "Zara upar dekhiye. Isne kya kya utha rakha hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "उसने टिकट देखा। लिखा था, क्रिएटर। रील से थैंक यू तक। कमाई, ज़ीरो।",
-   "cap": "Usne ticket dekha. Likha tha, creator. Reel se thank you tak. Kamai, zero.",
+   "say": "आइडिया। शूट। एडिट। और रात भर की जाग।",
+   "cap": "Idea. Shoot. Edit. Aur raat bhar ki jaag.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, आपकी कमाई का स्टेशन कब आएगा?",
-   "cap": "Creators, aapki kamai ka station kab aayega?",
+   "say": "क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।",
+   "cap": "Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "अगला स्टेशन, कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Agla station, Koolex. Ek Indian brand, jo aapke naam ka online store banata hai.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब अपने स्टेशन पर उतरिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab apne station par utariye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब ढेर आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab dher aapka. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,43 +68,41 @@
    "lines": [
     0
    ],
-   "sky": "in",
-   "pop": []
+   "sky": "s",
+   "pop": [],
+   "hill": 1,
+   "walk": 150
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "in",
+   "sky": "s",
    "pop": [],
-   "stops": 1
+   "heap": 1
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "in",
+   "sky": "s",
    "pop": [],
-   "tt": 1,
-   "sad": 1,
-   "zoom": 0.12,
-   "say": [
+   "tower": 1,
+   "plain": 1,
+   "climb": [
     [
-     "Aapka station?",
-     300,
-     850,
-     0.28,
-     0.68
+     0,
+     0
     ],
     [
-     "Pata nahi…",
-     650,
-     850,
-     0.72,
-     1,
-     "#e0245e"
+     0.1,
+     1000
+    ],
+    [
+     0.62,
+     40
     ]
    ]
   },
@@ -113,91 +111,128 @@
    "lines": [
     3
    ],
-   "sky": "in",
+   "sky": "s",
    "pop": [],
-   "ticket": 1
+   "tower": 1,
+   "tags": [
+    0.03,
+    0.2,
+    0.36,
+    0.54
+   ],
+   "climb": [
+    [
+     0,
+     40
+    ],
+    [
+     0.18,
+     300
+    ],
+    [
+     0.34,
+     620
+    ],
+    [
+     0.52,
+     900
+    ],
+    [
+     0.8,
+     1120
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "in",
-   "top": "Kamai ka station?",
+   "sky": "s",
    "pop": [],
-   "sad": 1,
-   "zoom": 0.14
+   "tower": 1,
+   "climb": [
+    [
+     0,
+     1120
+    ],
+    [
+     0.02,
+     0
+    ]
+   ],
+   "look": 0.3,
+   "big": [
+    "Ye cheenti AAP hain!",
+    0.3
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "out",
+   "sky": "s",
    "pop": [],
-   "arrive": 1,
-   "sign": [
-    "KOOLEX",
-    "Indian brand",
-    0.12
-   ]
+   "tower": 1,
+   "fall": 0.02,
+   "store": 1,
+   "rise": 0.26,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "out",
-   "top": "Koolhug",
+   "sky": "s",
    "pop": [
     [
-     "toy:grey",
+     "toy:pink",
      540,
      900,
-     1375
+     1375,
+     0.06
     ]
    ],
-   "dim": 1
+   "store": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "out",
-   "top": "Har sale par kamai",
+   "sky": "s",
    "pop": [],
-   "flow": 1,
-   "coach": [
+   "px": 700,
+   "heap": 2,
+   "top": "Har sale par kamai",
+   "grow": [
     [
-     "Store share",
-     "bas itna kijiye",
-     "#8a55ff",
-     0
-    ],
-    [
-     "Kamai aapki",
-     "har sale par",
-     "#e0245e",
-     0.27
-    ],
-    [
+     196,
+     "mushroom",
+     0.57,
      "Payment",
      "hum karenge",
-     "#17a673",
-     0.56
+     "#17905a"
     ],
     [
+     540,
+     "mushroom",
+     0.68,
      "Delivery",
      "hum karenge",
-     "#f07a13",
-     0.67
+     "#e8740c"
     ],
     [
+     884,
+     "mushroom",
+     0.79,
      "Support",
      "hum karenge",
-     "#3a57e8",
-     0.79
+     "#4c6dff"
     ]
    ]
   },
@@ -206,21 +241,27 @@
    "lines": [
     8
    ],
-   "sky": "out",
-   "top": "Koi bhi creator",
+   "sky": "s",
    "pop": [],
-   "coach": [
+   "px": 1200,
+   "small": 1,
+   "top": "Koi bhi creator",
+   "grow": [
     [
+     290,
+     "daisy",
+     0.04,
      "Followers",
      "kitne bhi",
-     "#8a55ff",
-     0
+     "#7a45d8"
     ],
     [
+     790,
+     "daisy",
+     0.5,
      "Account",
      "public ho",
-     "#e0245e",
-     0.52
+     "#d3224a"
     ]
    ]
   },
@@ -229,27 +270,28 @@
    "lines": [
     9
    ],
-   "sky": "out",
-   "top": "Comment kijiye",
+   "sky": "s",
    "pop": [],
-   "flow": 1
+   "store": 1,
+   "cta2": 1,
+   "pals": 1,
+   "top": "Comment kijiye"
   }
  ],
- "caption": "Is train mein ek passenger saalon se baithi hai… 🚂🌙\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ticket par kaunsa station likha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna station: Comment STORE",
- "ver": "-v2",
+ "caption": "Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap roz kya kya uthaate hain? Idea, shoot, edit? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cheenti\n\nAb dher aapka: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 8.9,
-  "match": 0.9,
+  "name": "g:Achird",
+  "score": 9.0,
+  "match": 0.872,
   "judge": {
    "human": 9,
    "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Great pacing and emotional tone, sounds very natural and engaging.",
+   "note": "Good pacing, pacing could be slightly more engaging for an IG reel.",
    "score": 9.0
   },
-  "tempo": 1.03
+  "tempo": 1.0
  }
 }
