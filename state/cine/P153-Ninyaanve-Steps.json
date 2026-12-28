@@ -1,13 +1,13 @@
 {
  "name": "P153-Ninyaanve-Steps",
  "voice": "Achird+Leda",
- "voice_score": 9.0,
- "note": "Fantastic dual-voice conversational delivery with natural pauses, realistic cadence, and engaging reel-ready dynamics.",
- "match": 0.878,
+ "voice_score": 8.55,
+ "note": "Fantastic dual-speaker dynamic with clear Hinglish articulation and high-energy reel timing.",
+ "match": 0.884,
  "look": {
-  "score": 6,
+  "score": 8,
   "defects": []
  },
- "seconds": 43.3,
- "delivered": false
+ "seconds": 41.9,
+ "delivered": true
 }
