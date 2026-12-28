@@ -112,6 +112,7 @@ def judge(wav, text):
                 d = post(f'{GB}{m}:generateContent?key={k}', body, timeout=75)
                 r = json.loads(d['candidates'][0]['content']['parts'][0]['text'])
                 r = r[0] if isinstance(r, list) else r
+                r['wrong'] = [x for x in (r.get('wrong') or []) if str(x).strip().lower() not in ('none', '', 'no', 'nothing', 'n/a')]
                 r['score'] = round(.45 * r['human'] + .2 * r['warmth'] + .2 * r['clarity'] + .15 * r['energy'] - .5 * min(3, len(r.get('wrong') or [])), 2)
                 return r
             except Exception as e:
