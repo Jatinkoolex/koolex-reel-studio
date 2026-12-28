@@ -345,3 +345,26 @@ film(116, 'Nai-Ki-Dukaan', 'nai', 'nai', [
  (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='b', ma='wow', top='Comment kijiye', set='cta'))],
  'Nai ki dukaan par sabse sachchi baatein hoti hain 💈', 'Aapki reel ne kiski dukaan chalayi hai?', '#naikidukaan', 'Apni dukaan', at=.5, who='abababababab',
  tone=dict(a='a friendly middle-aged Indian barber chatting while cutting hair, warm, curious, natural', b='a young Indian man, a creator, relaxed and cheerful, talking to his regular barber, natural'), cast=[dict(a='Iapetus', b='Achird'), dict(a='Achird', b='Puck'), dict(a='Charon', b='Achird')])
+D = 'A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs'
+film(117, 'Nal-Aapka-Paani-Kiska', 'pipe', 'pipe', [
+ (('नल आपके घर में है, पर पानी किसी और की बाल्टी में जा रहा है।', 'Nal aapke ghar mein hai, par paani kisi aur ki baalti mein ja raha hai.'), 'hook', dict(fill=.3)),
+ (('आप रील बनाते हैं, लोग देखते हैं, और फिर सामान भी ख़रीदते हैं।', 'Aap reel banate hain, log dekhte hain, aur phir saamaan bhi khareedte hain.'), 'story', dict(fill=.96, count=[['Reel', .02, '#7a45d8'], ['Views', .34, '#3a57e8'], ['Order', .68, '#17905a']])),
+ (('पर उस कमाई का पाइप किसी और की तरफ़ मुड़ा हुआ है।', 'Par us kamai ka pipe kisi aur ki taraf muda hua hai.'), 'sting', dict(big=['Kamai kisi aur ki', .4, '#5f6a8c'])),
+ (('क्रिएटर्स, आपका नल एकदम ठीक है। बस एक पाइप घुमाना है।', 'Creators, aapka nal ekdum theek hai. Bas ek pipe ghumaana hai.'), 'you', dict(hint=1, big=['Bas ek pipe!', .6, '#e07a16'])),
+ (('ये काम कूलेक्स करता है, जो एक इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Ye kaam Koolex karta hai, jo ek Indian brand hai. Wo aapke naam ka online store banata hai.'), 'offer', dict(turn=.04, shopq=.62, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, shopq=-9, nob=1, girl=2, gx=800, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, shopq=-9, nob=1, girl=2, gx=800, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('अब पानी आपका।' + END[0], 'Ab paani aapka.' + END[1]), 'cta', dict(own=1, shopq=-9, nob=1, girl=2, gx=800, top='Comment kijiye', set='cta'))],
+ 'Nal aapka. Paani kiska? 🚰', 'Aapka pipe abhi kis taraf muda hai?', '#satisfying', 'Bas ek pipe', at=.4, tone=D)
+film(118, 'Tota-Card-Nikalega', 'tota', 'tota', [
+ (('ये तोता आपका कल बता सकता है। चलिए, एक कार्ड निकालते हैं।', 'Ye tota aapka kal bata sakta hai. Chaliye, ek card nikaalte hain.'), 'hook', dict(wig=1, card=['Aapka kal', 'kaisa hoga?', '#7a45d8', -9, 'q', 7])),
+ (('पहला कार्ड कहता है, आप बहुत मेहनती हैं।', 'Pehla card kehta hai, aap bahut mehnati hain.'), 'story', dict(hop=1, card=['Aap mehnati hain', 'Card 1', '#17905a', .1, 'star', 0])),
+ (('दूसरा कार्ड कहता है, आपकी मेहनत से किसी और की दुकान चल रही है।', 'Doosra card kehta hai, aapki mehnat se kisi aur ki dukaan chal rahi hai.'), 'sting', dict(used=1, hop=1, card=['Dukaan kisi aur ki', 'Card 2', '#5f6a8c', .08, 'other', 1])),
+ (('क्रिएटर्स, अब तीसरा कार्ड ध्यान से देखिए। इसपर आपका नाम लिखा है।', 'Creators, ab teesra card dhyaan se dekhiye. Ispar aapka naam likha hai.'), 'you', dict(used=2, hop=1, flap=1, card=['Aapke naam ka!', 'Card 3', '#e0407a', .3, 'shop', 2])),
+ (('ये कूलेक्स है, एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Ye Koolex hai, ek Indian brand, jo aapke naam ka online store banata hai.'), 'offer', dict(used=3, stay=1, card=['KOOLEX', '', '#d32440', -9, 'shop', 7], top='Koolex: Indian brand')),
+ (KH, 'offer', dict(used=3, shopat=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(used=3, shopat=1, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(used=3, shopat=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('आख़िरी कार्ड आपके हाथ में है।' + END[0], 'Aakhri card aapke haath mein hai.' + END[1]), 'cta', dict(used=3, shopat=1, flap=1, top='Comment kijiye', set='cta'))],
+ 'Tota card nikalega 🦜', 'Aapka pehla card kya kehta?', '#tota', 'Aakhri card', at=.5, tone=D)
