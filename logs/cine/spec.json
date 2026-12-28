@@ -1,103 +1,97 @@
 {
- "id": "P102",
- "name": "P102-Khoya-Paaya",
+ "id": "P101",
+ "name": "P101-Live-Commentary",
  "hold": 3.0,
  "cast": [
   {
+   "a": "Achird",
+   "b": "Iapetus"
+  },
+  {
    "a": "Iapetus",
-   "b": "Erinome"
+   "b": "Achird"
   },
   {
    "a": "Achird",
-   "b": "Erinome"
-  },
-  {
-   "a": "Charon",
-   "b": "Leda"
+   "b": "Charon"
   }
  ],
- "engine": "khoya",
- "at": 0.12,
- "mood": "khoya",
+ "engine": "commentary",
+ "at": 0.4,
+ "mood": "commentary",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "नमस्ते। मैं क्रिएटर हूँ। मेरा कुछ खो गया है।",
-   "cap": "Namaste. Main creator hoon. Mera kuch kho gaya hai.",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "नमस्कार। आज मैदान में उतरे हैं, एक क्रिएटर।",
+   "cap": "Namaskar. Aaj maidaan mein utre hain, ek creator.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
+   "who": "a"
+  },
+  {
+   "say": "और ये लीजिए, बारहवाँ रीटेक। क्या मेहनत है।",
+   "cap": "Aur ye lijiye, baarahvaan retake. Kya mehnat hai.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
   },
   {
-   "say": "छाता? चश्मा? या एक जूता?",
-   "cap": "Chhaata? Chashma? Ya ek joota?",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
+   "say": "रील गई हवा में। और ये हुई वायरल। छक्का!",
+   "cap": "Reel gayi hawa mein. Aur ye hui viral. Chhakka!",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
    "who": "a"
   },
   {
-   "say": "नहीं। रील तो चलती है। पर कमाई हाथ नहीं आती।",
-   "cap": "Nahi. Reel to chalti hai. Par kamai haath nahi aati.",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "लोग ख़रीद भी रहे हैं। पर रन गए किसके खाते में?",
+   "cap": "Log khareed bhi rahe hain. Par run gaye kiske khaate mein?",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
   },
   {
-   "say": "अच्छा, आप हैं! आपका डिब्बा तो कब से यहीं पड़ा है।",
-   "cap": "Achha, aap hain! Aapka dibba to kab se yahin pada hai.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
+   "say": "अरे, किसी और की टीम को।",
+   "cap": "Are, kisi aur ki team ko.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
    "who": "a"
   },
   {
-   "say": "मेरा डिब्बा? इसमें है क्या?",
-   "cap": "Mera dibba? Isme hai kya?",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "ये तो नाइंसाफ़ी है। पर रुकिए, मैदान में आ रहा है कूलेक्स।",
+   "cap": "Ye to naainsaafi hai. Par rukiye, maidaan mein aa raha hai Koolex.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
   },
   {
-   "say": "आपके नाम का ऑनलाइन स्टोर। कूलेक्स ने बनाया है। इंडियन ब्रांड है।",
-   "cap": "Aapke naam ka online store. Koolex ne banaya hai. Indian brand hai.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
+   "say": "इंडियन ब्रांड है। क्रिएटर को उनके नाम का ऑनलाइन स्टोर बनाकर देता है।",
+   "cap": "Indian brand hai. Creator ko unke naam ka online store banakar deta hai.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
    "who": "a"
   },
   {
-   "say": "और इसमें मिलेगा क्या?",
-   "cap": "Aur isme milega kya?",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "स्टोर में है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Store mein hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट। पूरी फ़ील्डिंग कूलेक्स की।",
+   "cap": "Payment, delivery, support. Poori fielding Koolex ki.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
    "who": "a"
   },
   {
-   "say": "पेमेंट और डिलीवरी कौन देखेगा?",
-   "cap": "Payment aur delivery kaun dekhega?",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "और अब हर सेल पर, रन क्रिएटर के खाते में।",
+   "cap": "Aur ab har sale par, run creator ke khaate mein.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
   },
   {
-   "say": "सब कूलेक्स। और हर सेल पर कमाई आपकी।",
-   "cap": "Sab Koolex. Aur har sale par kamai aapki.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
+   "say": "फ़ॉलोअर्स कितने भी हों। बस अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon. Bas account public ho.",
+   "tone": "lively, friendly Indian cricket commentator, natural excitement, warm, never shouting",
    "who": "a"
   },
   {
-   "say": "पर मेरे फ़ॉलोअर्स कम हैं।",
-   "cap": "Par mere followers kam hain.",
-   "tone": "young Indian woman, a creator, natural, a little lost at first, then delighted",
+   "say": "आप भी खेलेंगे? कमेंट में स्टोर लिखिए। वो डी एम करेंगे।",
+   "cap": "Aap bhi khelenge? Comment mein STORE likhiye. Wo DM karenge.",
+   "tone": "senior Indian cricket commentator, calm, witty and warm, natural, dry humour",
    "who": "b"
-  },
-  {
-   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
-   "cap": "Kitne bhi chalenge. Bas account public ho.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
-   "who": "a"
-  },
-  {
-   "say": "कमेंट में स्टोर लिखिए। वो डी एम करेंगे। और हाँ, ये एक जूता भी लेते जाइए।",
-   "cap": "Comment mein STORE likhiye. Wo DM karenge. Aur haan, ye ek joota bhi lete jaaiye.",
-   "tone": "older Indian man at a lost and found counter, kind, dry humour, unhurried and natural",
-   "who": "a"
   }
  ],
  "shots": [
@@ -108,9 +102,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "bell": 1,
-   "mb": "sad"
+   "who": "a"
   },
   {
    "set": "v",
@@ -119,25 +111,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "point": [
-    [
-     "umb",
-     0.02,
-     210
-    ],
-    [
-     "spec",
-     0.34,
-     540
-    ],
-    [
-     "shoe",
-     0.66,
-     870
-    ]
-   ],
-   "mb": "think"
+   "who": "b",
+   "scr": "retake",
+   "ma": "wow"
   },
   {
    "set": "v",
@@ -146,18 +122,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "sad",
-   "ma": "think",
-   "show": [
-    [
-     "text",
-     0.45,
-     "Kamai kahan hai?",
-     540,
-     "#e8354a"
-    ]
-   ]
+   "who": "a",
+   "scr": "six",
+   "mb": "wow"
   },
   {
    "set": "v",
@@ -166,10 +133,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "wow",
-   "drop": 0.45
+   "who": "b",
+   "scr": "score",
+   "at": 0.55,
+   "ma": "think"
   },
   {
    "set": "v",
@@ -178,9 +145,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "wow",
-   "pbox": 1
+   "who": "a",
+   "scr": "score",
+   "at": -1,
+   "mb": "sad"
   },
   {
    "set": "v",
@@ -189,12 +157,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mb": "wow",
-   "lid": 0.04,
-   "shop": 540,
-   "rise": 0.08,
-   "top": "Koolex: Indian brand"
+   "who": "b",
+   "scr": "entry",
+   "ma": "wow"
   },
   {
    "set": "v",
@@ -203,11 +168,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "think",
-   "opened": 1,
-   "shop": 540,
-   "top": "Store mein kya?"
+   "who": "a",
+   "scr": "store"
   },
   {
    "set": "v",
@@ -215,19 +177,9 @@
     7
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:pink",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
-   "who": "a",
-   "opened": 1,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "scr": "toy"
   },
   {
    "set": "v",
@@ -236,32 +188,14 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "think",
-   "opened": 1,
-   "show": [
-    [
-     "box",
-     0.02,
-     "Payment",
-     210,
-     "#3a57e8"
-    ],
-    [
-     "box",
-     0.3,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.5,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
-   ]
+   "who": "a",
+   "scr": "field",
+   "lit": [
+    0.02,
+    0.2,
+    0.38
+   ],
+   "mb": "wow"
   },
   {
    "set": "v",
@@ -270,15 +204,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mb": "wow",
-   "opened": 1,
-   "show": [
-    [
-     "coins",
-     0.3
-    ]
-   ]
+   "who": "b",
+   "scr": "score",
+   "own": 1,
+   "at": 0.35
   },
   {
    "set": "v",
@@ -287,63 +216,35 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "sad",
-   "opened": 1,
-   "show": [
-    [
-     "text",
-     0.08,
-     "Followers kam hain",
-     540,
-     "#5d6b7e"
-    ]
-   ]
+   "who": "a",
+   "scr": "log"
   },
   {
-   "set": "v",
+   "set": "cta",
    "lines": [
     11
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "opened": 1,
-   "show": [
-    [
-     "log",
-     0.02
-    ]
-   ]
-  },
-  {
-   "set": "cta",
-   "lines": [
-    12
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "mb": "wow",
-   "opened": 1,
-   "shoe": 0.68,
+   "who": "b",
+   "ma": "wow",
    "top": "Comment kijiye"
   }
  ],
- "caption": "Khoya Paaya counter par ek dibba kab se pada hai. Us par aapka naam hai 📦\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka kya kho gaya hai? Neend, chain ya kamai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #khoyapaaya\n\nApna dibba le jaaiye: Comment STORE",
+ "caption": "Agar creator ke din ki live commentary hoti 🏏🎙️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke aaj ke din ki commentary ek line mein likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cricketlovers\n\nAgla chhakka aapka: Comment STORE",
  "voice": {
-  "name": "Iapetus+Erinome",
-  "score": 9.2,
-  "match": 0.91,
+  "name": "Achird+Iapetus",
+  "score": 9.0,
+  "match": 0.889,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Engaging, natural voice-over delivery with a great casual yet professional tone.",
-   "score": 9.2
+   "note": "Aisa lag raha hai sach mein ground se commentary chal rahi hai, perfect pacing!",
+   "score": 9.0
   },
-  "tempo": 1.019
+  "tempo": 1.0
  }
 }
