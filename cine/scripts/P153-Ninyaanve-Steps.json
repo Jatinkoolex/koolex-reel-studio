@@ -1,0 +1,323 @@
+{
+ "id": "P153",
+ "name": "P153-Ninyaanve-Steps",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  }
+ ],
+ "engine": "manual",
+ "at": 0.62,
+ "mood": "manual",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "अपना स्टोर बनाना है? इसमें तो निन्यानवे स्टेप्स लिखे हैं!",
+   "cap": "Apna store banana hai? Isme to 99 steps likhe hain!",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "दिखाइए ज़रा। पहले क्या करना है?",
+   "cap": "Dikhaiye zara. Pehle kya karna hai?",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "वेबसाइट बनाइए, पेमेंट जोड़िए, डिलीवरी सँभालिए, और सबको सपोर्ट दीजिए।",
+   "cap": "Website banaiye, payment jodiye, delivery sambhaliye, aur sabko support dijiye.",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "बस, रुकिए। क्रिएटर्स के लिए ये सब कूलेक्स कर देता है।",
+   "cap": "Bas, rukiye. Creators ke liye ye sab Koolex kar deta hai.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "कूलेक्स कौन है?",
+   "cap": "Koolex kaun hai?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाकर देता है।",
+   "cap": "Ek Indian brand, jo aapke naam ka online store banakar deta hai.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "तो मेरे हिस्से कितने स्टेप्स बचे?",
+   "cap": "To mere hisse kitne steps bache?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "सिर्फ़ एक। अपने फ़ॉलोअर्स के साथ शेयर कीजिए। हर सेल पर कमाई आपकी।",
+   "cap": "Sirf ek. Apne followers ke saath share kijiye. Har sale par kamai aapki.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। अब ये काग़ज़ फेंकिए और कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Ab ye kaagaz phenkiye aur comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "roll": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "roll": 1,
+   "show": [
+    [
+     "text",
+     0.3,
+     "Pehle kya?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "smile",
+   "rows": [
+    [
+     "Website",
+     0.04
+    ],
+    [
+     "Payment",
+     0.28
+    ],
+    [
+     "Delivery",
+     0.5
+    ],
+    [
+     "Support",
+     0.74
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "rows": [
+    [
+     "Website",
+     -1,
+     0.42
+    ],
+    [
+     "Payment",
+     -1,
+     0.54
+    ],
+    [
+     "Delivery",
+     -1,
+     0.66
+    ],
+    [
+     "Support",
+     -1,
+     0.78
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Koolex?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 470,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Mere steps?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "one": 0.05
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "99 nahi, sirf 1"
+  }
+ ],
+ "caption": "Store banane ke 99 steps? Ya sirf 1? 📄\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko sabse mushkil step kaunsa lagta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #easysteps\n\n99 nahi, sirf 1: Comment STORE"
+}
