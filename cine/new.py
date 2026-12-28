@@ -155,3 +155,19 @@ film(101, 'Live-Commentary', 'commentary', 'commentary', [
  (('आप भी खेलेंगे? कमेंट में स्टोर लिखिए। वो डी एम करेंगे।', 'Aap bhi khelenge? Comment mein STORE likhiye. Wo DM karenge.'), 'cta', dict(who='b', ma='wow', top='Comment kijiye', set='cta'))],
  'Agar creator ke din ki live commentary hoti 🏏🎙️', 'Aapke aaj ke din ki commentary ek line mein likhiye', '#cricketlovers', 'Agla chhakka aapka', at=.4, who='abababababab',
  tone=dict(a='lively, friendly Indian cricket commentator, natural excitement, warm, never shouting', b='senior Indian cricket commentator, calm, witty and warm, natural, dry humour'), cast=[dict(a='Achird', b='Iapetus'), dict(a='Iapetus', b='Achird'), dict(a='Achird', b='Charon')])
+film(102, 'Khoya-Paaya', 'khoya', 'khoya', [
+ (('नमस्ते। मैं क्रिएटर हूँ। मेरा कुछ खो गया है।', 'Namaste. Main creator hoon. Mera kuch kho gaya hai.'), 'hook', dict(who='b', bell=1, mb='sad')),
+ (('छाता? चश्मा? या एक जूता?', 'Chhaata? Chashma? Ya ek joota?'), 'story', dict(who='a', point=[['umb', .02, 210], ['spec', .34, 540], ['shoe', .66, 870]], mb='think')),
+ (('नहीं। रील तो चलती है। पर कमाई हाथ नहीं आती।', 'Nahi. Reel to chalti hai. Par kamai haath nahi aati.'), 'sting', dict(who='b', mb='sad', ma='think', show=[['text', .45, 'Kamai kahan hai?', 540, '#e8354a']])),
+ (('अच्छा, आप हैं! आपका डिब्बा तो कब से यहीं पड़ा है।', 'Achha, aap hain! Aapka dibba to kab se yahin pada hai.'), 'story', dict(who='a', ma='wow', mb='wow', drop=.45)),
+ (('मेरा डिब्बा? इसमें है क्या?', 'Mera dibba? Isme hai kya?'), 'you', dict(who='b', mb='wow', pbox=1)),
+ (('आपके नाम का ऑनलाइन स्टोर। कूलेक्स ने बनाया है। इंडियन ब्रांड है।', 'Aapke naam ka online store. Koolex ne banaya hai. Indian brand hai.'), 'offer', dict(who='a', mb='wow', lid=.04, shop=540, rise=.08, top='Koolex: Indian brand')),
+ (('और इसमें मिलेगा क्या?', 'Aur isme milega kya?'), 'you', dict(who='b', mb='think', opened=1, shop=540, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='a', opened=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1375, .02]])),
+ (('पेमेंट और डिलीवरी कौन देखेगा?', 'Payment aur delivery kaun dekhega?'), 'you', dict(who='b', mb='think', opened=1, show=[['box', .02, 'Payment', 210, '#3a57e8'], ['box', .3, 'Delivery', 540, '#e07a16'], ['box', .5, 'Support', 870, '#7a45d8']])),
+ (('सब कूलेक्स। और हर सेल पर कमाई आपकी।', 'Sab Koolex. Aur har sale par kamai aapki.'), 'offer', dict(who='a', mb='wow', opened=1, show=[['coins', .3]])),
+ (('पर मेरे फ़ॉलोअर्स कम हैं।', 'Par mere followers kam hain.'), 'you', dict(who='b', mb='sad', opened=1, show=[['text', .08, 'Followers kam hain', 540, '#5d6b7e']])),
+ (('कितने भी चलेंगे। बस अकाउंट पब्लिक हो।', 'Kitne bhi chalenge. Bas account public ho.'), 'offer', dict(who='a', opened=1, show=[['log', .02]])),
+ (('कमेंट में स्टोर लिखिए। वो डी एम करेंगे। और हाँ, ये एक जूता भी लेते जाइए।', 'Comment mein STORE likhiye. Wo DM karenge. Aur haan, ye ek joota bhi lete jaaiye.'), 'cta', dict(who='a', mb='wow', opened=1, shoe=.68, top='Comment kijiye', set='cta'))],
+ 'Khoya Paaya counter par ek dibba kab se pada hai. Us par aapka naam hai 📦', 'Aapka kya kho gaya hai? Neend, chain ya kamai?', '#khoyapaaya', 'Apna dibba le jaaiye', at=.12, who='babababababaa',
+ tone=dict(a='older Indian man at a lost and found counter, kind, dry humour, unhurried and natural', b='young Indian woman, a creator, natural, a little lost at first, then delighted'), cast=[dict(a='Iapetus', b='Erinome'), dict(a='Achird', b='Erinome'), dict(a='Charon', b='Leda')])
