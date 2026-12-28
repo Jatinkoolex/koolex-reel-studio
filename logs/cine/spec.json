@@ -1,60 +1,109 @@
 {
- "id": "P108",
- "name": "P108-Do-Hazaar-Sattaais",
+ "id": "P107",
+ "name": "P107-Aaina-Bolta-Hai",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Leda",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Leda",
+   "b": "Sulafat"
+  },
+  {
+   "a": "Kore",
+   "b": "Gacrux"
+  }
  ],
- "engine": "samay",
- "at": 0.5,
- "mood": "samay",
+ "engine": "aaina",
+ "at": 0.2,
+ "mood": "aaina",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये टाइम मशीन है। चलिए, आपका अगला साल देखते हैं।",
-   "cap": "Ye time machine hai. Chaliye, aapka agla saal dekhte hain.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+   "say": "आईना, आईना, बताओ। सबसे मेहनती क्रिएटर कौन?",
+   "cap": "Aaina, aaina, batao. Sabse mehnati creator kaun?",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
   },
   {
-   "say": "पहला रास्ता। सब वैसा ही है। रील आपकी, और बदले में थैंक यू।",
-   "cap": "Pehla raasta. Sab waisa hi hai. Reel aapki, aur badle mein thank you.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "say": "आप। रात के दो बजे भी एडिट कर रही हैं।",
+   "cap": "Aap. Raat ke do baje bhi edit kar rahi hain.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
   },
   {
-   "say": "साल बदल गया। पर कमाई नहीं बदली।",
-   "cap": "Saal badal gaya. Par kamai nahi badli.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+   "say": "और सबसे ज़्यादा कमाता कौन है?",
+   "cap": "Aur sabse zyada kamaata kaun hai?",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
   },
   {
-   "say": "क्रिएटर्स, अब दूसरा रास्ता देखिए। यहाँ एक दुकान पर आपका नाम लिखा है।",
-   "cap": "Creators, ab doosra raasta dekhiye. Yahan ek dukaan par aapka naam likha hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+   "say": "वो, जिसका सामान आपकी रील से बिकता है।",
+   "cap": "Wo, jiska saamaan aapki reel se bikta hai.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
   },
   {
-   "say": "ये दुकान कूलेक्स ने बनाई। कूलेक्स एक इंडियन ब्रांड है। ये आपका ऑनलाइन स्टोर है।",
-   "cap": "Ye dukaan Koolex ne banayi. Koolex ek Indian brand hai. Ye aapka online store hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "ये तो ग़लत बात है।",
+   "cap": "Ye to galat baat hai.",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "तो अपना स्टोर खोलिए। कूलेक्स इंडियन ब्रांड है। वो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To apna store kholiye. Koolex Indian brand hai. Wo aapke naam ka online store banata hai.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "उसमें बिकेगा क्या?",
+   "cap": "Usme bikega kya?",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
   },
   {
-   "say": "दूसरा रास्ता आज से शुरू होता है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Doosra raasta aaj se shuru hota hai. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+   "say": "पेमेंट, डिलीवरी, सपोर्ट। ये सब मुझसे नहीं होगा।",
+   "cap": "Payment, delivery, support. Ye sab mujhse nahi hoga.",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करता है। आप बस शेयर कीजिए। हर सेल पर कमाई आपकी।",
+   "cap": "Wo sab Koolex karta hai. Aap bas share kijiye. Har sale par kamai aapki.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कम हों, तो भी?",
+   "cap": "Followers kam hon, to bhi?",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
+   "cap": "Kitne bhi chalenge. Bas account public ho.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
+  },
+  {
+   "say": "आईना, आईना, अब मैं क्या करूँ?",
+   "cap": "Aaina, aaina, ab main kya karun?",
+   "tone": "young Indian creator, tired but playful, talking to her own mirror late at night, natural",
+   "who": "a"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए। कूलेक्स आपको डी एम करेगा।",
+   "cap": "Comment mein STORE likhiye. Koolex aapko DM karega.",
+   "tone": "a wise, warm, slightly cheeky magical mirror, calm and caring, natural",
+   "who": "b"
   }
  ],
  "shots": [
@@ -65,8 +114,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "see": "tunnel",
-   "yr": "2026"
+   "who": "a",
+   "ma": "think"
   },
   {
    "set": "v",
@@ -75,11 +124,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "jump": 0,
-   "land": 0.2,
-   "see": "sad",
-   "ty": 0.62,
-   "top": "Raasta 1"
+   "who": "b",
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.16,
+     "Raat ke 2 baje",
+     540,
+     "#3a57e8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -88,13 +143,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "see": "sad",
-   "ty": -9,
-   "big": [
-    "Kamai wahi ki wahi",
-    0.5,
-    "#5d6b7e"
-   ]
+   "who": "a",
+   "ma": "smile",
+   "mb": "think"
   },
   {
    "set": "v",
@@ -103,13 +154,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "jump": 0.12,
-   "land": 0.46,
-   "from": "sad",
-   "y0": "2027",
-   "see": "good",
-   "shopat": 0.62,
-   "top": "Raasta 2"
+   "who": "b",
+   "mb": "sad",
+   "ma": "wow",
+   "show": [
+    [
+     "reel",
+     0.2
+    ]
+   ]
   },
   {
    "set": "v",
@@ -118,8 +171,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "see": "good",
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "sad",
+   "mb": "smile",
+   "show": [
+    [
+     "reel",
+     -1
+    ]
+   ]
   },
   {
    "set": "v",
@@ -127,18 +187,13 @@
     5
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:pink",
-     540,
-     900,
-     1385,
-     0.05
-    ]
-   ],
-   "see": "good",
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "lit": 1,
+   "ma": "wow",
+   "shop": 470,
+   "open": 0.12,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -147,32 +202,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "see": "good",
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
-    [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8"
-    ]
-   ]
+   "who": "a",
+   "lit": 1,
+   "ma": "think",
+   "shop": 470,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -180,52 +214,151 @@
     7
    ],
    "sky": "s",
-   "pop": [],
-   "see": "good",
-   "top": "Koi bhi creator",
-   "slots": [
+   "pop": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
-    ],
-    [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "toy:purple",
+     540,
+     900,
+     1375,
+     0.02
     ]
-   ]
+   ],
+   "who": "b",
+   "lit": 1,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
-   "set": "cta",
+   "set": "v",
    "lines": [
     8
    ],
    "sky": "s",
    "pop": [],
-   "see": "good",
+   "who": "a",
+   "lit": 1,
+   "ma": "sad",
+   "show": [
+    [
+     "box",
+     0.02,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.36,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "lit": 1,
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "lit": 1,
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "lit": 1,
+   "show": [
+    [
+     "log",
+     0.03
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "lit": 1,
+   "ma": "smile"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    13
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "lit": 1,
+   "ma": "wow",
    "top": "Comment kijiye"
   }
  ],
- "caption": "2027 ke do raaste. Aap kaunsa chunenge? ⏳\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nRaasta 1 ya raasta 2? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nRaasta 2: Comment STORE",
+ "caption": "Aaina, aaina, batao: sabse mehnati creator kaun? 🪞\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapka aaina aapse kya kehta? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #aaina\n\nAaine ne sach bol diya: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 8.2,
-  "match": 0.914,
+  "name": "Leda+Sulafat",
+  "score": 8.75,
+  "match": 0.917,
   "judge": {
    "human": 8,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Solid delivery, sounds natural and professional.",
-   "score": 8.2
+   "note": "Good emotional tone and pacing, sounds natural and engaging.",
+   "score": 8.75
   },
   "tempo": 1.0
  }
