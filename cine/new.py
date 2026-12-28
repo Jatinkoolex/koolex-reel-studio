@@ -296,3 +296,26 @@ film(112, 'Dakiya-Aaya', 'dakiya', 'dakiya', [
  (FO, 'offer', dict(shopat=-1, wave=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
  (('इस चिट्ठी का जवाब दीजिए।' + END[0], 'Is chitthi ka jawaab dijiye.' + END[1]), 'cta', dict(shopat=-1, wave=1, top='Comment kijiye', set='cta'))],
  'Dakiya aaj aapke darwaze par ruka hai 📮', 'Aapko aakhri chitthi kab mili thi?', '#dakiya', 'Chitthi ka jawaab', at=.5)
+R0 = [['Mehnat', 'A+', -9], ['Creativity', 'A+', -9], ['Views', 'A+', -9]]
+film(113, 'Deal-Ka-Report-Card', 'marks', 'marks', [
+ (('ये आपकी ब्रांड डील का रिपोर्ट कार्ड है। देखिए, कितने नंबर आए।', 'Ye aapki brand deal ka report card hai. Dekhiye, kitne number aaye.'), 'hook', dict(hold=1, rows=[['Mehnat', '?', -9], ['Creativity', '?', -9], ['Views', '?', -9], ['Kamai', '?', -9]])),
+ (('मेहनत में ए प्लस। क्रिएटिविटी में ए प्लस। व्यूज़ में भी ए प्लस।', 'Mehnat mein A plus. Creativity mein A plus. Views mein bhi A plus.'), 'story', dict(rows=[['Mehnat', 'A+', .1], ['Creativity', 'A+', .42], ['Views', 'A+', .74]], big=['Sab mein A+', .78, '#17905a'])),
+ (('और कमाई में? बस एक थैंक यू।', 'Aur kamai mein? Bas ek thank you.'), 'sting', dict(rows=R0 + [['Kamai', 'Thank you', .55]])),
+ (('क्रिएटर्स, फ़ेल आप नहीं हुए। फ़ेल वो डील हुई।', 'Creators, fail aap nahi hue. Fail wo deal hui.'), 'you', dict(rows=R0 + [['Kamai', 'Thank you', -9]], stamp=.56, big=['Aap fail nahi hue', .16, '#17905a'])),
+ (('अब नया रिपोर्ट कार्ड देखिए। ' + KX[0], 'Ab naya report card dekhiye. ' + KX[1]), 'offer', dict(own=1, flip=.04, old=R0 + [['Kamai', 'Thank you', -9]], shopat=.62, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, top='Har sale par kamai', rows=[['Kamai', 'Aapki', .4], ['Payment', 'Koolex', .57, '#3a57e8'], ['Delivery', 'Koolex', .68, '#e07a16'], ['Support', 'Koolex', .79, '#7a45d8']])),
+ (FO, 'offer', dict(own=1, girl=1, top='Koi bhi creator', rows=[['Followers', 'Kitne bhi', .06], ['Account', 'Public', .6, '#3a57e8']])),
+ (('इस बार पूरे नंबर आपके।' + END[0], 'Is baar poore number aapke.' + END[1]), 'cta', dict(own=1, girl=1, top='Comment kijiye', set='cta', rows=[['Store', 'Aapka', -9], ['Kamai', 'Aapki', -9]]))],
+ 'Aapki brand deal ka report card aa gaya hai 📝', 'Aapki pichhli deal ko kitne number denge?', '#reportcard', 'Poore number', at=.5)
+film(114, 'Captain-Bol-Raha-Hoon', 'vimaan', 'vimaan', [
+ (('मैं आपका कैप्टन बोल रहा हूँ। आपकी रील उड़ान भर चुकी है।', 'Main aapka captain bol raha hoon. Aapki reel udaan bhar chuki hai.'), 'hook', dict(ding=1)),
+ (('बाहर देखिए। व्यूज़, लाइक और शेयर, सब दिख रहे हैं।', 'Baahar dekhiye. Views, likes aur shares, sab dikh rahe hain.'), 'story', dict(low=1, pops=[['Views', .3, 230, 480, '#7a45d8'], ['Likes', .44, 560, 660, '#e8354a'], ['Shares', .58, 850, 450, '#17905a']])),
+ (('बस एक सूचना है। आपकी कमाई किसी और की फ़्लाइट में चली गई है।', 'Bas ek soochna hai. Aapki kamai kisi aur ki flight mein chali gayi hai.'), 'sting', dict(other=.3)),
+ (('क्रिएटर्स, घबराइए मत। हम रास्ता बदल रहे हैं।', 'Creators, ghabraiye mat. Hum raasta badal rahe hain.'), 'you', dict(bank=.45, dusk=1, big=['Raasta badal rahe hain', .5, '#7a45d8'])),
+ (('कूलेक्स एक इंडियन ब्रांड है। हम आपको आपके नाम के ऑनलाइन स्टोर तक ले जाते हैं।', 'Koolex ek Indian brand hai. Hum aapko aapke naam ke online store tak le jaate hain.'), 'offer', dict(own=1, dusk=1, land=.42, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(ground=1, dusk=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(ground=1, dusk=1, flow=1, top='Har sale par kamai', slots=[['Payment', 'hum karenge', .57, 192, '#3a57e8'], ['Delivery', 'hum karenge', .68, 540, '#e07a16'], ['Support', 'hum karenge', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(ground=1, dusk=1, top='Koi bhi creator', slots=[['Followers', 'kitne bhi', .04, 285, '#7a45d8', 440], ['Account', 'public ho', .5, 795, '#3a57e8', 440]])),
+ (('आपकी मंज़िल आ गई है।' + END[0], 'Aapki manzil aa gayi hai.' + END[1]), 'cta', dict(ground=1, dusk=1, top='Comment kijiye', set='cta'))],
+ 'Namaskaar. Main aapka captain bol raha hoon. ✈️', 'Aapki reel kahan tak udi hai?', '#captain', 'Boarding shuru', at=.5, tone='A calm, warm Indian airline captain speaking to passengers, friendly, reassuring, lightly amused, clear')
