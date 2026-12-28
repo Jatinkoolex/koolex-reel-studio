@@ -1,0 +1,16 @@
+{
+ "name": "P143-Aath-Haath",
+ "voice": "g:Achird",
+ "voice_score": 9.2,
+ "note": "Exceptionally natural Indian Hinglish delivery with perfect phrasing, tone, and clarity for an Instagram reel.",
+ "match": 0.887,
+ "look": {
+  "score": 7,
+  "defects": [
+   "objects clipping badly"
+  ],
+  "rationale": "Consistent visual style and clear messaging. Minor text clipping occurs on the store banner in transition frames."
+ },
+ "seconds": 43.7,
+ "delivered": true
+}
