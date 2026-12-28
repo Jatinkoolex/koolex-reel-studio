@@ -1,0 +1,314 @@
+{
+ "id": "P133",
+ "name": "P133-Library-Mein-Mehnat",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Puck",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Achird",
+   "b": "Kore"
+  }
+ ],
+ "engine": "library",
+ "at": 0.5,
+ "mood": "library",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "मैडम, \"मेरी मेहनत\" नाम की किताब मिलेगी?",
+   "cap": "Madam, \"Meri Mehnat\" naam ki kitaab milegi?",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "वो किताब तो हमेशा किसी और के नाम पर रहती है।",
+   "cap": "Wo kitaab to hamesha kisi aur ke naam par rehti hai.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "पर लिखी तो मैंने है! हर रोज़ नई रील बनाकर।",
+   "cap": "Par likhi to maine hai! Har roz nayi reel banakar.",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "क्रिएटर्स के साथ यही होता है। काम उनका, कमाई किसी और की।",
+   "cap": "Creators ke saath yahi hota hai. Kaam unka, kamai kisi aur ki.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "तो मेरे नाम का यहाँ कुछ नहीं है?",
+   "cap": "To mere naam ka yahan kuch nahi hai?",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "है ना! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Hai na! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "उस स्टोर में क्या मिलेगा?",
+   "cap": "Us store mein kya milega?",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?",
+   "cap": "Payment, delivery aur support kaun dekhega?",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Par mere followers to kam hain.",
+   "tone": "a friendly, curious young man talking softly in a library, natural, expressive",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a kind, witty middle-aged librarian, warm and calm, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "book": [
+    "MERI",
+    0.02,
+    "MEHNAT"
+   ],
+   "stamp": 0.5
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "sad",
+   "show": [
+    [
+     "reel",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "sad",
+   "show": [
+    [
+     "text",
+     0.42,
+     "Kaam unka",
+     540,
+     "#3a57e8"
+    ],
+    [
+     "text",
+     0.68,
+     "Kamai kisi aur ki",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "shop": 470,
+   "open": 0.1,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "shop": 470,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "box",
+     0.04,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.24,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.46,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.46
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Library mein apni hi mehnat ki kitaab maangi 📚\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki mehnat abhi kiske naam par hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #library\n\nApne naam ka store: Comment STORE"
+}

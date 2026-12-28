@@ -549,3 +549,29 @@ film(132, 'Kamai-Ka-Moza', 'moza', 'moza', [
  (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=FL)),
  (('अब जोड़ी पूरी।' + END[0], 'Ab jodi poori.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
  'Mehnat wala moza mil gaya. Kamai wala? 🧦', 'Aapke ghar mein kitne moze akele hain?', '#socks', 'Jodi poori', at=.5, tone=D)
+film(133, 'Library-Mein-Mehnat', 'library', 'library', [
+ (('मैडम, "मेरी मेहनत" नाम की किताब मिलेगी?', 'Madam, "Meri Mehnat" naam ki kitaab milegi?'), 'hook', dict(who='a', mb='think')),
+ (('वो किताब तो हमेशा किसी और के नाम पर रहती है।', 'Wo kitaab to hamesha kisi aur ke naam par rehti hai.'), 'story', dict(who='b', ma='wow', book=['MERI', .02, 'MEHNAT'], stamp=.5)),
+ (('पर लिखी तो मैंने है! हर रोज़ नई रील बनाकर।', 'Par likhi to maine hai! Har roz nayi reel banakar.'), 'sting', dict(who='a', ma='sad', mb='sad', show=[['reel', .4]])),
+ (('क्रिएटर्स के साथ यही होता है। काम उनका, कमाई किसी और की।', 'Creators ke saath yahi hota hai. Kaam unka, kamai kisi aur ki.'), 'story', dict(who='b', mb='sad', ma='sad', show=[['text', .42, 'Kaam unka', 540, '#3a57e8'], ['text', .68, 'Kamai kisi aur ki', 540, '#5d6b7e']])),
+ (('तो मेरे नाम का यहाँ कुछ नहीं है?', 'To mere naam ka yahan kuch nahi hai?'), 'you', dict(who='a', ma='sad', mb='think')),
+ (('है ना! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।', 'Hai na! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.'), 'offer', dict(who='b', mb='wow', ma='wow', shop=470, open=.1, top='Koolex: Indian brand')),
+ (('उस स्टोर में क्या मिलेगा?', 'Us store mein kya milega?'), 'you', dict(who='a', ma='think', shop=470, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', dim=1, top='Koolhug', pop=[['toy:grey', 540, 900, 1375, .02]])),
+ (('पेमेंट, डिलीवरी और सपोर्ट कौन देखेगा?', 'Payment, delivery aur support kaun dekhega?'), 'you', dict(who='a', ma='think', show=[['box', .04, 'Payment', 210, '#3a57e8'], ['box', .24, 'Delivery', 540, '#e07a16'], ['box', .46, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।', 'Wo sab Koolex dekhega. Aur har sale par kamai creator ki.'), 'offer', dict(who='b', mb='wow', ma='wow', show=[['text', .03, 'Sab Koolex karega', 540, '#7a45d8'], ['coins', .46]])),
+ (('पर मेरे फ़ॉलोअर्स तो कम हैं।', 'Par mere followers to kam hain.'), 'you', dict(who='a', ma='think', show=[['text', .2, 'Followers kam?', 540, '#5d6b7e']])),
+ (('कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.'), 'cta', dict(who='b', mb='wow', ma='wow', top='Comment kijiye', set='cta'))],
+ 'Library mein apni hi mehnat ki kitaab maangi 📚', 'Aapki mehnat abhi kiske naam par hai?', '#library', 'Apne naam ka store', at=.5, who='abababababab',
+ tone=dict(a='a friendly, curious young man talking softly in a library, natural, expressive', b='a kind, witty middle-aged librarian, warm and calm, natural'), cast=[dict(a='Achird', b='Gacrux'), dict(a='Puck', b='Gacrux'), dict(a='Achird', b='Kore')])
+film(134, 'Girgit-Ka-Apna-Rang', 'girgit', 'girgit', [
+ (('हर ब्रांड के लिए नया रंग। आख़िर आपका अपना रंग कौनसा है?', 'Har brand ke liye naya rang. Aakhir aapka apna rang kaunsa hai?'), 'hook', dict(rang=[['g', -1], ['y', .12], ['b', .3], ['r', .5], ['g', .72]], look='roll')),
+ (('एक ने कहा थोड़ा मज़ाकिया बनिए, दूसरे ने कहा थोड़ा सीरियस, और तीसरे ने कहा थोड़ा कम बोलिए।', 'Ek ne kaha thoda mazaakiya baniye, doosre ne kaha thoda serious, aur teesre ne kaha thoda kam boliye.'), 'story', dict(rang=[['g', -1], ['y', .06], ['b', .36], ['r', .66]], count=[['Mazaakiya', .06, '#e07a16'], ['Serious', .36, '#2f56d8'], ['Kam boliye', .66, '#d6304a']])),
+ (('रंग बदलते बदलते महीना निकल गया, और हाथ में आया बस थैंक यू।', 'Rang badalte badalte mahina nikal gaya, aur haath mein aaya bas thank you.'), 'sting', dict(rang=[['r', -1], ['x', .3]], sad=1, note=.74)),
+ (('क्रिएटर्स, अब अपने ही रंग में रहिए, और अपने नाम से कमाइए।', 'Creators, ab apne hi rang mein rahiye, aur apne naam se kamaaiye.'), 'you', dict(rang=[['x', -1], ['o', .26]], look='up', big=['Apna rang!', .4, '#7a45d8'])),
+ (('कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।', 'Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.'), 'offer', dict(rang=[['o', -1]], shopq=.24, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(own=1, shopq=-9, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .05]])),
+ (EA, 'offer', dict(own=1, shopq=-9, lick=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(own=1, shopq=-9, top='Koi bhi creator', slots=FL)),
+ (('अपना रंग, अपना स्टोर।' + END[0], 'Apna rang, apna store.' + END[1]), 'cta', dict(own=1, shopq=-9, top='Comment kijiye', set='cta'))],
+ 'Har brand ke liye naya rang? 🦎', 'Aapko ab tak sabse ajeeb brief kya mila hai?', '#girgit', 'Apna rang, apna store', at=.5, tone=D)
