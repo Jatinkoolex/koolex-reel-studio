@@ -1,0 +1,325 @@
+{
+ "id": "P159",
+ "name": "P159-Camera-Se-Sharm",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Puck",
+   "b": "Charon"
+  }
+ ],
+ "engine": "oont",
+ "at": 0.4,
+ "mood": "oont",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "कैमरा ऑन होते ही मैं रेत में छुप जाता हूँ!",
+   "cap": "Camera on hote hi main ret mein chhup jaata hoon!",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "बाहर आइए! आपकी रील्स तो बहुत सुंदर हैं।",
+   "cap": "Bahar aaiye! Aapki reels to bahut sundar hain.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  },
+  {
+   "say": "पर उनमें सिर्फ़ हाथ दिखते हैं, चेहरा नहीं।",
+   "cap": "Par unme sirf haath dikhte hain, chehra nahi.",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "तो क्या हुआ? कई क्रिएटर्स ऐसे ही रील्स बनाते हैं।",
+   "cap": "To kya hua? Kai creators aise hi reels banate hain.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  },
+  {
+   "say": "पर स्टोर तो चेहरे वाले ही खोलते होंगे ना?",
+   "cap": "Par store to chehre wale hi kholte honge na?",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, कूलेक्स आपका कॉन्टेंट देखता है। ये इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi, Koolex aapka content dekhta hai. Ye Indian brand aapke naam ka online store banata hai.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  },
+  {
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट के लिए तो सामने आना पड़ेगा?",
+   "cap": "Payment, delivery, support ke liye to saamne aana padega?",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, वो सब कूलेक्स करेगा। आप बस शेयर कीजिए, हर सेल पर कमाई आपकी।",
+   "cap": "Nahi, wo sab Koolex karega. Aap bas share kijiye, har sale par kamai aapki.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a shy, nervous and very funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। अब शर्माइए मत, कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Ab sharmaiye mat, comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, kind and playful friend, natural and encouraging",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "hide": 1,
+   "cam": 1,
+   "flash": 1,
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "hide": 1,
+   "up": 0.3,
+   "cam": 1,
+   "ma": "smile",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Sundar reels",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "smile",
+   "hands": 0.12
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "zoom": "b",
+   "show": [
+    [
+     "text",
+     0.1,
+     "To kya hua?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.2,
+     "Chehra zaroori?",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 400,
+   "open": 0.42,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 400,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.24,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.4,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.05,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Sharmaiye mat"
+  }
+ ],
+ "caption": "Camera on hote hi main chhup jaata hoon 🙈\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap reel mein chehra dikhate hain ya nahi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #camerashy\n\nSharmaiye mat: Comment STORE"
+}
