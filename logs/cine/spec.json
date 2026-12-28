@@ -1,60 +1,97 @@
 {
- "id": "P154",
- "name": "P154-Nani-Ka-Achaar",
+ "id": "P153",
+ "name": "P153-Ninyaanve-Steps",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Puck",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  }
  ],
- "engine": "achaar",
- "at": 0.35,
- "mood": "achaar",
- "style": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs",
+ "engine": "manual",
+ "at": 0.62,
+ "mood": "manual",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक नानी थीं, जिनका अचार पूरा मोहल्ला माँगता था।",
-   "cap": "Ek nani thi, jinka achaar poora mohalla maangta tha.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "अपना स्टोर बनाना है? इसमें तो निन्यानवे स्टेप्स लिखे हैं!",
+   "cap": "Apna store banana hai? Isme to 99 steps likhe hain!",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
   },
   {
-   "say": "वो हँसकर कहती थीं, ये तो मेरा शौक़ है। और हर डिब्बा मुफ़्त चला जाता था।",
-   "cap": "Wo hanskar kehti thi, ye to mera shauk hai. Aur har dibba muft chala jaata tha.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "दिखाइए ज़रा। पहले क्या करना है?",
+   "cap": "Dikhaiye zara. Pehle kya karna hai?",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
   },
   {
-   "say": "फिर एक दिन उन्होंने डिब्बे पर नाम लिख दिया। शौक़ वही रहा, पर अब पहचान भी थी।",
-   "cap": "Phir ek din unhone dibbe par naam likh diya. Shauk wahi raha, par ab pehchaan bhi thi.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "वेबसाइट बनाइए, पेमेंट जोड़िए, डिलीवरी सँभालिए, और सबको सपोर्ट दीजिए।",
+   "cap": "Website banaiye, payment jodiye, delivery sambhaliye, aur sabko support dijiye.",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
   },
   {
-   "say": "क्रिएटर्स, आपकी रील्स भी वही अचार हैं। सबको पसंद हैं, पर उन पर नाम कहाँ है?",
-   "cap": "Creators, aapki reels bhi wahi achaar hain. Sabko pasand hain, par un par naam kahan hai?",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "बस, रुकिए। क्रिएटर्स के लिए ये सब कूलेक्स कर देता है।",
+   "cap": "Bas, rukiye. Creators ke liye ye sab Koolex kar deta hai.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "कूलेक्स कौन है?",
+   "cap": "Koolex kaun hai?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाकर देता है।",
+   "cap": "Ek Indian brand, jo aapke naam ka online store banakar deta hai.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
   },
   {
-   "say": "शौक़ पर अपना नाम लिखिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Shauk par apna naam likhiye. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs"
+   "say": "तो मेरे हिस्से कितने स्टेप्स बचे?",
+   "cap": "To mere hisse kitne steps bache?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "सिर्फ़ एक। अपने फ़ॉलोअर्स के साथ शेयर कीजिए। हर सेल पर कमाई आपकी।",
+   "cap": "Sirf ek. Apne followers ke saath share kijiye. Har sale par kamai aapki.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a confused, slightly panicked but funny young man talking to a friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो। अब ये काग़ज़ फेंकिए और कमेंट में स्टोर लिखिए। डी एम कूलेक्स करेगा।",
+   "cap": "Kitne bhi, bas account public ho. Ab ye kaagaz phenkiye aur comment mein STORE likhiye. DM Koolex karega.",
+   "tone": "a calm, cheerful and confident young woman helping a friend, natural",
+   "who": "b"
   }
  ],
  "shots": [
@@ -64,7 +101,11 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "roll": 1
   },
   {
    "set": "v",
@@ -73,7 +114,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "give": 0.45
+   "who": "b",
+   "ma": "think",
+   "roll": 1,
+   "show": [
+    [
+     "text",
+     0.3,
+     "Pehle kya?",
+     540,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -82,11 +134,26 @@
    ],
    "sky": "s",
    "pop": [],
-   "name": 0.42,
-   "big": [
-    "Ab pehchaan bhi",
-    0.74,
-    "#c2255c"
+   "who": "a",
+   "ma": "sad",
+   "mb": "smile",
+   "rows": [
+    [
+     "Website",
+     0.04
+    ],
+    [
+     "Payment",
+     0.28
+    ],
+    [
+     "Delivery",
+     0.5
+    ],
+    [
+     "Support",
+     0.74
+    ]
    ]
   },
   {
@@ -96,11 +163,29 @@
    ],
    "sky": "s",
    "pop": [],
-   "reels": 1,
-   "big": [
-    "Aapki reels",
-    0.1,
-    "#3a57e8"
+   "who": "b",
+   "ma": "wow",
+   "rows": [
+    [
+     "Website",
+     -1,
+     0.42
+    ],
+    [
+     "Payment",
+     -1,
+     0.54
+    ],
+    [
+     "Delivery",
+     -1,
+     0.66
+    ],
+    [
+     "Support",
+     -1,
+     0.78
+    ]
    ]
   },
   {
@@ -110,8 +195,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": 0.4,
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Koolex?",
+     540,
+     "#3a57e8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -119,18 +213,12 @@
     5
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     940,
-     1385,
-     0.05
-    ]
-   ],
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 470,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -139,32 +227,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
-    [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
-     "#7a45d8"
-    ]
-   ]
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 470,
+   "top": "Store mein kya?"
   },
   {
    "set": "v",
@@ -172,52 +239,99 @@
     7
    ],
    "sky": "s",
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "top": "Koi bhi creator",
-   "slots": [
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
-    ],
+     "text",
+     0.2,
+     "Mere steps?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "one": 0.05
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
     [
-     "Account",
-     "public ho",
-     0.5,
-     795,
-     "#3a57e8",
-     440
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#7a45d8"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    11
    ],
    "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "top": "Shauk par naam"
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "99 nahi, sirf 1"
   }
  ],
- "caption": "Nani ka achaar aur aapki reels 🥭\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki nani ya dadi ke haath ka kya sabse achha hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #nani\n\nShauk par apna naam: Comment STORE",
+ "caption": "Store banane ke 99 steps? Ya sirf 1? 📄\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko sabse mushkil step kaunsa lagta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #easysteps\n\n99 nahi, sirf 1: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.906,
+  "name": "Achird+Leda",
+  "score": 9.0,
+  "match": 0.878,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 10,
+   "clarity": 9,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent story-telling tone transition into a warm, engaging pitch with clear Hinglish articulation.",
-   "score": 9.2
+   "note": "Fantastic dual-voice conversational delivery with natural pauses, realistic cadence, and engaging reel-ready dynamics.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
