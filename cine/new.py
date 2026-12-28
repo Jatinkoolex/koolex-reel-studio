@@ -964,3 +964,29 @@ film(164, 'Chhote-Sheher-Ke-Creator', 'moti', 'moti', [
  (FO, 'offer', dict(shopq=-9, sky=2, top='Koi bhi sheher', slots=FL)),
  (('पता वही रहेगा, बस एक स्टोर जुड़ जाएगा। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Pata wahi rahega, bas ek store jud jaayega. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=1, top='Apne sheher se', set='cta'))],
  'Creator banne ke liye bada sheher zaroori hai? 🐶', 'Aap kis sheher se reels banate hain?', '#smalltown', 'Apne sheher se', at=.4, tone=D)
+film(165, 'Us-Creator-Ke-Das-Lakh', 'hawa', 'hawa', [
+ (('उस क्रिएटर के दस लाख फ़ॉलोअर्स हैं! और मेरे?', 'Us creator ke das lakh followers hain! Aur mere?'), 'hook', dict(who='a', ma='sad', puff=1.18)),
+ (('फिर गिनने लगीं? देखिए, आप फूल रही हैं।', 'Phir ginne lagin? Dekhiye, aap phool rahi hain.'), 'story', dict(who='b', ma='think', puff=1.42, show=[['text', .45, 'Phool rahi hain!', 540, '#e8354a']])),
+ (('फूलूँगी ही! बड़े क्रिएटर्स को सब कुछ मिल जाता है।', 'Phoolungi hi! Bade creators ko sab kuch mil jaata hai.'), 'story', dict(who='a', ma='sad', mb='think', puff=1.5, show=[['text', .4, 'Sab bado ko?', 540, '#7a45d8']])),
+ (('एक जगह ऐसी है जहाँ फ़ॉलोअर्स की गिनती ही नहीं होती।', 'Ek jagah aisi hai jahan followers ki ginti hi nahi hoti.'), 'you', dict(who='b', ma='think', puff=1.3, zoom='b', show=[['text', .55, 'Ginti nahi', 540, '#18935a']])),
+ (('ऐसी कौन सी जगह है?', 'Aisi kaun si jagah hai?'), 'you', dict(who='a', ma='wow', puff=1.2, show=[['text', .1, 'Kaun si?', 540, '#e07a16']])),
+ (('कूलेक्स। ये इंडियन ब्रांड क्रिएटर्स के लिए उनके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex. Ye Indian brand creators ke liye unke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', puff=1.12, shop=440, open=.08, top='Koolex: Indian brand')),
+ (('और मेरे स्टोर में क्या मिलेगा?', 'Aur mere store mein kya milega?'), 'you', dict(who='a', ma='think', puff=1.1, on=1, shop=440, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।', 'Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.'), 'offer', dict(who='b', ma='wow', puff=1.1, on=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट?', 'Aur payment, delivery, support?'), 'you', dict(who='a', ma='sad', puff=1.15, on=1, show=[['box', .1, 'Payment', 210, '#3a57e8'], ['box', .34, 'Delivery', 540, '#e07a16'], ['box', .58, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स सँभालता है। आप बस शेयर कीजिए, और अकाउंट पब्लिक रखिए।', 'Wo sab Koolex sambhalta hai. Aap bas share kijiye, aur account public rakhiye.'), 'offer', dict(who='b', ma='smile', puff=1.05, on=1, show=[['text', .04, 'Sab Koolex karega', 540, '#7a45d8'], ['text', .62, 'Account public ho', 540, '#3a57e8']])),
+ (('लीजिए, मेरी तो सारी हवा निकल गई!', 'Lijiye, meri to saari hawa nikal gayi!'), 'you', dict(who='a', ma='wow', mb='wow', puff=.88, burst=1, on=1, zoom='a', show=[['text', .4, 'Hawa nikal gayi', 540, '#e0407a']])),
+ (('अब तुलना छोड़िए। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Ab tulna chhodiye. Comment mein STORE likhiye, DM Koolex karega.'), 'cta', dict(who='b', ma='wow', puff=.95, on=1, top='Tulna chhodiye', set='cta'))],
+ 'Us creator ke das lakh followers, aur mere? 🐡', 'Aap kis creator se khud ko compare karte hain?', '#comparison', 'Tulna chhodiye', at=.35, who='abababababab',
+ tone=dict(a='a dramatic, jealous, sweet and very funny young woman talking to an old friend, natural', b='a slow, deep, calm and kind older man, amused, warm and natural'), cast=[dict(a='Leda', b='Charon'), dict(a='Leda', b='Iapetus'), dict(a='Kore', b='Charon')])
+film(166, 'Mehnga-Camera-Aa-Jaaye', 'jugaad', 'jugaad', [
+ (('महँगा कैमरा आ जाए, फिर क्रिएटर बनूँगा।', 'Mehnga camera aa jaaye, phir creator banunga.'), 'hook', dict()),
+ (('फिर रिंग लाइट चाहिए, फिर माइक, फिर ट्राइपॉड, और लिस्ट कभी ख़त्म नहीं होती।', 'Phir ring light chahiye, phir mic, phir tripod, aur list kabhi khatam nahi hoti.'), 'story', dict(list=[['Camera', .02], ['Ring light', .14], ['Mic', .38], ['Tripod', .54], ['Aur...', .72]])),
+ (('जबकि किताबों का ट्राइपॉड घर में है, खिड़की की लाइट मुफ़्त है, और फ़ोन हाथ में है।', 'Jabki kitaabon ka tripod ghar mein hai, khidki ki light muft hai, aur phone haath mein hai.'), 'you', dict(kit=[.1, .42, .74])),
+ (('लोग कैमरा नहीं, आपको देखने आते हैं।', 'Log camera nahi, aapko dekhne aate hain.'), 'you', dict(rec=1, big=['Log aapko dekhte hain', .35, '#e0407a'])),
+ (('और अपना स्टोर भी इसी फ़ोन से चलेगा। कूलेक्स, एक इंडियन ब्रांड, उसे आपके नाम से बनाता है।', 'Aur apna store bhi isi phone se chalega. Koolex, ek Indian brand, use aapke naam se banata hai.'), 'offer', dict(shopq=.2, sky=0, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=2, side=1, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, sky=3, side=1, top='Creators ke liye', slots=FL)),
+ (('कैमरा बाद में आ जाएगा। आज बस कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Camera baad mein aa jaayega. Aaj bas comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=1, side=1, top='Phone kaafi hai', set='cta'))],
+ 'Mehnga camera aa jaaye, phir shuru karunga? 📷', 'Aapka sabse mazedaar jugaad kya hai?', '#jugaad', 'Phone kaafi hai', at=.4, tone=D)
