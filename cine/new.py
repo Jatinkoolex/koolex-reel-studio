@@ -860,3 +860,29 @@ film(156, 'Sher-Papa-Aur-Reels', 'sher', 'sher', [
  (('तो देर किस बात की? कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा!', 'To der kis baat ki? Comment mein STORE likhiye, DM Koolex karega!'), 'cta', dict(who='a', ma='wow', mb='wow', on=1, top='Papa bhi maan gaye', set='cta'))],
  'Papa ne poocha: ye reel reel kab tak? 🦁', 'Aapke ghar mein reels par sabse zyada kaun bolta hai?', '#papa', 'Papa bhi maan gaye', at=.35, who='ababababababa',
  tone=dict(a='a gruff but loving Indian father, dry humour, natural', b='a cheerful, clever young woman talking to her father, natural'), cast=[dict(a='Iapetus', b='Leda'), dict(a='Charon', b='Leda'), dict(a='Iapetus', b='Kore')])
+film(157, 'Har-Saal-Wahi-Resolution', 'panda', 'panda', [
+ (('क्रिएटर्स, हर न्यू ईयर पर वही रेज़ोल्यूशन: इस साल रील्स से कमाई होगी!', 'Creators, har New Year wahi resolution: reels se kamai hogi!'), 'hook', dict()),
+ (('दो हज़ार पच्चीस में लिखा था। दो हज़ार छब्बीस में भी लिखा था।', '2025 mein likha tha. 2026 mein bhi likha tha.'), 'story', dict(years=[['2025', .06, 290, -.06], ['2026', .54, 790, .06]])),
+ (('और हर बार जनवरी ख़त्म होते होते वो काग़ज़ कूड़ेदान में चला गया।', 'Aur har baar January khatam hote hote wo kaagaz kudedaan mein chala gaya.'), 'sting', dict(bin=.5, gl=1)),
+ (('ग़लती आपकी नहीं थी। इरादा तो था, बस कोई रास्ता नहीं था।', 'Galti aapki nahi thi. Iraada to tha, bas koi raasta nahi tha.'), 'you', dict(road=1, big=['Raasta?', .55, '#e8354a'])),
+ (('इस बार रास्ता है। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Is baar raasta hai. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(shopq=.06, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, dim=1, top='Koolhug', pop=[['toy:grey', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, top='Koi bhi creator', slots=FL)),
+ (('इस बार रेज़ोल्यूशन मत लिखिए, कमेंट में स्टोर लिखिए। हम डी एम करेंगे। हैप्पी न्यू ईयर!', 'Is baar resolution mat likhiye, comment mein STORE likhiye. Hum DM karenge. Happy New Year!'), 'cta', dict(shopq=-9, top='2027 alag hoga', set='cta'))],
+ 'Har saal wahi resolution? 🐼 2027 alag hoga', 'Aapka 2027 ka resolution kya hai?', '#newyear2027', 'Resolution nahi, STORE likhiye', at=.42, tone=D)
+film(158, 'Followers-Ko-Kya-Milega', 'khargosh', 'khargosh', [
+ (('मैं स्टोर खोल लूँ, पर मेरे फ़ॉलोअर्स को क्या मिलेगा?', 'Main store khol loon, par mere followers ko kya milega?'), 'hook', dict(who='a', ma='think', mb='smile')),
+ (('डिस्काउंट। और कितना मिलेगा, ये आप ख़ुद तय करते हैं।', 'Discount. Aur kitna milega, ye aap khud tay karte hain.'), 'offer', dict(who='b', ma='wow', gift=.05, show=[['text', .02, 'Discount', 540, '#18935a'], ['text', .42, 'Kitna? Aap tay karein', 540, '#7a45d8']])),
+ (('सच? मतलब उन्हें लगेगा कि मैं उनके लिए कुछ लाया हूँ!', 'Sach? Matlab unhe lagega ki main unke liye kuch laaya hoon!'), 'story', dict(who='a', ma='wow', gift=-1, zoom='a', show=[['text', .4, 'Unke liye tohfa', 540, '#e0407a']])),
+ (('बिल्कुल। क्रिएटर्स की पसंद पर लोग भरोसा करते हैं।', 'Bilkul. Creators ki pasand par log bharosa karte hain.'), 'you', dict(who='b', ma='smile', mb='smile', gift=-1, show=[['text', .3, 'Bharosa', 540, '#3a57e8']])),
+ (('पर स्टोर बनाता कौन है?', 'Par store banata kaun hai?'), 'you', dict(who='a', ma='think', show=[['text', .2, 'Kaun banata hai?', 540, '#e07a16']])),
+ (('कूलेक्स। एक इंडियन ब्रांड, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex. Ek Indian brand, jo aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=440, open=.35, top='Koolex: Indian brand')),
+ (('और उसमें मिलता क्या है?', 'Aur usme milta kya hai?'), 'you', dict(who='a', ma='think', on=1, shop=440, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1385, .02]])),
+ (('मैं तेज़ भागता हूँ, पर पेमेंट, डिलीवरी, सपोर्ट मुझसे नहीं होगा!', 'Main tez bhaagta hoon, par payment, delivery, support mujhse nahi hoga!'), 'you', dict(who='a', ma='sad', on=1, show=[['box', .3, 'Payment', 210, '#3a57e8'], ['box', .44, 'Delivery', 540, '#e07a16'], ['box', .58, 'Support', 870, '#7a45d8']])),
+ (('आप बस शेयर कीजिए। बाक़ी कूलेक्स करेगा, और हर सेल पर कमाई आपकी।', 'Aap bas share kijiye. Baaki Koolex karega, aur har sale par kamai aapki.'), 'offer', dict(who='b', ma='wow', on=1, show=[['text', .05, 'Baaki Koolex karega', 540, '#7a45d8'], ['coins', .56]])),
+ (('फ़ॉलोअर्स कितने चाहिए?', 'Followers kitne chahiye?'), 'you', dict(who='a', ma='think', on=1, show=[['text', .1, 'Followers?', 540, '#3a57e8']])),
+ (('कितने भी, बस अकाउंट पब्लिक हो। इस बार सो मत जाइएगा! कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा।', 'Kitne bhi, bas account public ho. Is baar so mat jaiyega! Comment mein STORE likhiye, DM Koolex karega.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Is baar soiye mat', set='cta'))],
+ 'Mere followers ko kya milega? Kachhue ne bataya 🐢', 'Aap apne followers ko kitna discount denge?', '#kachhuaaurkhargosh', 'Is baar soiye mat', at=.45, who='abababababab',
+ tone=dict(a='a quick, excitable and funny young man talking to an old friend, natural', b='a calm, wise and dryly funny older man, warm and natural'), cast=[dict(a='Puck', b='Charon'), dict(a='Achird', b='Charon'), dict(a='Puck', b='Iapetus')])
