@@ -1,13 +1,16 @@
 {
  "name": "P145-Momo-Beche-Kya",
- "voice": "g:Iapetus",
+ "voice": "g:Achird",
  "voice_score": 9.2,
- "note": "Exceptionally natural conversational tone with perfect clarity and well-timed pauses suited for an Instagram reel.",
- "match": 0.912,
+ "note": "Excellent conversational flow; the subtle chuckle after 'nahi na' makes it feel very authentic and relatable for an Instagram audience.",
+ "match": 0.831,
  "look": {
-  "score": 9,
-  "defects": []
+  "score": 7,
+  "defects": [
+   "important text 'AAPKA STORE' cut off by container edge in frame 13",
+   "text partially obscured by character in frame 12"
+  ]
  },
- "seconds": 49.7,
+ "seconds": 39.6,
  "delivered": true
 }
