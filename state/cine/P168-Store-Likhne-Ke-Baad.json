@@ -1,0 +1,13 @@
+{
+ "name": "P168-Store-Likhne-Ke-Baad",
+ "voice": "Puck+Leda",
+ "voice_score": 8.65,
+ "note": "Excellent conversational flow and natural Hinglish accent; sounds like a real interaction between two people.",
+ "match": 0.907,
+ "look": {
+  "score": 7,
+  "defects": []
+ },
+ "seconds": 49.1,
+ "delivered": true
+}
