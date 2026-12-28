@@ -1,39 +1,39 @@
 {
- "id": "P94",
- "name": "P94-Cheenti-Ka-Pahaad",
+ "id": "P92",
+ "name": "P92-Shatranj-Ka-Raaz",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "cheenti",
+ "engine": "shatranj",
  "at": 0.5,
- "mood": "cheenti",
+ "mood": "shatranj",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये छोटी सी चींटी रोज़ एक पहाड़ उठाती है।",
-   "cap": "Ye chhoti si cheenti roz ek pahaad uthaati hai.",
+   "say": "शतरंज का सबसे ख़ास मोहरा राजा नहीं होता।",
+   "cap": "Shatranj ka sabse khaas mohra raja nahi hota.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "मीठा वो ढूँढती है। मेहनत वो करती है। पर ढेर किसी और का बड़ा होता है।",
-   "cap": "Meetha wo dhoondhti hai. Mehnat wo karti hai. Par dher kisi aur ka bada hota hai.",
+   "say": "वो है छोटा सा प्यादा। जो हमेशा सबसे आगे चलता है।",
+   "cap": "Wo hai chhota sa pyaada. Jo hamesha sabse aage chalta hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "ज़रा ऊपर देखिए। इसने क्या क्या उठा रखा है।",
-   "cap": "Zara upar dekhiye. Isne kya kya utha rakha hai.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "आइडिया। शूट। एडिट। और रात भर की जाग।",
-   "cap": "Idea. Shoot. Edit. Aur raat bhar ki jaag.",
+   "say": "वार वो झेलता है। और जीत राजा की कहलाती है।",
+   "cap": "Vaar wo jhelta hai. Aur jeet raja ki kehlaati hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "क्रिएटर्स, ये चींटी आप हैं। अब ये मिठास अपने घर ले जाइए।",
-   "cap": "Creators, ye cheenti aap hain. Ab ye mithaas apne ghar le jaaiye.",
+   "say": "पर एक राज़ है। जो प्यादा आख़िरी ख़ाने तक पहुँचता है, वो सबसे ताक़तवर बन जाता है।",
+   "cap": "Par ek raaz hai. Jo pyaada aakhri khaane tak pahunchta hai, wo sabse taaqatwar ban jaata hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "क्रिएटर्स, सबसे आगे आप चलते हैं। अब ताज की बारी आपकी।",
+   "cap": "Creators, sabse aage aap chalte hain. Ab taaj ki baari aapki.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब ढेर आपका। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab dher aapka. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब चाल आपकी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab chaal aapki. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -70,8 +70,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "hill": 1,
-   "walk": 150
+   "army": 1,
+   "steps": [],
+   "pz": 2,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ]
   },
   {
    "set": "v",
@@ -80,7 +87,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "heap": 1
+   "army": 1,
+   "foes": 1,
+   "steps": [
+    0.5,
+    0.72
+   ],
+   "pz": 5,
+   "cam": [
+    0.5,
+    2.6,
+    2.5,
+    470
+   ],
+   "cam2": [
+    0.5,
+    1.7,
+    2.3,
+    470
+   ]
   },
   {
    "set": "v",
@@ -89,21 +114,27 @@
    ],
    "sky": "s",
    "pop": [],
-   "tower": 1,
-   "plain": 1,
-   "climb": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     1000
-    ],
-    [
-     0.62,
-     40
-    ]
+   "army": 1,
+   "foes": 1,
+   "steps": [],
+   "pz": 3,
+   "sad": 1,
+   "hits": [
+    0.12,
+    0.32
+   ],
+   "jeet": 0.6,
+   "cam": [
+    0.5,
+    1.7,
+    2.3,
+    470
+   ],
+   "cam2": [
+    0.5,
+    2.2,
+    2.4,
+    620
    ]
   },
   {
@@ -113,34 +144,25 @@
    ],
    "sky": "s",
    "pop": [],
-   "tower": 1,
-   "tags": [
-    0.03,
-    0.2,
-    0.36,
+   "steps": [
+    0.3,
+    0.42,
     0.54
    ],
-   "climb": [
-    [
-     0,
-     40
-    ],
-    [
-     0.18,
-     300
-    ],
-    [
-     0.34,
-     620
-    ],
-    [
-     0.52,
-     900
-    ],
-    [
-     0.8,
-     1120
-    ]
+   "pz": 3,
+   "glow": 1,
+   "turn": 0.68,
+   "cam": [
+    0.5,
+    2.1,
+    2.3,
+    520
+   ],
+   "cam2": [
+    0.5,
+    2.5,
+    2.35,
+    560
    ]
   },
   {
@@ -150,21 +172,10 @@
    ],
    "sky": "s",
    "pop": [],
-   "tower": 1,
-   "climb": [
-    [
-     0,
-     1120
-    ],
-    [
-     0.02,
-     0
-    ]
-   ],
-   "look": 0.3,
+   "wall": 0.3,
    "big": [
-    "Ye cheenti AAP hain!",
-    0.3
+    "Ye pyaada AAP hain!",
+    0.34
    ]
   },
   {
@@ -173,12 +184,25 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "tower": 1,
-   "fall": 0.02,
+   "pop": [
+    [
+     "card:KOOLEX/Indian brand/#d32440",
+     540,
+     480,
+     690,
+     0.05
+    ]
+   ],
    "store": 1,
-   "rise": 0.26,
-   "top": "Koolex: Indian brand"
+   "rise": 0.5,
+   "glow": 2,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
+   "top": "Ab apna store"
   },
   {
    "set": "v",
@@ -188,7 +212,7 @@
    "sky": "s",
    "pop": [
     [
-     "toy:pink",
+     "toy:blue",
      540,
      900,
      1375,
@@ -197,6 +221,12 @@
    ],
    "store": 1,
    "dim": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
    "top": "Koolhug"
   },
   {
@@ -206,33 +236,39 @@
    ],
    "sky": "s",
    "pop": [],
-   "px": 700,
-   "heap": 2,
+   "store": 1,
+   "flow": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
    "top": "Har sale par kamai",
-   "grow": [
+   "pc": [
     [
-     196,
-     "mushroom",
-     0.57,
+     "rook",
      "Payment",
      "hum karenge",
-     "#17905a"
+     0.57,
+     200,
+     "#17a673"
     ],
     [
-     540,
-     "mushroom",
-     0.68,
+     "knight",
      "Delivery",
      "hum karenge",
-     "#e8740c"
+     0.68,
+     540,
+     "#e07a16"
     ],
     [
-     884,
-     "mushroom",
-     0.79,
+     "bishop",
      "Support",
      "hum karenge",
-     "#4c6dff"
+     0.79,
+     880,
+     "#3a57e8"
     ]
    ]
   },
@@ -243,25 +279,30 @@
    ],
    "sky": "s",
    "pop": [],
-   "px": 1200,
-   "small": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
    "top": "Koi bhi creator",
-   "grow": [
+   "pc": [
     [
-     290,
-     "daisy",
-     0.04,
+     "pawns",
      "Followers",
      "kitne bhi",
+     0.04,
+     285,
      "#7a45d8"
     ],
     [
-     790,
-     "daisy",
-     0.5,
+     "queen",
      "Account",
      "public ho",
-     "#d3224a"
+     0.5,
+     795,
+     "#d32440",
+     300
     ]
    ]
   },
@@ -274,23 +315,28 @@
    "pop": [],
    "store": 1,
    "cta2": 1,
-   "pals": 1,
+   "cam": [
+    0.5,
+    2.5,
+    2.35,
+    560
+   ],
    "top": "Comment kijiye"
   }
  ],
- "caption": "Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap roz kya kya uthaate hain? Idea, shoot, edit? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #cheenti\n\nAb dher aapka: Comment STORE",
+ "caption": "Shatranj ka sabse khaas mohra raja nahi hota. Phir kaun? ♟️👑\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap khud ko kaunsa mohra maante hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #shatranj\n\nAb chaal aapki: Comment STORE",
  "voice": {
   "name": "g:Achird",
-  "score": 9.0,
-  "match": 0.872,
+  "score": 9.2,
+  "match": 0.904,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Good pacing, pacing could be slightly more engaging for an IG reel.",
-   "score": 9.0
+   "note": "Brilliant delivery with the right narrative build-up and conversational tone.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
