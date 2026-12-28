@@ -1,44 +1,44 @@
 {
- "id": "P80",
- "name": "P80-Chidiya-Aur-Beej",
+ "id": "P81",
+ "name": "P81-Naav-Wale-Bhaiya",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "beej",
+ "engine": "naav",
  "at": 0.52,
- "mood": "safari",
+ "mood": "river",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक चिड़िया थी, जो रोज़ एक बीज गिराती थी।",
-   "cap": "Ek chidiya thi, jo roz ek beej giraati thi.",
+   "say": "एक नाव वाला था, जो सबको पार पहुँचाता था।",
+   "cap": "Ek naav wala tha, jo sabko paar pahunchata tha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "पहले एक पेड़ उगा, फिर दूसरा। और एक दिन पूरा जंगल बन गया।",
-   "cap": "Pehle ek ped uga, phir doosra. Aur ek din poora jungle ban gaya.",
+   "say": "सुबह से शाम तक, एक के बाद एक चक्कर।",
+   "cap": "Subah se shaam tak, ek ke baad ek chakkar.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "सबने उन पेड़ों पर घर बनाए, और कहा थैंक यू।",
-   "cap": "Sabne un pedon par ghar banaye, aur kaha thank you.",
+   "say": "लोग उस पार ख़रीदारी करते, और उसे कहते थैंक यू।",
+   "cap": "Log us paar khareedari karte, aur use kehte thank you.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "फिर बारिश आई। घर सबके पास था, बस उसके पास नहीं।",
-   "cap": "Phir baarish aayi. Ghar sabke paas tha, bas uske paas nahi.",
+   "say": "रात को वो अकेला लौटा। नाव भी ख़ाली, जेब भी।",
+   "cap": "Raat ko wo akela lauta. Naav bhi khaali, jeb bhi.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "उसने पानी में झाँका। क्रिएटर्स, उसमें आप दिखे।",
-   "cap": "Usne paani mein jhaanka. Creators, usme aap dikhe.",
+   "say": "फिर कोहरा छँटा। क्रिएटर्स, वो नाव आपकी रील थी। और नाव वाले आप।",
+   "cap": "Phir kohra chhanta. Creators, wo naav aapki reel thi. Aur naav wale aap.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "आपकी रील से दुकान किसी और की बढ़ती है।",
-   "cap": "Aapki reel se dukaan kisi aur ki badhti hai.",
+   "say": "लोग आपकी रील से किसी और की दुकान पहुँचते हैं।",
+   "cap": "Log aapki reel se kisi aur ki dukaan pahunchte hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
@@ -62,8 +62,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "इस बार बीज अपनी ज़मीन में। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Is baar beej apni zameen mein. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अब सबको अपने किनारे उतारिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab sabko apne kinaare utaariye. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -73,54 +73,43 @@
    "lines": [
     0
    ],
-   "sky": "b",
+   "sky": "dawn",
    "pop": [],
-   "g": [
-    -1.2,
-    0.9
-   ]
+   "path": "go",
+   "pax": 3
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "b",
+   "sky": "day",
    "pop": [],
-   "g": [
-    0.9,
-    15.2
-   ]
+   "laps": 3
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "b",
+   "sky": "dusk",
    "pop": [],
-   "nests": 1,
-   "hero": "fly",
+   "land": 1,
+   "shop": 460,
+   "glow": 1,
    "say": [
     [
      "Thank you!",
-     250,
-     480,
+     800,
+     560,
      0.62,
      1
     ],
     [
      "Thank you!",
-     800,
-     440,
-     0.72,
-     1
-    ],
-    [
-     "Thank you!",
-     540,
-     350,
-     0.82,
+     620,
+     690,
+     0.74,
      1
     ]
    ]
@@ -130,37 +119,41 @@
    "lines": [
     3
    ],
-   "sky": "b",
+   "sky": "dusk",
    "pop": [],
-   "nests": 2,
-   "rain": 1,
-   "hero": "wet"
+   "to": "night",
+   "path": "back",
+   "shop": 460,
+   "glow": 1,
+   "sad": 1
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "b",
+   "sky": "night",
    "pop": [],
-   "pud": 1
+   "fog": 0.3
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "b",
-   "top": "Beej aapka, ghar unka",
+   "sky": "day",
+   "top": "Kinaara kisi aur ka",
    "pop": [],
-   "you": 1,
-   "shop": 1,
+   "phone": 1,
+   "kisi": 1,
+   "shop": 460,
+   "ferry": 1,
    "say": [
     [
      "Thank you!",
      330,
-     900,
-     0.74,
+     850,
+     0.72,
      1
     ]
    ]
@@ -170,18 +163,18 @@
    "lines": [
     6
    ],
-   "sky": "b",
-   "top": "Ab aapka store",
+   "sky": "morn",
+   "top": "Ab aapka kinaara",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
-     540,
-     500,
+     300,
+     480,
      700,
      0.08
     ]
    ],
-   "you": 1,
+   "phone": 1,
    "own": 1,
    "rise": 0.5
   },
@@ -190,17 +183,17 @@
    "lines": [
     7
    ],
-   "sky": "b",
+   "sky": "morn",
    "top": "Koolhug",
    "pop": [
     [
-     "toy:pink",
+     "toy:purple",
      540,
-     900,
+     880,
      1375
     ]
    ],
-   "you": 1,
+   "phone": 1,
    "own": 1,
    "dim": 1
   },
@@ -209,7 +202,7 @@
    "lines": [
     8
    ],
-   "sky": "b",
+   "sky": "morn",
    "top": "Har sale par kamai",
    "pop": [
     [
@@ -234,16 +227,17 @@
      0.78
     ]
    ],
-   "you": 1,
+   "phone": 1,
    "own": 1,
-   "flow": 1
+   "flow": 1,
+   "ferry": 1
   },
   {
    "set": "v",
    "lines": [
     9
    ],
-   "sky": "b",
+   "sky": "morn",
    "top": "Koi bhi creator",
    "pop": [
     [
@@ -261,36 +255,38 @@
      0.5
     ]
    ],
-   "you": 1,
+   "phone": 1,
    "own": 1,
-   "flow": 1
+   "flow": 1,
+   "ferry": 1
   },
   {
    "set": "cta",
    "lines": [
     10
    ],
-   "sky": "b",
+   "sky": "morn",
    "top": "Comment kijiye",
    "pop": [],
-   "you": 1,
+   "phone": 1,
    "own": 1,
-   "flow": 1
+   "flow": 1,
+   "ferry": 1
   }
  ],
- "caption": "Ek chidiya thi. Usne poora jungle ugaya… 🐦🌱\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke beej kiski zameen mein ug rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApni zameen, apna store: Comment STORE",
+ "caption": "Ek naav wala tha. Sabko paar pahunchaya, khud khaali lauta… 🛶\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki naav logon ko kiske kinaare utaarti hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna kinaara, apna store: Comment STORE",
  "ver": "-v2",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 8.73,
-  "match": 0.904,
+  "name": "g:Achird",
+  "score": 8.96,
+  "match": 0.895,
   "judge": {
    "human": 9,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Engaging storytelling pacing with professional narration quality.",
+   "note": "Engaging, conversational tone with great modulation for a hook.",
    "score": 9.2
   },
   "tempo": 1.03
