@@ -9,52 +9,52 @@
  "engine": "signal",
  "at": 0.3,
  "mood": "signal",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "style": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting",
  "lines": [
   {
    "say": "क्रिएटर्स, सच या झूठ? गाड़ी सिर्फ़ सच पर चलेगी।",
    "cap": "Creators, sach ya jhooth? Gaadi sirf sach par chalegi.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "कमाने के लिए लाखों फ़ॉलोअर्स चाहिए। झूठ। कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
    "cap": "Kamaane ke liye laakhon followers chahiye. Jhooth. Kitne bhi chalenge. Bas account public ho.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "अपनी दुकान खोलना मुश्किल है। झूठ। हम आपके नाम का ऑनलाइन स्टोर बना देते हैं।",
    "cap": "Apni dukaan kholna mushkil hai. Jhooth. Hum aapke naam ka online store bana dete hain.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "हम यानी कूलेक्स। एक इंडियन ब्रांड। बिल्कुल सच।",
    "cap": "Hum yaani Koolex. Ek Indian brand. Bilkul sach.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "स्टोर में मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
    "cap": "Store mein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "पैकिंग और डिलीवरी आपको करनी होगी। झूठ। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
    "cap": "Packing aur delivery aapko karni hogi. Jhooth. Payment, delivery aur support hamara kaam.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "आप बस शेयर करेंगे। और हर सेल पर कमाएँगे। ये भी सच।",
    "cap": "Aap bas share karenge. Aur har sale par kamaayenge. Ye bhi sach.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "आख़िरी सवाल। अपना स्टोर आपको मिल सकता है? सौ परसेंट सच।",
    "cap": "Aakhri sawaal. Apna store aapko mil sakta hai? Sau percent sach.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   },
   {
    "say": "कमेंट में स्टोर लिखिए। हम डी एम करेंगे।",
    "cap": "Comment mein STORE likhiye. Hum DM karenge.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+   "tone": "Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting"
   }
  ],
  "shots": [
