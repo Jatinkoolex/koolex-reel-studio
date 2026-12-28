@@ -65,7 +65,23 @@ def gemini(parts, voice, who=None):
                 return join([base64.b64decode(x) for x in a]) if len(a) > 1 else base64.b64decode(a[0])
             except Exception as e:
                 last = m + ' ' + err(e)[:260]
+    if not who: return gemini_say(parts, voice)
     raise RuntimeError('gemini: ' + last)
+
+
+def gemini_say(parts, voice):
+    """The same loved voices on Google's other full speech models. Each model has its own daily limit, so work never has to wait for the first one to reset."""
+    last = ''; tx = 'Read this Hindi story aloud. Style: ' + parts[0][1] + '. Short pause after each sentence.\n\n' + '\n'.join(t for t, _ in parts)
+    for m in ('gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'):
+        for k in aw.all_keys():
+            try:
+                d = post(f'{GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': tx}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}, timeout=170)
+                b = b''.join(base64.b64decode(p['inlineData']['data']) for p in d['candidates'][0]['content']['parts'] if 'inlineData' in p); print('voice model', m, voice, flush=True)
+                if b[:4] == b'RIFF': return b
+                f = io.BytesIO(); w = wave.open(f, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b); w.close(); return f.getvalue()
+            except Exception as e:
+                last = m + ' ' + err(e)[:200]
+    raise RuntimeError('gemini_say: ' + last)
 
 
 def join(ws):
@@ -90,7 +106,7 @@ def judge(wav, text):
     body = {'contents': [{'parts': [{'text': JUDGE % text}, {'inline_data': {'mime_type': 'audio/mp3', 'data': base64.b64encode(mp3).decode()}}]}],
             'generationConfig': {'temperature': 0, 'responseMimeType': 'application/json'}}
     last = ''
-    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-3-flash-preview'):
+    for m in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview', 'gemini-2.5-flash-lite'):
         for k in aw.all_keys():
             try:
                 d = post(f'{GB}{m}:generateContent?key={k}', body, timeout=75)

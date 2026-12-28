@@ -69,3 +69,4 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - So: cast g:Achird + g:Iapetus, at most about 115 words, few commas, no speed-up (make.py caps it at 3%), a voice that no judge has scored is never used unless it is one of these two.
 - New films from P91: written in `cine/new.py` (function `film`).
 - Better versions of C180-C190: `cine/v2.py` writes `scripts/P8x-*-v2.json`. Gemini quota resets about 1:30 pm IST. Sarvam credits ran out on 28 Dec (402).
+- NEVER pause for a quota (28 Dec, Jatin was angry about it). `voice.gemini_say` uses the same Achird / Iapetus on `gemini-3.1-flash-tts-preview` and `gemini-2.5-flash-preview-tts`, which have their own daily limits. If one road is closed, find another at once; keep building in the meantime.
