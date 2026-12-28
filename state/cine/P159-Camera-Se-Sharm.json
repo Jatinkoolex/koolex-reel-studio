@@ -1,0 +1,13 @@
+{
+ "name": "P159-Camera-Se-Sharm",
+ "voice": "Achird+Leda",
+ "voice_score": 9.0,
+ "note": "Excellent conversational flow between the two voices; sounds like a professional yet relatable ad.",
+ "match": 0.887,
+ "look": {
+  "score": 9,
+  "defects": []
+ },
+ "seconds": 43.1,
+ "delivered": true
+}
