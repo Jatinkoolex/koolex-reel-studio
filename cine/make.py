@@ -72,6 +72,15 @@ def vision(sheet):
     return None
 
 
+def washed(video, parts):
+    """A cloud piece can come back with squeezed colours (white 235 instead of 255, C249). Subtitles are pure white, so look for it in every piece."""
+    import numpy as np
+    w, h = 540, 960; raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', video, '-vf', f'fps=3,scale={w}:{h}:flags=neighbor', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    f = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3); white = [float(np.percentile(x[150:790].min(2), 99.9)) for x in f]
+    top = [round(max(p)) if len(p) else 255 for p in np.array_split(white, parts)]; print('white level per piece', top)
+    return [i for i, x in enumerate(top) if 222 < x < 244]
+
+
 def finish():
     import score
     spec, tab = json.load(open(W + '/spec.json')), json.load(open(W + '/tab.json')); parts = sorted(glob.glob(W + '/part_*.mp4'), key=lambda f: int(re.findall(r'_(\d+)\.', f)[-1])); info = json.load(open(parts[0] + '.json')); T = info['total']
@@ -84,6 +93,8 @@ def finish():
     log = subprocess.run(['ffmpeg', '-hide_banner', '-i', out, '-vf', 'scale=270:-1,blackdetect=d=0.01:pic_th=0.35:pix_th=0.05', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
     flash = [x for x in re.findall(r'black_start:([\d.]+) black_end:[\d.]+ black_duration:([\d.]+)', log) if float(x[1]) < .5]   # short black flashes = a broken frame, never wanted
     if flash: print('BLACK FLASH at', flash); q = dict(score=0, defects=['black flash at ' + ', '.join(x[0] for x in flash)]); bad = True
+    pale = washed(out, len(parts))
+    if pale: print('WASHED OUT pieces', pale, '- rerun only those render jobs'); q = dict(score=0, defects=[f'washed out pieces {pale}']); bad = True
     os.makedirs(STATE, exist_ok=True); json.dump(dict(name=spec['name'], voice=spec['voice']['name'], voice_score=spec['voice']['score'], note=spec['voice']['judge'].get('note'), match=spec['voice']['match'], look=q, seconds=round(T, 1), delivered=not (bad or (ai and not q))), open(f"{STATE}/{spec['name']}.json", 'w'), ensure_ascii=False, indent=1)
     if bad or (ai and not q): os.rename(out, out + '.rejected'); print('REJECTED by the quality gate')
     else: open(W + '/ok.txt', 'w').write(out); print('OK', out, round(dur(out), 1))

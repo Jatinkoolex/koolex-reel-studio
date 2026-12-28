@@ -54,7 +54,7 @@ def main():
             print(len(ts), 'frames', round((time.time() - t0) / len(ts), 2), 's each', 'total', info['total']); c = min(9, len(ts))
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', '1', '-i', d + '/%03d.jpg', '-vf', f'scale=270:-1,tile={c}x{-(-len(ts) // c)}', '-frames:v', '1', out], check=True); return
         part, parts = (int(sys.argv[4]), int(sys.argv[5])) if len(sys.argv) > 5 else (0, 1); n = round(info['total'] * 30); a, b = n * part // parts, n * (part + 1) // parts
-        ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '30', out], stdin=subprocess.PIPE)
+        ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-vf', 'scale=in_range=full:out_range=tv,format=yuv420p', '-color_range', 'tv', '-r', '30', out], stdin=subprocess.PIPE)
         for f in range(a, b):
             ff.stdin.write(shot(p, f / 30, .95))
             if f % 60 == 0: print(f - a, '/', b - a, flush=True)
