@@ -1,0 +1,248 @@
+{
+ "id": "P91",
+ "name": "P91-Rocket-Kyun-Nahi-Uda",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "rocket",
+ "at": 0.5,
+ "mood": "rocket",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "रॉकेट पूरा तैयार था। फिर भी वो उड़ा नहीं।",
+   "cap": "Rocket poora taiyaar tha. Phir bhi wo uda nahi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "इंजन बना। ईंधन भरा। लोग भी जमा हो गए।",
+   "cap": "Engine bana. Eendhan bhara. Log bhi jama ho gaye.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "तीन। दो। एक। और कुछ नहीं हुआ।",
+   "cap": "Teen. Do. Ek. Aur kuch nahi hua.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "सब कुछ था। बस एक बटन लगाना रह गया था।",
+   "cap": "Sab kuch tha. Bas ek button lagana reh gaya tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, आइडिया आपका, रील आपकी, भरोसा भी आपका। बस अपनी दुकान रह गई।",
+   "cap": "Creators, idea aapka, reel aapki, bharosa bhi aapka. Bas apni dukaan reh gayi.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम वही बटन लगाते हैं। आपके नाम का ऑनलाइन स्टोर।",
+   "cap": "Koolex ek Indian brand hai. Hum wahi button lagaate hain. Aapke naam ka online store.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब उड़ान आपकी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab udaan aapki. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "pad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "pad": 1,
+   "steam": 1,
+   "crowd": 1,
+   "build": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "pad": 1,
+   "crowd": 2,
+   "count": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "panel": 1,
+   "big": [
+    "Button kahan hai?",
+    0.45
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "parts": 1,
+   "tags": [
+    0.16,
+    0.34,
+    0.5
+   ],
+   "ask": 0.76,
+   "big": [
+    "Ye rocket AAP hain!",
+    0.06
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "panel": 1,
+   "press": 0.4,
+   "go": 0.7,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     820,
+     1330,
+     0.06
+    ]
+   ],
+   "fly": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "fly": 2,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "pl": [
+    [
+     "Payment",
+     "hum karenge",
+     "#1fa884",
+     0.57,
+     200,
+     770,
+     152,
+     "#9ff0d8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     "#f07a2e",
+     0.68,
+     540,
+     560,
+     152,
+     "#ffd29c"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     "#4c6dff",
+     0.79,
+     880,
+     770,
+     152,
+     "#b9c8ff"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "fly": 2,
+   "top": "Koi bhi creator",
+   "pl": [
+    [
+     "Followers",
+     "kitne bhi",
+     "#8a4be0",
+     0.04,
+     290,
+     640,
+     196,
+     "#dcc2ff"
+    ],
+    [
+     "Account",
+     "public ho",
+     "#e8354a",
+     0.5,
+     790,
+     640,
+     196,
+     "#ffc0c8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "land": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Sab taiyaar tha. Phir bhi rocket uda nahi. Kyun? 🚀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke rocket mein kya baaki hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rocket\n\nAakhri button: Comment STORE"
+}
