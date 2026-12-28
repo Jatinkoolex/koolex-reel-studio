@@ -72,3 +72,4 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - Two voices also work on gemini-3.1 now (`film(..., who='baba', tone={a,b}, cast=[{a,b}])`).
 - Write full flowing sentences, not fragments (P112: 8.0 -> 9.2 after joining lines and the tone "warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs").
 - NEVER pause for a quota (28 Dec, Jatin was angry about it). `voice.gemini_say` uses the same Achird / Iapetus on `gemini-3.1-flash-tts-preview` and `gemini-2.5-flash-preview-tts`, which have their own daily limits. If one road is closed, find another at once; keep building in the meantime.
+- Before a render, test a new engine at a frame every 0.3 s (shoot.py with a list of seconds): a short move can crash between the preview frames (P138: a method named `spec` hid `this.spec`).
