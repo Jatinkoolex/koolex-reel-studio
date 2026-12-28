@@ -1,97 +1,103 @@
 {
- "id": "P98",
- "name": "P98-Jinn-Ki-Chhutti",
+ "id": "P100",
+ "name": "P100-Chai-Par-Baat",
  "hold": 3.0,
  "cast": [
   {
-   "a": "Erinome",
-   "b": "Achird"
+   "a": "Achird",
+   "b": "Erinome"
   },
   {
-   "a": "Leda",
-   "b": "Iapetus"
+   "a": "Iapetus",
+   "b": "Leda"
   },
   {
-   "a": "Leda",
-   "b": "Achird"
+   "a": "Achird",
+   "b": "Leda"
   }
  ],
- "engine": "jinn",
- "at": 0.44,
- "mood": "jinn",
+ "engine": "tapri",
+ "at": 0.13,
+ "mood": "tapri",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "मैं हूँ चिराग़ का जिन्न। तीन इच्छाएँ माँगिए।",
-   "cap": "Main hoon chiraag ka jinn. Teen ichchhaayein maangiye.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
-   "who": "b"
-  },
-  {
-   "say": "मैं क्रिएटर हूँ। मुझे अपने नाम का ऑनलाइन स्टोर चाहिए।",
-   "cap": "Main creator hoon. Mujhe apne naam ka online store chahiye.",
-   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "say": "सुनो, तुम्हारी रील देखकर मैंने वही बोतल ख़रीद ली।",
+   "cap": "Suno, tumhari reel dekhkar maine wahi bottle khareed li.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
    "who": "a"
   },
   {
-   "say": "ये तो कूलेक्स पहले से बना देता है। इंडियन ब्रांड है। दूसरी इच्छा?",
-   "cap": "Ye to Koolex pehle se bana deta hai. Indian brand hai. Doosri ichchha?",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "सच में? मुझे तो पता भी नहीं चला।",
+   "cap": "Sach mein? Mujhe to pata bhi nahi chala.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
   },
   {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट कोई और सँभाल ले।",
-   "cap": "Payment, delivery aur support koi aur sambhaal le.",
-   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "say": "तो उस सेल पर तुम्हें क्या मिला?",
+   "cap": "To us sale par tumhein kya mila?",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
    "who": "a"
   },
   {
-   "say": "वो भी कूलेक्स करता है। मेरे लिए कुछ छोड़ा ही नहीं।",
-   "cap": "Wo bhi Koolex karta hai. Mere liye kuch chhoda hi nahi.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "एक थैंक यू।",
+   "cap": "Ek thank you.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
   },
   {
-   "say": "और हर सेल पर कमाई मेरी हो?",
-   "cap": "Aur har sale par kamai meri ho?",
-   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "say": "तो अपना स्टोर क्यों नहीं खोलतीं?",
+   "cap": "To apna store kyun nahi kholti?",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
    "who": "a"
   },
   {
-   "say": "वो भी होती है। आपको बस शेयर करना है।",
-   "cap": "Wo bhi hoti hai. Aapko bas share karna hai.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "पेमेंट, डिलीवरी, सपोर्ट। ये सब कौन सँभालेगा?",
+   "cap": "Payment, delivery, support. Ye sab kaun sambhaalega?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
   },
   {
-   "say": "उस स्टोर में मिलेगा क्या?",
-   "cap": "Us store mein milega kya?",
-   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "say": "कूलेक्स। इंडियन ब्रांड है। वो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। बाक़ी काम भी उनका।",
+   "cap": "Koolex. Indian brand hai. Wo creators ke naam ka online store banata hai. Baaki kaam bhi unka.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
    "who": "a"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। एक मैंने भी रख लिया।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Ek maine bhi rakh liya.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
   },
   {
-   "say": "पर मेरे फ़ॉलोअर्स कम हैं।",
-   "cap": "Par mere followers kam hain.",
-   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
    "who": "a"
   },
   {
-   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
-   "cap": "Kitne bhi chalenge. Bas account public ho.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Par mere followers to kam hain.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
   },
   {
-   "say": "मैं तो चला छुट्टी पर। आप कमेंट में स्टोर लिखिए, वो डी एम करेंगे।",
-   "cap": "Main to chala chhutti par. Aap comment mein STORE likhiye, wo DM karenge.",
-   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो। और हर सेल पर कमाई तुम्हारी।",
+   "cap": "Kitne bhi chalenge. Bas account public ho. Aur har sale par kamai tumhari.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "तो मुझे करना क्या है?",
+   "cap": "To mujhe karna kya hai?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
    "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखो। वो डी एम करेंगे। और आज की चाय तुम्हारी तरफ़ से।",
+   "cap": "Comment mein STORE likho. Wo DM karenge. Aur aaj ki chai tumhari taraf se.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
   }
  ],
  "shots": [
@@ -102,8 +108,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mood": "proud"
+   "who": "a"
   },
   {
    "set": "v",
@@ -112,11 +117,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mood": "proud",
-   "wish": [
-    "1",
-    "Apne naam ka store"
+   "who": "b",
+   "mb": "wow",
+   "show": [
+    [
+     "reel",
+     0.02
+    ]
    ]
   },
   {
@@ -126,20 +133,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mood": "shock",
-   "wish": [
-    "1",
-    "Apne naam ka store"
-   ],
-   "tick": 0.4,
-   "item": [
-    "shop",
-    0.16,
-    "KOOLEX",
-    "#e8354a"
-   ],
-   "glad": 1
+   "who": "a",
+   "ma": "think",
+   "mb": "think",
+   "show": [
+    [
+     "reel",
+     -1
+    ]
+   ]
   },
   {
    "set": "v",
@@ -148,30 +150,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mood": "proud",
-   "wish": [
-    "2",
-    "Kaam koi aur sambhaale"
-   ],
-   "lit": [
+   "who": "b",
+   "mb": "sad",
+   "ma": "wow",
+   "show": [
     [
-     "Payment",
-     0.08,
-     640,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     0.3,
-     780,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     0.52,
-     920,
-     "#7a45d8"
+     "text",
+     0.05,
+     "THANK YOU",
+     540,
+     "#7a8299"
     ]
    ]
   },
@@ -182,32 +170,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mood": "sulk",
-   "wish": [
-    "2",
-    "Kaam koi aur sambhaale"
-   ],
-   "tick": 0.3,
-   "glad": 1,
-   "lit": [
+   "who": "a",
+   "mb": "think",
+   "show": [
     [
-     "Payment",
-     -1,
-     640,
-     "#17905a"
-    ],
-    [
-     "Delivery",
-     -1,
-     780,
-     "#17905a"
-    ],
-    [
-     "Support",
-     -1,
-     920,
-     "#17905a"
+     "text",
+     0.1,
+     "Apna store?",
+     540,
+     "#e07a16"
     ]
    ]
   },
@@ -218,11 +189,30 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mood": "sulk",
-   "wish": [
-    "3",
-    "Har sale par kamai"
+   "who": "b",
+   "mb": "sad",
+   "show": [
+    [
+     "box",
+     0.02,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.36,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
    ]
   },
   {
@@ -232,20 +222,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mood": "shock",
-   "wish": [
-    "3",
-    "Har sale par kamai"
-   ],
-   "tick": 0.3,
-   "item": [
-    "coins",
-    0.12,
-    "KAMAI AAPKI",
-    "#17905a"
-   ],
-   "glad": 1
+   "who": "a",
+   "mb": "wow",
+   "shop": 470,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -254,8 +235,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mood": "glad",
+   "who": "b",
+   "mb": "think",
+   "shop": 470,
    "top": "Store mein kya?"
   },
   {
@@ -264,16 +246,17 @@
     8
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "mood": "glad",
-   "item": [
-    "toy",
-    0.02,
-    "Toy + bottle",
-    "#e8354a"
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.02
+    ]
    ],
-   "glad": 1,
+   "who": "a",
+   "dim": 1,
    "top": "Koolhug"
   },
   {
@@ -283,10 +266,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "mood": "proud",
-   "hold": 1,
-   "top": "Followers kam hain?"
+   "who": "b",
+   "mb": "sad",
+   "show": [
+    [
+     "text",
+     0.08,
+     "Followers kam hain",
+     540,
+     "#7a8299"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -295,44 +285,58 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mood": "proud",
-   "glad": 1,
-   "top": "Kitne bhi chalenge",
-   "item": [
-    "log",
-    0.08,
-    "Account public",
-    "#7a45d8"
+   "who": "a",
+   "mb": "wow",
+   "show": [
+    [
+     "log",
+     0.02
+    ],
+    [
+     "coins",
+     0.62
+    ]
    ]
   },
   {
-   "set": "cta",
+   "set": "v",
    "lines": [
     11
    ],
    "sky": "s",
    "pop": [],
    "who": "b",
-   "mood": "cool",
-   "hold": 1,
-   "leave": 0.3,
-   "store": 1,
+   "show": [
+    [
+     "coins",
+     -1
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
    "top": "Comment kijiye"
   }
  ],
- "caption": "Jinn ne teen ichchhaayein maangi… phir khud chhutti par chala gaya 🧞\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap jinn se pehli ichchha kya maangte? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jinn\n\nJinn ki zaroorat nahi: Comment STORE",
+ "caption": "Do dost, do chai aur ek sawaal ☕\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel dekhkar kisi ne kuch khareeda hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #chai\n\nAgli chai aapki: Comment STORE",
  "voice": {
-  "name": "Erinome+Achird",
+  "name": "Achird+Erinome",
   "score": 8.75,
-  "match": 0.907,
+  "match": 0.917,
   "judge": {
    "human": 8,
    "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Engaging conversational tone, sounds like a natural voice-over for a social media promo.",
+   "note": "Good conversational flow with natural pauses.",
    "score": 8.75
   },
   "tempo": 1.0
