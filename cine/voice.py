@@ -65,17 +65,19 @@ def gemini(parts, voice, who=None):
                 return join([base64.b64decode(x) for x in a]) if len(a) > 1 else base64.b64decode(a[0])
             except Exception as e:
                 last = m + ' ' + err(e)[:260]
-    if not who: return gemini_say(parts, voice)
+    return gemini_say(parts, voice, who)
     raise RuntimeError('gemini: ' + last)
 
 
-def gemini_say(parts, voice):
+def gemini_say(parts, voice, who=None):
     """The same loved voices on Google's other full speech models. Each model has its own daily limit, so work never has to wait for the first one to reset."""
     last = ''; tx = 'Read this Hindi story aloud. Style: ' + parts[0][1] + '. Short pause after each sentence.\n\n' + '\n'.join(t for t, _ in parts)
+    if who: tx = 'Read this Hindi conversation between A and B aloud. ' + '. '.join(f'{x.upper()}: {next(st for (t, st), w in zip(parts, who) if w == x)}' for x in voice) + '. Natural pauses between turns.\n\n' + '\n'.join(f'{w.upper()}: {t}' for (t, _), w in zip(parts, who))
+    one = lambda n: {'prebuiltVoiceConfig': {'voiceName': n}}; sc = {'multiSpeakerVoiceConfig': {'speakerVoiceConfigs': [{'speaker': x.upper(), 'voiceConfig': one(n)} for x, n in voice.items()]}} if who else {'voiceConfig': one(voice)}
     for m in ('gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'):
         for k in aw.all_keys():
             try:
-                d = post(f'{GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': tx}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}, timeout=170)
+                d = post(f'{GB}{m}:generateContent?key={k}', {'contents': [{'parts': [{'text': tx}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': sc}}, timeout=170)
                 b = b''.join(base64.b64decode(p['inlineData']['data']) for p in d['candidates'][0]['content']['parts'] if 'inlineData' in p); print('voice model', m, voice, flush=True)
                 if b[:4] == b'RIFF': return b
                 f = io.BytesIO(); w = wave.open(f, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b); w.close(); return f.getvalue()

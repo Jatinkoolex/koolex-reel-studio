@@ -7,9 +7,10 @@ KH = ('उसमें मिलता है कूलहग। सॉफ़्
 EA = ('आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।', 'Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.')
 FO = ('फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।', 'Followers kitne bhi hon, account public ho.')
 END = (' कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', ' Comment mein STORE likhiye, hum DM karenge.')
-def film(n, slug, engine, mood, rows, cap, q, tag, last, at=.5, tone=None):
-    L = [dict(say=a, cap=b, tone=tone or T[t]) for (a, b), t, _ in rows]; S = [dict(dict(set='v', lines=[i], sky='s', pop=[]), **s) for i, (_, _, s) in enumerate(rows)]; w = sum(len(l['say'].split()) for l in L); assert w <= 118, w
-    json.dump(dict(id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=['g:Achird', 'g:Iapetus'], engine=engine, at=at, mood=mood, style=tone or A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
+def film(n, slug, engine, mood, rows, cap, q, tag, last, at=.5, tone=None, who=None, cast=None):
+    L = [dict(say=a, cap=b, tone=tone if isinstance(tone, str) else T[t]) for (a, b), t, _ in rows]; S = [dict(dict(set='v', lines=[i], sky='s', pop=[]), **s) for i, (_, _, s) in enumerate(rows)]; w = sum(len(l['say'].split()) for l in L); assert w <= 118, w
+    for l, x in zip(L, who or ''): l.update(who=x, tone=tone[x])
+    json.dump(dict(id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=cast or ['g:Achird', 'g:Iapetus'], engine=engine, at=at, mood=mood, style=tone if isinstance(tone, str) else A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
 film(91, 'Rocket-Kyun-Nahi-Uda', 'rocket', 'rocket', [
  (('रॉकेट पूरा तैयार था। फिर भी वो उड़ा नहीं।', 'Rocket poora taiyaar tha. Phir bhi wo uda nahi.'), 'hook', dict(pad=1)),
  (('इंजन बना। ईंधन भरा। लोग भी जमा हो गए।', 'Engine bana. Eendhan bhara. Log bhi jama ho gaye.'), 'story', dict(pad=1, steam=1, crowd=1, build=1)),
@@ -95,3 +96,18 @@ film(97, 'Sach-Ya-Jhooth', 'signal', 'signal', [
  (('आख़िरी सवाल। अपना स्टोर आपको मिल सकता है? सौ परसेंट सच।', 'Aakhri sawaal. Apna store aapko mil sakta hai? Sau percent sach.'), 'you', dict(sign=['Apna store', 'mil sakta hai?'], stop=.26, v=.68, go=.76, ok=1, card=['100% sach!', ''])),
  (('कमेंट में स्टोर लिखिए। हम डी एम करेंगे।', 'Comment mein STORE likhiye. Hum DM karenge.'), 'cta', dict(store=1, sc=.84, drive=.3, nosign=1, cx=250, cs=.72, top='Comment kijiye', set='cta'))],
  'Sach ya jhooth? Creators, khel kar dekhiye 🚦', 'Aapke kitne jawaab sahi hue? Number likhiye', '#sachyajhooth', 'Aakhri signal', at=.3, tone='Cheerful and natural, a friendly young creator playing a true or false game with friends, smiling voice, a real little pause before each answer, lively but never shouting')
+film(98, 'Jinn-Ki-Chhutti', 'jinn', 'jinn', [
+ (('मैं हूँ चिराग़ का जिन्न। तीन इच्छाएँ माँगिए।', 'Main hoon chiraag ka jinn. Teen ichchhaayein maangiye.'), 'hook', dict(who='b', mood='proud')),
+ (('मैं क्रिएटर हूँ। मुझे अपने नाम का ऑनलाइन स्टोर चाहिए।', 'Main creator hoon. Mujhe apne naam ka online store chahiye.'), 'you', dict(who='a', mood='proud', wish=['1', 'Apne naam ka store'])),
+ (('ये तो कूलेक्स पहले से बना देता है। इंडियन ब्रांड है। दूसरी इच्छा?', 'Ye to Koolex pehle se bana deta hai. Indian brand hai. Doosri ichchha?'), 'offer', dict(who='b', mood='shock', wish=['1', 'Apne naam ka store'], tick=.4, item=['shop', .16, 'KOOLEX', '#e8354a'], glad=1)),
+ (('पेमेंट, डिलीवरी और सपोर्ट कोई और सँभाल ले।', 'Payment, delivery aur support koi aur sambhaal le.'), 'you', dict(who='a', mood='proud', wish=['2', 'Kaam koi aur sambhaale'], lit=[['Payment', .08, 640, '#3a57e8'], ['Delivery', .3, 780, '#e07a16'], ['Support', .52, 920, '#7a45d8']])),
+ (('वो भी कूलेक्स करता है। मेरे लिए कुछ छोड़ा ही नहीं।', 'Wo bhi Koolex karta hai. Mere liye kuch chhoda hi nahi.'), 'offer', dict(who='b', mood='sulk', wish=['2', 'Kaam koi aur sambhaale'], tick=.3, glad=1, lit=[['Payment', -1, 640, '#17905a'], ['Delivery', -1, 780, '#17905a'], ['Support', -1, 920, '#17905a']])),
+ (('और हर सेल पर कमाई मेरी हो?', 'Aur har sale par kamai meri ho?'), 'you', dict(who='a', mood='sulk', wish=['3', 'Har sale par kamai'])),
+ (('वो भी होती है। आपको बस शेयर करना है।', 'Wo bhi hoti hai. Aapko bas share karna hai.'), 'offer', dict(who='b', mood='shock', wish=['3', 'Har sale par kamai'], tick=.3, item=['coins', .12, 'KAMAI AAPKI', '#17905a'], glad=1)),
+ (('उस स्टोर में मिलेगा क्या?', 'Us store mein milega kya?'), 'you', dict(who='a', mood='glad', top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। एक मैंने भी रख लिया।', 'Koolhug. Soft toy, garam paani ki bottle ke saath. Ek maine bhi rakh liya.'), 'offer', dict(who='b', mood='glad', item=['toy', .02, 'Toy + bottle', '#e8354a'], glad=1, top='Koolhug')),
+ (('पर मेरे फ़ॉलोअर्स कम हैं।', 'Par mere followers kam hain.'), 'you', dict(who='a', mood='proud', hold=1, top='Followers kam hain?')),
+ (('कितने भी चलेंगे। बस अकाउंट पब्लिक हो।', 'Kitne bhi chalenge. Bas account public ho.'), 'offer', dict(who='b', mood='proud', glad=1, top='Kitne bhi chalenge', item=['log', .08, 'Account public', '#7a45d8'])),
+ (('मैं तो चला छुट्टी पर। आप कमेंट में स्टोर लिखिए, वो डी एम करेंगे।', 'Main to chala chhutti par. Aap comment mein STORE likhiye, wo DM karenge.'), 'cta', dict(who='b', mood='cool', hold=1, leave=.3, store=1, top='Comment kijiye', set='cta'))],
+ 'Jinn ne teen ichchhaayein maangi… phir khud chhutti par chala gaya 🧞', 'Aap jinn se pehli ichchha kya maangte?', '#jinn', 'Jinn ki zaroorat nahi', at=.44, who='babababababb',
+ tone=dict(a='young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend', b='funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting'), cast=[dict(a='Erinome', b='Achird'), dict(a='Leda', b='Iapetus'), dict(a='Leda', b='Achird')])

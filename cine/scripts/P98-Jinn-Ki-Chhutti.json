@@ -1,0 +1,325 @@
+{
+ "id": "P98",
+ "name": "P98-Jinn-Ki-Chhutti",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Erinome",
+   "b": "Achird"
+  },
+  {
+   "a": "Leda",
+   "b": "Iapetus"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  }
+ ],
+ "engine": "jinn",
+ "at": 0.44,
+ "mood": "jinn",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "मैं हूँ चिराग़ का जिन्न। तीन इच्छाएँ माँगिए।",
+   "cap": "Main hoon chiraag ka jinn. Teen ichchhaayein maangiye.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "मैं क्रिएटर हूँ। मुझे अपने नाम का ऑनलाइन स्टोर चाहिए।",
+   "cap": "Main creator hoon. Mujhe apne naam ka online store chahiye.",
+   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "who": "a"
+  },
+  {
+   "say": "ये तो कूलेक्स पहले से बना देता है। इंडियन ब्रांड है। दूसरी इच्छा?",
+   "cap": "Ye to Koolex pehle se bana deta hai. Indian brand hai. Doosri ichchha?",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट कोई और सँभाल ले।",
+   "cap": "Payment, delivery aur support koi aur sambhaal le.",
+   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "who": "a"
+  },
+  {
+   "say": "वो भी कूलेक्स करता है। मेरे लिए कुछ छोड़ा ही नहीं।",
+   "cap": "Wo bhi Koolex karta hai. Mere liye kuch chhoda hi nahi.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "और हर सेल पर कमाई मेरी हो?",
+   "cap": "Aur har sale par kamai meri ho?",
+   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "who": "a"
+  },
+  {
+   "say": "वो भी होती है। आपको बस शेयर करना है।",
+   "cap": "Wo bhi hoti hai. Aapko bas share karna hai.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "उस स्टोर में मिलेगा क्या?",
+   "cap": "Us store mein milega kya?",
+   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। एक मैंने भी रख लिया।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Ek maine bhi rakh liya.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "पर मेरे फ़ॉलोअर्स कम हैं।",
+   "cap": "Par mere followers kam hain.",
+   "tone": "young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
+   "cap": "Kitne bhi chalenge. Bas account public ho.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  },
+  {
+   "say": "मैं तो चला छुट्टी पर। आप कमेंट में स्टोर लिखिए, वो डी एम करेंगे।",
+   "cap": "Main to chala chhutti par. Aap comment mein STORE likhiye, wo DM karenge.",
+   "tone": "funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "proud"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mood": "proud",
+   "wish": [
+    "1",
+    "Apne naam ka store"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "shock",
+   "wish": [
+    "1",
+    "Apne naam ka store"
+   ],
+   "tick": 0.4,
+   "item": [
+    "shop",
+    0.16,
+    "KOOLEX",
+    "#e8354a"
+   ],
+   "glad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mood": "proud",
+   "wish": [
+    "2",
+    "Kaam koi aur sambhaale"
+   ],
+   "lit": [
+    [
+     "Payment",
+     0.08,
+     640,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     0.3,
+     780,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     0.52,
+     920,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "sulk",
+   "wish": [
+    "2",
+    "Kaam koi aur sambhaale"
+   ],
+   "tick": 0.3,
+   "glad": 1,
+   "lit": [
+    [
+     "Payment",
+     -1,
+     640,
+     "#17905a"
+    ],
+    [
+     "Delivery",
+     -1,
+     780,
+     "#17905a"
+    ],
+    [
+     "Support",
+     -1,
+     920,
+     "#17905a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mood": "sulk",
+   "wish": [
+    "3",
+    "Har sale par kamai"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "shock",
+   "wish": [
+    "3",
+    "Har sale par kamai"
+   ],
+   "tick": 0.3,
+   "item": [
+    "coins",
+    0.12,
+    "KAMAI AAPKI",
+    "#17905a"
+   ],
+   "glad": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mood": "glad",
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "glad",
+   "item": [
+    "toy",
+    0.02,
+    "Toy + bottle",
+    "#e8354a"
+   ],
+   "glad": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mood": "proud",
+   "hold": 1,
+   "top": "Followers kam hain?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "proud",
+   "glad": 1,
+   "top": "Kitne bhi chalenge",
+   "item": [
+    "log",
+    0.08,
+    "Account public",
+    "#7a45d8"
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mood": "cool",
+   "hold": 1,
+   "leave": 0.3,
+   "store": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Jinn ne teen ichchhaayein maangi… phir khud chhutti par chala gaya 🧞\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap jinn se pehli ichchha kya maangte? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jinn\n\nJinn ki zaroorat nahi: Comment STORE"
+}
