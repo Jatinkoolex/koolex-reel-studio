@@ -249,7 +249,7 @@ film(108, 'Do-Hazaar-Sattaais', 'samay', 'samay', [
 film(109, 'Exposure-Ka-Bhoot', 'bhoot', 'bhoot', [
  (('मैं एक्सपोज़र का भूत हूँ! पैसे नहीं, सिर्फ़ एक्सपोज़र दूँगा!', 'Main exposure ka bhoot hoon! Paise nahi, sirf exposure doonga!'), 'hook', dict(who='b', mb='boo', ma='wow')),
  (('अरे, आप फिर आ गए?', 'Arre, aap phir aa gaye?'), 'story', dict(who='a', ma='think')),
- (('मैं हर क्रिएटर के डी एम में आता हूँ। बोलता हूँ, फ़्री में रील बना दो।', 'Main har creator ke DM mein aata hoon. Bolta hoon, free mein reel bana do.'), 'story', dict(who='b', mb='boo', show=[['text', .5, 'Free mein reel?', 540, '#7a45d8']])),
+ (('मैं तो हर डी एम में आता हूँ। फ़्री में रील बना दो।', 'Main to har DM mein aata hoon. Free mein reel bana do.'), 'story', dict(who='b', mb='boo', show=[['text', .5, 'Free mein reel?', 540, '#7a45d8']])),
  (('और एक्सपोज़र से बिजली का बिल भरता है क्या?', 'Aur exposure se bijli ka bill bharta hai kya?'), 'sting', dict(who='a', ma='think', mb='smile', show=[['text', .4, 'Bijli ka bill?', 540, '#e07a16']])),
  (('नहीं। इसीलिए तो अंधेरा है।', 'Nahi. Isiliye to andhera hai.'), 'sting', dict(who='b', mb='sad', ma='smile')),
  (('तो सुनिए। कूलेक्स इंडियन ब्रांड है। वो क्रिएटर के नाम का ऑनलाइन स्टोर बनाता है।', 'To suniye. Koolex Indian brand hai. Wo creator ke naam ka online store banata hai.'), 'offer', dict(who='a', on=.18, ma='wow', shop=440, open=.3, top='Koolex: Indian brand')),
@@ -259,7 +259,7 @@ film(109, 'Exposure-Ka-Bhoot', 'bhoot', 'bhoot', [
  (('हर सेल पर क्रिएटर को। पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।', 'Har sale par creator ko. Payment, delivery, support, sab Koolex karta hai.'), 'offer', dict(who='a', on=-1, ma='wow', show=[['coins', .02], ['text', .44, 'Baaki sab Koolex', 540, '#7a45d8']])),
  (('फ़ॉलोअर्स कम हों, तो भी?', 'Followers kam hon, to bhi?'), 'you', dict(who='b', on=-1, mb='sad', show=[['text', .1, 'Followers kam?', 540, '#5d6b7e']])),
  (('कितने भी चलेंगे। बस अकाउंट पब्लिक हो।', 'Kitne bhi chalenge. Bas account public ho.'), 'offer', dict(who='a', on=-1, show=[['log', .03]])),
- (('फिर तो मैं भी क्रिएटर बनूँगा! क्या करना है?', 'Phir to main bhi creator banunga! Kya karna hai?'), 'you', dict(who='b', on=-1, ma='wow')),
+ (('मैं भी क्रिएटर बनूँगा! क्या करना है?', 'Main bhi creator banunga! Kya karna hai?'), 'you', dict(who='b', on=-1, ma='wow')),
  (('कमेंट में स्टोर लिखिए। कूलेक्स आपको डी एम करेगा।', 'Comment mein STORE likhiye. Koolex aapko DM karega.'), 'cta', dict(who='a', on=-1, ma='smile', top='Comment kijiye', set='cta'))],
  'Exposure ka bhoot aapke DM mein bhi aata hai? 👻', 'Is bhoot ne aapko aakhri baar kya kaha tha?', '#bhoot', 'Bhoot bhagaane ka mantra', at=.2, who='bababababababa',
  tone=dict(a='young Indian woman creator, calm, amused, natural comic timing', b='a silly, harmless ghost with a playful spooky voice, funny, warm'), cast=[dict(a='Leda', b='Achird'), dict(a='Kore', b='Puck'), dict(a='Leda', b='Iapetus')])

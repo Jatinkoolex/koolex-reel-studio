@@ -1,0 +1,332 @@
+{
+ "id": "P109",
+ "name": "P109-Exposure-Ka-Bhoot",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Iapetus"
+  }
+ ],
+ "engine": "bhoot",
+ "at": 0.2,
+ "mood": "bhoot",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "मैं एक्सपोज़र का भूत हूँ! पैसे नहीं, सिर्फ़ एक्सपोज़र दूँगा!",
+   "cap": "Main exposure ka bhoot hoon! Paise nahi, sirf exposure doonga!",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "अरे, आप फिर आ गए?",
+   "cap": "Arre, aap phir aa gaye?",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "मैं तो हर डी एम में आता हूँ। फ़्री में रील बना दो।",
+   "cap": "Main to har DM mein aata hoon. Free mein reel bana do.",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "और एक्सपोज़र से बिजली का बिल भरता है क्या?",
+   "cap": "Aur exposure se bijli ka bill bharta hai kya?",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "नहीं। इसीलिए तो अंधेरा है।",
+   "cap": "Nahi. Isiliye to andhera hai.",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "तो सुनिए। कूलेक्स इंडियन ब्रांड है। वो क्रिएटर के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To suniye. Koolex Indian brand hai. Wo creator ke naam ka online store banata hai.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "स्टोर? उसमें क्या बिकता है?",
+   "cap": "Store? Usme kya bikta hai?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "और पैसे किसे मिलते हैं?",
+   "cap": "Aur paise kise milte hain?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "हर सेल पर क्रिएटर को। पेमेंट, डिलीवरी, सपोर्ट, सब कूलेक्स करता है।",
+   "cap": "Har sale par creator ko. Payment, delivery, support, sab Koolex karta hai.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "फ़ॉलोअर्स कम हों, तो भी?",
+   "cap": "Followers kam hon, to bhi?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो।",
+   "cap": "Kitne bhi chalenge. Bas account public ho.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  },
+  {
+   "say": "मैं भी क्रिएटर बनूँगा! क्या करना है?",
+   "cap": "Main bhi creator banunga! Kya karna hai?",
+   "tone": "a silly, harmless ghost with a playful spooky voice, funny, warm",
+   "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए। कूलेक्स आपको डी एम करेगा।",
+   "cap": "Comment mein STORE likhiye. Koolex aapko DM karega.",
+   "tone": "young Indian woman creator, calm, amused, natural comic timing",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "boo",
+   "ma": "wow"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "boo",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Free mein reel?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "smile",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Bijli ka bill?",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "smile"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "on": 0.18,
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "on": -1,
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "a",
+   "on": -1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "on": -1,
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.2,
+     "Paise kise?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "on": -1,
+   "ma": "wow",
+   "show": [
+    [
+     "coins",
+     0.02
+    ],
+    [
+     "text",
+     0.44,
+     "Baaki sab Koolex",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "on": -1,
+   "mb": "sad",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "on": -1,
+   "show": [
+    [
+     "log",
+     0.03
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "on": -1,
+   "ma": "wow"
+  },
+  {
+   "set": "cta",
+   "lines": [
+    13
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "on": -1,
+   "ma": "smile",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Exposure ka bhoot aapke DM mein bhi aata hai? 👻\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nIs bhoot ne aapko aakhri baar kya kaha tha? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bhoot\n\nBhoot bhagaane ka mantra: Comment STORE"
+}
