@@ -70,4 +70,5 @@ Read `skills/koolex-premium-reel/SKILL.md` (master playbook: effect per story be
 - New films from P91: written in `cine/new.py` (function `film`).
 - Better versions of C180-C190: `cine/v2.py` writes `scripts/P8x-*-v2.json`. Gemini quota resets about 1:30 pm IST. Sarvam credits ran out on 28 Dec (402).
 - Two voices also work on gemini-3.1 now (`film(..., who='baba', tone={a,b}, cast=[{a,b}])`).
+- Write full flowing sentences, not fragments (P112: 8.0 -> 9.2 after joining lines and the tone "warm storyteller sharing a small memory with a close friend, alive and expressive, natural ups and downs").
 - NEVER pause for a quota (28 Dec, Jatin was angry about it). `voice.gemini_say` uses the same Achird / Iapetus on `gemini-3.1-flash-tts-preview` and `gemini-2.5-flash-preview-tts`, which have their own daily limits. If one road is closed, find another at once; keep building in the meantime.
