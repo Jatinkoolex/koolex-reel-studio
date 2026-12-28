@@ -1,8 +1,27 @@
-NO g:Achird gemini: gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h9m23s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-OK g:Iapetus {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
-OK sunny_hi_reels {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
-NO ritu_hi_reels sarvam: 402 {"error":{"message":"No credits available.","code":"insufficient_quota_error","request_id":"20261227_d0fc9a5e-7315-49bf-b3f3-a93661826d08"}}
-NO aditya_hi_conversational sarvam: 402 {"error":{"message":"No credits available.","code":"insufficient_quota_error","request_id":"20261227_f5ab165e-9350-4d94-9ed4-031e30e0e313"}}
-NO ishita_hi_social sarvam: 402 {"error":{"message":"No credits available.","code":"insufficient_quota_error","request_id":"20261227_f2524d6f-c788-4405-af30-a917a55cbc15"}}
-NO manan_hi_conversational sarvam: 402 {"error":{"message":"No credits available.","code":"insufficient_quota_error","request_id":"20261227_2afd0071-e102-4e07-b1bf-317681bc4a58"}}
-NO rehan_hi_social sarvam: 402 {"error":{"message":"No credits available.","code":"insufficient_quota_error","request_id":"20261227_34f39246-540c-4a02-8fa6-f4ea0715c451"}}
+MODELS ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-pro-preview-tts', 'gemini-2.5-flash-preview-tts'] keys 4
+OK new key 2 gemini-3.8-flash-tts_Achird 2398160 {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
+NO
+   gemini-3.8-flash-tts
+   Iapetus
+   new0: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h45m45s or upgrade your tier at https://aistudio.google.com/rate
+   old0: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+   new1: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h45m44s or upgrade your tier at https://aistudio.google.com/rate
+   old1: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+OK old key 0 gemini-3.1-flash-tts-preview_Achird 2411564 {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
+OK old key 0 gemini-3.1-flash-tts-preview_Iapetus 2505644 {"score": null, "note": "judge unavailable gemini-3-flash-preview 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l"}
+NO
+   gemini-2.5-pro-preview-tts
+   Achird
+   new0: 400 {"error":{"message":"Speech annotations are not supported for model 'gemini-2.5-pro-preview-tts'.","code":"invalid_request"}}
+   old0: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+   new1: 400 {"error":{"message":"Speech annotations are not supported for model 'gemini-2.5-pro-preview-tts'.","code":"invalid_request"}}
+   old1: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+NO
+   gemini-2.5-pro-preview-tts
+   Iapetus
+   new0: 400 {"error":{"message":"Speech annotations are not supported for model 'gemini-2.5-pro-preview-tts'.","code":"invalid_request"}}
+   old0: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+   new1: 400 {"error":{"message":"Speech annotations are not supported for model 'gemini-2.5-pro-preview-tts'.","code":"invalid_request"}}
+   old1: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co
+OK old key 0 gemini-2.5-flash-preview-tts_Achird 2164410 {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
+OK old key 0 gemini-2.5-flash-preview-tts_Iapetus 2237370 {"score": null, "note": "judge unavailable gemini-3-flash-preview 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"}
