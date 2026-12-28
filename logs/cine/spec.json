@@ -1,97 +1,60 @@
 {
- "id": "P130",
- "name": "P130-Murga-Aur-Gaay",
+ "id": "P131",
+ "name": "P131-Jugnu-Ki-Roshni",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Puck",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Achird",
-   "b": "Gacrux"
-  },
-  {
-   "a": "Achird",
-   "b": "Leda"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "murga",
+ "engine": "jugnu",
  "at": 0.5,
- "mood": "murga",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "mood": "jugnu",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "कुकड़ू कूँ! उठ जाइए सब! मैं रोज़ मुफ़्त में सबको जगाता हूँ।",
-   "cap": "Kukdoo koo! Uth jaiye sab! Main roz muft mein sabko jagaata hoon.",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
+   "say": "जुगनू सारी रात चमका। रोशनी किसकी दुकान पर हुई?",
+   "cap": "Jugnu saari raat chamka. Roshni kiski dukaan par hui?",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "और बदले में आपको क्या मिलता है?",
-   "cap": "Aur badle mein aapko kya milta hai?",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
+   "say": "आप भी रोज़ अपनी रील से हज़ारों लोगों की रात रोशन करते हैं।",
+   "cap": "Aap bhi roz apni reel se hazaaron logon ki raat roshan karte hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "थैंक यू! और बहुत सारे लाइक।",
-   "cap": "Thank you! Aur bahut saare like.",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
+   "say": "पर उस रोशनी से चमकती है किसी और की दुकान, और आपको मिलता है सिर्फ़ थैंक यू।",
+   "cap": "Par us roshni se chamakti hai kisi aur ki dukaan, aur aapko milta hai sirf thank you.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर आपकी आवाज़ से तो किसी और की घड़ियाँ बिक रही हैं!",
-   "cap": "Par aapki aawaaz se to kisi aur ki ghadiyaan bik rahi hain!",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
+   "say": "क्रिएटर्स, सोचिए अगर यही रोशनी आपके अपने नाम पर चमके।",
+   "cap": "Creators, sochiye agar yahi roshni aapke apne naam par chamke.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अरे हाँ! तो अब मैं क्या करूँ?",
-   "cap": "Arre haan! To ab main kya karoon?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
+   "say": "कूलेक्स आपके नाम का ऑनलाइन स्टोर बनाता है। ये एक इंडियन ब्रांड है।",
+   "cap": "Koolex aapke naam ka online store banata hai. Ye ek Indian brand hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अपना स्टोर खोलिए! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
-   "cap": "Apna store kholiye! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "उसमें बिकेगा क्या?",
-   "cap": "Usme bikega kya?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पेमेंट, डिलीवरी और सपोर्ट? मुझे तो सुबह जल्दी उठना होता है!",
-   "cap": "Payment, delivery aur support? Mujhe to subah jaldi uthna hota hai!",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
-  },
-  {
-   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
-   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
-  },
-  {
-   "say": "और फ़ॉलोअर्स कम हों, तो?",
-   "cap": "Aur followers kam hon, to?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
-   "who": "a"
-  },
-  {
-   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
-   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
-   "tone": "a wise, kind, witty village cow, warm and calm, natural",
-   "who": "b"
+   "say": "अब अपने लिए चमकिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab apne liye chamakiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [
@@ -102,9 +65,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "crow": 1,
-   "mb": "think"
+   "bug": [
+    520,
+    1040,
+    1.7
+   ]
   },
   {
    "set": "v",
@@ -113,8 +78,23 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "think"
+   "bug": [
+    520,
+    1040,
+    1.5
+   ],
+   "count": [
+    [
+     "Aapki reel",
+     0.1,
+     "#7a45d8"
+    ],
+    [
+     "Hazaaron log",
+     0.46,
+     "#17905a"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -123,18 +103,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "think",
-   "show": [
-    [
-     "text",
-     0.05,
-     "THANK YOU",
-     540,
-     "#7a8299"
-    ]
-   ]
+   "bug": [
+    250,
+    1240,
+    1,
+    "sad",
+    0.5
+   ],
+   "lit": 0.2,
+   "note": 0.74
   },
   {
    "set": "v",
@@ -143,10 +120,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "wow",
-   "ma": "sad",
-   "clock": 0.35
+   "form": 0.3,
+   "big": [
+    "Aapke naam par!",
+    0.66,
+    "#e0407a"
+   ]
   },
   {
    "set": "v",
@@ -155,9 +134,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "smile"
+   "formed": 1,
+   "shopq": 0.24,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -165,14 +144,19 @@
     5
    ],
    "sky": "s",
-   "pop": [],
-   "who": "b",
-   "mb": "wow",
-   "ma": "wow",
-   "day": 1,
-   "shop": 450,
-   "open": 0.1,
-   "top": "Koolex: Indian brand"
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1385,
+     0.05
+    ]
+   ],
+   "own": 1,
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
    "set": "v",
@@ -181,11 +165,32 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "think",
-   "day": 1,
-   "shop": 450,
-   "top": "Store mein kya?"
+   "own": 1,
+   "shopq": -9,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -193,126 +198,54 @@
     7
    ],
    "sky": "s",
-   "pop": [
-    [
-     "toy:blue",
-     540,
-     900,
-     1375,
-     0.02
-    ]
-   ],
-   "who": "b",
-   "day": 1,
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "day": 1,
-   "show": [
+   "own": 1,
+   "shopq": -9,
+   "top": "Koi bhi creator",
+   "slots": [
     [
-     "box",
-     0.03,
-     "Payment",
-     210,
-     "#3a57e8"
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
     ],
     [
-     "box",
-     0.16,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.32,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "mb": "wow",
-   "ma": "wow",
-   "day": 1,
-   "show": [
-    [
-     "text",
-     0.03,
-     "Sab Koolex karega",
-     540,
-     "#7a45d8"
-    ],
-    [
-     "coins",
-     0.46
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "think",
-   "day": 1,
-   "show": [
-    [
-     "text",
-     0.2,
-     "Followers kam?",
-     540,
-     "#5d6b7e"
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    11
+    8
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "mb": "wow",
-   "ma": "wow",
-   "day": 1,
+   "own": 1,
+   "shopq": -9,
    "top": "Comment kijiye"
   }
  ],
- "caption": "Murga roz sabko muft mein jagaata hai 🐓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap bhi roz sabko muft mein entertain karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #murga\n\nAb baang apne store ki: Comment STORE",
+ "caption": "Jugnu ne roshni di. Dukaan kisi aur ki chamki. ✨\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki roshni abhi kiske kaam aa rahi hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #jugnu\n\nAb apne liye chamakiye: Comment STORE",
  "voice": {
-  "name": "Achird+Gacrux",
-  "score": 8.0,
-  "match": 0.824,
+  "name": "g:Achird",
+  "score": 8.75,
+  "match": 0.891,
   "judge": {
    "human": 8,
-   "warmth": 7,
-   "clarity": 9,
-   "energy": 8,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Great energy and flow, perfectly captures the Instagram reel vibe.",
-   "score": 8.0
+   "note": "Natural delivery with good pacing and friendly tone, sounds like a real ad.",
+   "score": 8.75
   },
   "tempo": 1.0
  }
