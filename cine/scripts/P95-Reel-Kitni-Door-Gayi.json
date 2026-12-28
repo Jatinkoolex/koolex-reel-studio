@@ -1,0 +1,337 @@
+{
+ "id": "P95",
+ "name": "P95-Reel-Kitni-Door-Gayi",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "safar",
+ "at": 0.5,
+ "mood": "safar",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "आपकी एक रील कितनी दूर जाती है? चलिए देखते हैं।",
+   "cap": "Aapki ek reel kitni door jaati hai? Chaliye dekhte hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
+  },
+  {
+   "say": "आपके कमरे से निकली। गली में पहुँची। फिर पूरे शहर में।",
+   "cap": "Aapke kamre se nikli. Gali mein pahunchi. Phir poore sheher mein.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "किसी ने पहाड़ों में देखी। किसी ने समंदर किनारे। सबने दिल भेजा।",
+   "cap": "Kisi ne pahaadon mein dekhi. Kisi ne samundar kinaare. Sabne dil bheja.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+  },
+  {
+   "say": "रील इतनी दूर गई। पर कमाई घर तक नहीं लौटी।",
+   "cap": "Reel itni door gayi. Par kamai ghar tak nahi lauti.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
+  },
+  {
+   "say": "क्रिएटर्स, पहुँच आपकी है। बस घर तक का रास्ता बाक़ी है।",
+   "cap": "Creators, pahunch aapki hai. Bas ghar tak ka raasta baaki hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
+   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
+  },
+  {
+   "say": "अब कमाई घर आएगी। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Ab kamai ghar aayegi. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     1
+    ],
+    [
+     0.36,
+     2
+    ],
+    [
+     0.68,
+     3
+    ]
+   ],
+   "tags": [
+    [
+     "Aapka kamra",
+     0.16,
+     0.34
+    ],
+    [
+     "Aapki gali",
+     0.46,
+     0.66
+    ],
+    [
+     "Poora sheher",
+     0.8,
+     1.2
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     3
+    ],
+    [
+     0.02,
+     4,
+     1.1
+    ]
+   ],
+   "ping": 0.25,
+   "pin": "Aap yahan",
+   "tags": [
+    [
+     "Itni door!",
+     0.3,
+     1.2
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     4
+    ]
+   ],
+   "ping": -1,
+   "pin": "Aap yahan",
+   "big": [
+    "Kamai kahan gayi?",
+    0.5
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     4
+    ],
+    [
+     0.3,
+     0,
+     2.6
+    ]
+   ],
+   "ping": -1,
+   "pin": "Aap yahan"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     0
+    ]
+   ],
+   "shop": 1,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     900,
+     1375,
+     0.06
+    ]
+   ],
+   "z": [
+    [
+     0,
+     0
+    ]
+   ],
+   "shop": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     4
+    ],
+    [
+     0.42,
+     2,
+     0.9
+    ]
+   ],
+   "home": 1,
+   "pin": "Aapka ghar",
+   "ground": 400,
+   "top": "Har sale par kamai",
+   "lit": [
+    [
+     0.6,
+     "Payment",
+     "hum karenge",
+     "#17905a"
+    ],
+    [
+     0.7,
+     "Delivery",
+     "hum karenge",
+     "#d2700f"
+    ],
+    [
+     0.8,
+     "Support",
+     "hum karenge",
+     "#4c6dff"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3,
+     0.8
+    ]
+   ],
+   "ground": 400,
+   "top": "Koi bhi creator",
+   "signs": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.1,
+     285,
+     "#7a45d8"
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#d3224a"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "z": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2,
+     0.8
+    ]
+   ],
+   "ground": 600,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Aapki ek reel kitni door jaati hai? 📱🌍\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel sabse door kahan dekhi gayi? Sheher ka naam likhiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #reelsindia\n\nAb kamai ghar tak: Comment STORE"
+}

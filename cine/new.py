@@ -60,3 +60,15 @@ film(94, 'Cheenti-Ka-Pahaad', 'cheenti', 'cheenti', [
  (FO, 'offer', dict(px=1200, small=1, top='Koi bhi creator', grow=[[290, 'daisy', .04, 'Followers', 'kitne bhi', '#7a45d8'], [790, 'daisy', .5, 'Account', 'public ho', '#d3224a']])),
  (('अब ढेर आपका।' + END[0], 'Ab dher aapka.' + END[1]), 'cta', dict(store=1, cta2=1, pals=1, top='Comment kijiye', set='cta'))],
  'Ye chhoti si cheenti roz ek pahaad uthaati hai 🐜', 'Aap roz kya kya uthaate hain? Idea, shoot, edit?', '#cheenti', 'Ab dher aapka')
+film(95, 'Reel-Kitni-Door-Gayi', 'safar', 'safar', [
+ (('आपकी एक रील कितनी दूर जाती है? चलिए देखते हैं।', 'Aapki ek reel kitni door jaati hai? Chaliye dekhte hain.'), 'hook', dict(z=[[0, 0]])),
+ (('आपके कमरे से निकली। गली में पहुँची। फिर पूरे शहर में।', 'Aapke kamre se nikli. Gali mein pahunchi. Phir poore sheher mein.'), 'story', dict(z=[[0, 0], [.04, 1], [.36, 2], [.68, 3]], tags=[['Aapka kamra', .16, .34], ['Aapki gali', .46, .66], ['Poora sheher', .8, 1.2]])),
+ (('किसी ने पहाड़ों में देखी। किसी ने समंदर किनारे। सबने दिल भेजा।', 'Kisi ne pahaadon mein dekhi. Kisi ne samundar kinaare. Sabne dil bheja.'), 'story', dict(z=[[0, 3], [.02, 4, 1.1]], ping=.25, pin='Aap yahan', tags=[['Itni door!', .3, 1.2]])),
+ (('रील इतनी दूर गई। पर कमाई घर तक नहीं लौटी।', 'Reel itni door gayi. Par kamai ghar tak nahi lauti.'), 'sting', dict(z=[[0, 4]], ping=-1, pin='Aap yahan', big=['Kamai kahan gayi?', .5])),
+ (('क्रिएटर्स, पहुँच आपकी है। बस घर तक का रास्ता बाक़ी है।', 'Creators, pahunch aapki hai. Bas ghar tak ka raasta baaki hai.'), 'you', dict(z=[[0, 4], [.3, 0, 2.6]], ping=-1, pin='Aap yahan')),
+ (KX, 'offer', dict(z=[[0, 0]], shop=1, open=.3, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(z=[[0, 0]], shop=1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1375, .06]])),
+ (EA, 'offer', dict(z=[[0, 4], [.42, 2, .9]], home=1, pin='Aapka ghar', ground=400, top='Har sale par kamai', lit=[[.6, 'Payment', 'hum karenge', '#17905a'], [.7, 'Delivery', 'hum karenge', '#d2700f'], [.8, 'Support', 'hum karenge', '#4c6dff']])),
+ (FO, 'offer', dict(z=[[0, 2], [0, 3, .8]], ground=400, top='Koi bhi creator', signs=[['Followers', 'kitne bhi', .1, 285, '#7a45d8'], ['Account', 'public ho', .5, 795, '#d3224a']])),
+ (('अब कमाई घर आएगी।' + END[0], 'Ab kamai ghar aayegi.' + END[1]), 'cta', dict(z=[[0, 3], [0, 2, .8]], ground=600, top='Comment kijiye', set='cta'))],
+ 'Aapki ek reel kitni door jaati hai? 📱🌍', 'Aapki reel sabse door kahan dekhi gayi? Sheher ka naam likhiye', '#reelsindia', 'Ab kamai ghar tak')
