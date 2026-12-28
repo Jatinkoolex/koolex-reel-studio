@@ -1,49 +1,44 @@
 {
- "id": "P81",
- "name": "P81-Naav-Wale-Bhaiya",
+ "id": "P86",
+ "name": "P86-Race-Usne-Jeeti",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "naav",
+ "engine": "daud",
  "at": 0.52,
- "mood": "river",
+ "mood": "daud",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "एक नाव वाला था, जो सबको पार पहुँचाता था।",
-   "cap": "Ek naav wala tha, jo sabko paar pahunchata tha.",
+   "say": "रेस उसने जीती। पर ट्रॉफ़ी किसी और को मिली।",
+   "cap": "Race usne jeeti. Par trophy kisi aur ko mili.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "सुबह से शाम तक, एक के बाद एक चक्कर।",
-   "cap": "Subah se shaam tak, ek ke baad ek chakkar.",
+   "say": "सबको पीछे छोड़कर, फ़िनिश लाइन उसने पार की।",
+   "cap": "Sabko peeche chhodkar, finish line usne paar ki.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "लोग उस पार ख़रीदारी करते, और उसे कहते थैंक यू।",
-   "cap": "Log us paar khareedari karte, aur use kehte thank you.",
+   "say": "पर भीड़ ने जो नाम पुकारा, वो उसका नहीं था।",
+   "cap": "Par bheed ne jo naam pukaara, wo uska nahi tha.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "रात को वो अकेला लौटा। नाव भी ख़ाली, जेब भी।",
-   "cap": "Raat ko wo akela lauta. Naav bhi khaali, jeb bhi.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
+   "say": "वो पलटी, तो सबने देखा। जर्सी पर किसी और का नाम था।",
+   "cap": "Wo palti, to sabne dekha. Jersey par kisi aur ka naam tha.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "फिर कोहरा छँटा। क्रिएटर्स, वो नाव आपकी रील थी। और नाव वाले आप।",
-   "cap": "Phir kohra chhanta. Creators, wo naav aapki reel thi. Aur naav wale aap.",
+   "say": "क्रिएटर्स, दौड़ती आपकी रील है। जीतता किसी और का ब्रांड।",
+   "cap": "Creators, daudti aapki reel hai. Jeetta kisi aur ka brand.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
   },
   {
-   "say": "लोग आपकी रील से किसी और की दुकान पहुँचते हैं।",
-   "cap": "Log aapki reel se kisi aur ki dukaan pahunchte hain.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
-   "cap": "Koolex ek Indian brand hai. Hum aapke naam ka online store banate hain.",
+   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपके नाम की जर्सी देते हैं। आपका अपना ऑनलाइन स्टोर।",
+   "cap": "Koolex ek Indian brand hai. Hum aapko aapke naam ki jersey dete hain. Aapka apna online store.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -62,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब सबको अपने किनारे उतारिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab sabko apne kinaare utaariye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "अगली रेस अपने नाम से। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Agli race apne naam se. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -73,221 +68,144 @@
    "lines": [
     0
    ],
-   "sky": "dawn",
+   "sky": "r",
    "pop": [],
-   "path": "go",
-   "pax": 3
+   "run": "hook"
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "day",
+   "sky": "r",
    "pop": [],
-   "laps": 3
+   "run": 1,
+   "tape": 0.72
   },
   {
    "set": "v",
    "lines": [
     2
    ],
-   "sky": "dusk",
+   "sky": "r",
    "pop": [],
-   "land": 1,
-   "shop": 460,
-   "glow": 1,
-   "say": [
-    [
-     "Thank you!",
-     800,
-     560,
-     0.62,
-     1
-    ],
-    [
-     "Thank you!",
-     620,
-     690,
-     0.74,
-     1
-    ]
-   ]
+   "shout": 1,
+   "jump": 1
   },
   {
    "set": "v",
    "lines": [
     3
    ],
-   "sky": "dusk",
+   "sky": "r",
    "pop": [],
-   "to": "night",
-   "path": "back",
-   "shop": 460,
-   "glow": 1,
-   "sad": 1
+   "turnr": 0.12
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "night",
+   "sky": "r",
    "pop": [],
-   "fog": 0.3
+   "lose": 1,
+   "big": [
+    "Reel aapki, jeet unki",
+    0.04
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "day",
-   "top": "Kinaara kisi aur ka",
-   "pop": [],
-   "phone": 1,
-   "kisi": 1,
-   "shop": 460,
-   "ferry": 1,
-   "say": [
+   "sky": "r",
+   "top": "Ab naam aapka",
+   "pop": [
     [
-     "Thank you!",
-     330,
-     850,
-     0.72,
-     1
+     "card:KOOLEX/Indian brand/#e0245e",
+     540,
+     480,
+     690,
+     0.05
     ]
-   ]
+   ],
+   "jersey": 0.4,
+   "rise": 0.72
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "morn",
-   "top": "Ab aapka kinaara",
+   "sky": "r",
+   "top": "Koolhug",
    "pop": [
     [
-     "card:KOOLEX/Indian brand/#e0245e",
-     300,
-     480,
-     700,
-     0.08
+     "toy:pink",
+     540,
+     900,
+     1375
     ]
    ],
-   "phone": 1,
-   "own": 1,
-   "rise": 0.5
+   "dim": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "morn",
-   "top": "Koolhug",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     880,
-     1375
-    ]
-   ],
-   "phone": 1,
-   "own": 1,
-   "dim": 1
+   "sky": "r",
+   "top": "Har sale par kamai",
+   "pop": [],
+   "run": 1,
+   "flow": 1,
+   "team": [
+    0.5,
+    0.6,
+    0.69
+   ]
   },
   {
    "set": "v",
    "lines": [
     8
    ],
-   "sky": "morn",
-   "top": "Har sale par kamai",
-   "pop": [
-    [
-     "card:Payment//#17b083",
-     215,
-     310,
-     610,
-     0.62
-    ],
-    [
-     "card:Delivery//#ff8a1f",
-     540,
-     310,
-     610,
-     0.7
-    ],
-    [
-     "card:Support//#4f6bff",
-     865,
-     310,
-     610,
-     0.78
-    ]
-   ],
-   "phone": 1,
-   "own": 1,
-   "flow": 1,
-   "ferry": 1
-  },
-  {
-   "set": "v",
-   "lines": [
-    9
-   ],
-   "sky": "morn",
+   "sky": "r",
    "top": "Koi bhi creator",
-   "pop": [
-    [
-     "card:Followers/kitne bhi/#5b3df5",
-     300,
-     470,
-     670,
-     0.05
-    ],
-    [
-     "card:Account/public/#e0245e",
-     790,
-     470,
-     670,
-     0.5
-    ]
-   ],
-   "phone": 1,
-   "own": 1,
-   "flow": 1,
-   "ferry": 1
+   "pop": [],
+   "run": 1,
+   "pub": [
+    0.05,
+    0.5
+   ]
   },
   {
    "set": "cta",
    "lines": [
-    10
+    9
    ],
-   "sky": "morn",
+   "sky": "r",
    "top": "Comment kijiye",
    "pop": [],
-   "phone": 1,
-   "own": 1,
-   "flow": 1,
-   "ferry": 1
+   "win": 1,
+   "jump": 1
   }
  ],
- "caption": "Ek naav wala tha. Sabko paar pahunchaya, khud khaali lauta… 🛶\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki naav logon ko kiske kinaare utaarti hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApna kinaara, apna store: Comment STORE",
+ "caption": "Race usne jeeti. Trophy kisi aur ko mili. Kyun? 🏆🤔\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki jersey par abhi kiska naam hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nApne naam se daudiye: Comment STORE",
  "ver": "-v2",
  "voice": {
   "name": "g:Achird",
-  "score": 8.96,
-  "match": 0.895,
+  "score": 8.53,
+  "match": 0.881,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Engaging, conversational tone with great modulation for a hook.",
-   "score": 9.2
+   "note": "Great pacing and emotional tone, sounds like a professional commercial.",
+   "score": 8.6
   },
   "tempo": 1.03
  }
