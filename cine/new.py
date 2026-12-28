@@ -124,3 +124,19 @@ film(99, 'Paani-Ke-Neeche', 'iceberg', 'iceberg', [
  (FO, 'offer', dict(cy=[[0, B0]], chest=[540, 1.0], top='Koi bhi creator', fish=[['Followers', 'kitne bhi', .04, 290, 660, '#a88bff', 1.15], ['Account', 'public ho', .5, 790, 660, '#ff6f7d', 1.15]])),
  (('अब कमाई भी आपकी।' + END[0], 'Ab kamai bhi aapki.' + END[1]), 'cta', dict(cy=[[0, B0]], store=1, sw=640, top='Comment kijiye', set='cta'))],
  'Log sirf reel dekhte hain. Paani ke neeche ki duniya nahi 🧊', 'Aapki reel ke neeche sabse zyada mehnat kis cheez ki hai?', '#behindthescenes', 'Khazaana aapka')
+film(100, 'Chai-Par-Baat', 'tapri', 'tapri', [
+ (('सुनो, तुम्हारी रील देखकर मैंने वही बोतल ख़रीद ली।', 'Suno, tumhari reel dekhkar maine wahi bottle khareed li.'), 'hook', dict(who='a')),
+ (('सच में? मुझे तो पता भी नहीं चला।', 'Sach mein? Mujhe to pata bhi nahi chala.'), 'you', dict(who='b', mb='wow', show=[['reel', .02]])),
+ (('तो उस सेल पर तुम्हें क्या मिला?', 'To us sale par tumhein kya mila?'), 'you', dict(who='a', ma='think', mb='think', show=[['reel', -1]])),
+ (('एक थैंक यू।', 'Ek thank you.'), 'sting', dict(who='b', mb='sad', ma='wow', show=[['text', .05, 'THANK YOU', 540, '#7a8299']])),
+ (('तो अपना स्टोर क्यों नहीं खोलतीं?', 'To apna store kyun nahi kholti?'), 'you', dict(who='a', mb='think', show=[['text', .1, 'Apna store?', 540, '#e07a16']])),
+ (('पेमेंट, डिलीवरी, सपोर्ट। ये सब कौन सँभालेगा?', 'Payment, delivery, support. Ye sab kaun sambhaalega?'), 'you', dict(who='b', mb='sad', show=[['box', .02, 'Payment', 210, '#3a57e8'], ['box', .2, 'Delivery', 540, '#e07a16'], ['box', .36, 'Support', 870, '#7a45d8']])),
+ (('कूलेक्स। इंडियन ब्रांड है। वो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। बाक़ी काम भी उनका।', 'Koolex. Indian brand hai. Wo creators ke naam ka online store banata hai. Baaki kaam bhi unka.'), 'offer', dict(who='a', mb='wow', shop=470, open=.3, top='Koolex: Indian brand')),
+ (('और उसमें मिलता क्या है?', 'Aur usme milta kya hai?'), 'you', dict(who='b', mb='think', shop=470, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Koolhug. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='a', dim=1, top='Koolhug', pop=[['toy:blue', 540, 900, 1375, .02]])),
+ (('पर मेरे फ़ॉलोअर्स तो कम हैं।', 'Par mere followers to kam hain.'), 'you', dict(who='b', mb='sad', show=[['text', .08, 'Followers kam hain', 540, '#7a8299']])),
+ (('कितने भी चलेंगे। बस अकाउंट पब्लिक हो। और हर सेल पर कमाई तुम्हारी।', 'Kitne bhi chalenge. Bas account public ho. Aur har sale par kamai tumhari.'), 'offer', dict(who='a', mb='wow', show=[['log', .02], ['coins', .62]])),
+ (('तो मुझे करना क्या है?', 'To mujhe karna kya hai?'), 'you', dict(who='b', show=[['coins', -1]])),
+ (('कमेंट में स्टोर लिखो। वो डी एम करेंगे। और आज की चाय तुम्हारी तरफ़ से।', 'Comment mein STORE likho. Wo DM karenge. Aur aaj ki chai tumhari taraf se.'), 'cta', dict(who='a', mb='wow', top='Comment kijiye', set='cta'))],
+ 'Do dost, do chai aur ek sawaal ☕', 'Aapki reel dekhkar kisi ne kuch khareeda hai?', '#chai', 'Agli chai aapki', at=.13, who='ababababababa',
+ tone=dict(a='relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing', b='young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money'), cast=[dict(a='Achird', b='Erinome'), dict(a='Iapetus', b='Leda'), dict(a='Achird', b='Leda')])

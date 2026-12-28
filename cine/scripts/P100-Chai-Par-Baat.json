@@ -1,0 +1,329 @@
+{
+ "id": "P100",
+ "name": "P100-Chai-Par-Baat",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Erinome"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Leda"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  }
+ ],
+ "engine": "tapri",
+ "at": 0.13,
+ "mood": "tapri",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "सुनो, तुम्हारी रील देखकर मैंने वही बोतल ख़रीद ली।",
+   "cap": "Suno, tumhari reel dekhkar maine wahi bottle khareed li.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "सच में? मुझे तो पता भी नहीं चला।",
+   "cap": "Sach mein? Mujhe to pata bhi nahi chala.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "तो उस सेल पर तुम्हें क्या मिला?",
+   "cap": "To us sale par tumhein kya mila?",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "एक थैंक यू।",
+   "cap": "Ek thank you.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "तो अपना स्टोर क्यों नहीं खोलतीं?",
+   "cap": "To apna store kyun nahi kholti?",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी, सपोर्ट। ये सब कौन सँभालेगा?",
+   "cap": "Payment, delivery, support. Ye sab kaun sambhaalega?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "कूलेक्स। इंडियन ब्रांड है। वो क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। बाक़ी काम भी उनका।",
+   "cap": "Koolex. Indian brand hai. Wo creators ke naam ka online store banata hai. Baaki kaam bhi unka.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "और उसमें मिलता क्या है?",
+   "cap": "Aur usme milta kya hai?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "पर मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Par mere followers to kam hain.",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "कितने भी चलेंगे। बस अकाउंट पब्लिक हो। और हर सेल पर कमाई तुम्हारी।",
+   "cap": "Kitne bhi chalenge. Bas account public ho. Aur har sale par kamai tumhari.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  },
+  {
+   "say": "तो मुझे करना क्या है?",
+   "cap": "To mujhe karna kya hai?",
+   "tone": "young Indian woman, a creator, chatting with a close friend over tea, natural, expressive, a little shy about money",
+   "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखो। वो डी एम करेंगे। और आज की चाय तुम्हारी तरफ़ से।",
+   "cap": "Comment mein STORE likho. Wo DM karenge. Aur aaj ki chai tumhari taraf se.",
+   "tone": "relaxed young Indian man chatting with a close friend over tea, warm, natural, slightly teasing",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "show": [
+    [
+     "reel",
+     0.02
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "mb": "think",
+   "show": [
+    [
+     "reel",
+     -1
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "ma": "wow",
+   "show": [
+    [
+     "text",
+     0.05,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Apna store?",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "show": [
+    [
+     "box",
+     0.02,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.36,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "shop": 470,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "shop": 470,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "a",
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "sad",
+   "show": [
+    [
+     "text",
+     0.08,
+     "Followers kam hain",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "show": [
+    [
+     "log",
+     0.02
+    ],
+    [
+     "coins",
+     0.62
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "show": [
+    [
+     "coins",
+     -1
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Do dost, do chai aur ek sawaal ☕\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reel dekhkar kisi ne kuch khareeda hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #chai\n\nAgli chai aapki: Comment STORE"
+}
