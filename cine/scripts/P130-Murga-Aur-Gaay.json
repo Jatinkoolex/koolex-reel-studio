@@ -1,0 +1,304 @@
+{
+ "id": "P130",
+ "name": "P130-Murga-Aur-Gaay",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Puck",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Achird",
+   "b": "Gacrux"
+  },
+  {
+   "a": "Achird",
+   "b": "Leda"
+  }
+ ],
+ "engine": "murga",
+ "at": 0.5,
+ "mood": "murga",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "कुकड़ू कूँ! उठ जाइए सब! मैं रोज़ मुफ़्त में सबको जगाता हूँ।",
+   "cap": "Kukdoo koo! Uth jaiye sab! Main roz muft mein sabko jagaata hoon.",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "और बदले में आपको क्या मिलता है?",
+   "cap": "Aur badle mein aapko kya milta hai?",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "थैंक यू! और बहुत सारे लाइक।",
+   "cap": "Thank you! Aur bahut saare like.",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "पर आपकी आवाज़ से तो किसी और की घड़ियाँ बिक रही हैं!",
+   "cap": "Par aapki aawaaz se to kisi aur ki ghadiyaan bik rahi hain!",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "अरे हाँ! तो अब मैं क्या करूँ?",
+   "cap": "Arre haan! To ab main kya karoon?",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "अपना स्टोर खोलिए! कूलेक्स क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है। वो एक इंडियन ब्रांड है।",
+   "cap": "Apna store kholiye! Koolex creators ke naam ka online store banata hai. Wo ek Indian brand hai.",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "उसमें बिकेगा क्या?",
+   "cap": "Usme bikega kya?",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "पेमेंट, डिलीवरी और सपोर्ट? मुझे तो सुबह जल्दी उठना होता है!",
+   "cap": "Payment, delivery aur support? Mujhe to subah jaldi uthna hota hai!",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स देखेगा। और हर सेल पर कमाई क्रिएटर की।",
+   "cap": "Wo sab Koolex dekhega. Aur har sale par kamai creator ki.",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कम हों, तो?",
+   "cap": "Aur followers kam hon, to?",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी चलेंगे, बस अकाउंट पब्लिक हो। कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi chalenge, bas account public ho. Comment mein STORE likhiye, Koolex DM karega.",
+   "tone": "a wise, kind, witty village cow, warm and calm, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "crow": 1,
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think"
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.05,
+     "THANK YOU",
+     540,
+     "#7a8299"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "sad",
+   "clock": 0.35
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "smile"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "day": 1,
+   "shop": 450,
+   "open": 0.1,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "day": 1,
+   "shop": 450,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     900,
+     1375,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "day": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "day": 1,
+   "show": [
+    [
+     "box",
+     0.03,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.16,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.32,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "day": 1,
+   "show": [
+    [
+     "text",
+     0.03,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.46
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "day": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers kam?",
+     540,
+     "#5d6b7e"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "wow",
+   "ma": "wow",
+   "day": 1,
+   "top": "Comment kijiye"
+  }
+ ],
+ "caption": "Murga roz sabko muft mein jagaata hai 🐓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap bhi roz sabko muft mein entertain karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #murga\n\nAb baang apne store ki: Comment STORE"
+}
