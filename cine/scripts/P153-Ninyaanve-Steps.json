@@ -197,6 +197,7 @@
    "pop": [],
    "who": "a",
    "ma": "think",
+   "zoom": "a",
    "show": [
     [
      "text",
@@ -216,7 +217,7 @@
    "pop": [],
    "who": "b",
    "ma": "wow",
-   "shop": 470,
+   "shop": 450,
    "open": 0.3,
    "top": "Koolex: Indian brand"
   },
@@ -230,7 +231,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
-   "shop": 470,
+   "shop": 450,
    "top": "Store mein kya?"
   },
   {
@@ -263,6 +264,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
+   "zoom": "a",
    "show": [
     [
      "text",
@@ -295,6 +297,7 @@
    "who": "a",
    "ma": "think",
    "on": 1,
+   "zoom": "a",
    "show": [
     [
      "text",
