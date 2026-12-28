@@ -110,12 +110,12 @@ jobs:
         run: |
           git config --global user.name "koolex-bot"; git config --global user.email "bot@koolex.in"
           git add cine/scripts state/cine && git commit -qm "cine reel state" || true
-          for k in 1 2 3 4; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep 5; done
+          for k in 1 2 3 4; do timeout -k 5 60 git pull -q --rebase origin ${{ github.ref_name }} && timeout -k 5 60 git push -q origin HEAD:${{ github.ref_name }} && break; sleep 5; done
           W=$GITHUB_WORKSPACE/work/cine
           for try in 1 2 3 4 5 6; do          # start from the newest list every time, so parallel runs never clash
             rm -rf /tmp/m && mkdir /tmp/m && cd /tmp/m && git init -q
             git remote add o "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
-            git fetch -q --depth 1 --filter=blob:none o media && git read-tree FETCH_HEAD
+            timeout -k 5 90 git fetch -q --depth 1 --filter=blob:none o media && git read-tree FETCH_HEAD || { sleep 5; continue; }
             put() { git update-index --add --cacheinfo "100644,$(git hash-object -w "$1"),$2"; }
             for f in spec.json tab.json sheet.jpg final.jpg; do put $W/$f logs/cine/$f; done
             if [ -f $W/ok.txt ]; then
@@ -124,5 +124,5 @@ jobs:
               [ "${{ github.ref_name }}" = main ] && { grep -qx "$d" /tmp/list.txt || echo "$d" >> /tmp/list.txt; }
               put /tmp/list.txt creators/list.txt
             fi
-            c=$(git commit-tree "$(git write-tree --missing-ok)" -p FETCH_HEAD -m "cine reel $d"); git push -q o $c:refs/heads/media && break; sleep $((RANDOM % 20 + 5))
+            c=$(git commit-tree "$(git write-tree --missing-ok)" -p FETCH_HEAD -m "cine reel $d"); timeout -k 5 120 git push -q o $c:refs/heads/media && break; sleep $((RANDOM % 20 + 5))
           done
