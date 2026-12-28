@@ -1,39 +1,39 @@
 {
- "id": "P106",
- "name": "P106-Mehnat-Machine",
+ "id": "P108",
+ "name": "P108-Do-Hazaar-Sattaais",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "vending",
- "at": 0.46,
- "mood": "vending",
+ "engine": "samay",
+ "at": 0.5,
+ "mood": "samay",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "इस मशीन में मेहनत डालिए। देखिए, क्या निकलता है।",
-   "cap": "Is machine mein mehnat daaliye. Dekhiye, kya nikalta hai.",
+   "say": "ये टाइम मशीन है। चलिए, आपका अगला साल देखते हैं।",
+   "cap": "Ye time machine hai. Chaliye, aapka agla saal dekhte hain.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "एक रील डाली। थैंक यू निकला।",
-   "cap": "Ek reel daali. Thank you nikla.",
+   "say": "पहला रास्ता। सब वैसा ही है। रील आपकी, और बदले में थैंक यू।",
+   "cap": "Pehla raasta. Sab waisa hi hai. Reel aapki, aur badle mein thank you.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "दस रील डालीं। दस थैंक यू निकले। और तीन दिल।",
-   "cap": "Das reel daali. Das thank you nikle. Aur teen dil.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
-  },
-  {
-   "say": "क्रिएटर्स, मशीन ख़राब नहीं है। बस, ये मशीन किसी और की है।",
-   "cap": "Creators, machine kharaab nahi hai. Bas, ye machine kisi aur ki hai.",
+   "say": "साल बदल गया। पर कमाई नहीं बदली।",
+   "cap": "Saal badal gaya. Par kamai nahi badli.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपको आपकी अपनी मशीन देते हैं। आपके नाम का ऑनलाइन स्टोर।",
-   "cap": "Koolex ek Indian brand hai. Hum aapko aapki apni machine dete hain. Aapke naam ka online store.",
+   "say": "क्रिएटर्स, अब दूसरा रास्ता देखिए। यहाँ एक दुकान पर आपका नाम लिखा है।",
+   "cap": "Creators, ab doosra raasta dekhiye. Yahan ek dukaan par aapka naam likha hai.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "ये दुकान कूलेक्स ने बनाई। कूलेक्स एक इंडियन ब्रांड है। ये आपका ऑनलाइन स्टोर है।",
+   "cap": "Ye dukaan Koolex ne banayi. Koolex ek Indian brand hai. Ye aapka online store hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब अपनी मशीन चलाइए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab apni machine chalaiye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "दूसरा रास्ता आज से शुरू होता है। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Doosra raasta aaj se shuru hota hai. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -65,7 +65,8 @@
    ],
    "sky": "s",
    "pop": [],
-   "girl": 1
+   "see": "tunnel",
+   "yr": "2026"
   },
   {
    "set": "v",
@@ -74,30 +75,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "girl": 1,
-   "in": [
-    0.08
-   ],
-   "out": [
-    [
-     "ty",
-     0.5,
-     620,
-     -0.08
-    ]
-   ],
-   "count": [
-    [
-     "1 reel",
-     0.06,
-     "#7a45d8"
-    ],
-    [
-     "1 thank you",
-     0.52,
-     "#e8354a"
-    ]
-   ]
+   "jump": 0,
+   "land": 0.2,
+   "see": "sad",
+   "ty": 0.62,
+   "top": "Raasta 1"
   },
   {
    "set": "v",
@@ -106,74 +88,12 @@
    ],
    "sky": "s",
    "pop": [],
-   "girl": 1,
-   "in": [
-    0.02,
-    0.08,
-    0.14,
-    0.2,
-    0.26
-   ],
-   "out": [
-    [
-     "ty",
-     0.36,
-     420,
-     -0.2
-    ],
-    [
-     "ty",
-     0.41,
-     760,
-     0.16
-    ],
-    [
-     "ty",
-     0.46,
-     590,
-     0.05
-    ],
-    [
-     "ty",
-     0.51,
-     890,
-     -0.12
-    ],
-    [
-     "ty",
-     0.56,
-     500,
-     0.22
-    ],
-    [
-     "ty",
-     0.6,
-     700,
-     -0.24
-    ],
-    [
-     "heart",
-     0.8,
-     610,
-     0.06
-    ]
-   ],
-   "count": [
-    [
-     "10 reels",
-     0.03,
-     "#7a45d8"
-    ],
-    [
-     "10 thank you",
-     0.4,
-     "#e8354a"
-    ],
-    [
-     "aur 3 dil",
-     0.8,
-     "#e0508a"
-    ]
+   "see": "sad",
+   "ty": -9,
+   "big": [
+    "Kamai wahi ki wahi",
+    0.5,
+    "#5d6b7e"
    ]
   },
   {
@@ -183,33 +103,13 @@
    ],
    "sky": "s",
    "pop": [],
-   "girl": 1,
-   "sign": 0.6,
-   "out": [
-    [
-     "ty",
-     -9,
-     420,
-     -0.2
-    ],
-    [
-     "ty",
-     -9,
-     890,
-     -0.12
-    ],
-    [
-     "ty",
-     -9,
-     620,
-     0.1
-    ]
-   ],
-   "big": [
-    "Kisi aur ki machine!",
-    0.64,
-    "#46527a"
-   ]
+   "jump": 0.12,
+   "land": 0.46,
+   "from": "sad",
+   "y0": "2027",
+   "see": "good",
+   "shopat": 0.62,
+   "top": "Raasta 2"
   },
   {
    "set": "v",
@@ -218,8 +118,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "swap": 0.32,
-   "girl": 2,
+   "see": "good",
    "top": "Koolex: Indian brand"
   },
   {
@@ -230,14 +129,14 @@
    "sky": "s",
    "pop": [
     [
-     "toy:blue",
+     "toy:pink",
      540,
      900,
      1385,
      0.05
     ]
    ],
-   "own": 1,
+   "see": "good",
    "dim": 1,
    "top": "Koolhug"
   },
@@ -248,8 +147,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "girl": 2,
+   "see": "good",
    "flow": 1,
    "top": "Har sale par kamai",
    "slots": [
@@ -283,8 +181,7 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "girl": 2,
+   "see": "good",
    "top": "Koi bhi creator",
    "slots": [
     [
@@ -312,24 +209,23 @@
    ],
    "sky": "s",
    "pop": [],
-   "own": 1,
-   "girl": 2,
+   "see": "good",
    "top": "Comment kijiye"
   }
  ],
- "caption": "Mehnat daali. Thank you nikla. 🎰\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki machine se aaj kya nikla? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #thankyou\n\nApni machine: Comment STORE",
+ "caption": "2027 ke do raaste. Aap kaunsa chunenge? ⏳\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nRaasta 1 ya raasta 2? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #newyear2027\n\nRaasta 2: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.0,
-  "match": 0.903,
+  "name": "g:Achird",
+  "score": 8.2,
+  "match": 0.914,
   "judge": {
-   "human": 9,
+   "human": 8,
    "warmth": 8,
-   "clarity": 10,
-   "energy": 9,
+   "clarity": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent conversational flow with natural pauses; the Hinglish accent is authentic and highly relatable for the target audience.",
-   "score": 9.0
+   "note": "Solid delivery, sounds natural and professional.",
+   "score": 8.2
   },
   "tempo": 1.0
  }
