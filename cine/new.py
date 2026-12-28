@@ -10,7 +10,8 @@ END = (' कमेंट में स्टोर लिखिए, हम ड�
 def film(n, slug, engine, mood, rows, cap, q, tag, last, at=.5, tone=None, who=None, cast=None):
     L = [dict(say=a, cap=b, tone=tone if isinstance(tone, str) else T[t]) for (a, b), t, _ in rows]; S = [dict(dict(set='v', lines=[i], sky='s', pop=[]), **s) for i, (_, _, s) in enumerate(rows)]; w = sum(len(l['say'].split()) for l in L); assert w <= 118, w
     for l, x in zip(L, who or ''): l.update(who=x, tone=tone[x])
-    json.dump(dict(id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=cast or ['g:Achird', 'g:Iapetus'], engine=engine, at=at, mood=mood, style=tone if isinstance(tone, str) else A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
+    f = f'{H}/scripts/P{n}-{slug}.json'; old = json.load(open(f)).get('ver') if os.path.exists(f) else None  # a remake keeps its version
+    json.dump(dict(**({'ver': old} if old else {}), id=f'P{n}', name=f'P{n}-{slug}', hold=3.0, cast=cast or ['g:Achird', 'g:Iapetus'], engine=engine, at=at, mood=mood, style=tone if isinstance(tone, str) else A, lines=L, shots=S, caption=cap + CAP + q + ' 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator ' + tag + '\n\n' + last + ': Comment STORE'), open(f'{H}/scripts/P{n}-{slug}.json', 'w'), ensure_ascii=False, indent=1); print(slug, w, 'words')
 film(91, 'Rocket-Kyun-Nahi-Uda', 'rocket', 'rocket', [
  (('रॉकेट पूरा तैयार था। फिर भी वो उड़ा नहीं।', 'Rocket poora taiyaar tha. Phir bhi wo uda nahi.'), 'hook', dict(pad=1)),
  (('इंजन बना। ईंधन भरा। लोग भी जमा हो गए।', 'Engine bana. Eendhan bhara. Log bhi jama ho gaye.'), 'story', dict(pad=1, steam=1, crowd=1, build=1)),
