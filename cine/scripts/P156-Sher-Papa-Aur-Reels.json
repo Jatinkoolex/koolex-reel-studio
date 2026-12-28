@@ -1,0 +1,354 @@
+{
+ "id": "P156",
+ "name": "P156-Sher-Papa-Aur-Reels",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Iapetus",
+   "b": "Leda"
+  },
+  {
+   "a": "Charon",
+   "b": "Leda"
+  },
+  {
+   "a": "Iapetus",
+   "b": "Kore"
+  }
+ ],
+ "engine": "sher",
+ "at": 0.35,
+ "mood": "sher",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "बेटा, ये रील रील कब तक चलेगा?",
+   "cap": "Beta, ye reel reel kab tak chalega?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "पापा, सबको मेरी रील्स बहुत पसंद हैं!",
+   "cap": "Papa, sabko meri reels bahut pasand hain!",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "पसंद से शेर का पेट भरता है क्या?",
+   "cap": "Pasand se sher ka pet bharta hai kya?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "इसीलिए तो अब क्रिएटर्स का अपना ऑनलाइन स्टोर होता है। अपने नाम का!",
+   "cap": "Isiliye to ab creators ka apna online store hota hai. Apne naam ka!",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा? और बनाएगा कौन?",
+   "cap": "Achha? Aur banayega kaun?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलेक्स। वो एक इंडियन ब्रांड है।",
+   "cap": "Koolex. Wo ek Indian brand hai.",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "और तुम बेचोगी क्या? मेरे बाल?",
+   "cap": "Aur tum bechogi kya? Mere baal?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं पापा! कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Nahi Papa! Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? पढ़ाई कब करोगी?",
+   "cap": "Aur payment, delivery, support? Padhai kab karogi?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करता है। मैं बस शेयर करूँगी, और हर सेल पर कमाई मेरी।",
+   "cap": "Wo sab Koolex karta hai. Main bas share karungi, aur har sale par kamai meri.",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Followers kitne chahiye?",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  },
+  {
+   "say": "कितने भी, बस अकाउंट पब्लिक हो।",
+   "cap": "Kitne bhi, bas account public ho.",
+   "tone": "a cheerful, clever young woman talking to her father, natural",
+   "who": "b"
+  },
+  {
+   "say": "तो देर किस बात की? कमेंट में स्टोर लिखिए, डी एम कूलेक्स करेगा!",
+   "cap": "To der kis baat ki? Comment mein STORE likhiye, DM Koolex karega!",
+   "tone": "a gruff but loving Indian father, dry humour, natural",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "mb": "sad",
+   "tri": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "mb": "wow",
+   "tri": 1,
+   "hearts": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Sabko pasand",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "mb": "sad",
+   "tri": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.2,
+     "Pet bharega?",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "mb": "wow",
+   "shop": 440,
+   "open": 0.3,
+   "top": "Apne naam ka store"
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "shop": 440,
+   "top": "Kaun banayega?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "on": 1,
+   "shop": 440,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "wow",
+   "on": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Mere baal?",
+     540,
+     "#a8451c"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1385,
+     0.12
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.25,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.42,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.05,
+     "Sab Koolex karega",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "coins",
+     0.58
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Followers?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.05,
+     "Kitne bhi",
+     540,
+     "#18935a"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    12
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Papa bhi maan gaye"
+  }
+ ],
+ "caption": "Papa ne poocha: ye reel reel kab tak? 🦁\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke ghar mein reels par sabse zyada kaun bolta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #papa\n\nPapa bhi maan gaye: Comment STORE"
+}
