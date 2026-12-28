@@ -1,40 +1,40 @@
 {
- "id": "P87",
- "name": "P87-Khilone-Baat-Karte-Hain",
+ "id": "P88",
+ "name": "P88-Ret-Ka-Ghar",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "khilone",
- "at": 0.62,
- "mood": "khilone",
+ "engine": "ret",
+ "at": 0.55,
+ "mood": "lehar",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "रात को दुकान बंद होते ही, खिलौने बातें करते हैं।",
-   "cap": "Raat ko dukaan band hote hi, khilone baatein karte hain.",
+   "say": "वो रोज़ रेत का घर बनाती थी। और रोज़ लहर उसे मिटा देती।",
+   "cap": "Wo roz ret ka ghar banati thi. Aur roz lehar use mita deti.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a little intrigued"
   },
   {
-   "say": "पिंक बोला, आज मैं एक रील में आया! सबने पूछा, कहाँ मिलेगा?",
-   "cap": "Pink bola, aaj main ek reel mein aaya! Sabne poocha, kahan milega?",
+   "say": "कभी महल, कभी क़िला। लोग आते, और तारीफ़ करते।",
+   "cap": "Kabhi mahal, kabhi qila. Log aate, aur taareef karte.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "पर्पल बोला, फिर? पिंक बोला, फिर कुछ नहीं। उस क्रिएटर की अपनी दुकान ही नहीं थी।",
-   "cap": "Purple bola, phir? Pink bola, phir kuch nahi. Us creator ki apni dukaan hi nahi thi.",
+   "say": "शाम को एक लहर आती। और सब ख़ाली।",
+   "cap": "Shaam ko ek lehar aati. Aur sab khaali.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
-   "say": "तभी सब चुप हो गए। और आपकी तरफ़ देखा।",
-   "cap": "Tabhi sab chup ho gaye. Aur aapki taraf dekha.",
-   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, softer and slower, letting it land"
-  },
-  {
-   "say": "क्रिएटर्स, लोग पूछते आपसे हैं, और ख़रीदते किसी और से।",
-   "cap": "Creators, log poochte aapse hain, aur khareedte kisi aur se.",
+   "say": "एक दिन लहर लौटी, तो रेत पर लिखा था। क्रिएटर्स, ये कहानी आपकी है।",
+   "cap": "Ek din lehar lauti, to ret par likha tha. Creators, ye kahani aapki hai.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, speaking directly to the listener, caring"
+  },
+  {
+   "say": "डील आती है, डील ख़त्म। अगले महीने फिर शुरू से।",
+   "cap": "Deal aati hai, deal khatam. Agle mahine phir shuru se.",
+   "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences"
   },
   {
    "say": "कूलेक्स एक इंडियन ब्रांड है। हम आपके नाम का ऑनलाइन स्टोर बनाते हैं।",
@@ -42,8 +42,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "और ये हैं कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Aur ye hain Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
@@ -57,8 +57,8 @@
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, clear and quietly confident"
   },
   {
-   "say": "अब कहिए, मेरे स्टोर पर मिलेगा। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab kahiye, mere store par milega. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "इस बार रेत का नहीं, अपना स्टोर। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Is baar ret ka nahi, apna store. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences, a friendly invitation"
   }
  ],
@@ -68,27 +68,56 @@
    "lines": [
     0
    ],
-   "sky": "k",
-   "pop": []
+   "sky": "r",
+   "pop": [],
+   "cas": [
+    [
+     0,
+     0
+    ]
+   ],
+   "girl": "up",
+   "wave": [
+    [
+     0.5,
+     1.1
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     1
    ],
-   "sky": "k",
+   "sky": "r",
    "pop": [],
-   "talk": [
+   "cas": [
     [
-     "pink",
-     "Main reel mein aaya!",
-     0.1,
-     0.56
+     1,
+     0.02
     ],
     [
-     "pink",
-     "Sabne poocha:|kahan milega?",
-     0.58,
+     2,
+     0.26
+    ]
+   ],
+   "girl": "up",
+   "fans": 1,
+   "cx": 500,
+   "cs": 0.92,
+   "say": [
+    [
+     "Wah!",
+     850,
+     960,
+     0.5,
+     0.8
+    ],
+    [
+     "Kya baat hai!",
+     640,
+     790,
+     0.7,
      1
     ]
    ]
@@ -98,26 +127,22 @@
    "lines": [
     2
    ],
-   "sky": "k",
+   "sky": "r",
    "pop": [],
-   "talk": [
+   "cas": [
     [
-     "purple",
-     "Phir?",
-     0.1,
-     0.3
-    ],
+     2,
+     0
+    ]
+   ],
+   "girl": "sad",
+   "dusk": 1,
+   "cx": 560,
+   "cs": 0.92,
+   "wave": [
     [
-     "pink",
-     "Phir kuch nahi…",
-     0.33,
-     0.58
-    ],
-    [
-     "pink",
-     "Uski apni dukaan|hi nahi thi!",
-     0.6,
-     1
+     0.14,
+     0.82
     ]
    ]
   },
@@ -126,72 +151,113 @@
    "lines": [
     3
    ],
-   "sky": "k",
+   "sky": "r",
    "pop": [],
-   "look": 0.42
+   "wave": [
+    [
+     -0.12,
+     0.5
+    ]
+   ],
+   "write": 0.12
   },
   {
    "set": "v",
    "lines": [
     4
    ],
-   "sky": "k",
-   "top": "Roz ka sawaal",
+   "sky": "r",
    "pop": [],
-   "ask": 1,
-   "fnd": 1
+   "cas": [
+    [
+     0,
+     0.02,
+     "DEAL 1"
+    ],
+    [
+     1,
+     0.62,
+     "DEAL 2"
+    ]
+   ],
+   "girl": "sad",
+   "cx": 520,
+   "cs": 0.9,
+   "wave": [
+    [
+     0.22,
+     0.62
+    ],
+    [
+     0.74,
+     1.12
+    ]
+   ],
+   "big": [
+    "Deal khatam, phir zero",
+    0.36
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": "k",
-   "top": "Ab aapki dukaan",
+   "sky": "r",
+   "top": "Ab apna store",
    "pop": [
     [
      "card:KOOLEX/Indian brand/#e0245e",
      540,
-     470,
+     480,
      690,
-     0.05
+     0.04
     ]
    ],
-   "on": 0.46,
-   "store": 1
+   "rise": 0.36,
+   "own": 1,
+   "girl": "x",
+   "gx": 170,
+   "wave": [
+    [
+     0.62,
+     1.02,
+     700
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": "k",
+   "sky": "r",
    "top": "Koolhug",
    "pop": [
     [
-     "card:Soft toy +/garam bottle/#7a45d8",
+     "toy:pink",
      540,
-     470,
-     720,
-     0.3
+     900,
+     1375
     ]
    ],
-   "lit": 1,
-   "store": 2,
-   "joy": 1
+   "own": 1,
+   "dim": 1,
+   "surf": 1
   },
   {
    "set": "v",
    "lines": [
     7
    ],
-   "sky": "k",
+   "sky": "r",
    "top": "Har sale par kamai",
    "pop": [],
-   "lit": 1,
-   "store": 2,
+   "own": 1,
    "flow": 1,
-   "tags": [
+   "girl": "up",
+   "gx": 170,
+   "boards": [
     0.57,
     0.67,
     0.78
@@ -202,11 +268,11 @@
    "lines": [
     8
    ],
-   "sky": "k",
+   "sky": "r",
    "top": "Koi bhi creator",
    "pop": [],
-   "lit": 1,
-   "hang": [
+   "fol": 1,
+   "boards": [
     0.05,
     0.5
    ]
@@ -216,28 +282,30 @@
    "lines": [
     9
    ],
-   "sky": "k",
+   "sky": "r",
    "top": "Comment kijiye",
    "pop": [],
-   "lit": 1,
-   "store": 2,
-   "joy": 1
+   "own": 1,
+   "surf": 1,
+   "joy": 1,
+   "girl": "up",
+   "gx": 170
   }
  ],
- "caption": "Raat ko dukaan band hote hi, khilone baatein karte hain… 🌙🧸\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nFollowers aapse sabse zyada kya poochte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nMere store par milega: Comment STORE",
+ "caption": "Wo roz ghar banati thi. Roz lehar use mita deti… 🌊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki pichhli brand deal kitne din chali? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #kahani\n\nIs baar apna store: Comment STORE",
  "ver": "-v2",
  "voice": {
   "name": "g:Iapetus",
-  "score": 8.01,
-  "match": 0.9,
+  "score": 9.02,
+  "match": 0.89,
   "judge": {
-   "human": 8,
-   "warmth": 8,
-   "clarity": 9,
-   "energy": 8,
+   "human": 9,
+   "warmth": 9,
+   "clarity": 10,
+   "energy": 9,
    "wrong": [],
-   "note": "Great pacing and natural pauses, sounds like a real person narrating.",
-   "score": 8.2
+   "note": "Great voice modulation and engaging tone, sounds very natural.",
+   "score": 9.2
   },
   "tempo": 1.03
  }
