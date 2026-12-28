@@ -22,9 +22,9 @@
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "कुकड़ू कूँ! उठ जाइए सब! मैं रोज़ मुफ़्त में सबको जगाता हूँ।",
-   "cap": "Kukdoo koo! Uth jaiye sab! Main roz muft mein sabko jagaata hoon.",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "say": "सुबह हो गई, उठ जाइए सब! मैं रोज़ मुफ़्त में सबको जगाता हूँ।",
+   "cap": "Subah ho gayi, uth jaiye sab! Main roz muft mein sabko jagaata hoon.",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -36,7 +36,7 @@
   {
    "say": "थैंक यू! और बहुत सारे लाइक।",
    "cap": "Thank you! Aur bahut saare like.",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -48,7 +48,7 @@
   {
    "say": "अरे हाँ! तो अब मैं क्या करूँ?",
    "cap": "Arre haan! To ab main kya karoon?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -60,7 +60,7 @@
   {
    "say": "उसमें बिकेगा क्या?",
    "cap": "Usme bikega kya?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -72,7 +72,7 @@
   {
    "say": "पेमेंट, डिलीवरी और सपोर्ट? मुझे तो सुबह जल्दी उठना होता है!",
    "cap": "Payment, delivery aur support? Mujhe to subah jaldi uthna hota hai!",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -84,7 +84,7 @@
   {
    "say": "और फ़ॉलोअर्स कम हों, तो?",
    "cap": "Aur followers kam hon, to?",
-   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural, crows happily at the start",
+   "tone": "a cheerful, proud village rooster, warm comedy, friendly and natural",
    "who": "a"
   },
   {
@@ -300,5 +300,6 @@
    "top": "Comment kijiye"
   }
  ],
- "caption": "Murga roz sabko muft mein jagaata hai 🐓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap bhi roz sabko muft mein entertain karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #murga\n\nAb baang apne store ki: Comment STORE"
+ "caption": "Murga roz sabko muft mein jagaata hai 🐓\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap bhi roz sabko muft mein entertain karte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #murga\n\nAb baang apne store ki: Comment STORE",
+ "ver": "-v2"
 }
