@@ -111,3 +111,16 @@ film(98, 'Jinn-Ki-Chhutti', 'jinn', 'jinn', [
  (('मैं तो चला छुट्टी पर। आप कमेंट में स्टोर लिखिए, वो डी एम करेंगे।', 'Main to chala chhutti par. Aap comment mein STORE likhiye, wo DM karenge.'), 'cta', dict(who='b', mood='cool', hold=1, leave=.3, store=1, top='Comment kijiye', set='cta'))],
  'Jinn ne teen ichchhaayein maangi… phir khud chhutti par chala gaya 🧞', 'Aap jinn se pehli ichchha kya maangte?', '#jinn', 'Jinn ki zaroorat nahi', at=.44, who='babababababb',
  tone=dict(a='young Indian woman, a creator, natural, curious and a little cheeky, talking to a friend', b='funny, warm, slightly dramatic lamp spirit who slowly realises he has no work left, natural comic timing, never shouting'), cast=[dict(a='Erinome', b='Achird'), dict(a='Leda', b='Iapetus'), dict(a='Leda', b='Achird')])
+B0 = 3610
+film(99, 'Paani-Ke-Neeche', 'iceberg', 'iceberg', [
+ (('लोगों को दिखती है बस तीस सेकंड की रील।', 'Logon ko dikhti hai bas tees second ki reel.'), 'hook', dict(cy=[[0, -240]])),
+ (('पर क्रिएटर्स, पानी के नीचे आपकी पूरी दुनिया है।', 'Par creators, paani ke neeche aapki poori duniya hai.'), 'story', dict(cy=[[0, -240], [.3, 640, 2.0]])),
+ (('सोचना। लिखना। दस बार शूट। आधी रात की एडिटिंग।', 'Sochna. Likhna. Das baar shoot. Aadhi raat ki editing.'), 'story', dict(cy=[[0, 640], [.02, 760, .7], [.18, 1260, .8], [.36, 1760, .8], [.6, 2260, .9]], tags=[['SOCHNA', 1640, .04, '#e8354a'], ['LIKHNA', 2140, .22, '#e07a16'], ['10 BAAR SHOOT', 2640, .4, '#7a45d8'], ['RAAT KI EDITING', 3140, .64, '#0f7a8a']])),
+ (('और सबसे नीचे, लोगों का भरोसा। यही आपका असली ख़ज़ाना है।', 'Aur sabse neeche, logon ka bharosa. Yahi aapka asli khazaana hai.'), 'story', dict(cy=[[0, 2260], [.02, B0, 1.7]], chest=[540, 1.5], glow=.42, big=['Aapka khazaana!', .55])),
+ (('पर इस ख़ज़ाने से कमाई अब तक किसी और की हुई।', 'Par is khazaane se kamai ab tak kisi aur ki hui.'), 'sting', dict(cy=[[0, B0]], chest=[540, 1.5], steal=.36)),
+ (KX, 'offer', dict(cy=[[0, B0]], sub=.02, store=1, rise=.5, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(cy=[[0, B0]], store=1, dim=1, top='Koolhug', pop=[['toy:purple', 540, 900, 1375, .06]])),
+ (EA, 'offer', dict(cy=[[0, B0]], chest=[540, 1.25], refill=1, flow=1, top='Har sale par kamai', fish=[['Payment', 'hum karenge', .57, 190, 620, '#ff6f7d'], ['Delivery', 'hum karenge', .68, 540, 840, '#ff9d2e'], ['Support', 'hum karenge', .79, 890, 620, '#a88bff']])),
+ (FO, 'offer', dict(cy=[[0, B0]], chest=[540, 1.0], top='Koi bhi creator', fish=[['Followers', 'kitne bhi', .04, 290, 660, '#a88bff', 1.15], ['Account', 'public ho', .5, 790, 660, '#ff6f7d', 1.15]])),
+ (('अब कमाई भी आपकी।' + END[0], 'Ab kamai bhi aapki.' + END[1]), 'cta', dict(cy=[[0, B0]], store=1, sw=640, top='Comment kijiye', set='cta'))],
+ 'Log sirf reel dekhte hain. Paani ke neeche ki duniya nahi 🧊', 'Aapki reel ke neeche sabse zyada mehnat kis cheez ki hai?', '#behindthescenes', 'Khazaana aapka')
