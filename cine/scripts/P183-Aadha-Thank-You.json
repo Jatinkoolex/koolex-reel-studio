@@ -1,0 +1,282 @@
+{
+ "id": "P183",
+ "name": "P183-Aadha-Thank-You",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Achird"
+  },
+  {
+   "a": "Leda",
+   "b": "Puck"
+  }
+ ],
+ "engine": "oodbilaav",
+ "at": 0.35,
+ "mood": "oodbilaav",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "पेज हम दोनों का है, तो थैंक यू कैसे बाँटें?",
+   "cap": "Page hum dono ka hai, to thank you kaise baantein?",
+   "tone": "a warm, slightly confused and funny best friend, unhurried, relaxed and natural, like a real talk",
+   "who": "b"
+  },
+  {
+   "say": "आसान है! थैंक तुम रख लो, और यू मैं रख लेती हूँ।",
+   "cap": "Aasaan hai! Thank tum rakh lo, aur you main rakh leti hoon.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  },
+  {
+   "say": "शूट दोनों ने किया, एडिट दोनों ने किया, और मिला बस आधा थैंक यू!",
+   "cap": "Shoot dono ne kiya, edit dono ne kiya, aur mila bas aadha thank you!",
+   "tone": "a warm, slightly confused and funny best friend, unhurried, relaxed and natural, like a real talk",
+   "who": "b"
+  },
+  {
+   "say": "तो चलो, दोनों मिलकर अपना स्टोर खोलते हैं।",
+   "cap": "To chalo, dono milkar apna store kholte hain.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  },
+  {
+   "say": "तुम्हें स्टोर बनाना आता है?",
+   "cap": "Tumhein store banana aata hai?",
+   "tone": "a warm, slightly confused and funny best friend, unhurried, relaxed and natural, like a real talk",
+   "who": "b"
+  },
+  {
+   "say": "मुझे नहीं, कूलेक्स को आता है। ये इंडियन ब्रांड क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Mujhe nahi, Koolex ko aata hai. Ye Indian brand creators ke naam ka online store banata hai.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usmein milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  },
+  {
+   "say": "हम बस शेयर करेंगे। हर सेल पर कमाई हमारी, और पेमेंट, डिलीवरी, सपोर्ट कूलेक्स का काम।",
+   "cap": "Hum bas share karenge. Har sale par kamai hamari, aur payment, delivery, support Koolex ka kaam.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  },
+  {
+   "say": "और फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur followers kitne chahiye?",
+   "tone": "a warm, slightly confused and funny best friend, unhurried, relaxed and natural, like a real talk",
+   "who": "b"
+  },
+  {
+   "say": "कितने भी हों, बस अकाउंट पब्लिक हो। आप भी कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Kitne bhi hon, bas account public ho. Aap bhi comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a sweet, quick-witted and funny young woman, unhurried, relaxed and natural, like a real talk with her best friend",
+   "who": "a"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "mb": "think",
+   "note": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "mb": "wow",
+   "note": 1,
+   "kept": 1,
+   "rip": 0.4
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "sad",
+   "mb": "sad",
+   "zoom": "b",
+   "show": [
+    [
+     "text",
+     0.04,
+     "Shoot: dono",
+     540,
+     "#3a57e8"
+    ],
+    [
+     "text",
+     0.34,
+     "Edit: dono",
+     540,
+     "#7a45d8"
+    ],
+    [
+     "text",
+     0.66,
+     "Aadha thank you",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "think",
+   "shop": 440,
+   "open": 0.55
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "on": 1,
+   "shop": 440,
+   "top": "Kaun banayega?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "on": 1,
+   "shop": 440,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "a",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.24,
+     "Har sale par kamai",
+     540,
+     "#18935a"
+    ],
+    [
+     "box",
+     0.54,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.63,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.72,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "mb": "think",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Followers?",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "top": "Kitne bhi followers"
+  }
+ ],
+ "caption": "Page do logon ka, thank you ek! 🦦\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap apna page kiske saath chalate hain? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #creatorduo\n\nDono milkar: Comment STORE"
+}
