@@ -67,7 +67,7 @@ jobs:
           bash tools/setup-runner.sh playwright
           python -u cine/shoot.py work/cine/spec.json work/cine/tab.json work/cine/part_${{ matrix.part }}.mp4 ${{ matrix.part }} 10
       - uses: actions/upload-artifact@v4
-        with: {name: "part-${{ matrix.part }}", path: work/cine/part_*, retention-days: 3}
+        with: {name: "part-${{ matrix.part }}", path: work/cine/part_*, retention-days: 3, overwrite: true}
   finish:
     needs: render
     runs-on: ubuntu-latest
