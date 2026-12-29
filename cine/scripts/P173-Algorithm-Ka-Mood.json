@@ -1,0 +1,329 @@
+{
+ "id": "P173",
+ "name": "P173-Algorithm-Ka-Mood",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  }
+ ],
+ "engine": "lomdi",
+ "at": 0.35,
+ "mood": "lomdi",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "कल मेरी रील पर इतने व्यूज़ थे। आज क्या हो गया?",
+   "cap": "Kal meri reel par itne views the. Aaj kya ho gaya?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "मैं एल्गोरिदम हूँ। आज मेरा मूड नहीं है।",
+   "cap": "Main algorithm hoon. Aaj mera mood nahi hai.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "मूड? मैंने पूरी रात बैठकर एडिट किया था!",
+   "cap": "Mood? Maine poori raat baithkar edit kiya tha!",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "अच्छा, तो कल दिखा दूँगा। या अगले महीने।",
+   "cap": "Achha, to kal dikha doonga. Ya agle mahine.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "तो हम क्रिएटर्स की कमाई भी आपके मूड पर चलेगी?",
+   "cap": "To hum creators ki kamai bhi aapke mood par chalegi?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं, कमाई मुझ पर मत छोड़िए। कूलेक्स, एक इंडियन ब्रांड, आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi, kamai mujh par mat chhodiye. Koolex, ek Indian brand, aapke naam ka online store banata hai.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "मेरे नाम का स्टोर? उसमें क्या मिलेगा?",
+   "cap": "Mere naam ka store? Usme kya milega?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "और आपका मूड?",
+   "cap": "Aur aapka mood?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "मेरा मूड छोड़िए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Mera mood chhodiye! Comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "graph": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Mood nahi hai",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Poori raat edit!",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "sad",
+   "zoom": "b",
+   "show": [
+    [
+     "text",
+     0.55,
+     "Ya agle mahine",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "graph": 1,
+   "show": [
+    [
+     "text",
+     0.4,
+     "Kamai mood par?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.42,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.06,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.34,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#18935a"
+    ],
+    [
+     "text",
+     0.5,
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Aapka mood?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "top": "Mood chhodiye"
+  }
+ ],
+ "caption": "Aaj algorithm ka mood nahi hai 🦊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reach kab achanak giri thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #algorithm\n\nMood chhodiye: Comment STORE"
+}
