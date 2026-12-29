@@ -1,226 +1,231 @@
 {
- "id": "P51",
- "name": "P51-Saare-Sawaal",
+ "id": "P172",
+ "name": "P172-Paise-Nahi-Shampoo",
  "hold": 3.0,
  "cast": [
-  {
-   "a": "Leda",
-   "b": "Achird"
-  },
-  {
-   "a": "Leda",
-   "b": "Iapetus"
-  },
-  {
-   "a": "Despina",
-   "b": "Achird"
-  }
+  "g:Achird",
+  "g:Iapetus"
  ],
- "engine": "chat",
- "mood": "indie",
- "style": "two real people texting by voice notes; relaxed, natural, unhurried",
- "emoji": [
-  "1f60a",
-  "1f49c",
-  "1f389",
-  "1f97a",
-  "1f60d"
- ],
- "chat": {
-  "name": "Koolex Creators",
-  "sub": "online",
-  "a": {
-   "name": "Creator",
-   "icon": "1f60a",
-   "bg": "#ffd28a"
-  },
-  "b": {
-   "name": "Koolex",
-   "icon": "1f49c",
-   "bg": "#d9ccff"
-  }
- },
+ "engine": "mor",
+ "at": 0.4,
+ "mood": "mor",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "क्रिएटर्स, अपना ऑनलाइन स्टोर चाहिए? पहले ये चैट पढ़ लीजिए।",
-   "cap": "Creators, apna online store chahiye? Pehle ye chat padh lijiye.",
-   "tone": "friendly, inviting",
-   "who": "b"
+   "say": "ब्रांड ने कहा, पैसे नहीं मिलेंगे, शैम्पू मिलेगा।",
+   "cap": "Brand ne kaha, paise nahi milenge, shampoo milega.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "हाय! ये कूलेक्स क्या है?",
-   "cap": "Hi! Ye Koolex kya hai?",
-   "tone": "curious, casual",
-   "who": "a"
+   "say": "एक रील, एक शैम्पू। दस रील्स, दस शैम्पू। क्रिएटर का पूरा घर शैम्पू से भर गया।",
+   "cap": "Ek reel, ek shampoo. Das reels, das shampoo. Creator ka poora ghar shampoo se bhar gaya.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "हम एक इंडियन ब्रांड हैं। हमारा प्रोडक्ट है, कूलहग।",
-   "cap": "Hum ek Indian brand hain. Hamara product hai, Koolhug.",
-   "tone": "friendly, helpful",
-   "who": "b"
+   "say": "अब किराया देने की बारी आए, तो क्या मकान मालिक को भी शैम्पू दे दें?",
+   "cap": "Ab kiraya dene ki baari aaye, to kya makaan maalik ko bhi shampoo de dein?",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "अरे, कितना प्यारा है! तो मुझे क्या करना होगा?",
-   "cap": "Arre, kitna pyaara hai! To mujhe kya karna hoga?",
-   "tone": "delighted, casual",
-   "who": "a"
+   "say": "आपकी मेहनत भी मेहनत है, और उसकी क़ीमत शैम्पू नहीं है।",
+   "cap": "Aapki mehnat bhi mehnat hai, aur uski keemat shampoo nahi hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "हम आपके नाम का ऑनलाइन स्टोर बनाएँगे। आप उसे अपनी रील में शेयर कीजिए।",
-   "cap": "Hum aapke naam ka online store banayenge. Aap use apni reel mein share kijiye.",
-   "tone": "clear, helpful",
-   "who": "b"
+   "say": "कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "और मुझे क्या मिलेगा?",
-   "cap": "Aur mujhe kya milega?",
-   "tone": "curious, direct",
-   "who": "a"
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "जब भी कोई आपके स्टोर से ख़रीदेगा, आपकी कमाई होगी।",
-   "cap": "Jab bhi koi aapke store se khareedega, aapki kamai hogi.",
-   "tone": "happy to share",
-   "who": "b"
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर पैकिंग और डिलीवरी, मुझसे नहीं होगी।",
-   "cap": "Par packing aur delivery, mujhse nahi hogi.",
-   "tone": "honest worry",
-   "who": "a"
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "वो आपको करनी भी नहीं है। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।",
-   "cap": "Wo aapko karni bhi nahi hai. Payment, delivery, support, sab hum karenge.",
-   "tone": "reassuring",
-   "who": "b"
-  },
-  {
-   "say": "मेरे फ़ॉलोअर्स तो कम हैं।",
-   "cap": "Mere followers to kam hain.",
-   "tone": "a little shy",
-   "who": "a"
-  },
-  {
-   "say": "कोई बात नहीं। बस आपका अकाउंट, पब्लिक होना चाहिए।",
-   "cap": "Koi baat nahi. Bas aapka account, public hona chahiye.",
-   "tone": "kind",
-   "who": "b"
-  },
-  {
-   "say": "अच्छा! तो शुरू कैसे करूँ?",
-   "cap": "Achha! To shuru kaise karoon?",
-   "tone": "excited",
-   "who": "a"
-  },
-  {
-   "say": "बस कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
-   "cap": "Bas comment mein STORE likhiye. Hum aapko DM karenge.",
-   "tone": "warm, smiling",
-   "who": "b"
+   "say": "तो शैम्पू रहने दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "To shampoo rehne dijiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
  "shots": [
   {
-   "set": "hook",
+   "set": "v",
    "lines": [
     0
-   ]
+   ],
+   "sky": "s",
+   "pop": []
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     1
+   ],
+   "sky": "s",
+   "pop": [],
+   "pile": 1,
+   "big": [
+    "Das reels, das shampoo",
+    0.3,
+    "#7a45d8"
    ]
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     2
    ],
-   "img": "pink"
+   "sky": "s",
+   "pop": [],
+   "rent": 1,
+   "big": [
+    "Shampoo chalega?",
+    0.58,
+    "#e07a16"
+   ]
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     3
    ],
-   "react": "1f60d"
+   "sky": "s",
+   "pop": [],
+   "val": 1,
+   "big": [
+    "Mehnat ki keemat hai",
+    0.25,
+    "#e0407a"
+   ]
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     4
    ],
-   "sys": "Store ka naam: Aapka Store",
-   "sysAt": 0.2,
-   "rename": "Aapka Store"
+   "sky": 3,
+   "pop": [],
+   "shopq": 0.25,
+   "top": "Koolex: Indian brand"
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     5
-   ]
+   ],
+   "sky": 1,
+   "pop": [
+    [
+     "toy:grey",
+     540,
+     940,
+     1385,
+     0.05
+    ]
+   ],
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     6
    ],
-   "react": "1f389"
+   "sky": 0,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "hum karenge",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "hum karenge",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "hum karenge",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
   },
   {
-   "set": "msg",
+   "set": "v",
    "lines": [
     7
-   ]
-  },
-  {
-   "set": "msg",
-   "lines": [
-    8
-   ]
-  },
-  {
-   "set": "msg",
-   "lines": [
-    9
    ],
-   "react": "1f97a"
-  },
-  {
-   "set": "msg",
-   "lines": [
-    10
+   "sky": 3,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "top": "Creators ke liye",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
    ]
-  },
-  {
-   "set": "msg",
-   "lines": [
-    11
-   ],
-   "react": "1f389"
   },
   {
    "set": "cta",
    "lines": [
-    12
-   ]
+    8
+   ],
+   "sky": 2,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "top": "Shampoo nahi, store"
   }
  ],
- "caption": "Apne store ke baare mein har sawaal ka jawaab 💬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAur koi sawaal? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nShuru karna hai? Comment STORE",
+ "caption": "Paise nahi, shampoo milega 🦚\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko paise ki jagah sabse ajeeb cheez kya mili hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #bartercollab\n\nShampoo nahi, store: Comment STORE",
  "voice": {
-  "name": "Leda+Achird",
-  "score": 9.0,
-  "match": 0.925,
+  "name": "g:Achird",
+  "score": 9.05,
+  "match": 0.883,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
-   "energy": 9,
+   "energy": 8,
    "wrong": [],
-   "note": "Excellent delivery with natural conversational flow; the transition between the two voices feels authentic and perfectly paced for a social media ad.",
-   "score": 9.0
+   "note": "Terrific, natural conversational delivery with perfect comic timing and relatable Hinglish cadence.",
+   "score": 9.05
   },
   "tempo": 1.0
  }
