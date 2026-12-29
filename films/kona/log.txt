@@ -1,0 +1,5 @@
+Iapetus1 {"human": 9, "warmth": 9, "clarity": 10, "energy": 9, "wrong": [], "note": "Excellent storytelling with natural pauses and a perfect conversational tone for a social media reel.", "score": 9.2}
+Achird1 {"human": 9, "warmth": 9, "clarity": 10, "energy": 9, "wrong": [], "note": "Excellent storytelling with natural pauses and a warm, conversational tone that perfectly captures the neighborhood vibe.", "score": 9.2}
+Iapetus2 {"human": 9, "warmth": 9, "clarity": 10, "energy": 8, "wrong": [], "note": "Excellent natural delivery with perfect pauses and breathing; it feels like a genuine conversation rather than a recording.", "score": 9.05}
+Achird2 {"human": 8, "warmth": 8, "clarity": 9, "energy": 8, "wrong": [], "note": "Great conversational cadence and storytelling rhythm, feels very natural and engaging.", "score": 8.2}
+sunny_hi_reels1 {"error": "sarvam: 402 {\"error\":{\"message\":\"No credits available.\",\"code\":\"insufficient_quota_error\",\"request_id\":\"20261229_8c6fc0ac-9bfd-41f8-be17-b2ae936d7922\"}}"}
