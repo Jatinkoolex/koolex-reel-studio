@@ -1,0 +1,13 @@
+{
+ "name": "P177-Rate-Poocha-Aur-Gayab",
+ "voice": "Leda+Achird",
+ "voice_score": 8.1,
+ "note": "The clarity and energy are top-notch, but the male voice has a slightly robotic cadence and the transition between speakers feels a bit too clean to be a real-life recording.",
+ "match": 0.906,
+ "look": {
+  "score": 7,
+  "defects": []
+ },
+ "seconds": 45.2,
+ "delivered": true
+}
