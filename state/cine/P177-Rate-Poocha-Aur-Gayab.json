@@ -1,15 +1,13 @@
 {
  "name": "P177-Rate-Poocha-Aur-Gayab",
- "voice": "Leda+Achird",
- "voice_score": 9.2,
- "note": "Delightful comic timing and natural inflections, sounds like a real social media creator.",
- "match": 0.833,
+ "voice": "Leda+Charon",
+ "voice_score": 8.84,
+ "note": "Excellent delivery; the conversational flow and pacing are perfect for an Instagram reel, with very natural breath pauses.",
+ "match": 0.915,
  "look": {
-  "score": 7,
-  "defects": [
-   "Top-left header text in the opening frame is positioned too close to the screen edge, risking cutoff by platform UI."
-  ]
+  "score": 8,
+  "defects": []
  },
- "seconds": 36.2,
+ "seconds": 55.5,
  "delivered": true
 }
