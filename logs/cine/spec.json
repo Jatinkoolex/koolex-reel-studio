@@ -1,60 +1,97 @@
 {
- "id": "P180",
- "name": "P180-Saal-Mein-Ek-Raat",
+ "id": "P179",
+ "name": "P179-Form-Mein-Creator-Nahi",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Leda",
+   "b": "Charon"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Charon"
+  }
  ],
- "engine": "tyohaar",
- "at": 0.4,
- "mood": "tyohaar",
- "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "engine": "form",
+ "at": 0.35,
+ "mood": "form",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये रेनडियर पूरे साल में एक ही रात काम करता है।",
-   "cap": "Ye reindeer poore saal mein ek hi raat kaam karta hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "फ़ॉर्म में लिखना है, आप काम क्या करती हैं?",
+   "cap": "Form mein likhna hai, aap kaam kya karti hain?",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
   },
   {
-   "say": "क्रिएटर्स का भी यही हाल है। दिवाली आई तो काम मिला, क्रिसमस आया तो काम मिला।",
-   "cap": "Creators ka bhi yahi haal hai. Diwali aayi to kaam mila, Christmas aaya to kaam mila.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "जी, मैं क्रिएटर हूँ।",
+   "cap": "Ji, main creator hoon.",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
   },
   {
-   "say": "और जनवरी आते ही फ़ोन बिल्कुल चुप हो जाता है।",
-   "cap": "Aur January aate hi phone bilkul chup ho jaata hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "ये तो फ़ॉर्म में है ही नहीं। यहाँ बस नौकरी है, या बिज़नेस।",
+   "cap": "Ye to form mein hai hi nahi. Yahan bas naukri hai, ya business.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
   },
   {
-   "say": "पर आपके फ़ॉलोअर्स तो पूरे बारह महीने आपके साथ रहते हैं।",
-   "cap": "Par aapke followers to poore baarah mahine aapke saath rehte hain.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "नौकरी तो नहीं है। और बिज़नेस, वो भी नहीं है।",
+   "cap": "Naukri to nahi hai. Aur business, wo bhi nahi hai.",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "तो फिर कमाई में क्या लिखूँ?",
+   "cap": "To phir kamai mein kya likhoon?",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "आप ऐसा कीजिए, लाइक्स लिख दीजिए!",
+   "cap": "Aap aisa kijiye, likes likh dijiye!",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "अरे, अपना स्टोर खोलिए! कूलेक्स नाम का इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Arre, apna store kholiye! Koolex naam ka Indian brand aapke naam ka online store banata hai.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मेरे स्टोर में मिलेगा क्या?",
+   "cap": "Mere store mein milega kya?",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
   },
   {
-   "say": "अब अगले त्योहार का इंतज़ार मत कीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab agle tyohaar ka intezaar mat kijiye. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। फिर मैं यहाँ टिक लगाता हूँ!",
+   "cap": "Comment mein STORE likhiye, DM Koolex karega. Phir main yahan tick lagata hoon!",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
   }
  ],
  "shots": [
@@ -64,7 +101,10 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "who": "b",
+   "ma": "smile",
+   "form": 1
   },
   {
    "set": "v",
@@ -73,16 +113,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "fest": [
+   "who": "a",
+   "mb": "think",
+   "show": [
     [
-     "Diwali: kaam mila",
-     0.36,
-     "#e07a16"
-    ],
-    [
-     "Christmas: kaam mila",
-     0.68,
-     "#18935a"
+     "text",
+     0.3,
+     "Main creator hoon",
+     540,
+     "#e0407a"
     ]
    ]
   },
@@ -93,11 +132,19 @@
    ],
    "sky": "s",
    "pop": [],
-   "quiet": 0.32,
-   "big": [
-    "Phone chup",
-    0.55,
-    "#5a45c8"
+   "who": "b",
+   "ma": "wow",
+   "mb": "think",
+   "form": 1,
+   "formin": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Form mein nahi hai",
+     540,
+     "#e8354a"
+    ]
    ]
   },
   {
@@ -107,73 +154,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "year": 1,
-   "big": [
-    "Baarah mahine",
-    0.4,
-    "#e0407a"
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    4
-   ],
-   "sky": 3,
-   "pop": [],
-   "shopq": 0.2,
-   "top": "Koolex: Indian brand"
-  },
-  {
-   "set": "v",
-   "lines": [
-    5
-   ],
-   "sky": 0,
-   "pop": [
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "zoom": "a",
+   "form": 1,
+   "show": [
     [
-     "toy:purple",
+     "text",
+     0.5,
+     "Dono nahi!",
      540,
-     940,
-     1385,
-     0.05
-    ]
-   ],
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    6
-   ],
-   "sky": 1,
-   "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
-    [
-     "Payment",
-     "hum karenge",
-     0.57,
-     192,
-     "#3a57e8"
-    ],
-    [
-     "Delivery",
-     "hum karenge",
-     0.68,
-     540,
-     "#e07a16"
-    ],
-    [
-     "Support",
-     "hum karenge",
-     0.79,
-     888,
      "#7a45d8"
     ]
    ]
@@ -181,58 +172,179 @@
   {
    "set": "v",
    "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.3,
+     "Kamai?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.45,
+     "Likes likh dijiye",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
     7
    ],
-   "sky": 4,
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "top": "Creators ke liye",
-   "slots": [
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
     [
-     "Followers",
-     "kitne bhi",
-     0.04,
-     285,
-     "#7a45d8",
-     440
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.06,
+     "Payment",
+     210,
+     "#3a57e8"
     ],
     [
-     "Account",
-     "public ho",
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.34,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#18935a"
+    ],
+    [
+     "text",
      0.5,
-     795,
-     "#3a57e8",
-     440
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    11
    ],
-   "sky": 0,
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "top": "Baarah mahine khula"
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "form": 1,
+   "tick": 0.72,
+   "top": "Tick laga dein?"
   }
  ],
- "caption": "Tyohaar gaya, kaam bhi gaya? 🦌\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapko sabse zyada kaam kis tyohaar par milta hai? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #festiveseason\n\nBaarah mahine khula: Comment STORE",
+ "caption": "Form mein creator ka option hi nahi hai 📝\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap form mein apna kaam kya likhte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #occupation\n\nTick laga dein: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.2,
-  "match": 0.887,
+  "name": "Leda+Achird",
+  "score": 8.65,
+  "match": 0.891,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Solid delivery with a relatable tone; the pacing perfectly captures the 'creator struggle' vibe without sounding like a scripted ad.",
-   "score": 9.2
+   "note": "Solid performance with natural pauses and a convincing conversational tone between the two characters.",
+   "score": 9.0
   },
-  "tempo": 1.0
+  "tempo": 1.03
  }
 }
