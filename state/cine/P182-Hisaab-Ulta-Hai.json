@@ -1,0 +1,16 @@
+{
+ "name": "P182-Hisaab-Ulta-Hai",
+ "voice": "g:Achird",
+ "voice_score": 8.94,
+ "note": "Excellent conversational flow with perfect Hinglish diction; sounds like a genuine creator-to-creator pitch.",
+ "match": 0.868,
+ "look": {
+  "score": 7,
+  "defects": [
+   "small text in service boxes is difficult to read",
+   "character overlaps and obscures store signage"
+  ]
+ },
+ "seconds": 39.6,
+ "delivered": true
+}
