@@ -1042,3 +1042,29 @@ film(170, 'Ye-Kahan-Se-Liya', 'jiraf', 'jiraf', [
  (('तो कहिए, मेरे स्टोर से! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'To kahiye, mere store se! Comment mein STORE likhiye, DM Koolex karega.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Mere store se!', set='cta'))],
  'Ye kahan se liya? Link do! 🦒', 'Log aapse sabse zyada kis cheez ka link maangte hain?', '#linkdo', 'Mere store se', at=.35, who='abababababab',
  tone=dict(a='a stylish, bubbly and very funny young woman talking to a friend, natural', b='a dry, clever and kind man teasing a friend, warm and natural'), cast=[dict(a='Leda', b='Achird'), dict(a='Kore', b='Iapetus'), dict(a='Leda', b='Iapetus')])
+film(171, 'Payment-Raaste-Mein-Hai', 'ghongha', 'ghongha', [
+ (('मेरी पेमेंट कहाँ है? नब्बे दिन हो गए!', 'Meri payment kahan hai? Nabbe din ho gaye!'), 'hook', dict(who='a', ma='angry', stone=1)),
+ (('मैं ही आपकी पेमेंट हूँ। बस, रास्ते में हूँ।', 'Main hi aapki payment hoon. Bas, raaste mein hoon.'), 'story', dict(who='b', ma='think', stone=1, show=[['text', .5, 'Raaste mein hoon', 540, '#7a45d8']])),
+ (('आप? इतना धीरे चलेंगे, तो अगली दिवाली आ जाएगी!', 'Aap? Itna dheere chalenge, to agli Diwali aa jaayegi!'), 'story', dict(who='a', ma='angry', mb='smile', zoom='a', show=[['text', .5, 'Agli Diwali?', 540, '#e8354a']])),
+ (('ब्रांड ने ही बोला था, आराम से जाना।', 'Brand ne hi bola tha, aaram se jaana.'), 'story', dict(who='b', ma='sad', zoom='b', show=[['text', .5, 'Aaram se jaana', 540, '#e07a16']])),
+ (('मैं क्रिएटर हूँ। क्या मुझे हर बार इंतज़ार ही करना है?', 'Main creator hoon. Kya mujhe har baar intezaar hi karna hai?'), 'you', dict(who='a', ma='sad', mb='think', show=[['text', .45, 'Har baar intezaar?', 540, '#3a57e8']])),
+ (('नहीं। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Nahi. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=450, open=.2, top='Koolex: Indian brand')),
+ (('मेरा स्टोर? उसमें क्या मिलेगा?', 'Mera store? Usme kya milega?'), 'you', dict(who='a', ma='smile', on=1, shop=450, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।', 'Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:pink', 540, 900, 1385, .02]])),
+ (('ऑर्डर की पेमेंट, डिलीवरी, सपोर्ट कौन देखेगा?', 'Order ki payment, delivery, support kaun dekhega?'), 'you', dict(who='a', ma='think', on=1, show=[['box', .1, 'Payment', 210, '#3a57e8'], ['box', .3, 'Delivery', 540, '#e07a16'], ['box', .5, 'Support', 870, '#7a45d8']])),
+ (('सब कूलेक्स। और फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।', 'Sab Koolex. Aur followers kitne bhi hon, bas account public ho.'), 'offer', dict(who='b', ma='smile', on=1, show=[['text', .04, 'Sab Koolex dekhega', 540, '#18935a'], ['text', .45, 'Followers kitne bhi', 540, '#3a57e8']])),
+ (('तो मैं अभी लिखती हूँ!', 'To main abhi likhti hoon!'), 'you', dict(who='a', ma='wow', on=1, show=[['text', .1, 'Abhi likhti hoon!', 540, '#e0407a']])),
+ (('हाँ, कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। तब तक मैं भी पहुँचता हूँ!', 'Haan, comment mein STORE likhiye, DM Koolex karega. Tab tak main bhi pahunchta hoon!'), 'cta', dict(who='b', ma='wow', on=1, top='Intezaar ke bajaye', set='cta'))],
+ 'Aapki payment raaste mein hai... 🐌', 'Sabse lambi payment kitne din mein aayi thi?', '#latepayment', 'Intezaar ke bajaye', at=.35, who='abababababab',
+ tone=dict(a='an impatient, dramatic and very funny young woman, natural', b='a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words'), cast=[dict(a='Leda', b='Achird'), dict(a='Kore', b='Charon'), dict(a='Leda', b='Charon')])
+film(172, 'Paise-Nahi-Shampoo', 'mor', 'mor', [
+ (('ब्रांड ने कहा, पैसे नहीं मिलेंगे, शैम्पू मिलेगा।', 'Brand ne kaha, paise nahi milenge, shampoo milega.'), 'hook', dict()),
+ (('एक रील, एक शैम्पू। दस रील्स, दस शैम्पू। क्रिएटर का पूरा घर शैम्पू से भर गया।', 'Ek reel, ek shampoo. Das reels, das shampoo. Creator ka poora ghar shampoo se bhar gaya.'), 'story', dict(pile=1, big=['Das reels, das shampoo', .3, '#7a45d8'])),
+ (('अब किराया देने की बारी आए, तो क्या मकान मालिक को भी शैम्पू दे दें?', 'Ab kiraya dene ki baari aaye, to kya makaan maalik ko bhi shampoo de dein?'), 'story', dict(rent=1, big=['Shampoo chalega?', .58, '#e07a16'])),
+ (('आपकी मेहनत भी मेहनत है, और उसकी क़ीमत शैम्पू नहीं है।', 'Aapki mehnat bhi mehnat hai, aur uski keemat shampoo nahi hai.'), 'you', dict(val=1, big=['Mehnat ki keemat hai', .25, '#e0407a'])),
+ (('कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(shopq=.25, sky=3, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=1, dim=1, top='Koolhug', pop=[['toy:grey', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=0, side=1, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, sky=3, side=1, top='Creators ke liye', slots=FL)),
+ (('तो शैम्पू रहने दीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'To shampoo rehne dijiye. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=2, side=1, top='Shampoo nahi, store', set='cta'))],
+ 'Paise nahi, shampoo milega 🦚', 'Aapko paise ki jagah sabse ajeeb cheez kya mili hai?', '#bartercollab', 'Shampoo nahi, store', at=.4, tone=D)

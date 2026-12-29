@@ -1,0 +1,331 @@
+{
+ "id": "P171",
+ "name": "P171-Payment-Raaste-Mein-Hai",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Charon"
+  },
+  {
+   "a": "Leda",
+   "b": "Charon"
+  }
+ ],
+ "engine": "ghongha",
+ "at": 0.35,
+ "mood": "ghongha",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "मेरी पेमेंट कहाँ है? नब्बे दिन हो गए!",
+   "cap": "Meri payment kahan hai? Nabbe din ho gaye!",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "मैं ही आपकी पेमेंट हूँ। बस, रास्ते में हूँ।",
+   "cap": "Main hi aapki payment hoon. Bas, raaste mein hoon.",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  },
+  {
+   "say": "आप? इतना धीरे चलेंगे, तो अगली दिवाली आ जाएगी!",
+   "cap": "Aap? Itna dheere chalenge, to agli Diwali aa jaayegi!",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "ब्रांड ने ही बोला था, आराम से जाना।",
+   "cap": "Brand ne hi bola tha, aaram se jaana.",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  },
+  {
+   "say": "मैं क्रिएटर हूँ। क्या मुझे हर बार इंतज़ार ही करना है?",
+   "cap": "Main creator hoon. Kya mujhe har baar intezaar hi karna hai?",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "नहीं। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  },
+  {
+   "say": "मेरा स्टोर? उसमें क्या मिलेगा?",
+   "cap": "Mera store? Usme kya milega?",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  },
+  {
+   "say": "ऑर्डर की पेमेंट, डिलीवरी, सपोर्ट कौन देखेगा?",
+   "cap": "Order ki payment, delivery, support kaun dekhega?",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "सब कूलेक्स। और फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Sab Koolex. Aur followers kitne bhi hon, bas account public ho.",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  },
+  {
+   "say": "तो मैं अभी लिखती हूँ!",
+   "cap": "To main abhi likhti hoon!",
+   "tone": "an impatient, dramatic and very funny young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "हाँ, कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। तब तक मैं भी पहुँचता हूँ!",
+   "cap": "Haan, comment mein STORE likhiye, DM Koolex karega. Tab tak main bhi pahunchta hoon!",
+   "tone": "a very relaxed, sleepy, sweet and unhurried man, dry humour, warm and natural, clear words",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "stone": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "stone": 1,
+   "show": [
+    [
+     "text",
+     0.5,
+     "Raaste mein hoon",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "angry",
+   "mb": "smile",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Agli Diwali?",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "sad",
+   "zoom": "b",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Aaram se jaana",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.45,
+     "Har baar intezaar?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 450,
+   "open": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 450,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     900,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.1,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.3,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.5,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "smile",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex dekhega",
+     540,
+     "#18935a"
+    ],
+    [
+     "text",
+     0.45,
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Abhi likhti hoon!",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "top": "Intezaar ke bajaye"
+  }
+ ],
+ "caption": "Aapki payment raaste mein hai... 🐌\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nSabse lambi payment kitne din mein aayi thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #latepayment\n\nIntezaar ke bajaye: Comment STORE"
+}
