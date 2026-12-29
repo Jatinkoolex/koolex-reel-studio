@@ -1,0 +1,14 @@
+{
+ "name": "P183-Aadha-Thank-You",
+ "voice": "Leda+Achird",
+ "voice_score": 8.6,
+ "note": "The voice is exceptionally clear and friendly, but the pacing is a bit too rhythmic and 'perfect' for a casual Instagram reel; it needs more natural variation in speed to sound 100% human.",
+ "match": 0.931,
+ "look": {
+  "score": 7,
+  "defects": [],
+  "rationale": "Consistent character design and legible typography. Visual hierarchy is maintained across frames with clear branding."
+ },
+ "seconds": 46.1,
+ "delivered": true
+}
