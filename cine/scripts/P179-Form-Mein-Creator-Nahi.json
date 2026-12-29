@@ -1,0 +1,335 @@
+{
+ "id": "P179",
+ "name": "P179-Form-Mein-Creator-Nahi",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Charon"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Charon"
+  }
+ ],
+ "engine": "form",
+ "at": 0.35,
+ "mood": "form",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "फ़ॉर्म में लिखना है, आप काम क्या करती हैं?",
+   "cap": "Form mein likhna hai, aap kaam kya karti hain?",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "जी, मैं क्रिएटर हूँ।",
+   "cap": "Ji, main creator hoon.",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "ये तो फ़ॉर्म में है ही नहीं। यहाँ बस नौकरी है, या बिज़नेस।",
+   "cap": "Ye to form mein hai hi nahi. Yahan bas naukri hai, ya business.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "नौकरी तो नहीं है। और बिज़नेस, वो भी नहीं है।",
+   "cap": "Naukri to nahi hai. Aur business, wo bhi nahi hai.",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "तो फिर कमाई में क्या लिखूँ?",
+   "cap": "To phir kamai mein kya likhoon?",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "आप ऐसा कीजिए, लाइक्स लिख दीजिए!",
+   "cap": "Aap aisa kijiye, likes likh dijiye!",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "अरे, अपना स्टोर खोलिए! कूलेक्स नाम का इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Arre, apna store kholiye! Koolex naam ka Indian brand aapke naam ka online store banata hai.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "मेरे स्टोर में मिलेगा क्या?",
+   "cap": "Mere store mein milega kya?",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
+   "tone": "a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। फिर मैं यहाँ टिक लगाता हूँ!",
+   "cap": "Comment mein STORE likhiye, DM Koolex karega. Phir main yahan tick lagata hoon!",
+   "tone": "a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "smile",
+   "form": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.3,
+     "Main creator hoon",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "think",
+   "form": 1,
+   "formin": 1,
+   "show": [
+    [
+     "text",
+     0.2,
+     "Form mein nahi hai",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "zoom": "a",
+   "form": 1,
+   "show": [
+    [
+     "text",
+     0.5,
+     "Dono nahi!",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.3,
+     "Kamai?",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "mb": "wow",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.45,
+     "Likes likh dijiye",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.06,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.34,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#18935a"
+    ],
+    [
+     "text",
+     0.5,
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "form": 1,
+   "tick": 0.72,
+   "top": "Tick laga dein?"
+  }
+ ],
+ "caption": "Form mein creator ka option hi nahi hai 📝\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap form mein apna kaam kya likhte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #occupation\n\nTick laga dein: Comment STORE"
+}

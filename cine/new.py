@@ -1146,3 +1146,29 @@ film(178, 'Hamster-Ka-Pahiya', 'pahiya', 'pahiya', [
  (FO, 'offer', dict(shopq=-9, sky=3, side=1, top='Creators ke liye', slots=FL)),
  (('दौड़ आपकी थी, अब मंज़िल भी आपकी हो। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Daud aapki thi, ab manzil bhi aapki ho. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=2, side=1, top='Ab manzil aapki', set='cta'))],
  'Roz reel, phir bhi wahin ke wahin? 🐹', 'Aap hafte mein kitni reels daalte hain?', '#dailyreels', 'Ab manzil aapki', at=.4, tone=D)
+film(179, 'Form-Mein-Creator-Nahi', 'form', 'form', [
+ (('फ़ॉर्म में लिखना है, आप काम क्या करती हैं?', 'Form mein likhna hai, aap kaam kya karti hain?'), 'hook', dict(who='b', ma='smile', form=1)),
+ (('जी, मैं क्रिएटर हूँ।', 'Ji, main creator hoon.'), 'story', dict(who='a', mb='think', show=[['text', .3, 'Main creator hoon', 540, '#e0407a']])),
+ (('ये तो फ़ॉर्म में है ही नहीं। यहाँ बस नौकरी है, या बिज़नेस।', 'Ye to form mein hai hi nahi. Yahan bas naukri hai, ya business.'), 'story', dict(who='b', ma='wow', mb='think', form=1, formin=1, show=[['text', .2, 'Form mein nahi hai', 540, '#e8354a']])),
+ (('नौकरी तो नहीं है। और बिज़नेस, वो भी नहीं है।', 'Naukri to nahi hai. Aur business, wo bhi nahi hai.'), 'you', dict(who='a', ma='sad', mb='think', zoom='a', form=1, show=[['text', .5, 'Dono nahi!', 540, '#7a45d8']])),
+ (('तो फिर कमाई में क्या लिखूँ?', 'To phir kamai mein kya likhoon?'), 'you', dict(who='b', ma='think', show=[['text', .3, 'Kamai?', 540, '#3a57e8']])),
+ (('आप ऐसा कीजिए, लाइक्स लिख दीजिए!', 'Aap aisa kijiye, likes likh dijiye!'), 'story', dict(who='a', ma='wow', mb='wow', zoom='a', show=[['text', .45, 'Likes likh dijiye', 540, '#e07a16']])),
+ (('अरे, अपना स्टोर खोलिए! कूलेक्स नाम का इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Arre, apna store kholiye! Koolex naam ka Indian brand aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=440, open=.2, top='Koolex: Indian brand')),
+ (('मेरे स्टोर में मिलेगा क्या?', 'Mere store mein milega kya?'), 'you', dict(who='a', ma='smile', on=1, shop=440, top='Store mein kya?')),
+ (('कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।', 'Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 920, 1385, .02]])),
+ (('और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?', 'Aur payment, delivery, support? Followers kitne chahiye?'), 'you', dict(who='a', ma='think', on=1, show=[['box', .06, 'Payment', 210, '#3a57e8'], ['box', .2, 'Delivery', 540, '#e07a16'], ['box', .34, 'Support', 870, '#7a45d8']])),
+ (('वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।', 'Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.'), 'offer', dict(who='b', ma='wow', on=1, show=[['text', .04, 'Sab Koolex karega', 540, '#18935a'], ['text', .5, 'Followers kitne bhi', 540, '#3a57e8']])),
+ (('कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। फिर मैं यहाँ टिक लगाता हूँ!', 'Comment mein STORE likhiye, DM Koolex karega. Phir main yahan tick lagata hoon!'), 'cta', dict(who='b', ma='wow', on=1, form=1, tick=.72, top='Tick laga dein?', set='cta'))],
+ 'Form mein creator ka option hi nahi hai 📝', 'Aap form mein apna kaam kya likhte hain?', '#occupation', 'Tick laga dein', at=.35, who='bababababab' + 'b',
+ tone=dict(a='a sweet, honest and funny young woman, unhurried, relaxed and natural, like a real talk at an office counter', b='a warm, slow and curious office clerk with dry humour, unhurried, relaxed and natural, like a real talk at an office counter'), cast=[dict(a='Leda', b='Charon'), dict(a='Leda', b='Achird'), dict(a='Kore', b='Charon')])
+film(180, 'Saal-Mein-Ek-Raat', 'tyohaar', 'tyohaar', [
+ (('ये रेनडियर पूरे साल में एक ही रात काम करता है।', 'Ye reindeer poore saal mein ek hi raat kaam karta hai.'), 'hook', dict()),
+ (('क्रिएटर्स का भी यही हाल है। दिवाली आई तो काम मिला, क्रिसमस आया तो काम मिला।', 'Creators ka bhi yahi haal hai. Diwali aayi to kaam mila, Christmas aaya to kaam mila.'), 'story', dict(fest=[['Diwali: kaam mila', .36, '#e07a16'], ['Christmas: kaam mila', .68, '#18935a']])),
+ (('और जनवरी आते ही फ़ोन बिल्कुल चुप हो जाता है।', 'Aur January aate hi phone bilkul chup ho jaata hai.'), 'you', dict(quiet=.32, big=['Phone chup', .55, '#5a45c8'])),
+ (('पर आपके फ़ॉलोअर्स तो पूरे बारह महीने आपके साथ रहते हैं।', 'Par aapke followers to poore baarah mahine aapke saath rehte hain.'), 'you', dict(year=1, big=['Baarah mahine', .4, '#e0407a'])),
+ (('कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(shopq=.2, sky=3, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=0, dim=1, top='Koolhug', pop=[['toy:purple', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=1, side=1, flow=1, top='Har sale par kamai', slots=SL)),
+ (FO, 'offer', dict(shopq=-9, sky=4, side=1, top='Creators ke liye', slots=FL)),
+ (('अब अगले त्योहार का इंतज़ार मत कीजिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Ab agle tyohaar ka intezaar mat kijiye. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=0, side=1, top='Baarah mahine khula', set='cta'))],
+ 'Tyohaar gaya, kaam bhi gaya? 🦌', 'Aapko sabse zyada kaam kis tyohaar par milta hai?', '#festiveseason', 'Baarah mahine khula', at=.4, tone=D)
