@@ -1,0 +1,40 @@
+name: Film voice
+on:
+  push:
+    branches: [film-kona]
+    paths: ['films/kona/script.json']
+permissions: {contents: write}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v ffmpeg || (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg)
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY1: ${{ secrets.GEMINI_API_KEY1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY3: ${{ secrets.GEMINI_API_KEY3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY4: ${{ secrets.GEMINI_API_KEY4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY5: ${{ secrets.GEMINI_API_KEY5 }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_API_KEY_1: ${{ secrets.SARVAM_API_KEY_1 }}
+          SARVAM_API_KEY1: ${{ secrets.SARVAM_API_KEY1 }}
+          SARVAM_API_KEY_2: ${{ secrets.SARVAM_API_KEY_2 }}
+          SARVAM_API_KEY2: ${{ secrets.SARVAM_API_KEY2 }}
+          SARVAM_API_KEY_3: ${{ secrets.SARVAM_API_KEY_3 }}
+          SARVAM_API_KEY3: ${{ secrets.SARVAM_API_KEY3 }}
+          SARVAM_API_KEY_4: ${{ secrets.SARVAM_API_KEY_4 }}
+          SARVAM_API_KEY4: ${{ secrets.SARVAM_API_KEY4 }}
+          SARVAM_API_KEY_5: ${{ secrets.SARVAM_API_KEY_5 }}
+          SARVAM_API_KEY5: ${{ secrets.SARVAM_API_KEY5 }}
+        run: python -u films/kona/voice_run.py | tee films/kona/log.txt
+      - run: |
+          git config user.name koolex-bot; git config user.email bot@koolex.in
+          git checkout --orphan kona-voice; git rm -rqf --cached .; git add -f films/kona/takes films/kona/log.txt; git commit -qm takes; git push -qf origin kona-voice
