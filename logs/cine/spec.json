@@ -1,6 +1,6 @@
 {
- "id": "P170",
- "name": "P170-Ye-Kahan-Se-Liya",
+ "id": "P51",
+ "name": "P51-Saare-Sawaal",
  "hold": 3.0,
  "cast": [
   {
@@ -8,341 +8,218 @@
    "b": "Achird"
   },
   {
-   "a": "Kore",
-   "b": "Iapetus"
-  },
-  {
    "a": "Leda",
    "b": "Iapetus"
+  },
+  {
+   "a": "Despina",
+   "b": "Achird"
   }
  ],
- "engine": "jiraf",
- "at": 0.35,
- "mood": "jiraf",
- "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "engine": "chat",
+ "mood": "indie",
+ "style": "two real people texting by voice notes; relaxed, natural, unhurried",
+ "emoji": [
+  "1f60a",
+  "1f49c",
+  "1f389",
+  "1f97a",
+  "1f60d"
+ ],
+ "chat": {
+  "name": "Koolex Creators",
+  "sub": "online",
+  "a": {
+   "name": "Creator",
+   "icon": "1f60a",
+   "bg": "#ffd28a"
+  },
+  "b": {
+   "name": "Koolex",
+   "icon": "1f49c",
+   "bg": "#d9ccff"
+  }
+ },
  "lines": [
   {
-   "say": "ये स्कार्फ़ कहाँ से लिया? सब मुझसे यही पूछते हैं!",
-   "cap": "Ye scarf kahan se liya? Sab mujhse yahi poochte hain!",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
-   "who": "a"
-  },
-  {
-   "say": "क्रिएटर हैं, पूछेंगे ही। फिर आप क्या करती हैं?",
-   "cap": "Creator hain, poochenge hi. Phir aap kya karti hain?",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "क्रिएटर्स, अपना ऑनलाइन स्टोर चाहिए? पहले ये चैट पढ़ लीजिए।",
+   "cap": "Creators, apna online store chahiye? Pehle ye chat padh lijiye.",
+   "tone": "friendly, inviting",
    "who": "b"
   },
   {
-   "say": "लिंक भेज देती हूँ, किसी और की दुकान का।",
-   "cap": "Link bhej deti hoon, kisi aur ki dukaan ka.",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
+   "say": "हाय! ये कूलेक्स क्या है?",
+   "cap": "Hi! Ye Koolex kya hai?",
+   "tone": "curious, casual",
    "who": "a"
   },
   {
-   "say": "वाह, उनकी दुकान चल गई! और आपको क्या मिला?",
-   "cap": "Waah, unki dukaan chal gayi! Aur aapko kya mila?",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "हम एक इंडियन ब्रांड हैं। हमारा प्रोडक्ट है, कूलहग।",
+   "cap": "Hum ek Indian brand hain. Hamara product hai, Koolhug.",
+   "tone": "friendly, helpful",
    "who": "b"
   },
   {
-   "say": "एक कमेंट। थैंक यू दीदी, साथ में दिल!",
-   "cap": "Ek comment. Thank you didi, saath mein dil!",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
+   "say": "अरे, कितना प्यारा है! तो मुझे क्या करना होगा?",
+   "cap": "Arre, kitna pyaara hai! To mujhe kya karna hoga?",
+   "tone": "delighted, casual",
    "who": "a"
   },
   {
-   "say": "तो सुनिए। कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "To suniye. Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "हम आपके नाम का ऑनलाइन स्टोर बनाएँगे। आप उसे अपनी रील में शेयर कीजिए।",
+   "cap": "Hum aapke naam ka online store banayenge. Aap use apni reel mein share kijiye.",
+   "tone": "clear, helpful",
    "who": "b"
   },
   {
-   "say": "उसमें मिलता क्या है?",
-   "cap": "Usme milta kya hai?",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
+   "say": "और मुझे क्या मिलेगा?",
+   "cap": "Aur mujhe kya milega?",
+   "tone": "curious, direct",
    "who": "a"
   },
   {
-   "say": "कूलहग, सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
-   "cap": "Koolhug, soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "जब भी कोई आपके स्टोर से ख़रीदेगा, आपकी कमाई होगी।",
+   "cap": "Jab bhi koi aapke store se khareedega, aapki kamai hogi.",
+   "tone": "happy to share",
    "who": "b"
   },
   {
-   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
-   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
+   "say": "पर पैकिंग और डिलीवरी, मुझसे नहीं होगी।",
+   "cap": "Par packing aur delivery, mujhse nahi hogi.",
+   "tone": "honest worry",
    "who": "a"
   },
   {
-   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
-   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "वो आपको करनी भी नहीं है। पेमेंट, डिलीवरी, सपोर्ट, सब हम करेंगे।",
+   "cap": "Wo aapko karni bhi nahi hai. Payment, delivery, support, sab hum karenge.",
+   "tone": "reassuring",
    "who": "b"
   },
   {
-   "say": "और जब कोई पूछे, कूलहग कहाँ से लूँ?",
-   "cap": "Aur jab koi pooche, Koolhug kahan se loon?",
-   "tone": "a stylish, bubbly and very funny young woman talking to a friend, natural",
+   "say": "मेरे फ़ॉलोअर्स तो कम हैं।",
+   "cap": "Mere followers to kam hain.",
+   "tone": "a little shy",
    "who": "a"
   },
   {
-   "say": "तो कहिए, मेरे स्टोर से! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
-   "cap": "To kahiye, mere store se! Comment mein STORE likhiye, DM Koolex karega.",
-   "tone": "a dry, clever and kind man teasing a friend, warm and natural",
+   "say": "कोई बात नहीं। बस आपका अकाउंट, पब्लिक होना चाहिए।",
+   "cap": "Koi baat nahi. Bas aapka account, public hona chahiye.",
+   "tone": "kind",
+   "who": "b"
+  },
+  {
+   "say": "अच्छा! तो शुरू कैसे करूँ?",
+   "cap": "Achha! To shuru kaise karoon?",
+   "tone": "excited",
+   "who": "a"
+  },
+  {
+   "say": "बस कमेंट में स्टोर लिखिए। हम आपको डी एम करेंगे।",
+   "cap": "Bas comment mein STORE likhiye. Hum aapko DM karenge.",
+   "tone": "warm, smiling",
    "who": "b"
   }
  ],
  "shots": [
   {
-   "set": "v",
+   "set": "hook",
    "lines": [
     0
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "mb": "smile",
-   "ask": 1
-  },
-  {
-   "set": "v",
-   "lines": [
-    1
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "smile",
-   "show": [
-    [
-     "text",
-     0.5,
-     "Phir kya?",
-     540,
-     "#7a45d8"
-    ]
    ]
   },
   {
-   "set": "v",
+   "set": "msg",
+   "lines": [
+    1
+   ]
+  },
+  {
+   "set": "msg",
    "lines": [
     2
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "smile",
-   "mb": "think",
-   "other": 0.45,
-   "show": [
-    [
-     "text",
-     0.05,
-     "Link bhej diya",
-     540,
-     "#e07a16"
-    ]
-   ]
+   "img": "pink"
   },
   {
-   "set": "v",
+   "set": "msg",
    "lines": [
     3
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "think",
-   "other": -1,
-   "show": [
-    [
-     "text",
-     0.5,
-     "Aapko kya mila?",
-     540,
-     "#e8354a"
-    ]
-   ]
+   "react": "1f60d"
   },
   {
-   "set": "v",
+   "set": "msg",
    "lines": [
     4
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "sad",
-   "mb": "think",
-   "zoom": "a",
-   "show": [
-    [
-     "text",
-     0.3,
-     "Thank you didi",
-     540,
-     "#e0407a"
-    ]
+   "sys": "Store ka naam: Aapka Store",
+   "sysAt": 0.2,
+   "rename": "Aapka Store"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    5
    ]
   },
   {
-   "set": "v",
-   "lines": [
-    5
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "shop": 450,
-   "open": 0.3,
-   "top": "Koolex: Indian brand"
-  },
-  {
-   "set": "v",
+   "set": "msg",
    "lines": [
     6
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "on": 1,
-   "shop": 450,
-   "top": "Store mein kya?"
+   "react": "1f389"
   },
   {
-   "set": "v",
+   "set": "msg",
    "lines": [
     7
-   ],
-   "sky": "s",
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     900,
-     1385,
-     0.02
-    ]
-   ],
-   "who": "b",
-   "on": 1,
-   "dim": 1,
-   "top": "Koolhug"
-  },
-  {
-   "set": "v",
-   "lines": [
-    8
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "think",
-   "on": 1,
-   "show": [
-    [
-     "box",
-     0.06,
-     "Payment",
-     210,
-     "#3a57e8"
-    ],
-    [
-     "box",
-     0.2,
-     "Delivery",
-     540,
-     "#e07a16"
-    ],
-    [
-     "box",
-     0.34,
-     "Support",
-     870,
-     "#7a45d8"
-    ]
    ]
   },
   {
-   "set": "v",
+   "set": "msg",
+   "lines": [
+    8
+   ]
+  },
+  {
+   "set": "msg",
    "lines": [
     9
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "on": 1,
-   "show": [
-    [
-     "text",
-     0.04,
-     "Sab Koolex karega",
-     540,
-     "#18935a"
-    ],
-    [
-     "text",
-     0.5,
-     "Followers kitne bhi",
-     540,
-     "#3a57e8"
-    ]
+   "react": "1f97a"
+  },
+  {
+   "set": "msg",
+   "lines": [
+    10
    ]
   },
   {
-   "set": "v",
+   "set": "msg",
    "lines": [
-    10
+    11
    ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "wow",
-   "on": 1,
-   "zoom": "a",
-   "ask": 1,
-   "show": [
-    [
-     "text",
-     0.2,
-     "Kahan se loon?",
-     540,
-     "#e07a16"
-    ]
-   ]
+   "react": "1f389"
   },
   {
    "set": "cta",
    "lines": [
-    11
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "mb": "wow",
-   "on": 1,
-   "top": "Mere store se!"
+    12
+   ]
   }
  ],
- "caption": "Ye kahan se liya? Link do! 🦒\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nLog aapse sabse zyada kis cheez ka link maangte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #linkdo\n\nMere store se: Comment STORE",
+ "caption": "Apne store ke baare mein har sawaal ka jawaab 💬\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAur koi sawaal? Yahin poochiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #onlinestore\n\nShuru karna hai? Comment STORE",
  "voice": {
   "name": "Leda+Achird",
   "score": 9.0,
-  "match": 0.919,
+  "match": 0.925,
   "judge": {
    "human": 9,
    "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent conversational pacing and natural Hinglish flow; the dialogue between the two personas feels authentic and engaging for a social media audience.",
+   "note": "Excellent delivery with natural conversational flow; the transition between the two voices feels authentic and perfectly paced for a social media ad.",
    "score": 9.0
   },
   "tempo": 1.0
