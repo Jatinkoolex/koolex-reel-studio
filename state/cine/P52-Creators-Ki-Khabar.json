@@ -1,0 +1,15 @@
+{
+ "name": "P52-Creators-Ki-Khabar",
+ "voice": "Kore+Achird",
+ "voice_score": 9.0,
+ "note": "Superb natural back-and-forth delivery with great conversational pacing and clarity for an Instagram reel.",
+ "match": 0.909,
+ "look": {
+  "score": 6,
+  "defects": [
+   "Small text on phone interface elements is difficult to read"
+  ]
+ },
+ "seconds": 41.5,
+ "delivered": false
+}
