@@ -1,96 +1,96 @@
 {
- "id": "P173",
- "name": "P173-Algorithm-Ka-Mood",
+ "id": "P175",
+ "name": "P175-Mausi-Aur-Rail",
  "hold": 3.0,
  "cast": [
   {
    "a": "Achird",
-   "b": "Puck"
+   "b": "Gacrux"
   },
   {
-   "a": "Leda",
-   "b": "Puck"
+   "a": "Puck",
+   "b": "Gacrux"
   },
   {
-   "a": "Leda",
-   "b": "Achird"
+   "a": "Achird",
+   "b": "Kore"
   }
  ],
- "engine": "lomdi",
+ "engine": "mausi",
  "at": 0.35,
- "mood": "lomdi",
+ "mood": "mausi",
  "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "कल मेरी रील पर इतने व्यूज़ थे। आज क्या हो गया?",
-   "cap": "Kal meri reel par itne views the. Aaj kya ho gaya?",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
-   "who": "a"
-  },
-  {
-   "say": "मैं एल्गोरिदम हूँ। आज मेरा मूड नहीं है।",
-   "cap": "Main algorithm hoon. Aaj mera mood nahi hai.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "बेटा, सच बताओ, आजकल तुम करते क्या हो?",
+   "cap": "Beta, sach batao, aajkal tum karte kya ho?",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   },
   {
-   "say": "मूड? मैंने पूरी रात बैठकर एडिट किया था!",
-   "cap": "Mood? Maine poori raat baithkar edit kiya tha!",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "say": "मौसी, मैं रील बनाता हूँ।",
+   "cap": "Mausi, main reel banata hoon.",
+   "tone": "a patient, sweet and slightly embarrassed young man talking to his aunt, natural",
    "who": "a"
   },
   {
-   "say": "अच्छा, तो कल दिखा दूँगा। या अगले महीने।",
-   "cap": "Achha, to kal dikha doonga. Ya agle mahine.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "रेल? अरे वाह, तो रेलवे में नौकरी लग गई!",
+   "cap": "Rail? Arre waah, to railway mein naukri lag gayi!",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   },
   {
-   "say": "तो हम क्रिएटर्स की कमाई भी आपके मूड पर चलेगी?",
-   "cap": "To hum creators ki kamai bhi aapke mood par chalegi?",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "say": "रेल नहीं मौसी, रील! मैं क्रिएटर हूँ।",
+   "cap": "Rail nahi Mausi, reel! Main creator hoon.",
+   "tone": "a patient, sweet and slightly embarrassed young man talking to his aunt, natural",
    "who": "a"
   },
   {
-   "say": "नहीं, कमाई मुझ पर मत छोड़िए। कूलेक्स, एक इंडियन ब्रांड, आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Nahi, kamai mujh par mat chhodiye. Koolex, ek Indian brand, aapke naam ka online store banata hai.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "अच्छा, वो वाली रील! तो कमाई होती है उससे?",
+   "cap": "Achha, wo wali reel! To kamai hoti hai usse?",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   },
   {
-   "say": "मेरे नाम का स्टोर? उसमें क्या मिलेगा?",
-   "cap": "Mere naam ka store? Usme kya milega?",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "say": "कभी ब्रांड आ गया तो ठीक, वरना बस तारीफ़।",
+   "cap": "Kabhi brand aa gaya to theek, warna bas taareef.",
+   "tone": "a patient, sweet and slightly embarrassed young man talking to his aunt, natural",
    "who": "a"
   },
   {
-   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
-   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "तो कूलेक्स को लिखो ना! वो इंडियन ब्रांड क्रिएटर्स के नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "To Koolex ko likho na! Wo Indian brand creators ke naam ka online store banata hai.",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
+   "who": "b"
+  },
+  {
+   "say": "आपको ये सब कैसे पता?",
+   "cap": "Aapko ye sab kaise pata?",
+   "tone": "a patient, sweet and slightly embarrassed young man talking to his aunt, natural",
+   "who": "a"
+  },
+  {
+   "say": "सब पता है! स्टोर में कूलहग होता है, सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई तुम्हारी।",
+   "cap": "Sab pata hai! Store mein Koolhug hota hai, soft toy, garam paani ki bottle ke saath. Har sale par kamai tumhari.",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   },
   {
    "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
    "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "tone": "a patient, sweet and slightly embarrassed young man talking to his aunt, natural",
    "who": "a"
   },
   {
-   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
-   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   },
   {
-   "say": "और आपका मूड?",
-   "cap": "Aur aapka mood?",
-   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
-   "who": "a"
-  },
-  {
-   "say": "मेरा मूड छोड़िए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
-   "cap": "Mera mood chhodiye! Comment mein STORE likhiye, DM Koolex karega.",
-   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "say": "आप भी कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Aap bhi comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a loud, loving, nosy and very funny Indian aunt, quick and full of energy, natural",
    "who": "b"
   }
  ],
@@ -102,9 +102,9 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
+   "who": "b",
    "ma": "sad",
-   "graph": 1
+   "mb": "think"
   },
   {
    "set": "v",
@@ -113,15 +113,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "think",
+   "who": "a",
+   "mb": "smile",
    "show": [
     [
      "text",
-     0.5,
-     "Mood nahi hai",
+     0.3,
+     "Reel banata hoon",
      540,
-     "#7a45d8"
+     "#18935a"
     ]
    ]
   },
@@ -132,14 +132,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "angry",
-   "zoom": "a",
+   "who": "b",
+   "ma": "think",
+   "mb": "wow",
+   "train": 1,
    "show": [
     [
      "text",
-     0.4,
-     "Poori raat edit!",
+     0.05,
+     "RAIL?",
      540,
      "#e8354a"
     ]
@@ -152,14 +153,15 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
+   "who": "a",
    "ma": "sad",
-   "zoom": "b",
+   "mb": "think",
+   "zoom": "a",
    "show": [
     [
      "text",
-     0.55,
-     "Ya agle mahine",
+     0.3,
+     "Rail nahi, REEL!",
      540,
      "#e07a16"
     ]
@@ -172,16 +174,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
+   "who": "b",
    "ma": "sad",
-   "graph": 1,
+   "zoom": "b",
    "show": [
     [
      "text",
-     0.4,
-     "Kamai mood par?",
+     0.45,
+     "Kamai hoti hai?",
      540,
-     "#3a57e8"
+     "#7a45d8"
     ]
    ]
   },
@@ -192,11 +194,18 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "b",
-   "ma": "wow",
-   "shop": 440,
-   "open": 0.42,
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.55,
+     "Bas taareef",
+     540,
+     "#3a57e8"
+    ]
+   ]
   },
   {
    "set": "v",
@@ -205,11 +214,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "who": "a",
-   "ma": "smile",
-   "on": 1,
+   "who": "b",
+   "ma": "wow",
    "shop": 440,
-   "top": "Store mein kya?"
+   "open": 0.25,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
@@ -217,13 +226,33 @@
     7
    ],
    "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.3,
+     "Kaise pata?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
    "pop": [
     [
-     "toy:blue",
+     "toy:purple",
      540,
      920,
      1385,
-     0.02
+     0.1
     ]
    ],
    "who": "b",
@@ -234,7 +263,7 @@
   {
    "set": "v",
    "lines": [
-    8
+    9
    ],
    "sky": "s",
    "pop": [],
@@ -268,7 +297,7 @@
   {
    "set": "v",
    "lines": [
-    9
+    10
    ],
    "sky": "s",
    "pop": [],
@@ -285,30 +314,10 @@
     ],
     [
      "text",
-     0.5,
+     0.45,
      "Followers kitne bhi",
      540,
      "#3a57e8"
-    ]
-   ]
-  },
-  {
-   "set": "v",
-   "lines": [
-    10
-   ],
-   "sky": "s",
-   "pop": [],
-   "who": "a",
-   "ma": "smile",
-   "on": 1,
-   "show": [
-    [
-     "text",
-     0.1,
-     "Aapka mood?",
-     540,
-     "#e0407a"
     ]
    ]
   },
@@ -321,24 +330,25 @@
    "pop": [],
    "who": "b",
    "ma": "wow",
+   "mb": "wow",
    "on": 1,
-   "top": "Mood chhodiye"
+   "top": "Mausi ki baat"
   }
  ],
- "caption": "Aaj algorithm ka mood nahi hai 🦊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reach kab achanak giri thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #algorithm\n\nMood chhodiye: Comment STORE",
+ "caption": "Reel banata hoon. Mausi ne suna: rail! 🚂\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapke rishtedaar aapke kaam ko kya samajhte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #rishtedaar\n\nMausi ki baat: Comment STORE",
  "voice": {
-  "name": "Achird+Puck",
-  "score": 9.0,
-  "match": 0.877,
+  "name": "Achird+Gacrux",
+  "score": 9.2,
+  "match": 0.924,
   "judge": {
    "human": 9,
-   "warmth": 8,
+   "warmth": 9,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent character work with a clear distinction between the frustrated creator and the indifferent algorithm; pacing is spot-on for a reel.",
-   "score": 9.0
+   "note": "Excellent character acting and natural pacing; the 'Maasi' persona is particularly convincing and engaging.",
+   "score": 9.2
   },
-  "tempo": 1.0
+  "tempo": 1.003
  }
 }
