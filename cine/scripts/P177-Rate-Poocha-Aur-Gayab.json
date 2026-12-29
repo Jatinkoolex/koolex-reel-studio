@@ -1,0 +1,360 @@
+{
+ "id": "P177",
+ "name": "P177-Rate-Poocha-Aur-Gayab",
+ "hold": 3.0,
+ "cast": [
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  },
+  {
+   "a": "Kore",
+   "b": "Puck"
+  }
+ ],
+ "engine": "chhachhundar",
+ "at": 0.35,
+ "mood": "chhachhundar",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
+ "lines": [
+  {
+   "say": "हेलो! एक रील के कितने लेंगी आप? बस रेट बता दीजिए।",
+   "cap": "Hello! Ek reel ke kitne lengi aap? Bas rate bata dijiye.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "जी, मेरा रेट है... अरे! कहाँ गए?",
+   "cap": "Ji, mera rate hai... Arre! Kahan gaye?",
+   "tone": "a sweet, hopeful and then funny annoyed young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "यहीं हूँ! हम देखकर बताते हैं।",
+   "cap": "Yahin hoon! Hum dekhkar bataate hain.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "हम क्रिएटर्स के साथ रोज़ यही होता है। रेट पूछा, और ग़ायब!",
+   "cap": "Hum creators ke saath roz yahi hota hai. Rate poocha, aur gayab!",
+   "tone": "a sweet, hopeful and then funny annoyed young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "सच बताऊँ? ग़ायब होना मेरी आदत है।",
+   "cap": "Sach bataoon? Gayab hona meri aadat hai.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "तो मैं कमाऊँ कैसे?",
+   "cap": "To main kamaoon kaise?",
+   "tone": "a sweet, hopeful and then funny annoyed young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलेक्स से बात कीजिए। वो इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex se baat kijiye. Wo Indian brand aapke naam ka online store banata hai.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "मेरे स्टोर में क्या मिलेगा?",
+   "cap": "Mere store mein kya milega?",
+   "tone": "a sweet, hopeful and then funny annoyed young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
+   "tone": "a sweet, hopeful and then funny annoyed young woman, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  },
+  {
+   "say": "कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा। और मैं चला, टाटा!",
+   "cap": "Comment mein STORE likhiye, DM Koolex karega. Aur main chala, tata!",
+   "tone": "a fast, slippery, cheerful salesman who is very funny and likeable, natural",
+   "who": "b"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "smile",
+   "mb": "smile"
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "dive": [
+    [
+     0.42,
+     0
+    ]
+   ],
+   "show": [
+    [
+     "text",
+     0.6,
+     "Kahan gaye?",
+     540,
+     "#e8354a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "down": 1,
+   "dive": [
+    [
+     0.02,
+     1
+    ],
+    [
+     0.93,
+     0
+    ]
+   ],
+   "show": [
+    [
+     "text",
+     0.4,
+     "Dekhkar bataate hain",
+     540,
+     "#e07a16"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "down": 1,
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Rate poocha, gayab!",
+     540,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "sad",
+   "mb": "think",
+   "down": 1,
+   "dive": [
+    [
+     0.02,
+     1
+    ]
+   ],
+   "show": [
+    [
+     "text",
+     0.4,
+     "Meri aadat hai",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "mb": "think",
+   "show": [
+    [
+     "text",
+     0.1,
+     "Kamaoon kaise?",
+     540,
+     "#e0407a"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 430,
+   "open": 0.3,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 430,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [
+    [
+     "toy:pink",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    9
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.06,
+     "Payment",
+     210,
+     "#3a57e8"
+    ],
+    [
+     "box",
+     0.2,
+     "Delivery",
+     540,
+     "#e07a16"
+    ],
+    [
+     "box",
+     0.34,
+     "Support",
+     870,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.04,
+     "Sab Koolex karega",
+     540,
+     "#18935a"
+    ],
+    [
+     "text",
+     0.5,
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    11
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "mb": "wow",
+   "on": 1,
+   "dive": [
+    [
+     0.62,
+     0
+    ]
+   ],
+   "top": "Ab gayab nahi"
+  }
+ ],
+ "caption": "Rate poocha, aur brand gayab! 🕳️\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nKitne brands ne rate poochkar reply nahi kiya? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #ghosted\n\nAb gayab nahi: Comment STORE"
+}
