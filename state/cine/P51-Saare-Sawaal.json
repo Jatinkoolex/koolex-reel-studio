@@ -1,0 +1,17 @@
+{
+ "name": "P51-Saare-Sawaal",
+ "voice": "Leda+Achird",
+ "voice_score": 9.0,
+ "note": "Excellent delivery with natural conversational flow; the transition between the two voices feels authentic and perfectly paced for a social media ad.",
+ "match": 0.925,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Text 'ST' cut off in comment bar in penultimate frame",
+   "Comment placeholder text clipped and misaligned in final frame"
+  ],
+  "rationale": "Consistent UI design and color palette. Final frames show minor text truncation and alignment issues."
+ },
+ "seconds": 44.5,
+ "delivered": true
+}
