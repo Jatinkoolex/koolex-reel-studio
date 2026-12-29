@@ -1,0 +1,14 @@
+{
+ "name": "P179-Form-Mein-Creator-Nahi",
+ "voice": "Leda+Achird",
+ "voice_score": 8.65,
+ "note": "Solid performance with natural pauses and a convincing conversational tone between the two characters.",
+ "match": 0.891,
+ "look": {
+  "score": 7,
+  "defects": [],
+  "rationale": "The animation maintains a consistent vector style and clear typography. While the composition is dense, text remains legible and within safe margins. No technical rendering errors or unintended clipping are present."
+ },
+ "seconds": 58.5,
+ "delivered": true
+}
