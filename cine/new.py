@@ -1223,3 +1223,28 @@ film(184, 'Chhutti-Namanzoor', 'sloth', 'sloth', [
  (FO, 'offer', dict(shopq=-9, sky=4, side=1, top='Creators ke liye', slots=FL)),
  (('तो आराम से, कमेंट में स्टोर लिखिए। हम डी एम करेंगे।', 'To aaraam se, comment mein STORE likhiye. Hum DM karenge.'), 'cta', dict(shopq=-9, sky=0, side=1, top='Aaraam se likhiye', set='cta'))],
  'Chhutti maangi, algorithm ne mana kar diya 🦥', 'Aapne aakhri baar reels se break kab liya tha?', '#creatorbreak', 'Aaraam se', at=.4, tone=D)
+film(185, 'Dinosaur-Ki-English', 'dino', 'dino', [
+ (('मेरी इंग्लिश सुनते ही सारे लोग भाग जाते हैं!', 'Meri English sunte hi saare log bhaag jaate hain!'), 'hook', dict(who='a', ma='sad', mb='think', run=1)),
+ (('वो इंग्लिश से नहीं, आपके दाँतों से डरते हैं!', 'Wo English se nahi, aapke daanton se darte hain!'), 'story', dict(who='b', ma='wow', mb='smile', show=[['text', .4, 'Daant dekhiye!', 540, '#e8354a']])),
+ (('पर ब्रांड तो कहते हैं, वीडियो इंग्लिश में चाहिए।', 'Par brand to kehte hain, video English mein chahiye.'), 'you', dict(who='a', ma='sad', mb='think', zoom='a', show=[['text', .5, 'Sirf English?', 540, '#7a45d8']])),
+ (('आपके फ़ॉलोअर्स तो आपकी अपनी बोली के लिए आते हैं।', 'Aapke followers to aapki apni boli ke liye aate hain.'), 'story', dict(who='b', ma='think', show=[['text', .4, 'Aapki boli', 540, '#18935a']])),
+ (('तो अपनी बोली में कमाई कैसे होगी?', 'To apni boli mein kamai kaise hogi?'), 'you', dict(who='a', ma='think', mb='smile', show=[['text', .4, 'Kamai kaise?', 540, '#3a57e8']])),
+ (('अपने स्टोर से! कूलेक्स नाम का इंडियन ब्रांड आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Apne store se! Koolex naam ka Indian brand aapke naam ka online store banata hai.'), 'offer', dict(who='b', ma='wow', shop=440, open=.08, top='Koolex: Indian brand')),
+ (('उसमें कूलहग मिलता है। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।', 'Usmein Koolhug milta hai. Soft toy, garam paani ki bottle ke saath.'), 'offer', dict(who='b', on=1, dim=1, top='Koolhug', pop=[['toy:blue', 540, 920, 1385, .02]])),
+ (('आप अपनी बोली में बताइए, और हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी, सपोर्ट कूलेक्स का।', 'Aap apni boli mein bataiye, aur har sale par kamai aapki. Payment, delivery, support Koolex ka.'), 'offer', dict(who='b', ma='wow', on=1, show=[['text', .28, 'Har sale par kamai', 540, '#18935a'], ['box', .58, 'Payment', 210, '#3a57e8'], ['box', .68, 'Delivery', 540, '#e07a16'], ['box', .78, 'Support', 870, '#7a45d8']])),
+ (('और फ़ॉलोअर्स कितने चाहिए?', 'Aur followers kitne chahiye?'), 'you', dict(who='a', ma='think', on=1, show=[['text', .2, 'Followers?', 540, '#7a45d8']])),
+ (('कितने भी हों, अकाउंट पब्लिक हो। बस कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।', 'Kitne bhi hon, account public ho. Bas comment mein STORE likhiye, DM Koolex karega.'), 'cta', dict(who='b', ma='wow', mb='wow', on=1, top='Kitne bhi followers', set='cta')),
+ (('पर मैं लिखूँ कैसे? मेरे हाथ तो देखिए!', 'Par main likhoon kaise? Mere haath to dekhiye!'), 'you', dict(who='a', ma='wow', mb='wow', on=1, tiny=.3, top='Aap likh dijiye!', hold=1))],
+ 'Meri English sunte hi sab bhaag jaate hain 🦖', 'Aap kis boli mein reels banate hain?', '#apniboli', 'Apni boli mein', at=.35, who='abababbbaba',
+ tone=dict(a='a big, innocent and funny man, a little worried, unhurried, relaxed and natural, like a real talk with a friend', b='a sweet, witty and caring young woman, unhurried, relaxed and natural, like a real talk'), cast=[dict(a='Achird', b='Leda'), dict(a='Puck', b='Leda'), dict(a='Achird', b='Kore')])
+film(186, 'Wahi-Bees-Log', 'gudde', 'gudde', [
+ (('इस दुकान पर रोज़ बस वही बीस लोग आते हैं।', 'Is dukaan par roz bas wahi bees log aate hain.'), 'hook', dict(crowd=1)),
+ (('दुकानदार सबको नाम से जानता है, और सब उसकी बात पर भरोसा करते हैं।', 'Dukaandaar sabko naam se jaanta hai, aur sab uski baat par bharosa karte hain.'), 'story', dict(names=[['Neha!', .2, 600, 1330], ['Aman!', .32, 765, 1410], ['Pooja!', .44, 930, 1310]], big=['Bharosa', .62, '#18935a'])),
+ (('आपकी रील पर भी रोज़ वही नाम कमेंट करते हैं। वो भीड़ नहीं, आपके अपने लोग हैं।', 'Aapki reel par bhi roz wahi naam comment karte hain. Wo bheed nahi, aapke apne log hain.'), 'you', dict(cm=1, big=['Aapke apne log', .62, '#e0407a'])),
+ (('बस, उनके लिए आपकी कोई दुकान नहीं है।', 'Bas, unke liye aapki koi dukaan nahi hai.'), 'you', dict(miss=.5, big=['Dukaan kahan?', .55, '#e8354a'])),
+ (('कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।', 'Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.'), 'offer', dict(shopq=.2, sky=1, top='Koolex: Indian brand')),
+ (KH, 'offer', dict(shopq=-9, sky=3, dim=1, top='Koolhug', pop=[['toy:purple', 540, 940, 1385, .05]])),
+ (EA, 'offer', dict(shopq=-9, sky=2, side=1, flow=1, top='Har sale par kamai', slots=[['Payment', 'Koolex', .57, 192, '#3a57e8'], ['Delivery', 'Koolex', .68, 540, '#e07a16'], ['Support', 'Koolex', .79, 888, '#7a45d8']])),
+ (FO, 'offer', dict(shopq=-9, sky=4, side=1, top='Creators ke liye', slots=FL)),
+ (('अपने लोगों के लिए अपना स्टोर खोलिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।', 'Apne logon ke liye apna store kholiye. Comment mein STORE likhiye, hum DM karenge.'), 'cta', dict(shopq=-9, sky=0, side=1, top='Apne logon ke liye', set='cta'))],
+ 'Roz wahi 20 log. Phir bhi dukaan khaas hai 🏪', 'Aapki har reel par sabse pehle kaun comment karta hai? Tag kijiye', '#loyalfollowers', 'Apne logon ke liye', at=.4, tone=D)

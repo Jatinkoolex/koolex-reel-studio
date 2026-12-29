@@ -1,0 +1,237 @@
+{
+ "id": "P186",
+ "name": "P186-Wahi-Bees-Log",
+ "hold": 3.0,
+ "cast": [
+  "g:Achird",
+  "g:Iapetus"
+ ],
+ "engine": "gudde",
+ "at": 0.4,
+ "mood": "gudde",
+ "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "lines": [
+  {
+   "say": "इस दुकान पर रोज़ बस वही बीस लोग आते हैं।",
+   "cap": "Is dukaan par roz bas wahi bees log aate hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "दुकानदार सबको नाम से जानता है, और सब उसकी बात पर भरोसा करते हैं।",
+   "cap": "Dukaandaar sabko naam se jaanta hai, aur sab uski baat par bharosa karte hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आपकी रील पर भी रोज़ वही नाम कमेंट करते हैं। वो भीड़ नहीं, आपके अपने लोग हैं।",
+   "cap": "Aapki reel par bhi roz wahi naam comment karte hain. Wo bheed nahi, aapke apne log hain.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "बस, उनके लिए आपकी कोई दुकान नहीं है।",
+   "cap": "Bas, unke liye aapki koi dukaan nahi hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
+   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
+   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
+   "cap": "Followers kitne bhi hon, account public ho.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  },
+  {
+   "say": "अपने लोगों के लिए अपना स्टोर खोलिए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Apne logon ke liye apna store kholiye. Comment mein STORE likhiye, hum DM karenge.",
+   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+  }
+ ],
+ "shots": [
+  {
+   "set": "v",
+   "lines": [
+    0
+   ],
+   "sky": "s",
+   "pop": [],
+   "crowd": 1
+  },
+  {
+   "set": "v",
+   "lines": [
+    1
+   ],
+   "sky": "s",
+   "pop": [],
+   "names": [
+    [
+     "Neha!",
+     0.2,
+     600,
+     1330
+    ],
+    [
+     "Aman!",
+     0.32,
+     765,
+     1410
+    ],
+    [
+     "Pooja!",
+     0.44,
+     930,
+     1310
+    ]
+   ],
+   "big": [
+    "Bharosa",
+    0.62,
+    "#18935a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    2
+   ],
+   "sky": "s",
+   "pop": [],
+   "cm": 1,
+   "big": [
+    "Aapke apne log",
+    0.62,
+    "#e0407a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    3
+   ],
+   "sky": "s",
+   "pop": [],
+   "miss": 0.5,
+   "big": [
+    "Dukaan kahan?",
+    0.55,
+    "#e8354a"
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    4
+   ],
+   "sky": 1,
+   "pop": [],
+   "shopq": 0.2,
+   "top": "Koolex: Indian brand"
+  },
+  {
+   "set": "v",
+   "lines": [
+    5
+   ],
+   "sky": 3,
+   "pop": [
+    [
+     "toy:purple",
+     540,
+     940,
+     1385,
+     0.05
+    ]
+   ],
+   "shopq": -9,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    6
+   ],
+   "sky": 2,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "flow": 1,
+   "top": "Har sale par kamai",
+   "slots": [
+    [
+     "Payment",
+     "Koolex",
+     0.57,
+     192,
+     "#3a57e8"
+    ],
+    [
+     "Delivery",
+     "Koolex",
+     0.68,
+     540,
+     "#e07a16"
+    ],
+    [
+     "Support",
+     "Koolex",
+     0.79,
+     888,
+     "#7a45d8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": 4,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "top": "Creators ke liye",
+   "slots": [
+    [
+     "Followers",
+     "kitne bhi",
+     0.04,
+     285,
+     "#7a45d8",
+     440
+    ],
+    [
+     "Account",
+     "public ho",
+     0.5,
+     795,
+     "#3a57e8",
+     440
+    ]
+   ]
+  },
+  {
+   "set": "cta",
+   "lines": [
+    8
+   ],
+   "sky": 0,
+   "pop": [],
+   "shopq": -9,
+   "side": 1,
+   "top": "Apne logon ke liye"
+  }
+ ],
+ "caption": "Roz wahi 20 log. Phir bhi dukaan khaas hai 🏪\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki har reel par sabse pehle kaun comment karta hai? Tag kijiye 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #loyalfollowers\n\nApne logon ke liye: Comment STORE"
+}
