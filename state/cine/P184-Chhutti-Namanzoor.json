@@ -1,0 +1,17 @@
+{
+ "name": "P184-Chhutti-Namanzoor",
+ "voice": "g:Iapetus",
+ "voice_score": 9.0,
+ "note": "Solid delivery with good pacing and natural tone.",
+ "match": 0.914,
+ "look": {
+  "score": 7,
+  "defects": [
+   "important text 'AAPKA STORE' partially cut off by character overlap in middle frames",
+   "secondary text 'Hum aapko DM karenge' is borderline unreadable due to small scale"
+  ],
+  "rationale": "The visual style is consistent and professional. However, layering issues in the middle sequence obscure key branding text, and font sizing for sub-captions is too small for mobile readability."
+ },
+ "seconds": 42.6,
+ "delivered": true
+}
