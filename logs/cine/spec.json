@@ -1,60 +1,97 @@
 {
- "id": "P174",
- "name": "P174-Kiraye-Ka-Khol",
+ "id": "P173",
+ "name": "P173-Algorithm-Ka-Mood",
  "hold": 3.0,
  "cast": [
-  "g:Achird",
-  "g:Iapetus"
+  {
+   "a": "Achird",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Puck"
+  },
+  {
+   "a": "Leda",
+   "b": "Achird"
+  }
  ],
- "engine": "kekda",
- "at": 0.4,
- "mood": "kekda",
- "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
+ "engine": "lomdi",
+ "at": 0.35,
+ "mood": "lomdi",
+ "style": "Warm and natural, a real creator quietly telling a friend a story, soft smile, unhurried, real pauses between sentences",
  "lines": [
   {
-   "say": "ये केकड़ा हमेशा दूसरों के घर में रहता है।",
-   "cap": "Ye kekda hamesha doosron ke ghar mein rehta hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कल मेरी रील पर इतने व्यूज़ थे। आज क्या हो गया?",
+   "cap": "Kal meri reel par itne views the. Aaj kya ho gaya?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
   },
   {
-   "say": "कभी इस ब्रांड का खोल, कभी उस ब्रांड का। हर डील में नया रंग और नया नाम।",
-   "cap": "Kabhi is brand ka khol, kabhi us brand ka. Har deal mein naya rang aur naya naam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मैं एल्गोरिदम हूँ। आज मेरा मूड नहीं है।",
+   "cap": "Main algorithm hoon. Aaj mera mood nahi hai.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
   },
   {
-   "say": "फिर डील ख़त्म हुई, और खोल भी वापस चला गया।",
-   "cap": "Phir deal khatam hui, aur khol bhi waapas chala gaya.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मूड? मैंने पूरी रात बैठकर एडिट किया था!",
+   "cap": "Mood? Maine poori raat baithkar edit kiya tha!",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
   },
   {
-   "say": "इतने सालों की मेहनत के बाद, क्रिएटर के पास भी तो कुछ अपना होना चाहिए।",
-   "cap": "Itne saalon ki mehnat ke baad, creator ke paas bhi to kuch apna hona chahiye.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "अच्छा, तो कल दिखा दूँगा। या अगले महीने।",
+   "cap": "Achha, to kal dikha doonga. Ya agle mahine.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
   },
   {
-   "say": "कूलेक्स एक इंडियन ब्रांड है, जो आपके नाम का ऑनलाइन स्टोर बनाता है।",
-   "cap": "Koolex ek Indian brand hai, jo aapke naam ka online store banata hai.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "तो हम क्रिएटर्स की कमाई भी आपके मूड पर चलेगी?",
+   "cap": "To hum creators ki kamai bhi aapke mood par chalegi?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
   },
   {
-   "say": "उसमें मिलता है कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ।",
-   "cap": "Usme milta hai Koolhug. Soft toy, garam paani ki bottle ke saath.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "नहीं, कमाई मुझ पर मत छोड़िए। कूलेक्स, एक इंडियन ब्रांड, आपके नाम का ऑनलाइन स्टोर बनाता है।",
+   "cap": "Nahi, kamai mujh par mat chhodiye. Koolex, ek Indian brand, aapke naam ka online store banata hai.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
   },
   {
-   "say": "आप बस शेयर कीजिए। हर सेल पर कमाई आपकी। पेमेंट, डिलीवरी और सपोर्ट हमारा काम।",
-   "cap": "Aap bas share kijiye. Har sale par kamai aapki. Payment, delivery aur support hamara kaam.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "मेरे नाम का स्टोर? उसमें क्या मिलेगा?",
+   "cap": "Mere naam ka store? Usme kya milega?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
   },
   {
-   "say": "फ़ॉलोअर्स कितने भी हों, अकाउंट पब्लिक हो।",
-   "cap": "Followers kitne bhi hon, account public ho.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "कूलहग। सॉफ़्ट टॉय, गरम पानी की बोतल के साथ। हर सेल पर कमाई आपकी।",
+   "cap": "Koolhug. Soft toy, garam paani ki bottle ke saath. Har sale par kamai aapki.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
   },
   {
-   "say": "अब किराये का खोल छोड़िए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "Ab kiraye ka khol chhodiye. Comment mein STORE likhiye, hum DM karenge.",
-   "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
+   "say": "और पेमेंट, डिलीवरी, सपोर्ट? फ़ॉलोअर्स कितने चाहिए?",
+   "cap": "Aur payment, delivery, support? Followers kitne chahiye?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "वो सब कूलेक्स करेगा। फ़ॉलोअर्स कितने भी हों, बस अकाउंट पब्लिक हो।",
+   "cap": "Wo sab Koolex karega. Followers kitne bhi hon, bas account public ho.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
+  },
+  {
+   "say": "और आपका मूड?",
+   "cap": "Aur aapka mood?",
+   "tone": "a sincere, slightly upset and very lovable man talking to a stubborn friend, natural",
+   "who": "a"
+  },
+  {
+   "say": "मेरा मूड छोड़िए! कमेंट में स्टोर लिखिए, कूलेक्स डी एम करेगा।",
+   "cap": "Mera mood chhodiye! Comment mein STORE likhiye, DM Koolex karega.",
+   "tone": "a playful, lazy, witty and charming man who enjoys teasing, warm and natural",
+   "who": "b"
   }
  ],
  "shots": [
@@ -64,7 +101,10 @@
     0
    ],
    "sky": "s",
-   "pop": []
+   "pop": [],
+   "who": "a",
+   "ma": "sad",
+   "graph": 1
   },
   {
    "set": "v",
@@ -73,15 +113,16 @@
    ],
    "sky": "s",
    "pop": [],
-   "swap": [
-    0.1,
-    0.42,
-    0.72
-   ],
-   "big": [
-    "Naya brand, naya khol",
-    0.15,
-    "#7a45d8"
+   "who": "b",
+   "ma": "think",
+   "show": [
+    [
+     "text",
+     0.5,
+     "Mood nahi hai",
+     540,
+     "#7a45d8"
+    ]
    ]
   },
   {
@@ -91,11 +132,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "lift": 0.45,
-   "big": [
-    "Deal khatam",
-    0.12,
-    "#e8354a"
+   "who": "a",
+   "ma": "angry",
+   "zoom": "a",
+   "show": [
+    [
+     "text",
+     0.4,
+     "Poori raat edit!",
+     540,
+     "#e8354a"
+    ]
    ]
   },
   {
@@ -105,11 +152,17 @@
    ],
    "sky": "s",
    "pop": [],
-   "ask": 1,
-   "big": [
-    "Apna kya hai?",
-    0.5,
-    "#e0407a"
+   "who": "b",
+   "ma": "sad",
+   "zoom": "b",
+   "show": [
+    [
+     "text",
+     0.55,
+     "Ya agle mahine",
+     540,
+     "#e07a16"
+    ]
    ]
   },
   {
@@ -117,61 +170,97 @@
    "lines": [
     4
    ],
-   "sky": 0,
+   "sky": "s",
    "pop": [],
-   "shopq": 0.25,
-   "top": "Koolex: Indian brand"
+   "who": "a",
+   "ma": "sad",
+   "graph": 1,
+   "show": [
+    [
+     "text",
+     0.4,
+     "Kamai mood par?",
+     540,
+     "#3a57e8"
+    ]
+   ]
   },
   {
    "set": "v",
    "lines": [
     5
    ],
-   "sky": 2,
-   "pop": [
-    [
-     "toy:purple",
-     540,
-     940,
-     1385,
-     0.05
-    ]
-   ],
-   "shopq": -9,
-   "dim": 1,
-   "top": "Koolhug"
+   "sky": "s",
+   "pop": [],
+   "who": "b",
+   "ma": "wow",
+   "shop": 440,
+   "open": 0.42,
+   "top": "Koolex: Indian brand"
   },
   {
    "set": "v",
    "lines": [
     6
    ],
-   "sky": 3,
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "flow": 1,
-   "top": "Har sale par kamai",
-   "slots": [
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "shop": 440,
+   "top": "Store mein kya?"
+  },
+  {
+   "set": "v",
+   "lines": [
+    7
+   ],
+   "sky": "s",
+   "pop": [
     [
+     "toy:blue",
+     540,
+     920,
+     1385,
+     0.02
+    ]
+   ],
+   "who": "b",
+   "on": 1,
+   "dim": 1,
+   "top": "Koolhug"
+  },
+  {
+   "set": "v",
+   "lines": [
+    8
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "think",
+   "on": 1,
+   "show": [
+    [
+     "box",
+     0.06,
      "Payment",
-     "hum karenge",
-     0.57,
-     192,
+     210,
      "#3a57e8"
     ],
     [
+     "box",
+     0.2,
      "Delivery",
-     "hum karenge",
-     0.68,
      540,
      "#e07a16"
     ],
     [
+     "box",
+     0.34,
      "Support",
-     "hum karenge",
-     0.79,
-     888,
+     870,
      "#7a45d8"
     ]
    ]
@@ -179,57 +268,76 @@
   {
    "set": "v",
    "lines": [
-    7
+    9
    ],
-   "sky": 0,
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "top": "Creators ke liye",
-   "slots": [
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "show": [
     [
-     "Followers",
-     "kitne bhi",
+     "text",
      0.04,
-     285,
-     "#7a45d8",
-     440
+     "Sab Koolex karega",
+     540,
+     "#18935a"
     ],
     [
-     "Account",
-     "public ho",
+     "text",
      0.5,
-     795,
-     "#3a57e8",
-     440
+     "Followers kitne bhi",
+     540,
+     "#3a57e8"
+    ]
+   ]
+  },
+  {
+   "set": "v",
+   "lines": [
+    10
+   ],
+   "sky": "s",
+   "pop": [],
+   "who": "a",
+   "ma": "smile",
+   "on": 1,
+   "show": [
+    [
+     "text",
+     0.1,
+     "Aapka mood?",
+     540,
+     "#e0407a"
     ]
    ]
   },
   {
    "set": "cta",
    "lines": [
-    8
+    11
    ],
-   "sky": 2,
+   "sky": "s",
    "pop": [],
-   "shopq": -9,
-   "side": 1,
-   "top": "Kiraye ka nahi, apna"
+   "who": "b",
+   "ma": "wow",
+   "on": 1,
+   "top": "Mood chhodiye"
   }
  ],
- "caption": "Ye kekda hamesha doosron ke ghar mein rehta hai 🦀\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nItne saalon mein aapne kitne brands ke liye reel banayi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #branddeals\n\nKiraye ka nahi, apna: Comment STORE",
+ "caption": "Aaj algorithm ka mood nahi hai 🦊\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAapki reach kab achanak giri thi? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #algorithm\n\nMood chhodiye: Comment STORE",
  "voice": {
-  "name": "g:Iapetus",
-  "score": 9.2,
-  "match": 0.903,
+  "name": "Achird+Puck",
+  "score": 9.0,
+  "match": 0.877,
   "judge": {
    "human": 9,
-   "warmth": 9,
+   "warmth": 8,
    "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Excellent delivery with a natural conversational flow and perfect articulation; it sounds like a genuine recommendation from a friend.",
-   "score": 9.2
+   "note": "Excellent character work with a clear distinction between the frustrated creator and the indifferent algorithm; pacing is spot-on for a reel.",
+   "score": 9.0
   },
   "tempo": 1.0
  }
