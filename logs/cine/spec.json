@@ -1,34 +1,34 @@
 {
- "id": "P176",
- "name": "P176-Ande-Mein-Baitha-Chooza",
+ "id": "P178",
+ "name": "P178-Hamster-Ka-Pahiya",
  "hold": 3.0,
  "cast": [
   "g:Achird",
   "g:Iapetus"
  ],
- "engine": "chooza",
+ "engine": "pahiya",
  "at": 0.4,
- "mood": "chooza",
+ "mood": "pahiya",
  "style": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs",
  "lines": [
   {
-   "say": "ये चूज़ा कहता है, पूरा तैयार होकर बाहर आऊँगा।",
-   "cap": "Ye chooza kehta hai, poora taiyaar hokar baahar aaunga.",
+   "say": "ये हैम्स्टर रोज़ दौड़ता है, पर पहुँचता कहीं नहीं।",
+   "cap": "Ye hamster roz daudta hai, par pahunchta kahin nahi.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पहले पंख बड़े हो जाएँ, फिर मौसम अच्छा हो जाए, फिर सोमवार आ जाए।",
-   "cap": "Pehle pankh bade ho jaayein, phir mausam achha ho jaaye, phir Somvaar aa jaaye.",
+   "say": "सोमवार को रील, मंगलवार को रील, और बुधवार को भी रील।",
+   "cap": "Somvaar ko reel, Mangalvaar ko reel, aur Budhvaar ko bhi reel.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "बहुत से क्रिएटर भी ऐसे ही रुके हैं। पहले रील परफ़ेक्ट हो, फिर फ़ॉलोअर्स बढ़ें।",
-   "cap": "Bahut se creator bhi aise hi ruke hain. Pehle reel perfect ho, phir followers badhein.",
+   "say": "क्रिएटर की मेहनत बढ़ती रही, पर पहिया वहीं का वहीं घूमता रहा।",
+   "cap": "Creator ki mehnat badhti rahi, par pahiya wahin ka wahin ghoomta raha.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "पर अंडे के अंदर बैठकर कोई तैयार नहीं होता।",
-   "cap": "Par ande ke andar baithkar koi taiyaar nahi hota.",
+   "say": "दौड़ना मत छोड़िए। बस अपने पहिये को सड़क पर उतार दीजिए।",
+   "cap": "Daudna mat chhodiye. Bas apne pahiye ko sadak par utaar dijiye.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
@@ -52,8 +52,8 @@
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   },
   {
-   "say": "तो आज ही बाहर आइए। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
-   "cap": "To aaj hi baahar aaiye. Comment mein STORE likhiye, hum DM karenge.",
+   "say": "दौड़ आपकी थी, अब मंज़िल भी आपकी हो। कमेंट में स्टोर लिखिए, हम डी एम करेंगे।",
+   "cap": "Daud aapki thi, ab manzil bhi aapki ho. Comment mein STORE likhiye, hum DM karenge.",
    "tone": "A warm storyteller sharing a small secret with a close friend, smiling, alive and expressive, natural ups and downs"
   }
  ],
@@ -73,20 +73,20 @@
    ],
    "sky": "s",
    "pop": [],
-   "wait": [
+   "days": [
     [
-     "Pankh bade hon",
+     "Somvaar: reel",
      0.02,
      "#7a45d8"
     ],
     [
-     "Mausam achha ho",
-     0.36,
+     "Mangalvaar: reel",
+     0.32,
      "#e07a16"
     ],
     [
-     "Somvaar aa jaaye",
-     0.68,
+     "Budhvaar: reel",
+     0.64,
      "#3a57e8"
     ]
    ]
@@ -98,18 +98,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "dusk": 1,
-   "wait": [
-    [
-     "Reel perfect ho",
-     0.48,
-     "#e0407a"
-    ],
-    [
-     "Followers badhein",
-     0.76,
-     "#18935a"
-    ]
+   "same": 1,
+   "big": [
+    "Wahin ka wahin",
+    0.5,
+    "#e8354a"
    ]
   },
   {
@@ -119,11 +112,11 @@
    ],
    "sky": "s",
    "pop": [],
-   "hatch": 0.5,
+   "roll": 0.42,
    "big": [
-    "Baahar aaiye!",
-    0.58,
-    "#e8354a"
+    "Sadak par!",
+    0.5,
+    "#18935a"
    ]
   },
   {
@@ -131,9 +124,9 @@
    "lines": [
     4
    ],
-   "sky": 2,
+   "sky": 0,
    "pop": [],
-   "shopq": 0.2,
+   "shopq": 0.15,
    "top": "Koolex: Indian brand"
   },
   {
@@ -141,10 +134,10 @@
    "lines": [
     5
    ],
-   "sky": 4,
+   "sky": 2,
    "pop": [
     [
-     "toy:pink",
+     "toy:grey",
      540,
      940,
      1385,
@@ -160,7 +153,7 @@
    "lines": [
     6
    ],
-   "sky": 3,
+   "sky": 1,
    "pop": [],
    "shopq": -9,
    "side": 1,
@@ -195,7 +188,7 @@
    "lines": [
     7
    ],
-   "sky": 2,
+   "sky": 3,
    "pop": [],
    "shopq": -9,
    "side": 1,
@@ -224,26 +217,26 @@
    "lines": [
     8
    ],
-   "sky": 4,
+   "sky": 2,
    "pop": [],
    "shopq": -9,
    "side": 1,
-   "top": "Aap taiyaar hain"
+   "top": "Ab manzil aapki"
   }
  ],
- "caption": "Poora taiyaar hokar hi shuru karunga? 🐣\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap kis cheez ke perfect hone ka intezaar kar rahe hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #juststart\n\nAap taiyaar hain: Comment STORE",
+ "caption": "Roz reel, phir bhi wahin ke wahin? 🐹\n\nKoolex (Indian brand) Instagram creators ke liye unke naam ka online store banata hai. Aap share karte hain, har sale par aap kamaate hain. Payment, delivery aur support hum dekhte hain.\n\nAap hafte mein kitni reels daalte hain? 👇\n\n#koolex #contentcreatorindia #creatorsofindia #ugccreator #dailyreels\n\nAb manzil aapki: Comment STORE",
  "voice": {
-  "name": "g:Achird",
-  "score": 9.0,
-  "match": 0.83,
+  "name": "g:Iapetus",
+  "score": 9.2,
+  "match": 0.897,
   "judge": {
    "human": 9,
    "warmth": 9,
-   "clarity": 9,
+   "clarity": 10,
    "energy": 9,
    "wrong": [],
-   "note": "Exceptional Hinglish delivery with natural conversational pauses, warm tone, and crisp clarity suited perfectly for a Reel.",
-   "score": 9.0
+   "note": "Pitch-perfect delivery; sounds like a genuine, friendly business pitch to a fellow creator.",
+   "score": 9.2
   },
   "tempo": 1.0
  }
