@@ -1,0 +1,17 @@
+{
+ "name": "P172-Paise-Nahi-Shampoo",
+ "voice": "g:Achird",
+ "voice_score": 9.05,
+ "note": "Terrific, natural conversational delivery with perfect comic timing and relatable Hinglish cadence.",
+ "match": 0.883,
+ "look": {
+  "score": 7,
+  "defects": [
+   "Background store text partially obscured by character",
+   "Small font size in secondary informational boxes"
+  ],
+  "rationale": "Consistent professional aesthetic and clear narrative. Minor layering overlaps and small font sizes in secondary elements."
+ },
+ "seconds": 49.1,
+ "delivered": true
+}
